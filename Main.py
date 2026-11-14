@@ -1,12 +1,10 @@
 import argparse
 import json
-import shutil
-import subprocess
-import sys
-import tempfile
+import logging
 from pathlib import Path
 
 from GhidriffParser import ENGINES, parse_reports
+from utils.ProgressLogHandler import ProgressLogHandler
 
 from ghidriff import get_engine_classes, get_parser, GhidraDiffEngine
 
@@ -34,14 +32,17 @@ def run_ghidriff(
     if decompiler_timeout <= 0:
         raise ValueError("El tiempo límite debe ser positivo")
 
-    output_dir = Path(output_dir).resolve()
-    output_dir.mkdir(parents=True, exist_ok=True)
+    output_dir = (Path("proyectos") / project_name).resolve()
+    logs_dir = output_dir / "logs"
+    json_ghidriff_dir = output_dir / "json" / "ghidriff"
+    logs_dir.mkdir(parents=True, exist_ok=True)
+    json_ghidriff_dir.mkdir(parents=True, exist_ok=True)
 
     parser = get_parser()
 
     GhidraDiffEngine.add_ghidra_args_to_parser(parser)
 
-    default_args = parser.parse_args([str(old_path), str(new_path), "--engine", engine, "-sxs", "--bsim-full"])
+    default_args = parser.parse_args([str(old_path), str(new_path), "--engine", engine, "--sxs", "--bsim-full"])
 
     EngineClass = get_engine_classes()[engine]
     differ = EngineClass(
@@ -49,47 +50,105 @@ def run_ghidriff(
         verbose=True,
         bsim_full=True,
         decompiler_timeout=decompiler_timeout,
-        engine_log_path=output_dir / f"{engine}.log",
+        engine_log_path=logs_dir / f"{engine}.log",
     )
 
-    project_location = output_dir / "ghidra_projects"
-    symbols_path = output_dir / "symbols"
-    gzfs_path = output_dir / "gzfs"
-    ghidra_project_name = f"{project_name}-{old_path.name}-vs-{new_path.name}"
+    symbols_path = output_dir / "ghidra" / "symbols"
+    gzfs_path = output_dir / "ghidra" / "gzfs"
 
-    differ.setup_project([old_path, new_path], project_location, ghidra_project_name, symbols_path, gzfs_path)
+    differ.setup_project([old_path, new_path], output_dir, "ghidra", symbols_path, gzfs_path)
 
     try:
         differ.analyze_project()
         program_diff = differ.diff_bins(old_path, new_path)
-        diff_name = f"{engine}-{old_path.stem}-{new_path.stem}.ghidriff"
+        pdiff = differ.minimise_pdiff(program_diff)
 
-        differ.dump_pdiff_to_path(
-            diff_name,
-            program_diff,
-            output_dir,
-            side_by_side=True,
-            md_title=f"PatchLens-{engine}-{old_path.stem}-vs-{new_path.stem}.md"
-        )
+        json_path = json_ghidriff_dir / f"{engine}.ghidriff.json"
+        json_path.write_text(json.dumps(pdiff, indent=2, ensure_ascii=False), encoding="utf-8")
     finally:
         if differ.project is not None:
             differ.project.close()
 
-    return output_dir / "json" / f"{diff_name}.json"
+    return json_path
 
 
+def run_pipeline(
+        engines: list[str], 
+        old: Path, 
+        new: Path, 
+        project_name: str, 
+        timeout: int, 
+        model: str | None = None, 
+        provider: str = "chatgpt", 
+        max_iterations: int = 6,
+        on_progress = None
+    ) -> dict:
+    
+    reports = {}
+    output_dir = (Path("proyectos") / project_name).resolve()
+
+    if on_progress:
+        on_progress(0, f"Importando y analizando binarios {old} y {new} con motores: {', '.join(engines)}")
+
+    ghidriff_logger = logging.getLogger("ghidriff")
+    log_handler = ProgressLogHandler(lambda msg: on_progress(1, msg)) if on_progress else None
+    if log_handler:
+        ghidriff_logger.addHandler(log_handler)
+
+    try:
+        for engine in engines:   
+            if on_progress:
+                on_progress(1, f"Ejecutando motor {engine}...")
+            reports[engine] = run_ghidriff(old, new, project_name, engine, timeout)
+    finally:
+        if log_handler:
+            ghidriff_logger.removeHandler(log_handler)
+
+    # Flujo de salida normalizado para todos los motores
+    result = parse_reports(reports)
+
+    parsed_output = output_dir / "json" / "patchlens" / "normalized.json"
+    parsed_output.parent.mkdir(parents=True, exist_ok=True)
+    parsed_output.write_text(
+        json.dumps(result, indent=4, ensure_ascii=False), encoding="utf-8"
+    )
+    
+    if on_progress:
+        on_progress(2, f"Resultados normalizados guardados en {parsed_output}")
+        on_progress(2, f"Cambios agrupados: {len(result['changes'])}; alertas: {len(result['conflicts'])}")
 
 
+    ## Si no se especifica un modelo, no se ejecuta la parte de IA
+    if model:
+        from ghidriff.utils import sha1_file
+        from AI import analyze_report, final_report
+        from AIAdapters import create_adapter
+        from model_tools.ghidra_session import session
+        from model_tools.schema_tools import tools_schemas
 
-def find_report(output_dir, old_binary, new_binary):
-    old_name = Path(old_binary).stem
-    new_name = Path(new_binary).stem
-    expected_report = Path(output_dir) / "json" / f"{old_name}-{new_name}.ghidriff.json"
+        if on_progress:
+            on_progress(3, f"Iniciando investigación del agente con {model}...")
 
-    if expected_report.is_file():
-        return expected_report
-
-    raise FileNotFoundError(f"No se encontró el informe esperado {expected_report}")
+        ghidra_project_file = output_dir / "ghidra" / "ghidra.gpr"
+        programs = [f"/{path.name}-{sha1_file(path.resolve())[:6]}" for path in (old, new)]
+        adapter = create_adapter(provider, model)
+        try:
+            session.open(ghidra_project_file, *programs)
+            run = analyze_report(result, adapter, tools_schemas, max_iterations)
+        finally:
+            session.close()
+            adapter.client.close()
+        report_md = output_dir / "agent" / "report.md"
+        agent_history_json = output_dir / "agent" / "history" / "agent_run.json"
+        report_md.parent.mkdir(parents=True, exist_ok=True)
+        agent_history_json.parent.mkdir(parents=True, exist_ok=True)
+        agent_history_json.write_text(
+            json.dumps(run, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
+        report_md.write_text(final_report(run), encoding="utf-8")
+        if on_progress:
+            on_progress(4, f"Informe IA: {report_md}; finalización: {run['stop_reason']}")
+    return result
 
 
 def main():
@@ -108,53 +167,17 @@ def main():
         parser.error("Se han encontrado valores repetidos en --engines")
     if args.timeout <= 0:
         parser.error("--timeout debe ser positivo")
-    reports = {}
-    project_dir = None
-    for engine in args.engines:
-        print(f"Analizando con {engine}...", flush=True)
-        output_dir = run_ghidriff(args.old, args.new, args.project_name, engine, args.timeout)
-        if project_dir is None:
-            project_dir = output_dir
-        reports[engine] = find_report(output_dir, args.old, args.new)
-
-    # Flujo de salida normalizado para todos los motores
-    result = parse_reports(reports)
-
-    parsed_output = Path("resultados") / f"{args.project_name}.json"
-    parsed_output.write_text(
-        json.dumps(result, indent=4, ensure_ascii=False), encoding="utf-8"
-    )
     
-    print(f"Motores procesados: {', '.join(reports)}")
-    print(f"Cambios agrupados: {len(result['changes'])}; alertas: {len(result['conflicts'])}")
-    print(f"JSON normalizado: {parsed_output}")
-
-    if args.model:
-        from ghidriff.utils import sha1_file
-        from AI import analyze_report, final_report
-        from AIAdapters import create_adapter
-        from model_tools.ghidra_session import session
-        from model_tools.schema_tools import tools_schemas
-
-        project_file = next(project_dir.rglob("*.gpr"))
-        # Misma convención que Ghidriff para los nombres internos de los programas.
-        programs = [f"/{path.name}-{sha1_file(path.resolve())[:6]}" for path in (args.old, args.new)]
-        adapter = create_adapter(args.provider, args.model)
-        try:
-            session.open(project_file, *programs)
-            run = analyze_report(result, adapter, tools_schemas, args.max_iterations)
-        finally:
-            session.close()
-            adapter.client.close()
-        output = parsed_output.with_suffix(".md")
-        output.with_name(output.name + ".agent.json").write_text(
-            json.dumps(run, ensure_ascii=False, indent=2), encoding="utf-8"
-        )
-        output.write_text(final_report(run), encoding="utf-8")
-        print(f"Informe IA: {output}; finalización: {run['stop_reason']}")
-
-    return result
-
+    return run_pipeline(
+        args.engines,
+        args.old,
+        args.new,
+        args.project_name,
+        args.timeout,
+        args.model,
+        args.provider,
+        args.max_iterations,
+    )
 
 if __name__ == "__main__":
     main()

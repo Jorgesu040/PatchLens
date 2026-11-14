@@ -2,6 +2,7 @@
     Contiene:
     - get_disassembly(version, address, instruction_count)
     - read_data(version, address)
+    - read_data(version, address)
     - read_memory(version, address, size)
     - list_memory_blocks(version)
     - list_data_items(version, block_name, offset, limit)

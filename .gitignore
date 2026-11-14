@@ -222,4 +222,5 @@ __marimo__/
 .venv-ai/
 experiments/
 resultados/
+proyectos/
 !example/execution/run.log

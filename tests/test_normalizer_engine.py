@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from Main import find_report, main, run_ghidriff
+from Main import main, run_ghidriff
 from parser.NormalizerEngine import find_conflicts, merge_changes, normalize_record, link_conflicts
 from GhidriffParser import ENGINES, parse_reports
 
@@ -166,9 +166,9 @@ class RunnerTests(unittest.TestCase):
     def test_main_runs_three_engines_and_parses_once(self):
         reports = [FIXTURES / f"{engine}.json" for engine in ENGINES]
         with patch("sys.argv", ["Main.py", "old", "new", "--project-name", "test"]), \
-             patch("Main.run_ghidriff", side_effect=[Path(engine) for engine in ENGINES]) as run, \
-             patch("Main.find_report", side_effect=reports), \
+             patch("Main.run_ghidriff", side_effect=reports) as run, \
              patch("Main.parse_reports", wraps=parse_reports) as parse, \
+             patch("Main.Path.mkdir"), \
              patch("Main.Path.write_text") as write, patch("builtins.print"):
             result = main()
         self.assertEqual([c.args[3] for c in run.call_args_list], list(ENGINES))
@@ -179,9 +179,8 @@ class RunnerTests(unittest.TestCase):
 
     def test_main_stops_if_an_engine_fails(self):
         with patch("sys.argv", ["Main.py", "old", "new", "--project-name", "test"]), \
-             patch("Main.run_ghidriff", side_effect=[Path("first"), subprocess.CalledProcessError(1, "ghidriff")]) as run, \
-             patch("Main.find_report", return_value=FIXTURES / "VersionTrackingDiff.json"), \
-             patch("Main.parse_reports") as parse, patch("Main.Path.write_text") as write, \
+             patch("Main.run_ghidriff", side_effect=[FIXTURES / "VersionTrackingDiff.json", subprocess.CalledProcessError(1, "ghidriff")]) as run, \
+             patch("Main.parse_reports") as parse, patch("Main.Path.mkdir"), patch("Main.Path.write_text") as write, \
              patch("builtins.print"):
             with self.assertRaises(subprocess.CalledProcessError):
                 main()
@@ -189,37 +188,27 @@ class RunnerTests(unittest.TestCase):
         parse.assert_not_called()
         write.assert_not_called()
 
-    def test_does_not_select_an_unrelated_json(self):
-        with tempfile.TemporaryDirectory() as directory:
-            json_dir = Path(directory) / "json"
-            json_dir.mkdir()
-            (json_dir / "unrelated.ghidriff.json").write_text("{}")
-            with self.assertRaises(FileNotFoundError):
-                find_report(directory, "old", "new")
-            expected = json_dir / "old-new.ghidriff.json"
-            expected.write_text("{}")
-            self.assertEqual(find_report(directory, "old", "new"), expected)
-
-    def test_unique_run_directories_engine_and_timeout(self):
+    def test_shared_project_engine_and_timeout(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             old, new = root / "old", root / "new"
             old.touch()
             new.touch()
-            with patch("Main.shutil.which", return_value="/test/ghidriff"), \
-                 patch("Main.subprocess.run") as run, \
-                 patch("Main.tempfile.mkdtemp", side_effect=[str(root / "first"), str(root / "second")]), \
-                 patch("Main.Path.mkdir"):
-                first = run_ghidriff(old, new, "test", "SimpleDiff", 12)
-                second = run_ghidriff(old, new, "test", "SimpleDiff", 12)
-            self.assertNotEqual(first, second)
-            command = run.call_args.args[0]
-            self.assertEqual(command[command.index("--engine") + 1], "SimpleDiff")
-            self.assertEqual(command[command.index("-o") + 1], str(second))
-            self.assertEqual(run.call_args.kwargs, {"check": True, "timeout": 12})
+            differ = unittest.mock.MagicMock()
+            differ.minimise_pdiff.return_value = {"functions": {}}
+            engine_cls = unittest.mock.MagicMock(return_value=differ)
+            with patch("Main.get_engine_classes", return_value={"SimpleDiff": engine_cls}), \
+                 patch("Main.Path.mkdir"), \
+                 patch("Main.Path.write_text"):
+                report_path = run_ghidriff(old, new, "test", "SimpleDiff", 12)
+            self.assertTrue(str(report_path).endswith("proyectos/test/json/ghidriff/SimpleDiff.ghidriff.json"))
+            self.assertEqual(engine_cls.call_args.kwargs["decompiler_timeout"], 12)
+            differ.setup_project.assert_called_once()
+            self.assertEqual(differ.setup_project.call_args.args[2], "ghidra")
+            differ.project.close.assert_called_once()
 
     def test_invalid_arguments_do_not_launch_ghidriff(self):
-        with tempfile.TemporaryDirectory() as directory, patch("Main.subprocess.run") as run:
+        with tempfile.TemporaryDirectory() as directory, patch("Main.get_engine_classes") as get_classes:
             binary = Path(directory) / "bin"
             binary.touch()
             for engine, timeout in (("unknown", 12), ("SimpleDiff", 0)):
@@ -227,7 +216,7 @@ class RunnerTests(unittest.TestCase):
                     run_ghidriff(binary, binary, "test", engine, timeout)
             with self.assertRaises(FileNotFoundError):
                 run_ghidriff(binary, binary.parent / "missing", "test")
-            run.assert_not_called()
+            get_classes.assert_not_called()
 
 
 if __name__ == "__main__":
