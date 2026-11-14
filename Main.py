@@ -8,53 +8,77 @@ from pathlib import Path
 
 from GhidriffParser import ENGINES, parse_reports
 
+from ghidriff import get_engine_classes, get_parser, GhidraDiffEngine
 
-def run_ghidriff(old_binary, new_binary, project_name, engine="VersionTrackingDiff", timeout=300):
+
+
+def run_ghidriff(
+        old_binary: Path, 
+        new_binary: Path, 
+        project_name: str, 
+        engine="VersionTrackingDiff", 
+        decompiler_timeout: int = 300
+    ) -> Path:
+    """Ejecuta un motor de Ghidriff en proceso reutilizando el mismo proyecto Ghidra (.gpr)."""
+
     old_path = Path(old_binary).resolve()
     new_path = Path(new_binary).resolve()
+    
     for path in (old_path, new_path):
         if not path.is_file():
             raise FileNotFoundError(f"No existe el binario: {path}")
+        
     if engine not in ENGINES:
         raise ValueError(f"Motor desconocido: {engine}")
-    if timeout <= 0:
+    
+    if decompiler_timeout <= 0:
         raise ValueError("El tiempo límite debe ser positivo")
-    ghidriff = shutil.which("ghidriff")
 
-    if ghidriff is None:
-        venv_ghidriff = Path(sys.executable).parent / "ghidriff"
-        workspace_ghidriff = Path(__file__).resolve().parent.parent / ".venv-ghidriff/bin/ghidriff"
-        ghidriff = next(
-            (str(candidate) for candidate in (venv_ghidriff, workspace_ghidriff) if candidate.is_file()),
-            None,
-        )
+    output_dir = Path(output_dir).resolve()
+    output_dir.mkdir(parents=True, exist_ok=True)
 
-    output_root = Path("resultados") / project_name
-    output_root.mkdir(parents=True, exist_ok=True)
-    output_dir = Path(tempfile.mkdtemp(prefix=f"{engine}-", dir=output_root)).resolve()
+    parser = get_parser()
 
-    if ghidriff is None:
-        raise FileNotFoundError(
-            "No se encontró el ejecutable ghidriff. Activa el entorno .venv-ghidriff."
-        )
+    GhidraDiffEngine.add_ghidra_args_to_parser(parser)
 
-    subprocess.run(
-        [
-            ghidriff,
-            str(old_path),
-            str(new_path),
-            "--engine", engine,
-            "-o", str(output_dir),
-            "--sxs",
-            "--bsim-full",
-            "--md-title", f"PatchLens-{old_path.stem}-vs-{new_path.stem}.md",
-            "--project-name", project_name,
-        ],
-        check=True,
-        timeout=timeout,
+    default_args = parser.parse_args([str(old_path), str(new_path), "--engine", engine, "-sxs", "--bsim-full"])
+
+    EngineClass = get_engine_classes()[engine]
+    differ = EngineClass(
+        args=default_args,
+        verbose=True,
+        bsim_full=True,
+        decompiler_timeout=decompiler_timeout,
+        engine_log_path=output_dir / f"{engine}.log",
     )
 
-    return output_dir
+    project_location = output_dir / "ghidra_projects"
+    symbols_path = output_dir / "symbols"
+    gzfs_path = output_dir / "gzfs"
+    ghidra_project_name = f"{project_name}-{old_path.name}-vs-{new_path.name}"
+
+    differ.setup_project([old_path, new_path], project_location, ghidra_project_name, symbols_path, gzfs_path)
+
+    try:
+        differ.analyze_project()
+        program_diff = differ.diff_bins(old_path, new_path)
+        diff_name = f"{engine}-{old_path.stem}-{new_path.stem}.ghidriff"
+
+        differ.dump_pdiff_to_path(
+            diff_name,
+            program_diff,
+            output_dir,
+            side_by_side=True,
+            md_title=f"PatchLens-{engine}-{old_path.stem}-vs-{new_path.stem}.md"
+        )
+    finally:
+        if differ.project is not None:
+            differ.project.close()
+
+    return output_dir / "json" / f"{diff_name}.json"
+
+
+
 
 
 def find_report(output_dir, old_binary, new_binary):
