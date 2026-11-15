@@ -58,7 +58,7 @@ class ChatGPTSession:
         credentials = {key: tokens[key] for key in ("access_token", "refresh_token", "id_token") if key in tokens}
         return record | credentials | dict(scopes=scopes, expires_at=time.time() + float(tokens["expires_in"]))
 
-    def login(self, timeout=180, open_browser=True):
+    def login(self, timeout=180, open_browser=True, on_url=None):
         self.directory.mkdir(mode=0o700, parents=True, exist_ok=True)
         record = self._load()
         host_file = self.directory / "host.json"
@@ -107,6 +107,8 @@ class ChatGPTSession:
             # No id_token_hint in the URL printed to the terminal.
             url = ISSUER + "/api/accounts/authorize?" + urlencode(params)
             print("Continue with ChatGPT — abre esta URL para autorizar PatchLens:\n" + url)
+            if on_url:
+                on_url(url)
             if open_browser:
                 webbrowser.open(url)
             deadline = time.monotonic() + timeout
@@ -138,7 +140,7 @@ class ChatGPTSession:
             raise RuntimeError("Configuración OIDC inesperada.")
         key = jwt.PyJWKClient(discovery["jwks_uri"]).get_signing_key_from_jwt(token)
         claims = jwt.decode(token, key.key, algorithms=["RS256"], audience=client_id,
-                            issuer=ISSUER, options={"require": ["exp", "iat", "sub", "nonce"]})
+                            issuer=ISSUER, leeway=60, options={"require": ["exp", "iat", "sub", "nonce"]})
         if claims["nonce"] != nonce or not claims["sub"]:
             raise RuntimeError("La identidad OAuth no es válida.")
         return claims

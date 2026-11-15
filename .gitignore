@@ -224,3 +224,6 @@ experiments/
 resultados/
 proyectos/
 !example/execution/run.log
+
+
+/pruebas-end2end/
