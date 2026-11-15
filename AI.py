@@ -14,7 +14,7 @@ INSTRUCTIONS = (Path(__file__).resolve().parent / "prompts" / "analysis.md").rea
 )
 
 
-def analyze_report(report, adapter: ResponsesAdapter, tools=[], max_iterations=6) -> dict:
+def analyze_report(report, adapter: ResponsesAdapter, tools=[], max_iterations=6, on_progress=lambda stage, msg: print(msg)) -> dict:
     """Ejecutar el agente y devolver su historial y motivo de terminación.
 
     """
@@ -23,6 +23,7 @@ def analyze_report(report, adapter: ResponsesAdapter, tools=[], max_iterations=6
         instructions=INSTRUCTIONS,
         tools=tools,
         max_iterations=max_iterations,
+        on_progress=on_progress,
     )
 
 

@@ -81,28 +81,24 @@ def run_pipeline(
         model: str | None = None, 
         provider: str = "chatgpt", 
         max_iterations: int = 6,
-        on_progress = None
+        on_progress = lambda stage, msg: print(msg),
     ) -> dict:
     
     reports = {}
     output_dir = (Path("proyectos") / project_name).resolve()
 
-    if on_progress:
-        on_progress(0, f"Importando y analizando binarios {old} y {new} con motores: {', '.join(engines)}")
+    on_progress(0, f"Importando y analizando binarios {old} y {new} con motores: {', '.join(engines)}")
 
     ghidriff_logger = logging.getLogger("ghidriff")
-    log_handler = ProgressLogHandler(lambda msg: on_progress(1, msg)) if on_progress else None
-    if log_handler:
-        ghidriff_logger.addHandler(log_handler)
+    log_handler = ProgressLogHandler(lambda msg: on_progress(1, msg))
+    ghidriff_logger.addHandler(log_handler)
 
     try:
         for engine in engines:   
-            if on_progress:
-                on_progress(1, f"Ejecutando motor {engine}...")
+            on_progress(1, f"Ejecutando motor {engine}...")
             reports[engine] = run_ghidriff(old, new, project_name, engine, timeout)
     finally:
-        if log_handler:
-            ghidriff_logger.removeHandler(log_handler)
+        ghidriff_logger.removeHandler(log_handler)
 
     # Flujo de salida normalizado para todos los motores
     result = parse_reports(reports)
@@ -113,9 +109,8 @@ def run_pipeline(
         json.dumps(result, indent=4, ensure_ascii=False), encoding="utf-8"
     )
     
-    if on_progress:
-        on_progress(2, f"Resultados normalizados guardados en {parsed_output}")
-        on_progress(2, f"Cambios agrupados: {len(result['changes'])}; alertas: {len(result['conflicts'])}")
+    on_progress(2, f"Resultados normalizados guardados en {parsed_output}")
+    on_progress(2, f"Cambios agrupados: {len(result['changes'])}; alertas: {len(result['conflicts'])}")
 
 
     ## Si no se especifica un modelo, no se ejecuta la parte de IA
@@ -126,15 +121,14 @@ def run_pipeline(
         from model_tools.ghidra_session import session
         from model_tools.schema_tools import tools_schemas
 
-        if on_progress:
-            on_progress(3, f"Iniciando investigación del agente con {model}...")
+        on_progress(3, f"Iniciando investigación del agente con {model}...")
 
         ghidra_project_file = output_dir / "ghidra" / "ghidra.gpr"
         programs = [f"/{path.name}-{sha1_file(path.resolve())[:6]}" for path in (old, new)]
         adapter = create_adapter(provider, model)
         try:
             session.open(ghidra_project_file, *programs)
-            run = analyze_report(result, adapter, tools_schemas, max_iterations)
+            run = analyze_report(result, adapter, tools_schemas, max_iterations, on_progress=on_progress)
         finally:
             session.close()
             adapter.client.close()
@@ -146,8 +140,7 @@ def run_pipeline(
             json.dumps(run, ensure_ascii=False, indent=2), encoding="utf-8"
         )
         report_md.write_text(final_report(run), encoding="utf-8")
-        if on_progress:
-            on_progress(4, f"Informe IA: {report_md}; finalización: {run['stop_reason']}")
+        on_progress(4, f"Informe IA: {report_md}; finalización: {run['stop_reason']}")
     return result
 
 

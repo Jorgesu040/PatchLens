@@ -1,14 +1,11 @@
 """Responses adapters. Authentication is separate from binary analysis."""
 import json
 import os
-from typing import Protocol
 from openai import APIError, OpenAI
 from openai.types.responses import Response, ResponseFunctionToolCall
 
 from model_tools.tool_calling_test import getPassword, login, tools_schemas
 from model_tools import companion_set, main_set
-
-from model_tools.ghidra_session import session
 
 ## Nota 
 # response.output       # Mensajes, razonamiento y llamadas a herramientas.
@@ -30,7 +27,7 @@ class ResponsesAdapter:
 
 
 
-    def generate(self, history: list[dict], tools: list[dict], instructions: str = None) -> Response:
+    def generate(self, history: list[dict], tools: list[dict], instructions: str = None, on_progress=lambda stage, msg: print(msg)) -> Response:
         """Genera una respuesta del modelo, permite la llamada a herramientas
         Args:
             history (list[dict]): Historial de mensajes.
@@ -56,7 +53,12 @@ class ResponsesAdapter:
             stream=True,
         ) as stream:
             for event in stream:
-                if event.type == "response.output_item.done":
+                if event.type == "response.output_item.added":
+                    if getattr(event.item, "phase", None) == "final_answer":
+                        on_progress(4, "Redactando respuesta final...")
+                    elif getattr(event.item, "type", None) == "reasoning":
+                        on_progress(3, "Razonando sobre las evidencias...")
+                elif event.type == "response.output_item.done":
                     completed_items.append((event.output_index, event.item))
                 elif event.type in ("response.completed", "response.failed", "response.incomplete",):
                     final_response = event.response
@@ -172,7 +174,15 @@ class ResponsesAdapter:
 
 
 
-    def agent_loop(self, prompt: str, instructions: str, tools: list[dict], max_iterations: int, initial_history: list[dict] | None = None) -> dict:
+    def agent_loop(
+        self,
+        prompt: str,
+        instructions: str,
+        tools: list[dict],
+        max_iterations: int,
+        initial_history: list[dict] | None = None,
+        on_progress=lambda stage, msg: print(msg),
+    ) -> dict:
         """Bucle principal del agente que genera respuestas, maneja llamadas a herramientas y registra el historial.
         Args:
             prompt (str): Mensaje inicial del usuario.
@@ -201,8 +211,9 @@ class ResponsesAdapter:
                 break
 
             self.iterations["iterations"] += 1
+            on_progress(3, f"Iteración {self.iterations['iterations']}/{max_iterations}: consultando a {self.model}...")
             try:
-                response = self.generate(history, tools, instructions=instructions)
+                response = self.generate(history, tools, instructions=instructions, on_progress=on_progress)
             except (APIError, RuntimeError) as error:
                 stop_reason = "api_error"
                 # Los errores del SDK pueden incluir cuerpos HTTP con datos sensibles.
@@ -224,6 +235,14 @@ class ResponsesAdapter:
 
             print(f"Agente: {response.output}")
 
+            for item in response.output:
+                if getattr(item, "type", None) == "message" and getattr(item, "phase", None) == "commentary":
+                    text = "".join(
+                        part.text for part in item.content if getattr(part, "type", None) == "output_text"
+                    ).strip()
+                    if text:
+                        on_progress(3, f"Agente: {text}")
+
             calls = self.get_calls(response)
 
             if not calls:
@@ -233,6 +252,7 @@ class ResponsesAdapter:
                 continue
 
             for call in calls:
+                on_progress(3, f"Tool call: {call.name}({call.arguments})")
                 try:
                     result = self.make_tool_call(call)
                     if isinstance(result, dict):
