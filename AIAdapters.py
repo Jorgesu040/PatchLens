@@ -171,7 +171,8 @@ class ResponsesAdapter:
         return functions[call.name](**arguments)
 
 
-    def agent_loop(self, prompt: str, instructions: str, tools: list[dict], max_iterations: int) -> dict:
+
+    def agent_loop(self, prompt: str, instructions: str, tools: list[dict], max_iterations: int, initial_history: list[dict] | None = None) -> dict:
         """Bucle principal del agente que genera respuestas, maneja llamadas a herramientas y registra el historial.
         Args:
             prompt (str): Mensaje inicial del usuario.
@@ -184,7 +185,10 @@ class ResponsesAdapter:
                 iteraciones (iterations).
         """
 
-        history = [{"role": "user", "content": prompt}]
+        history = list(initial_history) if initial_history else []
+        history.append({"role": "user", "content": prompt})
+        start_len = len(history)
+
         stop_reason: str | None = None
         self.logs = []
         self.iterations["iterations"] = 0
@@ -261,6 +265,7 @@ class ResponsesAdapter:
             "history": serialized_history,
             "stop_reason": stop_reason,
             "iterations": self.iterations.copy(),
+            "new_items": serialized_history[start_len:]
         }
         
 
