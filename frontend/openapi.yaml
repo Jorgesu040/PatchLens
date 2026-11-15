@@ -251,6 +251,11 @@ paths:
                 text:
                   type: string
                   minLength: 1
+                provider:
+                  type: [string, "null"]
+                  enum: [chatgpt, api-key, null]
+                model:
+                  type: [string, "null"]
       responses:
         "200":
           description: Mensajes generados por el agente en este turno, categorizados por kind.
@@ -266,6 +271,33 @@ paths:
                     type: array
                     items:
                       $ref: "#/components/schemas/ChatMessage"
+
+  /analyses/{id}/delete:
+    post:
+      summary: Elimina la carpeta de un análisis guardado
+      operationId: deleteAnalysis
+      tags: [analyses]
+      parameters:
+        - $ref: "#/components/parameters/AnalysisId"
+      responses:
+        "200":
+          description: Análisis eliminado del servidor.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [deleted, id]
+                properties:
+                  deleted:
+                    type: boolean
+                  id:
+                    type: string
+        "404":
+          description: Análisis no encontrado.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
 
 components:
   parameters:
@@ -317,13 +349,11 @@ components:
 
     ChatGPTLoginResponse:
       type: object
-      required: [logged, account]
+      required: [url]
       properties:
-        logged:
-          type: boolean
-          examples: [true]
-        account:
-          $ref: "#/components/schemas/ChatGPTAccount"
+        url:
+          type: string
+          description: URL de autorización OAuth PKCE para iniciar sesión con ChatGPT.
 
     LogoutResponse:
       type: object
@@ -364,7 +394,7 @@ components:
 
     EngineName:
       type: string
-      enum: ["Version Tracking", "Simple Diff", "Structural Graph"]
+      enum: ["VersionTrackingDiff", "SimpleDiff", "StructualGraphDiff"]
 
     AnalysisStatus:
       type: string
@@ -467,7 +497,7 @@ components:
                 type: string
               kind:
                 type: string
-                enum: [add, delete, modify]
+                enum: [added, deleted, modified]
               functionName:
                 type: string
               before:
