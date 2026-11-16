@@ -1,5 +1,6 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { clearApiKey, getAuthStatus, loginChatGPT, logoutChatGPT, setApiKey } from '../api/auth.js'
+import { POLL_INTERVAL_MS } from '../constants/stages.js'
 import useFetch from '../hooks/useFetch.js'
 import PageHeader from '../components/layout/PageHeader.jsx'
 import Button from '../components/ui/Button.jsx'
@@ -14,6 +15,23 @@ export default function CredentialsView() {
   const [apiKeyInput, setApiKeyInput] = useState('')
   const [busy, setBusy] = useState(false)
   const [feedback, setFeedback] = useState(null)
+  const [waitingOAuth, setWaitingOAuth] = useState(false)
+
+  useEffect(() => {
+    if (!waitingOAuth) return
+    const timer = setInterval(async () => {
+      const current = await getAuthStatus()
+      if (current.account.logged && !current.account.expired) {
+        setWaitingOAuth(false)
+        setFeedback({
+          kind: 'empty',
+          title: `Sesión de ChatGPT iniciada correctamente${current.account.email ? ` (${current.account.email})` : ''}.`,
+        })
+        setRefreshKey((k) => k + 1)
+      }
+    }, POLL_INTERVAL_MS)
+    return () => clearInterval(timer)
+  }, [waitingOAuth])
 
   async function runAction(fn, getMessage) {
     setBusy(true)
@@ -36,15 +54,12 @@ export default function CredentialsView() {
     runAction(
       () => setApiKey(trimmed),
       (res) => ({
-        kind: res?.valid ? 'empty' : 'error',
-        title: res?.valid ? 'OPENAI_API_KEY guardada y verificada.' : 'La OPENAI_API_KEY no es válida.',
+        kind: res.valid ? 'empty' : 'error',
+        title: res.valid ? 'OPENAI_API_KEY guardada y verificada.' : 'La OPENAI_API_KEY no es válida.',
       }),
     )
     setApiKeyInput('')
   }
-
-  const account = status?.account
-  const apiKey = status?.apiKey
 
   return (
     <section>
@@ -70,17 +85,17 @@ export default function CredentialsView() {
           )}
           {status && (
             <div className="flex flex-wrap gap-3">
-              <Tag status={account?.logged && !account?.expired ? 'add' : account?.expired ? 'error' : 'running'}>
+              <Tag status={status.account.logged && !status.account.expired ? 'added' : status.account.expired ? 'error' : 'running'}>
                 ChatGPT OAuth:{' '}
-                {account?.logged
-                  ? account.expired
+                {status.account.logged
+                  ? status.account.expired
                     ? 'Sesión expirada'
-                    : `Activa${account.email ? ` (${account.email})` : ''}`
+                    : `Activa${status.account.email ? ` (${status.account.email})` : ''}`
                   : 'Sin sesión'}
               </Tag>
-              <Tag status={apiKey?.valid ? 'add' : apiKey?.configured ? 'error' : 'running'}>
+              <Tag status={status.apiKey.valid ? 'added' : status.apiKey.configured ? 'error' : 'running'}>
                 OPENAI_API_KEY:{' '}
-                {apiKey?.configured ? (apiKey.valid ? 'Válida' : 'Inválida') : 'No configurada'}
+                {status.apiKey.configured ? (status.apiKey.valid ? 'Válida' : 'Inválida') : 'No configurada'}
               </Tag>
             </div>
           )}
@@ -94,22 +109,36 @@ export default function CredentialsView() {
             <Button
               state={busy ? 'loading' : 'primary'}
               onClick={() =>
-                runAction(loginChatGPT, (res) => ({
-                  kind: res?.logged ? 'empty' : 'error',
-                  title: res?.logged ? 'Sesión de ChatGPT iniciada.' : 'No se pudo iniciar sesión.',
-                }))
+                runAction(loginChatGPT, (res) => {
+                  setWaitingOAuth(true)
+                  return {
+                    kind: 'empty',
+                    title: 'Abre este enlace para autorizar PatchLens en ChatGPT:',
+                    detail: (
+                      <a
+                        href={res.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="font-mono text-xs break-all text-accent underline"
+                      >
+                        {res.url}
+                      </a>
+                    ),
+                  }
+                })
               }
             >
               Iniciar sesión con ChatGPT
             </Button>
             <Button
               state={busy ? 'loading' : 'default'}
-              onClick={() =>
+              onClick={() => {
+                setWaitingOAuth(false)
                 runAction(logoutChatGPT, (res) => ({
-                  kind: res?.completed ? 'empty' : 'error',
-                  title: res?.completed ? 'Sesión de ChatGPT cerrada.' : 'No se pudo cerrar la sesión.',
+                  kind: res.completed ? 'empty' : 'error',
+                  title: res.completed ? 'Sesión de ChatGPT cerrada.' : 'No se pudo cerrar la sesión.',
                 }))
-              }
+              }}
             >
               Cerrar sesión
             </Button>
@@ -143,8 +172,8 @@ export default function CredentialsView() {
               state={busy ? 'loading' : 'default'}
               onClick={() =>
                 runAction(clearApiKey, (res) => ({
-                  kind: res?.completed ? 'empty' : 'error',
-                  title: res?.completed ? 'OPENAI_API_KEY eliminada del servidor.' : 'No se pudo eliminar la clave.',
+                  kind: res.completed ? 'empty' : 'error',
+                  title: res.completed ? 'OPENAI_API_KEY eliminada del servidor.' : 'No se pudo eliminar la clave.',
                 }))
               }
             >

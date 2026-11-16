@@ -2,6 +2,7 @@ const STATES = {
   primary:
     'border-action bg-action text-ink hover:border-action-hover hover:bg-action-hover hover:-translate-y-px active:translate-y-px motion-reduce:transform-none',
   default: 'border-border bg-raised text-fg hover:border-accent hover:bg-selection',
+  danger: 'border-delete bg-delete-bg text-delete hover:bg-delete hover:text-ink',
   disabled: 'border-border bg-raised text-fg opacity-50 cursor-not-allowed',
   loading: 'border-border bg-raised text-fg opacity-50 cursor-wait',
 }
