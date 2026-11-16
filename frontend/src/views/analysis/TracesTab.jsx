@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react'
 import { getTraces } from '../../api/analyses.js'
 import useFetch from '../../hooks/useFetch.js'
 import { formatOffset, formatSize } from '../../utils/format.js'
@@ -20,6 +21,12 @@ function Section({ title, children }) {
 export default function TracesTab({ analysis }) {
   const { data, error, loading } = useFetch((signal) => getTraces(analysis.id, signal), [analysis.id])
   const { oldFile, newFile, projectName, engines, provider, model, maxIterations, timeout } = analysis.config
+  const logsRef = useRef(null)
+
+  useEffect(() => {
+    const el = logsRef.current
+    if (el) el.scrollTop = el.scrollHeight
+  }, [analysis.logs.length])
 
   return (
     <div className="grid gap-5">
@@ -50,11 +57,11 @@ export default function TracesTab({ analysis }) {
       </Section>
 
       <Section title="Mensajes del programa">
-        <ol className="grid gap-1 text-sm">
+        <ol ref={logsRef} className="grid max-h-80 gap-1 overflow-y-auto pr-2 text-sm">
           {analysis.logs.map((log, index) => (
             <li key={index} className="grid grid-cols-[4.5rem_minmax(0,1fr)] gap-4">
               <time className="font-mono text-muted">{formatOffset(analysis.startedAt, log.at)}</time>
-              <span>{log.text}</span>
+              <span className="break-words">{log.text}</span>
             </li>
           ))}
         </ol>

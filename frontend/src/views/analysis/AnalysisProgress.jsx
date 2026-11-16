@@ -1,6 +1,6 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { ANALYSIS_STATUS } from '../../constants/analysisStatus.js'
-import { RUN_STEPS, STAGES } from '../../constants/stages.js'
+import { STAGES } from '../../constants/stages.js'
 import { formatElapsed, formatOffset } from '../../utils/format.js'
 import PageHeader from '../../components/layout/PageHeader.jsx'
 import Button from '../../components/ui/Button.jsx'
@@ -55,7 +55,13 @@ export default function AnalysisProgress({ analysis, onCancel }) {
   const running = analysis.status === 'running'
   const now = useNow(running)
   const status = ANALYSIS_STATUS[analysis.status]
-  const currentStage = RUN_STEPS[analysis.stepIndex].stage
+  const currentStage = analysis.stage ?? 0
+  const logsRef = useRef(null)
+
+  useEffect(() => {
+    const el = logsRef.current
+    if (el) el.scrollTop = el.scrollHeight
+  }, [analysis.logs.length])
 
   return (
     <section>
@@ -82,11 +88,11 @@ export default function AnalysisProgress({ analysis, onCancel }) {
         </Panel>
 
         <Panel title="Registro de actividad" description="Mensajes públicos del proceso">
-          <ol aria-live="polite" className="mb-6">
+          <ol ref={logsRef} aria-live="polite" className="mb-6 max-h-96 overflow-y-auto pr-2">
             {analysis.logs.map((log, index) => (
               <li key={index} className="grid grid-cols-[4.5rem_minmax(0,1fr)] gap-4 border-t border-border py-4 text-sm">
                 <time className="font-mono text-muted">{formatOffset(analysis.startedAt, log.at)}</time>
-                <span>{log.text}</span>
+                <span className="break-words">{log.text}</span>
               </li>
             ))}
           </ol>

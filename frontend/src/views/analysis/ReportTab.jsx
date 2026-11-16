@@ -1,8 +1,9 @@
 import { getReport } from '../../api/analyses.js'
 import useFetch from '../../hooks/useFetch.js'
+import MarkdownContent from '../../components/ui/MarkdownContent.jsx'
 import StateMessage from '../../components/ui/StateMessage.jsx'
 
-/** Informe del análisis. Su formato de presentación todavía no está definido. */
+/** Informe del análisis en Markdown generado por el agente. */
 export default function ReportTab({ analysis }) {
   const { data, error, loading } = useFetch((signal) => getReport(analysis.id, signal), [analysis.id])
 
@@ -14,9 +15,17 @@ export default function ReportTab({ analysis }) {
       </StateMessage>
     )
   }
+  if (!data?.content) {
+    return (
+      <StateMessage kind="empty" title="Informe vacío">
+        No se ha generado un informe para este análisis.
+      </StateMessage>
+    )
+  }
+
   return (
-    <StateMessage kind="empty" title="Informe recibido">
-      {data ? 'El formato de presentación del informe aún no está definido.' : 'El informe está vacío.'}
-    </StateMessage>
+    <div className="rounded-xs border border-border bg-ink p-5 text-sm">
+      <MarkdownContent>{data.content}</MarkdownContent>
+    </div>
   )
 }
