@@ -1,3 +1,4 @@
+import { Trash2 } from 'lucide-react'
 import logo from '../../assets/logo-horizontal.svg'
 
 function NavItem({ active = false, onClick, children }) {
@@ -16,7 +17,7 @@ function NavItem({ active = false, onClick, children }) {
 }
 
 /** Barra lateral: nuevo análisis, guardados (con sublista), análisis abierto y credenciales. */
-export default function Navbar({ view, analyses, openAnalysis, onNavigate, onOpen }) {
+export default function Navbar({ view, analyses, openAnalysis, onNavigate, onOpen, onDelete }) {
   return (
     <nav
       aria-label="Navegación principal"
@@ -41,14 +42,27 @@ export default function Navbar({ view, analyses, openAnalysis, onNavigate, onOpe
           {analyses.length > 0 && (
             <ul className="mt-1 ml-3 hidden min-w-0 border-l border-border pl-2 md:block">
               {analyses.map((analysis) => (
-                <li key={analysis.id} className="min-w-0">
+                <li key={analysis.id} className="flex min-w-0 items-center gap-1">
                   <button
                     type="button"
                     title={analysis.name}
                     onClick={() => onOpen(analysis.id)}
-                    className="block min-h-9 w-full truncate rounded-xs px-2 text-left font-mono text-xs text-muted hover:bg-raised hover:text-fg"
+                    className={`min-h-9 min-w-0 flex-1 truncate rounded-xs px-2 text-left font-mono text-xs ${
+                      openAnalysis?.id === analysis.id
+                        ? 'bg-selection text-fg'
+                        : 'text-muted hover:bg-raised hover:text-fg'
+                    }`}
                   >
                     {analysis.name}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => onDelete(analysis)}
+                    aria-label={`Eliminar análisis ${analysis.name}`}
+                    title="Eliminar análisis"
+                    className="inline-flex size-7 shrink-0 items-center justify-center rounded-xs text-muted hover:bg-delete-bg hover:text-delete"
+                  >
+                    <Trash2 className="size-3.5" aria-hidden="true" />
                   </button>
                 </li>
               ))}
