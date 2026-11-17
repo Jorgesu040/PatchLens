@@ -5,7 +5,7 @@ from openai import APIError, OpenAI
 from openai.types.responses import Response, ResponseFunctionToolCall
 
 from model_tools.tool_calling_test import getPassword, login, tools_schemas
-from model_tools import companion_set, main_set
+from model_tools import aux_tools, companion_set, main_set
 
 ## Nota 
 # response.output       # Mensajes, razonamiento y llamadas a herramientas.
@@ -147,6 +147,7 @@ class ResponsesAdapter:
         Devuelve el resultado Python; agent_loop lo serializa para el modelo.
         """
         functions = {
+            "evaluate_expression": aux_tools.evaluate_expression,
             "get_binary_info": main_set.get_binary_info,
             "list_functions": main_set.list_functions,
             "get_function": main_set.get_function,

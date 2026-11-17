@@ -18,7 +18,8 @@ tools_schemas = [
             "conocidas por Ghidra: function_count es el total, "
             "non_external_function_count cuenta las no externas y "
             "external_function_count las externas. El total de list_functions corresponde "
-            "a non_external_function_count, no a function_count."
+            "a non_external_function_count, no a function_count. "
+            "Útil al empezar para confirmar los binarios, su arquitectura y su base de carga."
         ),
         "parameters": {
             "type": "object",
@@ -42,7 +43,8 @@ tools_schemas = [
             "Devuelve scope, total de funciones no externas, offset, returned, "
             "has_more y functions con nombre, dirección de inicio, firma e is_thunk. "
             "Usar offset y limit para paginar; consultar list_imports para los "
-            "símbolos externos. Incluye thunks en ram aunque su bloque se llame EXTERNAL."
+            "símbolos externos. Incluye thunks en ram aunque su bloque se llame EXTERNAL. "
+            "Útil para explorar el inventario cuando apenas hay símbolos reconocibles."
         ),
         "parameters": {
             "type": "object",
@@ -80,7 +82,8 @@ tools_schemas = [
             "de una función por su dirección de inicio exacta en la versión indicada. "
             "No acepta una dirección interior de la función. El pseudocódigo usa "
             "las opciones del programa y la configuración de descompilación de Ghidriff. "
-            "Puede ser incompleto; no es el código fuente original."
+            "Puede ser incompleto; no es el código fuente original. "
+            "Útil para revisar una función del diff o comprobar un emparejamiento por dirección."
         ),
         "parameters": {
             "type": "object",
@@ -115,7 +118,8 @@ tools_schemas = [
             "Para explorar nombres similares, usar "
             "search_functions_by_name. El pseudocódigo usa las opciones del programa "
             "y la configuración de descompilación de Ghidriff; puede ser incompleto "
-            "y no es el código fuente original."
+            "y no es el código fuente original. "
+            "Útil cuando ya conoces el nombre exacto de una función y quieres consultar su otra versión."
         ),
         "parameters": {
             "type": "object",
@@ -145,7 +149,8 @@ tools_schemas = [
             "Buscar funciones no externas por similitud textual entre su nombre y query, "
             "distinguiendo mayúsculas. Devuelve nombre, dirección, firma y "
             "puntuación de similitud; mantiene el orden por dirección. "
-            "Produce un error si no encuentra coincidencias."
+            "Produce un error si no encuentra coincidencias. "
+            "Útil cuando solo recuerdas parte del nombre o sospechas que se ha renombrado."
         ),
         "parameters": {
             "type": "object",
@@ -187,7 +192,8 @@ tools_schemas = [
             "nombre, entry_point, is_external e is_thunk, ordenados por dirección. "
             "Cada función aparece una vez, aunque existan varias llamadas; no devuelve "
             "las instrucciones de llamada ni recorre cadenas de thunks. Falla si la "
-            "dirección no pertenece a una función."
+            "dirección no pertenece a una función. "
+            "Útil para ver qué funciones podrían verse afectadas por el cambio o qué código auxiliar consultar."
         ),
         "parameters": {
             "type": "object",
@@ -231,7 +237,8 @@ tools_schemas = [
             "version, scope=address, address, direction, include_noise, follow_thunks, "
             "offset, total, returned, has_more y references. total cuenta referencias "
             "filtradas antes de paginar; continuar con offset mientras has_more. "
-            "Una página vacía no produce un error."
+            "Una página vacía no produce un error. "
+            "Útil para localizar quién usa una cadena o un dato, o comprobar el destino de una instrucción."
         ),
         "parameters": {
             "type": "object",
@@ -297,7 +304,8 @@ tools_schemas = [
             "Puede incluir cadenas de tablas de símbolos; address identifica el "
             "espacio de direcciones de Ghidra y no siempre una dirección de ejecución. "
             "Lanza un error si el programa no contiene cadenas reconocidas. "
-            "Una página sin resultados devuelve una lista vacía."
+            "Una página sin resultados devuelve una lista vacía. "
+            "Útil para explorar mensajes, rutas u otros indicios cuando aún no sabes qué texto buscar."
         ),
         "parameters": {
             "type": "object",
@@ -337,7 +345,8 @@ tools_schemas = [
             "address identifica el espacio de direcciones de Ghidra y no siempre "
             "una dirección de ejecución. Devuelve una lista vacía si no hay "
             "coincidencias y lanza un error si el programa no contiene cadenas "
-            "reconocidas. No admite expresiones regulares."
+            "reconocidas. No admite expresiones regulares. "
+            "Útil para localizar un texto conocido, como parte de un mensaje de error o una opción del CLI."
         ),
         "parameters": {
             "type": "object",
@@ -371,7 +380,8 @@ tools_schemas = [
             "los valores no disponibles son null. Puede devolver módulos "
             "vacíos o un grupo '<EXTERNAL>' sin biblioteca identificada. "
             "ExternalSpaceAddress es una dirección interna de Ghidra, "
-            "no una dirección de ejecución."
+            "no una dirección de ejecución. "
+            "Útil para comparar dependencias y elegir qué llamadas externas conviene rastrear."
         ),
         "parameters": {
             "type": "object",

@@ -1,7 +1,5 @@
 """Acceso a las dos versiones ya analizadas de un proyecto de Ghidra."""
 
-from __future__ import annotations
-
 import atexit
 from pathlib import Path
 from typing import Any, Literal, Self
