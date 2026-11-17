@@ -15,11 +15,11 @@ HASHES = {
     ),
     "simple_diff.py": (
         "39d2d11828e688d67b23d430adc5e98894e13a4666ff0127189eac0f0d7e007b",
-        "1e5cf05b5743847b4f570ba75608947bc174c530bcd0d5d6bbb2b9da045de4f0",
+        "7be3abcf6a90455ed2f1d211b28e69c7ae71082e40a48e8094be829bc6aaafb6",
     ),
     "structural_graph_diff.py": (
         "51ea7e591e1d7310acb67f4d76cb9ee9f582161450b2df9c4aba763cd1d8d80a",
-        "58dd825746a542293cbbab368448049e20db781d21c9ef6fb4808c653a889d14",
+        "b59b63e19a07658f27fa5fb5e2607f1869e219a0e7297f9f152a7cb789326aba",
     ),
 }
 

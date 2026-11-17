@@ -14,6 +14,8 @@ publicada por el proyecto original. Se conserva su licencia en `LICENSE.upstream
    consultas concurrentes del mismo símbolo con un lock.
 3. `structural_graph_diff.py`: retirar el segundo llenado de candidatas que
    producía funciones añadidas/eliminadas repetidas en el caso tienda.
+4. `simple_diff.py` y `structural_graph_diff.py`: conservar el orden antiguo/nuevo
+   también en la segunda pasada, que busca desde el programa nuevo al antiguo.
 
 El diagnóstico y las modificaciones se prepararon con asistencia de Codex y se
 comprobaron con pruebas de regresión y salidas reales. No son un nuevo motor de
@@ -51,3 +53,8 @@ revertir, usar `patch --reverse`, primero con `--dry-run`, sobre la misma copia.
 Las salidas conservadas en `example/execution/raw/` permiten revisar los
 métodos, el pseudocódigo y la ausencia de duplicados en el caso tienda.
 La aplicación del parche se comprueba con `python patches/ghidriff/apply.py --check`.
+
+Verificación del orden (2026-11-17), sobre los mismos programas XZ ya analizados:
+`StructualGraphDiff` conserva 10 parejas y pasa de 5 invertidas a 0;
+`SimpleDiff` mantiene 244 parejas sin inversiones en ese caso. La comprobación
+ejecuta los matchers; no repite la investigación de IA ni modifica informes previos.
