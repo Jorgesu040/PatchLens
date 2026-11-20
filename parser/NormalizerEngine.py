@@ -169,6 +169,9 @@ def merge_changes(
                 dict.fromkeys(existing["aspects"] + change["aspects"])
             )
 
+        if not existing.get("diff") and change.get("diff"):
+            existing["diff"] = copy.deepcopy(change["diff"])
+
         for source in change["sources"]:
             source = copy.deepcopy(source)
             if source not in existing["sources"]:

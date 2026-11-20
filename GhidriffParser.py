@@ -66,7 +66,7 @@ def get_functions(
             if change[side] is not None:
                 change[side] = _copy_function(change[side])
         if "diff" in item:
-            change["sources"][0]["diff"] = deepcopy(item["diff"])
+            change["diff"] = deepcopy(item["diff"])
         changes.append(change)
     return changes
 
@@ -150,7 +150,8 @@ def parse_reports(reports: dict[str, str | Path]) -> dict[str, Any]:
     reports relaciona identificador de motor con ruta a su JSON original.
     Lee cada informe con parse_json y exige que coincidan los hashes old/new.
     Después acumula propuestas, usa merge_changes y find_conflicts y enlaza IDs.
-    Devuelve schema_version, binaries, analyses, changes, matches y conflicts.
+    Devuelve schema_version ("3.0"), binaries y analyses.static_analysis
+    (engine_analyses, changes, matches y conflicts).
     Conserva propuestas incompatibles para su revisión; no elige por mayoría.
     Rechaza entrada vacía, motor desconocido o hashes incompatibles. No ejecuta
     los motores: Main los ejecuta y entrega aquí las rutas de sus resultados.
@@ -160,7 +161,7 @@ def parse_reports(reports: dict[str, str | Path]) -> dict[str, Any]:
 
     all_changes: list[dict[str, Any]] = []
     all_matches: list[dict[str, Any]] = []
-    analyses: dict[str, Any] = {}
+    engine_analyses: dict[str, Any] = {}
     binaries: dict[str, Any] | None = None
 
     for engine, filename in reports.items():
@@ -173,7 +174,7 @@ def parse_reports(reports: dict[str, str | Path]) -> dict[str, Any]:
             for side in ("old", "new"):
                 if binaries[side]["sha256"] != report["binaries"][side]["sha256"]:
                     raise ValueError(f"Informe incompatible {engine}: SHA256 {side} no coincide")
-        analyses[engine] = report["analysis"]
+        engine_analyses[engine] = report["analysis"]
         all_changes.extend(report["changes"])
         all_matches.extend(report["matches"])
 
@@ -182,12 +183,16 @@ def parse_reports(reports: dict[str, str | Path]) -> dict[str, Any]:
     conflicts = find_conflicts(changes, matches)
     link_conflicts(changes, conflicts, matches)
     return {
-        "schema_version": "2.0",
+        "schema_version": "3.0",
         "binaries": binaries,
-        "analyses": analyses,
-        "changes": changes,
-        "matches": matches,
-        "conflicts": conflicts,
+        "analyses": {
+            "static_analysis": {
+                "engine_analyses": engine_analyses,
+                "changes": changes,
+                "matches": matches,
+                "conflicts": conflicts,
+            },
+        },
     }
 
 

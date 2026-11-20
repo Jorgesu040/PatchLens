@@ -45,10 +45,10 @@ class GhidriffParserTests(unittest.TestCase):
 
     def test_preserves_provenance_and_normalizes_matching(self):
         modified = get_changes(self.report, "SimpleDiff")[2]
+        self.assertEqual(modified["diff"], ["-return 0;", "+return 1;"])
         self.assertEqual(modified["sources"], [{
             "analysis": "SimpleDiff", "json_path": "$.functions.modified[0]",
             "aspects": ["code"], "match_types": ["FullName:Param"],
-            "diff": ["-return 0;", "+return 1;"],
         }])
 
     def test_preserves_original_call_relationship_names(self):
@@ -63,7 +63,7 @@ class GhidriffParserTests(unittest.TestCase):
         modified = get_changes(self.report, "SimpleDiff")[2]
         modified["new_function"]["called"].append("extra")
         modified["aspects"].append("length")
-        modified["sources"][0]["diff"].append("extra")
+        modified["diff"].append("extra")
         self.assertEqual(self.report, before)
 
     def test_empty_groups_are_valid(self):
