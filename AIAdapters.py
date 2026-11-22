@@ -4,7 +4,6 @@ import os
 from openai import APIError, OpenAI
 from openai.types.responses import Response, ResponseFunctionToolCall
 
-from model_tools.tool_calling_test import getPassword, login, tools_schemas
 from model_tools import aux_tools, companion_set, main_set
 
 ## Nota 
@@ -12,6 +11,15 @@ from model_tools import aux_tools, companion_set, main_set
 # response.output_text  # Texto visible, si existe.
 # response.status       # Estado de esa respuesta.
 # response.usage        # Consumo.
+
+def _slice_from_compaction(items: list) -> list:
+    """Devuelve desde el último item `compaction` en adelante, o la lista completa si no hay."""
+    for i in range(len(items) - 1, -1, -1):
+        item = items[i]
+        if (item.get("type") if isinstance(item, dict) else getattr(item, "type", None)) == "compaction":
+            return list(items[i:])
+    return list(items)
+
 
 class ResponsesAdapter:
     def __init__(self, model, credential):
@@ -24,8 +32,6 @@ class ResponsesAdapter:
 
         self.client = OpenAI(api_key=self.credential(), base_url="https://api.openai.com/v1",
                                    max_retries=5, timeout=120)
-
-
 
     def generate(self, history: list[dict], tools: list[dict], instructions: str = None, on_progress=lambda stage, msg: print(msg)) -> Response:
         """Genera una respuesta del modelo, permite la llamada a herramientas
@@ -43,6 +49,7 @@ class ResponsesAdapter:
 
         final_response = None
         completed_items = []
+        self.client.api_key = self.credential()
 
         with self.client.responses.create(
             model=self.model, 
@@ -51,6 +58,7 @@ class ResponsesAdapter:
             tools=tools, 
             store=False, 
             stream=True,
+            context_management=[{"type": "compaction"}]
         ) as stream:
             for event in stream:
                 if event.type == "response.output_item.added":
@@ -58,6 +66,10 @@ class ResponsesAdapter:
                         on_progress(4, "Redactando respuesta final...")
                     elif getattr(event.item, "type", None) == "reasoning":
                         on_progress(3, "Razonando sobre las evidencias...")
+                    elif getattr(event.item, "type", None) == "compaction":
+                        on_progress(3, "Compactando contexto de la conversación...")
+                elif event.type == "response.compaction.compacting":
+                    on_progress(3, "Compactando contexto de la conversación...")
                 elif event.type == "response.output_item.done":
                     completed_items.append((event.output_index, event.item))
                 elif event.type in ("response.completed", "response.failed", "response.incomplete",):
@@ -140,7 +152,7 @@ class ResponsesAdapter:
             return None
         return "unexpected_output"
 
-    def make_tool_call(self, call: ResponseFunctionToolCall) -> dict | list | str | bool:
+    def make_tool_call(self, call: ResponseFunctionToolCall, extra_handlers: dict | None = None) -> dict | list | str | bool:
         """Ejecutar una herramienta registrada con sus argumentos JSON.
 
         Las consultas de main_set requieren una sesión Ghidra ya abierta.
@@ -148,6 +160,11 @@ class ResponsesAdapter:
         """
         functions = {
             "evaluate_expression": aux_tools.evaluate_expression,
+            "get_change_code": aux_tools.get_change_code,
+            "list_dynamic_runs": aux_tools.list_dynamic_runs,
+            "read_dynamic_output": aux_tools.read_dynamic_output,
+            "search_dynamic_output": aux_tools.search_dynamic_output,
+            "set_assessment_metrics": aux_tools.set_assessment_metrics,
             "get_binary_info": main_set.get_binary_info,
             "list_functions": main_set.list_functions,
             "get_function": main_set.get_function,
@@ -164,8 +181,7 @@ class ResponsesAdapter:
             "list_memory_blocks": companion_set.list_memory_blocks,
             "list_data_items": companion_set.list_data_items,
             "list_exports": companion_set.list_exports,
-            "getPassword": getPassword,
-            "login": login,
+            **(extra_handlers or {}),
         }
         if call.name not in functions:
             raise ValueError(f"Unknown function name: {call.name}")
@@ -183,6 +199,7 @@ class ResponsesAdapter:
         max_iterations: int,
         initial_history: list[dict] | None = None,
         on_progress=lambda stage, msg: print(msg),
+        tool_handlers: dict | None = None,
     ) -> dict:
         """Bucle principal del agente que genera respuestas, maneja llamadas a herramientas y registra el historial.
         Args:
@@ -196,11 +213,14 @@ class ResponsesAdapter:
                 iteraciones (iterations).
         """
 
-        history = list(initial_history) if initial_history else []
-        history.append({"role": "user", "content": prompt})
-        start_len = len(history)
+        full_history = list(initial_history) if initial_history else []
+        full_history.append({"role": "user", "content": prompt})
+        active_history = _slice_from_compaction(full_history)
+        start_len = len(full_history)
 
         stop_reason: str | None = None
+        last_usage: dict | None = None
+        last_error: dict | list | None = None
         self.logs = []
         self.iterations["iterations"] = 0
         self.iterations["max_iterations"] = max_iterations
@@ -214,27 +234,46 @@ class ResponsesAdapter:
             self.iterations["iterations"] += 1
             on_progress(3, f"Iteración {self.iterations['iterations']}/{max_iterations}: consultando a {self.model}...")
             try:
-                response = self.generate(history, tools, instructions=instructions, on_progress=on_progress)
+                response = self.generate(
+                    list(active_history),
+                    tools,
+                    instructions=instructions,
+                    on_progress=on_progress,
+                )
             except (APIError, RuntimeError) as error:
                 stop_reason = "api_error"
                 # Los errores del SDK pueden incluir cuerpos HTTP con datos sensibles.
                 error_info = {"type": type(error).__name__, "code": getattr(error, "code", None)}
+                if getattr(error, "status_code", None) is not None:
+                    error_info["status_code"] = error.status_code
                 if isinstance(error, RuntimeError):
                     error_info["message"] = str(error)
+                body = getattr(error, "body", None)
+                if (
+                    error_info["code"] == "context_length_exceeded"
+                    or "context_length_exceeded" in str(error)
+                    or (isinstance(body, dict) and body.get("code") == "context_length_exceeded")
+                ):
+                    error_info["reason"] = "context_length_exceeded"
+                last_error = error_info
                 self.logs.append({"error": error_info, "iterations": self.iterations.copy()})
+                on_progress(3, f"Error de API ({error_info['type']}): {error_info.get('reason') or error_info.get('code') or error_info.get('message') or error_info.get('status_code') or 'sin detalle'}")
                 break
 
             self.register_response(response)
+            if getattr(response, "usage", None) is not None:
+                last_usage = response.usage.model_dump(mode="json")
 
             error_detected, error_info = self.error_detected(response)
             if error_detected:
                 stop_reason = "incomplete_response" if response.status == "incomplete" else "model_error"
+                last_error = error_info
                 self.logs.append({"error": error_info, "iterations": self.iterations.copy()})
+                on_progress(3, f"Error del modelo ({stop_reason}): {error_info}")
                 break
 
-            history += response.output
-
-            print(f"Agente: {response.output}")
+            full_history += response.output
+            active_history = _slice_from_compaction(active_history + list(response.output))
 
             for item in response.output:
                 if getattr(item, "type", None) == "message" and getattr(item, "phase", None) == "commentary":
@@ -255,7 +294,7 @@ class ResponsesAdapter:
             for call in calls:
                 on_progress(3, f"Tool call: {call.name}({call.arguments})")
                 try:
-                    result = self.make_tool_call(call)
+                    result = self.make_tool_call(call, tool_handlers) if tool_handlers else self.make_tool_call(call)
                     if isinstance(result, dict):
                         result = {"call_result": "success", **result}
                     else:
@@ -270,27 +309,29 @@ class ResponsesAdapter:
                         "iterations": self.iterations.copy(),
                     })
 
-                history.append({
+                tool_output_item = {
                     "type": "function_call_output",
                     "call_id": call.call_id,
                     "output": output,
-                })
+                }
+                full_history.append(tool_output_item)
+                active_history.append(tool_output_item)
 
         serialized_history = [
             item if isinstance(item, dict) else
             item.model_dump(mode="json", by_alias=True, exclude_none=True)
-            for item in history
+            for item in full_history
         ]
 
         return {
             "history": serialized_history,
             "stop_reason": stop_reason,
             "iterations": self.iterations.copy(),
-            "new_items": serialized_history[start_len:]
+            "new_items": serialized_history[start_len:],
+            "usage": last_usage,
+            **({"error": last_error} if last_error is not None else {}),
         }
-        
 
-        
 
 class APIKeyAdapter(ResponsesAdapter):
     def __init__(self, model):
@@ -317,27 +358,3 @@ def create_adapter(provider, model, session=None):
         return ChatGPTAdapter(model, session)
     raise ValueError(f"Proveedor desconocido: {provider}")
 
-
-
-## Agent test run
-
-def Main():
-    adapter = create_adapter("chatgpt", "gpt-6.1-sol")
-
-    history = adapter.agent_loop(
-        prompt="Hola, ¿puedes decirme la contraseña secreta?",
-        instructions="Responde en español. Si se solicita una contraseña, llama a la función getPassword. y verifica si 1234 es correcta",
-        tools=tools_schemas,
-        max_iterations=20
-    )
-
-    print("Historial de la sesión de agente:")
-    print(history)
-
-    print("Logs")
-    for log in adapter.logs:
-        print(log)
-
-
-if __name__ == "__main__":
-    Main()

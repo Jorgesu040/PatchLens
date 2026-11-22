@@ -6,7 +6,7 @@ from unittest.mock import MagicMock, patch
 from openai.types.responses import Response, ResponseFunctionToolCall, ResponseOutputMessage, ResponseOutputText
 
 from AIAdapters import ResponsesAdapter
-from model_tools import companion_set
+from model_tools import aux_tools, companion_set
 from model_tools.schema_tools import tools_schemas
 from model_tools.schema_tools.companion_set_schemas import tools_schemas as companion_schemas
 
@@ -140,8 +140,13 @@ class AgentToolTests(unittest.TestCase):
         import inspect
 
         names = [schema["name"] for schema in tools_schemas]
-        self.assertEqual(len(names), 16)
+        self.assertEqual(len(names), 22)
         self.assertEqual(len(names), len(set(names)))
+        self.assertIn("get_change_code", names)
+        self.assertIn("list_dynamic_runs", names)
+        self.assertIn("read_dynamic_output", names)
+        self.assertIn("search_dynamic_output", names)
+        self.assertIn("set_assessment_metrics", names)
         for schema in companion_schemas:
             with self.subTest(name=schema["name"]):
                 self.assertEqual(schema["type"], "function")
@@ -151,3 +156,23 @@ class AgentToolTests(unittest.TestCase):
                 self.assertEqual(set(parameters["required"]), set(parameters["properties"]))
                 signature = inspect.signature(getattr(companion_set, schema["name"]))
                 self.assertEqual(set(parameters["properties"]), set(signature.parameters))
+
+    def test_get_change_code_is_dispatched_through_make_tool_call(self):
+        call = ResponseFunctionToolCall(
+            type="function_call",
+            name="get_change_code",
+            arguments='{"change_id": "change_0001"}',
+            call_id="code_call",
+        )
+        adapter = self.adapter([self.response([call]), self.response([self.final_message()])])
+        expected = {
+            "change_id": "change_0001",
+            "old_code": "old",
+            "new_code": "new",
+        }
+        with patch.object(aux_tools, "get_change_code", return_value=expected) as fn:
+            result = adapter.agent_loop("analiza", "instrucciones", tools_schemas, 2)
+        fn.assert_called_once_with(change_id="change_0001")
+        self.assertEqual(result["stop_reason"], "completed")
+        output = next(item for item in result["history"] if item.get("type") == "function_call_output")
+        self.assertEqual(json.loads(output["output"]), {"call_result": "success", **expected})

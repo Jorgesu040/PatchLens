@@ -1,36 +1,234 @@
 """Analyze an existing normalized Ghidriff JSON without rerunning Ghidra."""
 import argparse
+from copy import deepcopy
+from functools import lru_cache
 import json
 import os
 from pathlib import Path
+import re
 import sys
 from urllib.error import URLError
+import tiktoken
 
 from AIAdapters import create_adapter, ResponsesAdapter
 from ChatGPTAuth import ChatGPTSession
+from model_tools import aux_tools
+from model_tools.schema_tools.aux_tools_schemas import tools_schemas as aux_tools_schemas
 
 INSTRUCTIONS = (Path(__file__).resolve().parent / "prompts" / "analysis.md").read_text(
     encoding="utf-8"
 )
+DEFAULT_INITIAL_TOKEN_THRESHOLD = 180_000
+DEFAULT_DYNAMIC_TRACE_TOKEN_THRESHOLD = 25_000
+DEFAULT_DYNAMIC_STDIO_CHAR_THRESHOLD = 4_000
+REDUCED_MODE_NOTE = (
+    "\n\n## Entrada reducida\n\n"
+    "Parte del detalle estático (pseudocódigo completo, diffs, `matches` o metadatos extensos) "
+    "se ha omitido de la entrada inicial para ajustarse al presupuesto de contexto. "
+    "Llama a `get_change_code(change_id)` para consultar `old_code`, `new_code`, `diff` y `sources` "
+    "(incluido `json_path` y `match_types`) del cambio que quieras investigar, y usa las herramientas "
+    "de Ghidra para ampliar contexto.\n"
+)
+REDUCED_DYNAMIC_NOTE = (
+    "\n\n## Salida dinámica reducida\n\n"
+    "Parte de las salidas dinámicas extensas (`trace`, `stdout` o `stderr`) se han omitido "
+    "de la entrada inicial (se conserva `trace_summary` con la tabla `-C` de `strace`). "
+    "Usa `search_dynamic_output(version, stream, query, limit)` para localizar syscalls o cadenas "
+    "y `read_dynamic_output(version, stream, start_line, limit)` para leer rangos de líneas.\n"
+)
 
 
-def analyze_report(report, adapter: ResponsesAdapter, tools=[], max_iterations=6, on_progress=lambda stage, msg: print(msg)) -> dict:
-    """Ejecutar el agente y devolver su historial y motivo de terminación.
+@lru_cache(maxsize=1)
+def _encoding():
+    return tiktoken.get_encoding("o200k_base")
 
-    """
-    return adapter.agent_loop(
-        prompt=json.dumps(report, ensure_ascii=False),
-        instructions=INSTRUCTIONS,
-        tools=tools,
-        max_iterations=max_iterations,
-        on_progress=on_progress,
-    )
+
+def _count_tokens(prompt: str, instructions: str, tools: list[dict]) -> int:
+    text = instructions + prompt + (json.dumps(tools, ensure_ascii=False) if tools else "")
+    return len(_encoding().encode(text))
+
+
+def _extract_strace_summary(trace_text: str) -> str:
+    """Extrae la tabla resumen final generada por `strace -C` si está presente."""
+    lines = trace_text.splitlines()
+    for index, line in enumerate(lines):
+        if re.match(r"^%\s*time\s+seconds\s+", line):
+            return "\n".join(lines[index:])
+    return ""
+
+
+def _reduce_dynamic_analysis(
+    report: dict,
+    *,
+    force_strip_trace: bool = False,
+    trace_token_threshold: int = DEFAULT_DYNAMIC_TRACE_TOKEN_THRESHOLD,
+    stdio_char_threshold: int = DEFAULT_DYNAMIC_STDIO_CHAR_THRESHOLD,
+) -> tuple[dict, bool]:
+    """Omite trazas `strace` o stdout/stderr extensos en una copia del informe esquema 3.0."""
+    dynamic = report.get("analyses", {}).get("dynamic_analysis")
+    if not isinstance(dynamic, dict):
+        return report, False
+
+    reduced = deepcopy(report)
+    reduced_dynamic = reduced["analyses"]["dynamic_analysis"]
+    changed = False
+
+    for side in ("old", "new"):
+        variant = reduced_dynamic.get(side)
+        if not isinstance(variant, dict):
+            continue
+
+        trace = variant.get("trace")
+        if isinstance(trace, str) and trace:
+            if force_strip_trace or len(_encoding().encode(trace)) >= trace_token_threshold:
+                variant.pop("trace", None)
+                variant["trace_omitted"] = True
+                variant["trace_lines"] = len(trace.splitlines())
+                variant["trace_summary"] = _extract_strace_summary(trace)
+                changed = True
+
+        for stream in ("stdout", "stderr"):
+            text = variant.get(stream)
+            if isinstance(text, str) and len(text) > stdio_char_threshold:
+                variant.pop(stream, None)
+                variant[f"{stream}_omitted"] = True
+                variant[f"{stream}_chars"] = len(text)
+                variant[f"{stream}_lines"] = len(text.splitlines())
+                variant[f"{stream}_preview"] = text[:500]
+                changed = True
+
+    return (reduced if changed else report), changed
+
+
+def _strip_change_code(report: dict, *, keep_diff: bool = True) -> dict:
+    """Devuelve una copia sin old_function.code/new_function.code y opcionalmente sin `diff`."""
+    reduced = deepcopy(report)
+    for change in reduced["analyses"]["static_analysis"]["changes"]:
+        for side in ("old_function", "new_function"):
+            if isinstance(change.get(side), dict):
+                change[side].pop("code", None)
+        if not keep_diff:
+            change.pop("diff", None)
+    return reduced
+
+
+def _omit_static_matches(report: dict) -> dict:
+    """Omite la lista de `matches` dejando su conteo en `static_analysis`."""
+    reduced = deepcopy(report)
+    static = reduced["analyses"]["static_analysis"]
+    matches = static.get("matches", [])
+    if matches:
+        static["matches"] = []
+        static["matches_omitted"] = True
+        static["matches_count"] = len(matches)
+    return reduced
+
+
+def _compact_static_changes(report: dict) -> dict:
+    """Reduce cada cambio a un índice ligero (id, tipo, aspectos, nombres/direcciones y motores)."""
+    reduced = deepcopy(report)
+    static = reduced["analyses"]["static_analysis"]
+    compact = []
+    for change in static.get("changes", []):
+        old_fn = change.get("old_function")
+        new_fn = change.get("new_function")
+        compact.append({
+            "change_id": change["change_id"],
+            "type": change.get("type"),
+            "aspects": change.get("aspects", []),
+            "old_function": {"name": old_fn.get("name"), "address": old_fn.get("address")} if isinstance(old_fn, dict) else None,
+            "new_function": {"name": new_fn.get("name"), "address": new_fn.get("address")} if isinstance(new_fn, dict) else None,
+            "engines": [source["analysis"] for source in change.get("sources", []) if "analysis" in source],
+            "conflict_ids": change.get("conflict_ids", []),
+        })
+    static["changes"] = compact
+    static["changes_compacted"] = True
+    return reduced
+
+
+def analyze_report(
+    report,
+    adapter: ResponsesAdapter,
+    tools=[],
+    max_iterations=6,
+    initial_token_threshold: int | None = None,
+    on_progress=lambda stage, msg: print(msg),
+    tool_handlers: dict | None = None,
+) -> dict:
+    """Ejecutar el agente y devolver su historial y motivo de terminación."""
+    threshold = DEFAULT_INITIAL_TOKEN_THRESHOLD if initial_token_threshold is None else initial_token_threshold
+    working_report, dynamic_reduced = _reduce_dynamic_analysis(report, force_strip_trace=False)
+    code_reduced = False
+
+    def build_prompt_and_instructions() -> tuple[str, str]:
+        inst = (
+            INSTRUCTIONS
+            + (REDUCED_DYNAMIC_NOTE if dynamic_reduced else "")
+            + (REDUCED_MODE_NOTE if code_reduced else "")
+        )
+        return json.dumps(working_report, ensure_ascii=False), inst
+
+    prompt, instructions = build_prompt_and_instructions()
+    initial_tokens = _count_tokens(prompt, instructions, tools)
+
+    if dynamic_reduced:
+        on_progress(3, "Salida dinámica extensa omitida de la entrada inicial (consulta bajo demanda).")
+
+    if initial_tokens >= threshold:
+        # Cascada progresiva: conservar el máximo detalle posible bajo el umbral.
+        working_report, extra_dynamic_reduced = _reduce_dynamic_analysis(
+            working_report, force_strip_trace=True
+        )
+        dynamic_reduced = dynamic_reduced or extra_dynamic_reduced
+        prompt, instructions = build_prompt_and_instructions()
+
+        reduction_steps = (
+            lambda r: _strip_change_code(r, keep_diff=True),
+            lambda r: _strip_change_code(r, keep_diff=False),
+            _omit_static_matches,
+            _compact_static_changes,
+        )
+        for step in reduction_steps:
+            if _count_tokens(prompt, instructions, tools) < threshold:
+                break
+            working_report = step(working_report)
+            code_reduced = True
+            prompt, instructions = build_prompt_and_instructions()
+
+        final_tokens = _count_tokens(prompt, instructions, tools)
+        on_progress(
+            3,
+            f"Entrada inicial reducida ({initial_tokens} -> {final_tokens} tokens; umbral {threshold}).",
+        )
+
+    aux_tools.load_report(report)
+    try:
+        loop_kwargs = {"tool_handlers": tool_handlers} if tool_handlers else {}
+        run = adapter.agent_loop(
+            prompt=prompt,
+            instructions=instructions,
+            tools=tools,
+            max_iterations=max_iterations,
+            on_progress=on_progress,
+            **loop_kwargs,
+        )
+        metrics = aux_tools.get_assessment_metrics()
+        dynamic_runs = aux_tools.get_dynamic_runs()
+    finally:
+        aux_tools.clear_report()
+    run["instructions"] = instructions
+    run["metrics"] = metrics
+    if dynamic_runs:
+        run["dynamic_runs"] = dynamic_runs
+    return run
 
 
 def final_report(run) -> str:
     """Mostrar el historial del agente. Y generar un informe Markdown
     """
     sections = ["# Registro del agente", f"Motivo de finalización: {run['stop_reason']}"]
+    if run.get("error"):
+        sections.append(f"Detalle del error: `{json.dumps(run['error'], ensure_ascii=False)}`")
     if run["stop_reason"] != "completed":
         sections.append("**Ejecución no completada. Este registro es parcial.**")
     for index, item in enumerate(run["history"], start=1):
@@ -44,6 +242,9 @@ def final_report(run) -> str:
             else:
                 fields = {"output_text": "text", "refusal": "refusal"}
                 text = "\n".join(part[fields[part["type"]]] for part in content)
+        elif kind == "compaction":
+            title = "Compactación de contexto"
+            text = f"Compactación ({item.get('id')})"
         else:
             title = {
                 "function_call": "Llamada a herramienta",
@@ -79,6 +280,12 @@ def main():
             command.add_argument("--model", required=True, help="Modelo disponible para la credencial seleccionada")
             command.add_argument("--output", type=Path, required=True)
             command.add_argument("--max-iterations", type=int, default=6)
+            command.add_argument(
+                "--context-threshold",
+                type=int,
+                default=DEFAULT_INITIAL_TOKEN_THRESHOLD,
+                help="Umbral de tokens para reducir el JSON inicial (por defecto: 180000)",
+            )
     args = parser.parse_args()
     session = ChatGPTSession()
     if args.command == "login":
@@ -104,7 +311,13 @@ def main():
             raise ValueError("Las salidas no pueden sobrescribir el JSON de entrada.")
         report = json.loads(args.report.read_text(encoding="utf-8"))
         adapter = create_adapter(args.provider, args.model, session)
-        result = analyze_report(report, adapter, max_iterations=args.max_iterations)
+        result = analyze_report(
+            report,
+            adapter,
+            tools=aux_tools_schemas,
+            max_iterations=args.max_iterations,
+            initial_token_threshold=args.context_threshold,
+        )
         args.output.parent.mkdir(parents=True, exist_ok=True)
         run_path.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"Ejecución del agente: {run_path}")
