@@ -31,13 +31,16 @@ class MultimotorTests(unittest.TestCase):
 
     def test_real_outputs_are_grouped_and_conflicts_linked_both_ways(self):
         result = parse_reports(self.reports)
-        self.assertEqual(len(result["changes"]), 7)
-        self.assertEqual(len(result["conflicts"]), 2)
-        self.assertEqual(sum(len(c["sources"]) for c in result["changes"]), 14)
-        self.assertTrue(all(set(a) == {"report", "stats"} for a in result["analyses"].values()))
-        conflict = result["conflicts"][0]
+        self.assertEqual(result["schema_version"], "3.0")
+        self.assertNotIn("dynamic_analysis", result["analyses"])
+        static = result["analyses"]["static_analysis"]
+        self.assertEqual(len(static["changes"]), 7)
+        self.assertEqual(len(static["conflicts"]), 2)
+        self.assertEqual(sum(len(c["sources"]) for c in static["changes"]), 14)
+        self.assertTrue(all(set(a) == {"report", "stats"} for a in static["engine_analyses"].values()))
+        conflict = static["conflicts"][0]
         self.assertEqual(conflict["type"], "added_vs_modified")
-        by_id = {c["change_id"]: c for c in result["changes"]}
+        by_id = {c["change_id"]: c for c in static["changes"]}
         implicated = [by_id[change_id] for change_id in conflict["change_ids"]]
         self.assertNotIn("change_indices", conflict)
         self.assertEqual({c["type"] for c in implicated}, {"added", "modified"})
@@ -50,7 +53,7 @@ class MultimotorTests(unittest.TestCase):
     def test_every_source_points_to_the_original_record(self):
         result = parse_reports(self.reports)
         originals = {engine: json.loads(path.read_text()) for engine, path in self.reports.items()}
-        for record in result["changes"]:
+        for record in result["analyses"]["static_analysis"]["changes"]:
             for source in record["sources"]:
                 group, index = source["json_path"].removeprefix("$.functions.").rstrip("]").split("[")
                 raw = originals[source["analysis"]]["functions"][group][int(index)]
@@ -172,9 +175,11 @@ class RunnerTests(unittest.TestCase):
              patch("Main.Path.write_text") as write, patch("builtins.print"):
             result = main()
         self.assertEqual([c.args[3] for c in run.call_args_list], list(ENGINES))
+        self.assertTrue(all("base_address" not in c.kwargs for c in run.call_args_list))
         parse.assert_called_once_with(dict(zip(ENGINES, reports)))
-        self.assertEqual(len(result["changes"]), 7)
-        self.assertEqual(len(result["conflicts"]), 2)
+        self.assertEqual(result["schema_version"], "3.0")
+        self.assertEqual(len(result["analyses"]["static_analysis"]["changes"]), 7)
+        self.assertEqual(len(result["analyses"]["static_analysis"]["conflicts"]), 2)
         self.assertEqual(json.loads(write.call_args.args[0]), json.loads(json.dumps(result)))
 
     def test_main_stops_if_an_engine_fails(self):
@@ -188,7 +193,7 @@ class RunnerTests(unittest.TestCase):
         parse.assert_not_called()
         write.assert_not_called()
 
-    def test_shared_project_engine_and_timeout(self):
+    def test_shared_project_engine_and_options(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             old, new = root / "old", root / "new"
@@ -202,18 +207,73 @@ class RunnerTests(unittest.TestCase):
                  patch("Main.Path.write_text"):
                 report_path = run_ghidriff(old, new, "test", "SimpleDiff", 12)
             self.assertTrue(str(report_path).endswith("proyectos/test/json/ghidriff/SimpleDiff.ghidriff.json"))
-            self.assertEqual(engine_cls.call_args.kwargs["decompiler_timeout"], 12)
+            kwargs = engine_cls.call_args.kwargs
+            self.assertTrue(kwargs["threaded"])
+            self.assertTrue(kwargs["bsim"])
+            self.assertTrue(kwargs["bsim_full"])
+            self.assertFalse(kwargs["force_diff"])
+            self.assertEqual(kwargs["min_func_len"], 10)
+            self.assertNotIn("base_address", kwargs)
+            self.assertFalse(kwargs["no_symbols"])
+            self.assertEqual(kwargs["decompiler_timeout"], 12)
+            self.assertEqual(kwargs["args"].decompiler_timeout, 12)
+            self.assertFalse(kwargs["args"].side_by_side)
             differ.setup_project.assert_called_once()
             self.assertEqual(differ.setup_project.call_args.args[2], "ghidra")
             differ.project.close.assert_called_once()
+
+    def test_custom_ghidriff_options_are_forwarded(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            old, new = root / "old", root / "new"
+            old.touch()
+            new.touch()
+            differ = unittest.mock.MagicMock()
+            differ.minimise_pdiff.return_value = {"functions": {}}
+            engine_cls = unittest.mock.MagicMock(return_value=differ)
+            with patch("Main.get_engine_classes", return_value={"VersionTrackingDiff": engine_cls}), \
+                 patch("Main.Path.mkdir"), \
+                 patch("Main.Path.write_text"):
+                run_ghidriff(
+                    old,
+                    new,
+                    "test",
+                    "VersionTrackingDiff",
+                    decompiler_timeout=90,
+                    bsim=False,
+                    bsim_full=True,
+                    force_diff=True,
+                    min_func_len=4,
+                    base_address="0x400000",
+                    no_symbols=True,
+                )
+            kwargs = engine_cls.call_args.kwargs
+            self.assertFalse(kwargs["bsim"])
+            self.assertFalse(kwargs["bsim_full"])
+            self.assertTrue(kwargs["force_diff"])
+            self.assertEqual(kwargs["min_func_len"], 4)
+            self.assertEqual(kwargs["base_address"], 0x400000)
+            self.assertTrue(kwargs["no_symbols"])
+            self.assertFalse(kwargs["args"].bsim)
+            self.assertFalse(kwargs["args"].bsim_full)
+            self.assertTrue(kwargs["args"].force_diff)
+            self.assertEqual(kwargs["args"].min_func_len, 4)
+            self.assertEqual(kwargs["args"].base_address, 0x400000)
+            self.assertTrue(kwargs["args"].no_symbols)
 
     def test_invalid_arguments_do_not_launch_ghidriff(self):
         with tempfile.TemporaryDirectory() as directory, patch("Main.get_engine_classes") as get_classes:
             binary = Path(directory) / "bin"
             binary.touch()
-            for engine, timeout in (("unknown", 12), ("SimpleDiff", 0)):
-                with self.subTest(engine=engine, timeout=timeout), self.assertRaises(ValueError):
-                    run_ghidriff(binary, binary, "test", engine, timeout)
+            for invalid_kwargs in (
+                {"engine": "unknown"},
+                {"engine": "SimpleDiff", "decompiler_timeout": 0},
+                {"engine": "SimpleDiff", "min_func_len": 0},
+                {"engine": "SimpleDiff", "base_address": "0xZZ"},
+                {"engine": "SimpleDiff", "base_address": -1},
+            ):
+                with self.subTest(**invalid_kwargs), self.assertRaises(ValueError):
+                    run_ghidriff(binary, binary, "test", **invalid_kwargs)
             with self.assertRaises(FileNotFoundError):
                 run_ghidriff(binary, binary.parent / "missing", "test")
             get_classes.assert_not_called()
