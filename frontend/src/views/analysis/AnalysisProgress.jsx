@@ -3,7 +3,6 @@ import { ANALYSIS_STATUS } from '../../constants/analysisStatus.js'
 import { STAGES } from '../../constants/stages.js'
 import { formatElapsed, formatOffset } from '../../utils/format.js'
 import PageHeader from '../../components/layout/PageHeader.jsx'
-import Button from '../../components/ui/Button.jsx'
 import Panel from '../../components/ui/Panel.jsx'
 import StateMessage from '../../components/ui/StateMessage.jsx'
 import Tag from '../../components/ui/Tag.jsx'
@@ -51,10 +50,11 @@ function StageList({ currentStage, running }) {
 }
 
 /** Progreso de un análisis en curso o detenido: etapas y registro de actividad. */
-export default function AnalysisProgress({ analysis, onCancel }) {
+export default function AnalysisProgress({ analysis }) {
   const running = analysis.status === 'running'
+  const failed = analysis.status === 'error'
   const now = useNow(running)
-  const status = ANALYSIS_STATUS[analysis.status]
+  const status = ANALYSIS_STATUS[analysis.status] ?? ANALYSIS_STATUS.error
   const currentStage = analysis.stage ?? 0
   const logsRef = useRef(null)
 
@@ -67,11 +67,13 @@ export default function AnalysisProgress({ analysis, onCancel }) {
     <section>
       <PageHeader
         eyebrow={analysis.name}
-        title={running ? 'Análisis en curso' : 'Análisis detenido'}
+        title={running ? 'Análisis en curso' : failed ? 'Error en el análisis' : 'Análisis detenido'}
         intro={
           running
             ? 'Comparando las dos versiones. El informe estará disponible al terminar.'
-            : 'Se conservan el registro y la configuración parcial. No se ha generado un informe.'
+            : failed
+              ? 'El análisis terminó con un error. Revisa el registro de actividad para ver el detalle.'
+              : 'Se conservan el registro y la configuración parcial. No se ha generado un informe.'
         }
         aside={<Tag status={status.tag}>{status.label}</Tag>}
       />
@@ -88,7 +90,7 @@ export default function AnalysisProgress({ analysis, onCancel }) {
         </Panel>
 
         <Panel title="Registro de actividad" description="Mensajes públicos del proceso">
-          <ol ref={logsRef} aria-live="polite" className="mb-6 max-h-96 overflow-y-auto pr-2">
+          <ol ref={logsRef} aria-live="polite" className="max-h-96 overflow-y-auto pr-2">
             {analysis.logs.map((log, index) => (
               <li key={index} className="grid grid-cols-[4.5rem_minmax(0,1fr)] gap-4 border-t border-border py-4 text-sm">
                 <time className="font-mono text-muted">{formatOffset(analysis.startedAt, log.at)}</time>
@@ -97,12 +99,14 @@ export default function AnalysisProgress({ analysis, onCancel }) {
             ))}
           </ol>
 
-          {running ? (
-            <Button onClick={onCancel}>Cancelar análisis</Button>
-          ) : (
-            <StateMessage kind="error" title="Resultado parcial">
-              Análisis detenido por el usuario. Los hallazgos no se presentan como verificados.
-            </StateMessage>
+          {!running && (
+            <div className="mt-6">
+              <StateMessage kind="error" title={failed ? 'Ejecución fallida' : 'Resultado parcial'}>
+                {failed
+                  ? 'Ocurrió un error durante la ejecución. Consulta las últimas líneas del registro de actividad.'
+                  : 'Análisis detenido. Los hallazgos no se presentan como verificados.'}
+              </StateMessage>
+            </div>
           )}
         </Panel>
       </div>

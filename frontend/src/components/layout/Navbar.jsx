@@ -28,21 +28,21 @@ export default function Navbar({ view, analyses, openAnalysis, onNavigate, onOpe
         Espacio de trabajo
       </p>
 
-      <ul className="flex min-w-0 flex-wrap gap-1 md:flex-col">
-        <li className="min-w-0">
+      <ul className="flex w-full min-w-0 flex-wrap gap-1 md:flex-col md:flex-nowrap">
+        <li className="min-w-0 md:w-full">
           <NavItem active={view === 'new'} onClick={() => onNavigate('new')}>
             <span className="truncate">Nuevo análisis</span>
           </NavItem>
         </li>
 
-        <li className="min-w-0">
+        <li className="min-w-0 md:w-full">
           <NavItem active={view === 'saved'} onClick={() => onNavigate('saved')}>
             <span className="truncate">Análisis guardados</span>
           </NavItem>
           {analyses.length > 0 && (
             <ul className="mt-1 ml-3 hidden min-w-0 border-l border-border pl-2 md:block">
               {analyses.map((analysis) => (
-                <li key={analysis.id} className="flex min-w-0 items-center gap-1">
+                <li key={analysis.id} className="flex w-full min-w-0 items-center gap-1">
                   <button
                     type="button"
                     title={analysis.name}
@@ -71,7 +71,7 @@ export default function Navbar({ view, analyses, openAnalysis, onNavigate, onOpe
         </li>
 
         {openAnalysis && (
-          <li className="min-w-0">
+          <li className="min-w-0 md:w-full">
             <NavItem active={view === 'analysis'} onClick={() => onNavigate('analysis')}>
               <span className="truncate">Análisis abierto</span>
               <span
@@ -84,7 +84,7 @@ export default function Navbar({ view, analyses, openAnalysis, onNavigate, onOpe
           </li>
         )}
 
-        <li className="min-w-0 md:mt-4 md:border-t md:border-border md:pt-3">
+        <li className="min-w-0 md:mt-4 md:w-full md:border-t md:border-border md:pt-3">
           <NavItem active={view === 'credentials'} onClick={() => onNavigate('credentials')}>
             <span className="truncate">Credenciales y API</span>
           </NavItem>

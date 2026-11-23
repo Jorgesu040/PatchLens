@@ -9,9 +9,11 @@ import { POLL_INTERVAL_MS } from '../constants/stages.js'
 export default function useAnalysisPolling(id, update) {
   useEffect(() => {
     if (!id) return
+    let cancelled = false
 
     async function poll() {
       const traces = await getTraces(id)
+      if (cancelled) return
       update(id, (analysis) => ({
         ...analysis,
         stage: traces.stage,
@@ -23,6 +25,9 @@ export default function useAnalysisPolling(id, update) {
     }
 
     const timer = setInterval(poll, POLL_INTERVAL_MS)
-    return () => clearInterval(timer)
+    return () => {
+      cancelled = true
+      clearInterval(timer)
+    }
   }, [id, update])
 }

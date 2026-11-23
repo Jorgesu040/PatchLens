@@ -9,7 +9,7 @@ import StateMessage from '../components/ui/StateMessage.jsx'
 import Tag from '../components/ui/Tag.jsx'
 
 function AnalysisRow({ analysis, onOpen, onDelete }) {
-  const status = ANALYSIS_STATUS[analysis.status]
+  const status = ANALYSIS_STATUS[analysis.status] ?? ANALYSIS_STATUS.error
 
   return (
     <li className="grid items-center gap-3 border-t border-border py-4 first:border-t-0 md:grid-cols-[minmax(0,1fr)_auto_auto_auto]">

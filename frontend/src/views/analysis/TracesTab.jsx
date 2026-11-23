@@ -20,7 +20,27 @@ function Section({ title, children }) {
  */
 export default function TracesTab({ analysis }) {
   const { data, error, loading } = useFetch((signal) => getTraces(analysis.id, signal), [analysis.id])
-  const { oldFile, newFile, projectName, engines, provider, model, maxIterations, timeout } = analysis.config
+  const {
+    oldFile,
+    newFile,
+    projectName,
+    engines,
+    provider,
+    model,
+    maxIterations,
+    decompilerTimeout,
+    timeout,
+    bsim = true,
+    bsimFull = true,
+    forceDiff = false,
+    minFuncLen = 10,
+    baseAddress = null,
+    noSymbols = false,
+    contextThreshold,
+    dynamicAnalysis,
+  } = analysis.config
+  const effectiveDecompilerTimeout = decompilerTimeout ?? timeout
+  const bsimLabel = !bsim ? 'desactivado' : bsimFull ? 'completo' : 'estándar'
   const logsRef = useRef(null)
 
   useEffect(() => {
@@ -45,13 +65,43 @@ export default function TracesTab({ analysis }) {
           </li>
           <li>Motores: {engines.join(', ')}</li>
           <li>
+            Ghidriff: BSim {bsimLabel} · min_func_len {minFuncLen}
+            {baseAddress != null && ` · base 0x${Number(baseAddress).toString(16)}`}
+            {forceDiff && ' · force-diff'}
+            {noSymbols && ' · sin símbolos'}
+          </li>
+          <li>
             Modelo:{' '}
             <span className="font-mono text-fg">
               {model ? `${model} (${provider})` : 'Sin agente IA (solo motores)'}
             </span>
           </li>
           <li>
-            Límites: {maxIterations} iteraciones máx. · {timeout} s por motor
+            Límites: {maxIterations} iteraciones máx.
+            {effectiveDecompilerTimeout != null && ` · ${effectiveDecompilerTimeout} s/función (descompilador)`}
+            {contextThreshold != null && ` · umbral inicial ${contextThreshold.toLocaleString('es-ES')} tokens`}
+          </li>
+          <li>
+            Análisis dinámico:{' '}
+            {dynamicAnalysis?.enabled ? (
+              <span className="text-fg">
+                QEMU (timeout {dynamicAnalysis.scenario?.timeout ?? 60} s ·{' '}
+                {dynamicAnalysis.allow_internet_access ? 'con red' : 'sin red'} ·{' '}
+                {dynamicAnalysis.keep_disk ? 'discos conservados' : 'discos descartados'})
+                {dynamicAnalysis.scenario?.prepare && (
+                  <>
+                    {' · '}prep: <code className="font-mono">{dynamicAnalysis.scenario.prepare}</code>
+                  </>
+                )}
+                {Array.isArray(dynamicAnalysis.scenario?.args) && dynamicAnalysis.scenario.args.length > 0 && (
+                  <>
+                    {' · '}args: <code className="font-mono">{dynamicAnalysis.scenario.args.join(' ')}</code>
+                  </>
+                )}
+              </span>
+            ) : (
+              'Desactivado'
+            )}
           </li>
         </ul>
       </Section>

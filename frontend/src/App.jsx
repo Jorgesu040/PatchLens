@@ -70,15 +70,6 @@ export default function App() {
     openById(record.id)
   }
 
-  function cancelAnalysis(id) {
-    updateAnalysis(id, (analysis) => ({
-      ...analysis,
-      status: 'stopped',
-      endedAt: Date.now(),
-      logs: [...analysis.logs, { at: Date.now(), text: 'Análisis cancelado por el usuario.' }],
-    }))
-  }
-
   const cancelDelete = useCallback(() => {
     if (deleting) return
     setPendingDelete(null)
@@ -135,7 +126,6 @@ export default function App() {
             key={openAnalysis.id}
             analysis={openAnalysis}
             onUpdate={(updater) => updateAnalysis(openAnalysis.id, updater)}
-            onCancel={() => cancelAnalysis(openAnalysis.id)}
           />
         )}
       </main>
