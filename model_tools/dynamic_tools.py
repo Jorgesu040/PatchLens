@@ -3,6 +3,7 @@
 from pathlib import Path
 from typing import Any, Callable
 
+import dynamic.dynamic_controller
 from . import aux_tools
 from .schema_tools.dynamic_tools_schemas import get_run_dynamic_schema
 
@@ -36,10 +37,8 @@ def create_dynamic_runner(
             raise ValueError("Acceso a Internet no permitido.")
 
         runs += 1
-        from dynamic.dynamic_controller import run_dynamic_analysis as _run_vm
-
         scenario = {"prepare": prepare, "args": list(args or []), "timeout": timeout}
-        raw = _run_vm(
+        raw = dynamic.dynamic_controller.run_dynamic_analysis(
             old_bin, new_bin, project_name,
             scenario=scenario,
             allow_internet_access=allow_internet_access, keep_disk=keep_disk,
