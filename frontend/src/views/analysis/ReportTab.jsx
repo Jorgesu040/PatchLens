@@ -1,5 +1,6 @@
 import { getReport } from '../../api/analyses.js'
 import useFetch from '../../hooks/useFetch.js'
+import AssessmentMetrics from '../../components/ui/AssessmentMetrics.jsx'
 import MarkdownContent from '../../components/ui/MarkdownContent.jsx'
 import StateMessage from '../../components/ui/StateMessage.jsx'
 
@@ -24,8 +25,11 @@ export default function ReportTab({ analysis }) {
   }
 
   return (
-    <div className="rounded-xs border border-border bg-ink p-5 text-sm">
-      <MarkdownContent>{data.content}</MarkdownContent>
+    <div className="grid gap-5">
+      <AssessmentMetrics metrics={data.metrics} />
+      <div className="rounded-xs border border-border bg-ink p-5 text-sm">
+        <MarkdownContent>{data.content}</MarkdownContent>
+      </div>
     </div>
   )
 }

@@ -12,11 +12,19 @@
   "dependencies": {
     "@streamdown/math": "^1.0.3",
     "@streamdown/mermaid": "^1.0.3",
+    "jsoncrack-react": "^1.0.5",
     "katex": "^0.16.27",
     "lucide-react": "^1.73.0",
     "react": "^19.1.0",
+    "react-circular-progressbar": "^2.2.0",
     "react-dom": "^19.1.0",
     "streamdown": "^2.7.1"
+  },
+  "overrides": {
+    "react-circular-progressbar": {
+      "react": "$react",
+      "react-dom": "$react-dom"
+    }
   },
   "devDependencies": {
     "@eslint/js": "^9.30.0",
