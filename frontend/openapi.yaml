@@ -176,10 +176,45 @@ paths:
                   type: integer
                   minimum: 1
                   default: 6
-                timeout:
+                decompiler_timeout:
                   type: integer
                   minimum: 1
-                  default: 1800
+                  default: 60
+                  description: Tiempo límite de descompilación en segundos por función.
+                bsim:
+                  type: boolean
+                  default: true
+                  description: Activar correlación BSim en VersionTrackingDiff.
+                bsim_full:
+                  type: boolean
+                  default: true
+                  description: Usar correlación BSim completa (por defecto activada).
+                force_diff:
+                  type: boolean
+                  default: false
+                  description: Ignorar discrepancias de símbolos o arquitectura al comparar.
+                min_func_len:
+                  type: integer
+                  minimum: 1
+                  default: 10
+                  description: Longitud mínima de función para correlacionar.
+                base_address:
+                  type: string
+                  description: Dirección base hexadecimal (ej. 0x400000) o decimal para ambos binarios.
+                no_symbols:
+                  type: boolean
+                  default: false
+                  description: Desactivar resolución de símbolos durante el análisis.
+                context_threshold:
+                  type: integer
+                  minimum: 1
+                  default: 180000
+                  description: Umbral inicial de tokens a partir del cual se reduce el informe enviado al agente.
+                dynamic_analysis:
+                  type: string
+                  description: >
+                    Objeto JSON serializado (DynamicAnalysisConfig) para habilitar
+                    y configurar la ejecución dinámica con QEMU.
       responses:
         "201":
           description: Análisis registrado e iniciado.
@@ -189,6 +224,12 @@ paths:
                 $ref: "#/components/schemas/AnalysisSummary"
         "400":
           description: Parámetros inválidos o archivos vacíos.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "409":
+          description: Ya hay un análisis o consulta del agente en curso.
           content:
             application/json:
               schema:
@@ -229,6 +270,56 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/AnalysisTraces"
+
+  /analyses/{id}/json-files:
+    get:
+      summary: Lista los archivos JSON generados en el análisis
+      operationId: listJsonFiles
+      tags: [analyses]
+      parameters:
+        - $ref: "#/components/parameters/AnalysisId"
+      responses:
+        "200":
+          description: Archivos `.json` disponibles dentro de la carpeta del análisis.
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/AnalysisJsonFile"
+        "404":
+          description: Análisis no encontrado.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /analyses/{id}/json-files/content:
+    get:
+      summary: Obtiene el contenido de un archivo JSON generado del análisis
+      operationId: getJsonFileContent
+      tags: [analyses]
+      parameters:
+        - $ref: "#/components/parameters/AnalysisId"
+        - name: path
+          in: query
+          required: true
+          schema:
+            type: string
+          description: Ruta relativa al directorio del análisis (p. ej. json/patchlens/normalized.json).
+      responses:
+        "200":
+          description: Contenido JSON del archivo solicitado.
+          content:
+            application/json:
+              schema:
+                type: object
+        "404":
+          description: Análisis o archivo JSON no encontrado.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
 
   /analyses/{id}/chat:
     post:
@@ -464,8 +555,26 @@ components:
               type: [string, "null"]
             maxIterations:
               type: integer
-            timeout:
+            decompilerTimeout:
               type: integer
+            bsim:
+              type: boolean
+            bsimFull:
+              type: boolean
+            forceDiff:
+              type: boolean
+            minFuncLen:
+              type: integer
+            baseAddress:
+              type: [integer, "null"]
+            noSymbols:
+              type: boolean
+            contextThreshold:
+              type: integer
+            dynamicAnalysis:
+              oneOf:
+                - $ref: "#/components/schemas/DynamicAnalysisConfig"
+                - type: "null"
         summary:
           type: object
           properties:
@@ -475,6 +584,30 @@ components:
               type: integer
             conflicts:
               type: integer
+
+    AssessmentMetric:
+      type: object
+      required: [id, label, score, level, tone, headline, summary, evidence]
+      properties:
+        id:
+          type: string
+        label:
+          type: string
+        score:
+          type: [integer, "null"]
+          minimum: 0
+          maximum: 100
+        level:
+          type: string
+        tone:
+          type: string
+          enum: [safe, info, warning, danger, neutral]
+        headline:
+          type: string
+        summary:
+          type: string
+        evidence:
+          type: string
 
     AnalysisReport:
       type: object
@@ -487,6 +620,10 @@ components:
         content:
           type: string
           description: Informe redactado por el agente (Markdown / HTML).
+        metrics:
+          type: array
+          items:
+            $ref: "#/components/schemas/AssessmentMetric"
         changes:
           type: array
           items:
@@ -508,6 +645,78 @@ components:
                 type: array
                 items:
                   type: string
+        dynamicAnalysis:
+          oneOf:
+            - $ref: "#/components/schemas/DynamicAnalysisResult"
+            - type: "null"
+        dynamicRuns:
+          type: object
+          additionalProperties:
+            $ref: "#/components/schemas/DynamicAnalysisResult"
+
+    DynamicAnalysisConfig:
+      type: object
+      properties:
+        enabled:
+          type: boolean
+        allow_internet_access:
+          type: boolean
+        keep_disk:
+          type: boolean
+        scenario:
+          type: object
+          properties:
+            prepare:
+              type: string
+            args:
+              type: array
+              items:
+                type: string
+            timeout:
+              type: integer
+              minimum: 1
+
+    DynamicVariantResult:
+      type: object
+      required: [variant, status, capture_complete, trace, stdout, stderr]
+      properties:
+        variant:
+          type: string
+          enum: [old, new]
+        status:
+          type: string
+          enum: [completed, timeout, error]
+        exit_code:
+          type: [integer, "null"]
+        capture_complete:
+          type: boolean
+        error:
+          type: [string, "null"]
+        result_path:
+          type: string
+        trace_path:
+          type: string
+        stdout_path:
+          type: string
+        stderr_path:
+          type: string
+        disk_path:
+          type: [string, "null"]
+        trace:
+          type: string
+        stdout:
+          type: string
+        stderr:
+          type: string
+
+    DynamicAnalysisResult:
+      type: object
+      required: [old, new]
+      properties:
+        old:
+          $ref: "#/components/schemas/DynamicVariantResult"
+        new:
+          $ref: "#/components/schemas/DynamicVariantResult"
 
     ToolCall:
       type: object
@@ -581,6 +790,17 @@ components:
           type: array
           items:
             $ref: "#/components/schemas/ToolCall"
+
+    AnalysisJsonFile:
+      type: object
+      required: [path, name, size]
+      properties:
+        path:
+          type: string
+        name:
+          type: string
+        size:
+          type: integer
 
     ErrorResponse:
       type: object

@@ -12,8 +12,9 @@ proyectos/<project_name>/
 ├── json/
 │   ├── ghidriff/                    (JSON crudos de cada motor)
 │   │   └── <Engine>.ghidriff.json
-│   └── patchlens/                   (JSON normalizado multimotor esquema 2.0)
+│   └── patchlens/                   (JSON normalizado multimotor esquema 3.0)
 │       └── normalized.json
+├── dynamic/                         (salidas de la VM: old/ y new/)
 ├── agent/
 │   ├── report.md                    (informe final del agente)
 │   └── history/                     (historial del agente y futuras compactaciones)
@@ -27,9 +28,12 @@ proyectos/<project_name>/
 
 import json
 import shutil
+import threading
 import time
 from pathlib import Path
 from typing import Any
+
+MAX_META_LOGS = 1000
 
 
 class AnalysisModel:
@@ -38,14 +42,22 @@ class AnalysisModel:
     def __init__(self, root_dir: str | Path = "proyectos") -> None:
         self.root = Path(root_dir).resolve()
         self.root.mkdir(parents=True, exist_ok=True)
+        self._lock = threading.Lock()
+
+    @staticmethod
+    def _validate_name(name: str | None, label: str) -> str:
+        if not name or name in {".", ".."} or Path(name).name != name or "/" in name or "\\" in name:
+            raise ValueError(f"{label} no válido: {name!r}")
+        return name
 
     def _meta_path(self, project_name: str) -> Path:
         return self.root / project_name / "meta.json"
 
     def _save(self, project_name: str, data: dict[str, Any]) -> None:
-        self._meta_path(project_name).write_text(
-            json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8"
-        )
+        target = self._meta_path(project_name)
+        tmp = target.with_suffix(".json.tmp")
+        tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+        tmp.replace(target)
 
     def create(
         self,
@@ -59,10 +71,23 @@ class AnalysisModel:
         provider: str,
         model: str | None,
         max_iterations: int,
-        timeout: int,
+        decompiler_timeout: int = 60,
+        bsim: bool = True,
+        bsim_full: bool = True,
+        force_diff: bool = False,
+        min_func_len: int = 10,
+        base_address: int | None = None,
+        no_symbols: bool = False,
+        context_threshold: int = 180000,
+        dynamic_analysis: dict[str, Any] | None = None,
     ) -> dict[str, Any]:
         """Crea `proyectos/<project_name>/`, guarda los 2 binarios y escribe `meta.json`."""
-        project_dir = self.root / project_name
+        project_name = self._validate_name(project_name, "Nombre de proyecto")
+        old_filename = self._validate_name(old_filename, "Nombre de archivo")
+        new_filename = self._validate_name(new_filename, "Nombre de archivo")
+        project_dir = (self.root / project_name).resolve()
+        if project_dir.parent != self.root:
+            raise ValueError("Ruta de proyecto fuera del directorio raíz.")
 
         old_path = project_dir / "binaries" / "old" / old_filename
         new_path = project_dir / "binaries" / "new" / new_filename
@@ -98,7 +123,15 @@ class AnalysisModel:
                 "provider": provider,
                 "model": model,
                 "maxIterations": max_iterations,
-                "timeout": timeout,
+                "decompilerTimeout": decompiler_timeout,
+                "bsim": bsim,
+                "bsimFull": bool(bsim and bsim_full),
+                "forceDiff": force_diff,
+                "minFuncLen": min_func_len,
+                **({"baseAddress": base_address} if base_address is not None else {}),
+                "noSymbols": no_symbols,
+                "contextThreshold": context_threshold,
+                "dynamicAnalysis": dynamic_analysis,
             },
             "summary": None,
             "logs": [{"at": now_ms, "text": "Preparación del contexto de análisis."}],
@@ -109,6 +142,8 @@ class AnalysisModel:
         return record
 
     def _read_meta(self, project_name: str) -> dict[str, Any] | None:
+        if not project_name or Path(project_name).name != project_name:
+            return None
         path = self._meta_path(project_name)
         if not path.is_file():
             return None
@@ -138,22 +173,26 @@ class AnalysisModel:
 
     def update(self, project_name: str, **fields: Any) -> dict[str, Any] | None:
         """Actualiza campos en `meta.json`."""
-        record = self._read_meta(project_name)
-        if record is None:
-            return None
-        record.update(fields)
-        self._save(project_name, record)
-        return record
+        with self._lock:
+            record = self._read_meta(project_name)
+            if record is None:
+                return None
+            record.update(fields)
+            self._save(project_name, record)
+            return record
 
     def append_log(self, project_name: str, text: str, stage: int | None = None) -> None:
         """Añade una línea a `logs` y opcionalmente actualiza `stage`."""
-        record = self._read_meta(project_name)
-        if record is None:
-            return
-        if stage is not None:
-            record["stage"] = stage
-        record["logs"].append({"at": int(time.time() * 1000), "text": text})
-        self._save(project_name, record)
+        with self._lock:
+            record = self._read_meta(project_name)
+            if record is None:
+                return
+            if stage is not None:
+                record["stage"] = stage
+            record["logs"].append({"at": int(time.time() * 1000), "text": text})
+            if len(record["logs"]) > MAX_META_LOGS:
+                record["logs"] = record["logs"][-MAX_META_LOGS:]
+            self._save(project_name, record)
 
     def delete(self, project_name: str) -> bool:
         """Elimina la subcarpeta del análisis en `proyectos/<project_name>/`."""

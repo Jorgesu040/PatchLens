@@ -31,7 +31,15 @@ class AnalysisConfig(BaseModel):
     provider: ProviderName = "api-key"
     model: str | None = None
     maxIterations: int = 6
-    timeout: int = 1800
+    decompilerTimeout: int = 60
+    bsim: bool = True
+    bsimFull: bool = True
+    forceDiff: bool = False
+    minFuncLen: int = 10
+    baseAddress: int | None = None
+    noSymbols: bool = False
+    contextThreshold: int = 180000
+    dynamicAnalysis: dict[str, Any] | None = None
 
 
 class AnalysisCounts(BaseModel):
@@ -86,11 +94,25 @@ class FunctionChangeItem(BaseModel):
     after: list[str] = Field(default_factory=list)
 
 
+class AssessmentMetric(BaseModel):
+    id: str
+    label: str
+    score: int | None = Field(default=None, ge=0, le=100)
+    level: str
+    tone: Literal["safe", "info", "warning", "danger", "neutral"] = "neutral"
+    headline: str
+    summary: str
+    evidence: str = ""
+
+
 class AnalysisReport(BaseModel):
     id: str
     stopReason: StopReason | None = None
     content: str
+    metrics: list[AssessmentMetric] = Field(default_factory=list)
     changes: list[FunctionChangeItem] = Field(default_factory=list)
+    dynamicAnalysis: dict[str, Any] | None = None
+    dynamicRuns: dict[str, Any] = Field(default_factory=dict)
 
 
 class IterationCount(BaseModel):
@@ -116,6 +138,12 @@ class ChatRequest(BaseModel):
 class ChatResponse(BaseModel):
     stopReason: StopReason | None = None
     messages: list[ChatMessage]
+
+
+class AnalysisJsonFile(BaseModel):
+    path: str
+    name: str
+    size: int
 
 
 class DeleteAnalysisResponse(BaseModel):

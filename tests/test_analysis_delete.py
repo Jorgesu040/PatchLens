@@ -23,10 +23,16 @@ class DeleteAnalysisTests(unittest.TestCase):
                 provider="api-key",
                 model=None,
                 max_iterations=2,
-                timeout=60,
+                decompiler_timeout=60,
             )
 
             self.assertTrue((Path(tmp) / "demo").is_dir())
+            for bad_proj, bad_file in (("../evil", "old.bin"), ("ok", "../evil.bin")):
+                with self.assertRaises(ValueError):
+                    model.create(
+                        old_filename=bad_file, old_bytes=b"old", new_filename="new.bin", new_bytes=b"new",
+                        project_name=bad_proj, engines=["SimpleDiff"], provider="api-key", model=None, max_iterations=2,
+                    )
             self.assertFalse(model.delete(".."))
             self.assertFalse(model.delete("missing"))
             self.assertTrue(model.delete("demo"))
@@ -45,7 +51,7 @@ class DeleteAnalysisTests(unittest.TestCase):
                 provider="api-key",
                 model=None,
                 max_iterations=2,
-                timeout=60,
+                decompiler_timeout=60,
             )
 
             client = TestClient(app)

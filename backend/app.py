@@ -34,6 +34,11 @@ async def http_exception_handler(_request: Request, exc: HTTPException) -> JSONR
     return JSONResponse(status_code=exc.status_code, content={"error": str(exc.detail)})
 
 
+@app.get("/health", tags=["health"])
+def health() -> dict[str, str]:
+    return {"status": "ok"}
+
+
 app.include_router(auth_router, prefix="/api/auth")
 app.include_router(models_router, prefix="/api/models")
 app.include_router(analyses_router, prefix="/api/analyses")
