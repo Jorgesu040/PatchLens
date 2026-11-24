@@ -13,6 +13,7 @@ from typing import Any
 import jwt
 
 from openai import OpenAI
+from AIAdapters import DEFAULT_OPENAI_BASE_URL
 from ChatGPTAuth import ChatGPTSession
 
 
@@ -43,12 +44,18 @@ class AuthModel:
             "email": claims.get("email"),
         }
 
+    def get_base_url(self, provider: str = "api-key") -> str | None:
+        """Devuelve la URL base efectiva para `provider` (`None` si se omite en `api-key`)."""
+        return DEFAULT_OPENAI_BASE_URL if provider == "chatgpt" else (os.environ.get("OPENAI_BASE_URL") or "").strip() or None
+
     def get_api_key_status(self) -> dict[str, Any]:
-        """Devuelve si hay `OPENAI_API_KEY` configurada y si fue validada."""
+        """Devuelve si hay `OPENAI_API_KEY` configurada, si fue validada y el `baseUrl` opcional."""
         key = os.environ.get("OPENAI_API_KEY", "").strip()
-        if not key:
-            return {"configured": False, "valid": None}
-        return {"configured": True, "valid": self._api_key_valid}
+        return {
+            "configured": bool(key),
+            "valid": self._api_key_valid if key else None,
+            "baseUrl": self.get_base_url("api-key"),
+        }
 
     def get_status(self) -> dict[str, Any]:
         """Construye el objeto completo `AuthStatusResponse`."""
@@ -79,37 +86,39 @@ class AuthModel:
         return {"completed": True}
 
     @staticmethod
-    def fetch_models(credential: str) -> list[str]:
-        """Consulta `/models` en OpenAI con la credencial dada y devuelve los slugs visibles."""
-        with OpenAI(
-            api_key=credential,
-            base_url="https://api.openai.com/v1",
-            timeout=15,
-            max_retries=0,
-        ) as client:
+    def fetch_models(credential: str, base_url: str | None = None) -> list[str]:
+        """Consulta `/models` en el endpoint configurado y devuelve los identificadores visibles."""
+        url = (base_url or "").strip() or None
+        with OpenAI(api_key=credential, timeout=15, max_retries=0, **({"base_url": url} if url else {})) as client:
             catalog = client.get("/models", cast_to=dict)
             raw_models = catalog.get("models", catalog.get("data", []))
             return [
-                model.get("slug", model.get("id"))
+                model.get("slug") or model.get("id")
                 for model in raw_models
                 if model.get("visibility", "list") == "list"
             ]
 
-    def set_api_key(self, api_key: str) -> dict[str, Any]:
-        """Comprueba la clave contra `/models` de OpenAI y la guarda en `OPENAI_API_KEY`."""
+    def set_api_key(self, api_key: str, base_url: str | None = None) -> dict[str, Any]:
+        """Comprueba la clave contra `/models` y guarda `OPENAI_API_KEY` y opcionalmente `OPENAI_BASE_URL`."""
+        cleaned_url = (base_url or "").strip() or None
         try:
-            self.fetch_models(api_key)
+            self.fetch_models(api_key, base_url=cleaned_url)
             valid = True
         except Exception:
             valid = False
 
         os.environ["OPENAI_API_KEY"] = api_key
+        if cleaned_url:
+            os.environ["OPENAI_BASE_URL"] = cleaned_url
+        else:
+            os.environ.pop("OPENAI_BASE_URL", None)
         self._api_key_valid = valid
         return {"completed": True, "valid": valid}
 
     def clear_api_key(self) -> dict[str, Any]:
-        """Elimina `OPENAI_API_KEY` del entorno del proceso."""
+        """Elimina `OPENAI_API_KEY` y `OPENAI_BASE_URL` del entorno del proceso."""
         os.environ.pop("OPENAI_API_KEY", None)
+        os.environ.pop("OPENAI_BASE_URL", None)
         self._api_key_valid = None
         return {"completed": True}
 

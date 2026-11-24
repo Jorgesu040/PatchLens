@@ -26,8 +26,8 @@ def logout_chatgpt_controller() -> dict:
     return auth_model.logout_chatgpt()    
 
 def set_api_key_controller(body: ApiKeyRequest) -> dict:
-    """Guarda y valida la OPENAI_API_KEY (PUT /api/auth/api-key)."""    
-    return auth_model.set_api_key(body.apiKey)
+    """Guarda y valida la OPENAI_API_KEY y opcionalmente OPENAI_BASE_URL (PUT /api/auth/api-key)."""
+    return auth_model.set_api_key(body.apiKey, body.baseUrl)
 
 
 def clear_api_key_controller() -> dict:

@@ -17,6 +17,7 @@ class ApiKeyStatus(BaseModel):
         default=None,
         description="True/False si se ha verificado, None si no hay clave configurada.",
     )
+    baseUrl: str | None = None
 
 
 class AuthStatusResponse(BaseModel):
@@ -37,6 +38,7 @@ class LogoutResponse(BaseModel):
 
 class ApiKeyRequest(BaseModel):
     apiKey: str = Field(min_length=1, description="Clave OPENAI_API_KEY (ej. sk-proj-...).")
+    baseUrl: str | None = None
 
 
 class ApiKeyMutationResponse(BaseModel):

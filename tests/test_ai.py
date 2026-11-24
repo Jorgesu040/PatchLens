@@ -610,6 +610,65 @@ class AdapterTests(unittest.TestCase):
                     get_json_file_controller("json-explorer-test", "binaries/old/old.bin")
                 self.assertEqual(ctx2.exception.status_code, 404)
 
+    def test_custom_base_url_and_empty_omission_across_adapters_and_auth_model(self):
+        from openai import omit
+        from backend.models.auth_model import AuthModel
+
+        session = MagicMock()
+        session.access_token.return_value = "oauth-tok"
+        custom_url = "https://api.abliteration.ai/v1"
+
+        # 1. Sin OPENAI_BASE_URL se omite base_url en OpenAI(...) y se mantiene compaction
+        with patch.dict(os.environ, {"OPENAI_API_KEY": "sk-test"}, clear=True), patch("AIAdapters.OpenAI") as mock_openai:
+            adapter_default = APIKeyAdapter("model-a")
+            self.assertIsNone(adapter_default.base_url)
+            self.assertNotIn("base_url", mock_openai.call_args.kwargs)
+            resp_ok = Event(status="completed", error=None, output=[], output_text="ok")
+            _, req_default = self.stream(adapter_default, [Event(type="response.completed", response=resp_ok)])
+            self.assertEqual(req_default.kwargs["context_management"], [{"type": "compaction"}])
+
+        # 2. Con OPENAI_BASE_URL se pasa base_url, se omite context_management y ChatGPT OAuth sigue en OpenAI
+        with patch.dict(os.environ, {"OPENAI_API_KEY": "abl-key", "OPENAI_BASE_URL": custom_url}, clear=True), patch("AIAdapters.OpenAI") as mock_openai:
+            adapter_custom = create_adapter("api-key", "abliterated-model")
+            self.assertEqual(adapter_custom.base_url, custom_url)
+            self.assertEqual(mock_openai.call_args.kwargs["base_url"], custom_url)
+            resp_ok = Event(status="completed", error=None, output=[], output_text="ok")
+            _, req_custom = self.stream(adapter_custom, [Event(type="response.completed", response=resp_ok)])
+            self.assertIs(req_custom.kwargs["context_management"], omit)
+
+            adapter_oauth = create_adapter("chatgpt", "gpt-6.1-sol", session=session)
+            self.assertEqual(adapter_oauth.base_url, "https://api.openai.com/v1")
+            self.assertEqual(mock_openai.call_args.kwargs["base_url"], "https://api.openai.com/v1")
+
+        # 3. AuthModel guarda/omite baseUrl en OPENAI_BASE_URL
+        with patch.dict(os.environ, {}, clear=True), patch("backend.models.auth_model.OpenAI") as mock_auth_openai:
+            mock_auth_openai.return_value.__enter__.return_value.get.return_value = {"data": [{"id": "abl-1"}]}
+            auth = AuthModel()
+            self.assertTrue(auth.set_api_key("abl-secret", base_url=custom_url)["valid"])
+            self.assertEqual(mock_auth_openai.call_args.kwargs["base_url"], custom_url)
+            self.assertEqual(auth.get_api_key_status()["baseUrl"], custom_url)
+
+            self.assertTrue(auth.set_api_key("sk-openai", base_url="   ")["valid"])
+            self.assertNotIn("base_url", mock_auth_openai.call_args.kwargs)
+            self.assertNotIn("OPENAI_BASE_URL", os.environ)
+
+        # 4. Proveedores compatibles que devuelven message con phase=None completan y muestran informe
+        phaseless_msg = ResponseOutputMessage(
+            id="msg_compat",
+            type="message",
+            role="assistant",
+            status="completed",
+            phase=None,
+            content=[ResponseOutputText(type="output_text", text="# Informe compatible", annotations=[])],
+        )
+        with patch("AIAdapters.OpenAI"):
+            compat_adapter = ResponsesAdapter("abl-model", lambda: "k", base_url=custom_url)
+        self.assertEqual(compat_adapter.classify_output(Event(output=[phaseless_msg])), "completed")
+        self.assertEqual(
+            AnalysisModel.extract_final_answer([phaseless_msg.model_dump(mode="json")]),
+            "# Informe compatible",
+        )
+
 
 class SessionTests(unittest.TestCase):
     def setUp(self):

@@ -281,17 +281,22 @@ class AnalysisModel:
 
     @staticmethod
     def extract_final_answer(history: list[dict]) -> str:
-        """Extrae únicamente el texto del `final_answer` inicial del agente."""
+        """Extrae el texto del `final_answer` inicial (o el último mensaje sin `phase` en proveedores compatibles)."""
+        fallback = ""
         for index, item in enumerate(history):
             if index > 0 and item.get("role") == "user":
                 break
-            if item.get("type") == "message" and item.get("phase") == "final_answer":
-                return "".join(
+            if item.get("type") == "message":
+                text = "".join(
                     part["text"]
                     for part in item.get("content", [])
                     if part.get("type") == "output_text"
                 )
-        return ""
+                if item.get("phase") == "final_answer":
+                    return text
+                if item.get("phase") is None and text:
+                    fallback = text
+        return fallback
 
 
 analysis_model = AnalysisModel()

@@ -13,6 +13,7 @@ export default function CredentialsView() {
   const { data: status, error: statusError, loading } = useFetch(getAuthStatus, [refreshKey])
 
   const [apiKeyInput, setApiKeyInput] = useState('')
+  const [baseUrlInput, setBaseUrlInput] = useState('')
   const [busy, setBusy] = useState(false)
   const [feedback, setFeedback] = useState(null)
   const [waitingOAuth, setWaitingOAuth] = useState(false)
@@ -52,7 +53,7 @@ export default function CredentialsView() {
     const trimmed = apiKeyInput.trim()
     if (!trimmed) return
     runAction(
-      () => setApiKey(trimmed),
+      () => setApiKey(trimmed, baseUrlInput.trim()),
       (res) => ({
         kind: res.valid ? 'empty' : 'error',
         title: res.valid ? 'OPENAI_API_KEY guardada y verificada.' : 'La OPENAI_API_KEY no es válida.',
@@ -96,6 +97,7 @@ export default function CredentialsView() {
               <Tag status={status.apiKey.valid ? 'added' : status.apiKey.configured ? 'error' : 'running'}>
                 OPENAI_API_KEY:{' '}
                 {status.apiKey.configured ? (status.apiKey.valid ? 'Válida' : 'Inválida') : 'No configurada'}
+                {status.apiKey.baseUrl ? ` · ${status.apiKey.baseUrl}` : ''}
               </Tag>
             </div>
           )}
@@ -149,36 +151,56 @@ export default function CredentialsView() {
           title="OpenAI API Key"
           description="Para usar --provider api-key. La clave se envía al backend y no se almacena en el navegador."
         >
-          <form onSubmit={handleSaveKey} className="grid gap-3 md:grid-cols-[minmax(0,1fr)_auto_auto]">
-            <label htmlFor="openai-api-key" className="sr-only">
-              OpenAI API Key
-            </label>
-            <input
-              id="openai-api-key"
-              type="password"
-              autoComplete="off"
-              placeholder="sk-..."
-              value={apiKeyInput}
-              onChange={(event) => setApiKeyInput(event.target.value)}
-              className="h-11 min-w-0 rounded-xs border border-border bg-ink px-3 font-mono text-sm text-fg placeholder:text-muted focus:border-action"
-            />
-            <Button
-              type="submit"
-              state={busy ? 'loading' : apiKeyInput.trim() ? 'primary' : 'disabled'}
-            >
-              Guardar clave
-            </Button>
-            <Button
-              state={busy ? 'loading' : 'default'}
-              onClick={() =>
-                runAction(clearApiKey, (res) => ({
-                  kind: res.completed ? 'empty' : 'error',
-                  title: res.completed ? 'OPENAI_API_KEY eliminada del servidor.' : 'No se pudo eliminar la clave.',
-                }))
-              }
-            >
-              Eliminar clave
-            </Button>
+          <form onSubmit={handleSaveKey} className="grid gap-3">
+            <div className="grid gap-3 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_auto_auto]">
+              <label htmlFor="openai-api-key" className="sr-only">
+                OpenAI API Key
+              </label>
+              <input
+                id="openai-api-key"
+                type="password"
+                autoComplete="off"
+                placeholder="sk-..."
+                value={apiKeyInput}
+                onChange={(event) => setApiKeyInput(event.target.value)}
+                className="h-11 min-w-0 rounded-xs border border-border bg-ink px-3 font-mono text-sm text-fg placeholder:text-muted focus:border-action"
+              />
+              <label htmlFor="openai-base-url" className="sr-only">
+                Base URL del endpoint (opcional)
+              </label>
+              <input
+                id="openai-base-url"
+                type="text"
+                autoComplete="off"
+                placeholder="Base URL opcional (ej. https://api.abliteration.ai/v1)"
+                value={baseUrlInput}
+                onChange={(event) => setBaseUrlInput(event.target.value)}
+                className="h-11 min-w-0 rounded-xs border border-border bg-ink px-3 font-mono text-sm text-fg placeholder:text-muted focus:border-action"
+              />
+              <Button
+                type="submit"
+                state={busy ? 'loading' : apiKeyInput.trim() ? 'primary' : 'disabled'}
+              >
+                Guardar clave
+              </Button>
+              <Button
+                state={busy ? 'loading' : 'default'}
+                onClick={() => {
+                  setBaseUrlInput('')
+                  runAction(clearApiKey, (res) => ({
+                    kind: res.completed ? 'empty' : 'error',
+                    title: res.completed ? 'OPENAI_API_KEY eliminada del servidor.' : 'No se pudo eliminar la clave.',
+                  }))
+                }}
+              >
+                Eliminar clave
+              </Button>
+            </div>
+            <p className="rounded-xs border border-modify/40 bg-ink px-3 py-2 text-xs text-modify">
+              Aviso: cambiar el endpoint puede dar problemas si el proveedor no soporta todas las características del
+              endpoint compatible con OpenAI (streaming en <code className="font-mono">/v1/responses</code>, llamadas a
+              herramientas y <code className="font-mono">/v1/models</code>). Si se deja vacío se omite.
+            </p>
           </form>
         </Panel>
       </div>

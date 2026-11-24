@@ -1,7 +1,7 @@
 """Responses adapters. Authentication is separate from binary analysis."""
 import json
 import os
-from openai import APIError, OpenAI
+from openai import APIError, OpenAI, omit
 from openai.types.responses import Response, ResponseFunctionToolCall
 
 from model_tools import aux_tools, companion_set, main_set
@@ -11,6 +11,9 @@ from model_tools import aux_tools, companion_set, main_set
 # response.output_text  # Texto visible, si existe.
 # response.status       # Estado de esa respuesta.
 # response.usage        # Consumo.
+
+DEFAULT_OPENAI_BASE_URL = "https://api.openai.com/v1"
+
 
 def _slice_from_compaction(items: list) -> list:
     """Devuelve desde el último item `compaction` en adelante, o la lista completa si no hay."""
@@ -22,16 +25,21 @@ def _slice_from_compaction(items: list) -> list:
 
 
 class ResponsesAdapter:
-    def __init__(self, model, credential):
+    def __init__(self, model, credential, base_url: str | None = None):
         self.model = model
         self.credential = credential
+        self.base_url = (base_url or "").strip() or None
         self.logs = []
         self.iterations = {
             "iterations": 0,
             "max_iterations": 0}
 
-        self.client = OpenAI(api_key=self.credential(), base_url="https://api.openai.com/v1",
-                                   max_retries=5, timeout=120)
+        self.client = OpenAI(
+            api_key=self.credential(),
+            max_retries=5,
+            timeout=120,
+            **({"base_url": self.base_url} if self.base_url else {}),
+        )
 
     def generate(self, history: list[dict], tools: list[dict], instructions: str = None, on_progress=lambda stage, msg: print(msg)) -> Response:
         """Genera una respuesta del modelo, permite la llamada a herramientas
@@ -52,13 +60,17 @@ class ResponsesAdapter:
         self.client.api_key = self.credential()
 
         with self.client.responses.create(
-            model=self.model, 
+            model=self.model,
             instructions=instructions,
-            input=history, 
-            tools=tools, 
-            store=False, 
+            input=history,
+            tools=tools,
+            store=False,
             stream=True,
-            context_management=[{"type": "compaction"}]
+            context_management=(
+                [{"type": "compaction"}]
+                if (self.base_url is None or "api.openai.com" in self.base_url)
+                else omit
+            ),
         ) as stream:
             for event in stream:
                 if event.type == "response.output_item.added":
@@ -146,7 +158,7 @@ class ResponsesAdapter:
         messages = [item for item in response.output if item.type == "message"]
         if any(part.type == "refusal" for message in messages for part in message.content):
             return "refused"
-        if any(message.phase == "final_answer" for message in messages):
+        if any(message.phase == "final_answer" or (message.phase is None and message.content) for message in messages):
             return "completed"
         if messages and all(message.phase == "commentary" for message in messages):
             return None
@@ -340,12 +352,12 @@ class APIKeyAdapter(ResponsesAdapter):
             if not key:
                 raise ValueError("Configura OPENAI_API_KEY para usar --provider api-key.")
             return key
-        super().__init__(model, credential)
+        super().__init__(model, credential, base_url=os.environ.get("OPENAI_BASE_URL"))
 
 
 class ChatGPTAdapter(ResponsesAdapter):
     def __init__(self, model, session):
-        super().__init__(model, session.access_token)
+        super().__init__(model, session.access_token, base_url=DEFAULT_OPENAI_BASE_URL)
 
 
 def create_adapter(provider, model, session=None):

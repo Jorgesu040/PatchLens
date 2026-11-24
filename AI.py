@@ -10,7 +10,7 @@ import sys
 from urllib.error import URLError
 import tiktoken
 
-from AIAdapters import create_adapter, ResponsesAdapter
+from AIAdapters import DEFAULT_OPENAI_BASE_URL, create_adapter, ResponsesAdapter
 from ChatGPTAuth import ChatGPTSession
 from model_tools import aux_tools
 from model_tools.schema_tools.aux_tools_schemas import tools_schemas as aux_tools_schemas
@@ -299,12 +299,14 @@ def main():
         credential = session.access_token() if args.provider == "chatgpt" else os.environ.get("OPENAI_API_KEY")
         if not credential:
             raise ValueError("Configura OPENAI_API_KEY.")
-        with OpenAI(api_key=credential, base_url="https://api.openai.com/v1", timeout=30, max_retries=0) as client:
+        url = DEFAULT_OPENAI_BASE_URL if args.provider == "chatgpt" else (os.environ.get("OPENAI_BASE_URL") or "").strip()
+        with OpenAI(api_key=credential, timeout=30, max_retries=0, **({"base_url": url} if url else {})) as client:
             # ChatGPT's catalog uses 'models', while Platform uses 'data'.
             catalog = client.get("/models", cast_to=dict)
             for model in catalog.get("models", catalog.get("data", [])):
-                if model.get("visibility", "list") == "list":
-                    print(model.get("slug", model.get("id")))
+                model_id = model.get("slug") or model.get("id")
+                if model_id and model.get("visibility", "list") == "list":
+                    print(model_id)
     else:
         run_path = args.output.with_name(args.output.name + ".agent.json")
         if args.report.resolve() in (args.output.resolve(), run_path.resolve()):
