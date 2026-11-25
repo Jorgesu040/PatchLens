@@ -25,9 +25,9 @@ export default function ReportTab({ analysis }) {
   }
 
   return (
-    <div className="grid gap-5">
+    <div className="grid min-w-0 gap-5">
       <AssessmentMetrics metrics={data.metrics} />
-      <div className="rounded-xs border border-border bg-ink p-5 text-sm">
+      <div className="min-w-0 rounded-xs border border-border bg-ink p-5 text-sm">
         <MarkdownContent>{data.content}</MarkdownContent>
       </div>
     </div>
