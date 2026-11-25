@@ -1,0 +1,13 @@
+[Unit]
+Description=Servicio de automatizacion para PatchLens (ejecuta al detectar PLINPUT)
+After=local-fs.target
+
+[Service]
+Type=oneshot
+StandardOutput=tty
+StandardError=tty
+TTYPath=/dev/ttyS0
+ExecStart=/bin/bash -c 'udevadm settle --timeout=10; if [ -e /dev/disk/by-label/PLINPUT ]; then /usr/bin/python3 /usr/local/libexec/patchlens_capture.py; /usr/bin/systemctl poweroff; fi'
+
+[Install]
+WantedBy=multi-user.target
