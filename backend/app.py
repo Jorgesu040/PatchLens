@@ -11,14 +11,12 @@ from backend.routes.analyses import router as analyses_router
 from backend.routes.auth import router as auth_router
 from backend.routes.models import router as models_router
 
-# En Express: const app = express()
 app = FastAPI(
     title="PatchLens API",
     version="0.1.0",
     description="API MVC del backend de PatchLens para comparación binaria e investigación con agente.",
 )
 
-# En Express: app.use(cors())
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
