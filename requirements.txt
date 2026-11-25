@@ -1,6 +1,7 @@
 # Entorno de referencia: Linux x86-64 / WSL Ubuntu, Python 3.12.
 # Requisitos externos: Ghidra 12.0.4, JDK 21, git y patch; ver README.md.
 -r requirements-ai.txt
+-r requirements-web.txt
 
 # Fijar el código original; después aplicar patches/ghidriff/ghidriff-local.patch.
 ghidriff @ git+https://github.com/clearbluejar/ghidriff.git@4f5d895fcbb1eacd65efd81145922c15bb7e741d
@@ -9,3 +10,6 @@ JPype1==1.5.2
 rapidfuzz==3.14.6
 mdutils==1.6.0
 packaging==26.3
+
+# Análisis dinámico: genera la ISO de entrada de cada VM (QEMU se instala en el sistema).
+pycdlib==1.22.0
