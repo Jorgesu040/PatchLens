@@ -8,7 +8,7 @@ from unittest.mock import patch
 
 from Main import main, run_ghidriff
 from parser.NormalizerEngine import find_conflicts, merge_changes, normalize_record, link_conflicts
-from GhidriffParser import ENGINES, parse_reports
+from GhidriffParser import ENGINES, get_matches, parse_reports
 
 
 FIXTURES = Path(__file__).parent / "fixtures" / "tienda"
@@ -164,6 +164,58 @@ class NormalizerTests(unittest.TestCase):
         self.assertEqual(find_conflicts([change("added", new=function("10")),
                                          change("modified", function("10"), function("20"))]), [])
 
+    def test_excessive_match_candidates_are_collapsed_and_flagged(self):
+        raw_data = {
+            "matches": {
+                "address_matches": {
+                    "1000": [["2000", ["FullName"]], ["2004", ["Length"]]],
+                    "3000": [
+                        [f"{0x4000 + i * 4:x}", ["StructuralGraphHash", "StructuralGraphHash"]]
+                        for i in range(25)
+                    ],
+                }
+            }
+        }
+        matches = get_matches(raw_data, "VersionTrackingDiff")
+        self.assertEqual(len(matches), 3)
+        collapsed = next(m for m in matches if m["old_function"]["address"] == "3000")
+        self.assertIsNone(collapsed["new_function"])
+        src = collapsed["sources"][0]
+        self.assertTrue(src["ambiguous"])
+        self.assertEqual(src["candidate_count"], 25)
+        self.assertEqual(src["match_types"], ["StructuralGraphHash"])
+        self.assertEqual(src["sample_candidates"], ["4000", "4004", "4008", "400c", "4010"])
+
+        # Fusión multimotor conserva recuentos independientes por fuente
+        other_data = {"matches": {"address_matches": {
+            "3000": [[f"{0x5000 + i * 4:x}", ["BytesHash"]] for i in range(30)],
+        }}}
+        merged_matches = merge_changes(matches + get_matches(other_data, "SimpleDiff"))
+        merged_collapsed = next(m for m in merged_matches if m["old_function"]["address"] == "3000")
+        self.assertEqual([s["candidate_count"] for s in merged_collapsed["sources"]], [25, 30])
+
+        # Un cambio modified + un grupo ambiguo sobre la misma old NO dispara same_old_to_multiple_new
+        changes = [change("modified", function("3000"), function("4000"), engine="SimpleDiff")]
+        conflicts = find_conflicts(changes, [merged_collapsed])
+        link_conflicts(changes, conflicts, [merged_collapsed])
+        self.assertEqual([c["type"] for c in conflicts], ["ambiguous_match_group"])
+        self.assertEqual(conflicts[0]["change_ids"], ["change_0000"])
+        self.assertEqual(conflicts[0]["match_ids"], ["match_0000"])
+
+    def test_parse_reports_records_ambiguous_groups_count(self):
+        base = json.loads((FIXTURES / f"{ENGINES[0]}.json").read_text())
+        base["matches"]["address_matches"]["deadbeef"] = [
+            [f"{0x9000 + i:x}", ["StructuralGraphHash"]] for i in range(21)
+        ]
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "vt.json"
+            path.write_text(json.dumps(base))
+            result = parse_reports({ENGINES[0]: path})
+        static = result["analyses"]["static_analysis"]
+        self.assertEqual(static["engine_analyses"][ENGINES[0]]["ambiguous_groups"], 1)
+        self.assertTrue(any(c["type"] == "ambiguous_match_group" for c in static["conflicts"]))
+
+
 
 class RunnerTests(unittest.TestCase):
     def test_main_runs_three_engines_and_parses_once(self):
@@ -277,6 +329,41 @@ class RunnerTests(unittest.TestCase):
             with self.assertRaises(FileNotFoundError):
                 run_ghidriff(binary, binary.parent / "missing", "test")
             get_classes.assert_not_called()
+
+    def test_run_pipeline_blocks_identical_sha256_unless_forced_and_disambiguates_same_name(self):
+        from Main import run_pipeline
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            old_dir = root / "a"
+            new_dir = root / "b"
+            old_dir.mkdir()
+            new_dir.mkdir()
+            old_bin = old_dir / "tienda-v1"
+            new_bin = new_dir / "tienda-v1"
+            old_bin.write_bytes(b"\x7fELF-identical-payload")
+            new_bin.write_bytes(b"\x7fELF-identical-payload")
+
+            with patch("Main.run_ghidriff") as run_mock:
+                with self.assertRaisesRegex(ValueError, "SHA-256"):
+                    run_pipeline(["SimpleDiff"], old_bin, new_bin, "ident_block")
+                run_mock.assert_not_called()
+
+            fixture_report = FIXTURES / "SimpleDiff.json"
+            old_cwd = Path.cwd()
+            try:
+                import os
+                os.chdir(root)
+                with patch("Main.run_ghidriff", return_value=fixture_report) as run_mock, \
+                     patch("builtins.print"):
+                    run_pipeline(["SimpleDiff"], old_bin, new_bin, "ident_forced", force_diff=True)
+                staged_old, staged_new = run_mock.call_args.args[:2]
+                self.assertEqual(staged_old.name, "old_tienda-v1")
+                self.assertEqual(staged_new.name, "new_tienda-v1")
+                self.assertEqual(staged_old.read_bytes(), old_bin.read_bytes())
+                self.assertEqual(staged_new.read_bytes(), new_bin.read_bytes())
+            finally:
+                os.chdir(old_cwd)
 
 
 if __name__ == "__main__":

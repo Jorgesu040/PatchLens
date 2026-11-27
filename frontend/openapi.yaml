@@ -192,7 +192,7 @@ paths:
                 force_diff:
                   type: boolean
                   default: false
-                  description: Ignorar discrepancias de símbolos o arquitectura al comparar.
+                  description: Omitir la comprobación de SHA-256 idéntico e ignorar discrepancias de símbolos o arquitectura al comparar.
                 min_func_len:
                   type: integer
                   minimum: 1

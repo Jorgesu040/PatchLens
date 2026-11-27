@@ -1,5 +1,6 @@
 """Controlador de análisis (/api/analyses/*)"""
 
+import hashlib
 import json
 from pathlib import Path
 import threading
@@ -125,6 +126,17 @@ async def create_analysis_controller(
 
     if not old_bytes or not new_bytes:
         raise HTTPException(status_code=400, detail="Archivos binarios vacíos.")
+
+    old_sha256 = hashlib.sha256(old_bytes).hexdigest()
+    new_sha256 = hashlib.sha256(new_bytes).hexdigest()
+    if not force_diff and old_sha256 == new_sha256:
+        raise HTTPException(
+            status_code=400,
+            detail=(
+                f"Los dos binarios son idénticos (mismo SHA-256: {old_sha256}). "
+                "Activa «Forzar diff (--force-diff)» si quieres ejecutar el análisis igualmente."
+            ),
+        )
 
     for engine in engines:
         if engine not in ENGINES:
@@ -322,7 +334,7 @@ def send_chat_message_controller(project_name: str, body: ChatRequest, ignoreMis
 
     if normalized is not None and dynamic_runs:
         normalized["analyses"]["dynamic_runs"] = dynamic_runs
-        normalized_json.write_text(json.dumps(normalized, indent=4, ensure_ascii=False), encoding="utf-8")
+        normalized_json.write_text(json.dumps(normalized, separators=(',', ':'), ensure_ascii=False), encoding="utf-8")
 
     result["instructions"] = chat_instructions
     result["metrics"] = updated_metrics or existing_metrics

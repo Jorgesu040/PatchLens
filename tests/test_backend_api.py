@@ -17,7 +17,8 @@ class ApiSmokeTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
-        patcher = patch(f"{CONTROLLER}.analysis_model", AnalysisModel(self.tmp.name))
+        self.model = AnalysisModel(self.tmp.name)
+        patcher = patch(f"{CONTROLLER}.analysis_model", self.model)
         patcher.start()
         self.addCleanup(patcher.stop)
         self.client = TestClient(app)
@@ -63,6 +64,32 @@ class ApiSmokeTests(unittest.TestCase):
         pipeline.assert_called_once()
         self.assertEqual(second.status_code, 409)
         self.assertEqual([a["id"] for a in self.client.get("/api/analyses").json()], ["demo"])
+
+    def test_create_blocks_identical_sha256_unless_force_diff_and_disambiguates_same_filename(self):
+        files = {"old": ("tienda-v1", b"same-elf"), "new": ("tienda-v1", b"same-elf")}
+        with patch(f"{CONTROLLER}._execution_lock", threading.Lock()), \
+                patch(f"{CONTROLLER}.run_analysis_pipeline") as pipeline:
+            blocked = self.client.post("/api/analyses", files=files, data={"engines": ["SimpleDiff"]})
+            self.assertEqual(blocked.status_code, 400)
+            self.assertIn("SHA-256", blocked.json()["error"])
+            pipeline.assert_not_called()
+            self.assertEqual(self.client.get("/api/analyses").json(), [])
+
+            forced = self.client.post(
+                "/api/analyses",
+                files=files,
+                data={"engines": ["SimpleDiff"], "force_diff": "true", "project_name": "identicos"},
+            )
+        self.assertEqual(forced.status_code, 201)
+        pipeline.assert_called_once_with("identicos", True)
+        body = forced.json()
+        meta = self.model.get_project_metadata("identicos")
+        self.assertTrue(meta["paths"]["old"].endswith("/binaries/old/old_tienda-v1"))
+        self.assertTrue(meta["paths"]["new"].endswith("/binaries/new/new_tienda-v1"))
+        self.assertNotEqual(meta["paths"]["old"].rsplit("/", 1)[-1], meta["paths"]["new"].rsplit("/", 1)[-1])
+        self.assertEqual(body["config"]["oldFile"]["name"], "tienda-v1")
+        self.assertEqual(body["config"]["newFile"]["name"], "tienda-v1")
+        self.assertTrue(body["config"]["forceDiff"])
 
     def test_auth_status_without_api_key(self):
         with patch.dict("os.environ", {}, clear=True):

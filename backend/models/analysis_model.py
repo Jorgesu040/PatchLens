@@ -89,8 +89,10 @@ class AnalysisModel:
         if project_dir.parent != self.root:
             raise ValueError("Ruta de proyecto fuera del directorio raíz.")
 
-        old_path = project_dir / "binaries" / "old" / old_filename
-        new_path = project_dir / "binaries" / "new" / new_filename
+        stored_old_name = f"old_{old_filename}" if old_filename == new_filename else old_filename
+        stored_new_name = f"new_{new_filename}" if old_filename == new_filename else new_filename
+        old_path = project_dir / "binaries" / "old" / stored_old_name
+        new_path = project_dir / "binaries" / "new" / stored_new_name
         old_path.parent.mkdir(parents=True, exist_ok=True)
         new_path.parent.mkdir(parents=True, exist_ok=True)
         old_path.write_bytes(old_bytes)

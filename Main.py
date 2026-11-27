@@ -1,7 +1,9 @@
 import argparse
+import hashlib
 import json
 import logging
 from pathlib import Path
+import shutil
 from typing import Any
 
 from GhidriffParser import ENGINES, parse_reports
@@ -10,6 +12,12 @@ from utils.ProgressLogHandler import ProgressLogHandler
 
 from ghidriff import get_engine_classes, get_parser, GhidraDiffEngine
 
+
+
+def _sha256_file(path: Path) -> str:
+    """Calcula el resumen SHA-256 hexadecimal de un archivo en disco."""
+    with path.open("rb") as handle:
+        return hashlib.file_digest(handle, "sha256").hexdigest()
 
 
 def parse_base_address(value: int | str | None) -> int | None:
@@ -135,7 +143,10 @@ def run_ghidriff(
         pdiff = differ.minimise_pdiff(program_diff)
 
         json_path = json_ghidriff_dir / f"{engine}.ghidriff.json"
-        json_path.write_text(json.dumps(pdiff, indent=2, ensure_ascii=False), encoding="utf-8")
+        json_path.write_text(
+            json.dumps(pdiff, ensure_ascii=False, separators=(",", ":")),
+            encoding="utf-8",
+        )
     finally:
         if differ.project is not None:
             differ.project.close()
@@ -165,6 +176,23 @@ def run_pipeline(
     
     reports = {}
     output_dir = (Path("proyectos") / project_name).resolve()
+
+    if old.is_file() and new.is_file():
+        old_sha256 = _sha256_file(old)
+        new_sha256 = _sha256_file(new)
+        if not force_diff and old_sha256 == new_sha256:
+            raise ValueError(
+                f"Los dos binarios son idénticos (mismo SHA-256: {old_sha256}). "
+                "Usa --force-diff para ejecutar el análisis igualmente."
+            )
+        if old.name == new.name:
+            staged_old = output_dir / "binaries" / "old" / f"old_{old.name}"
+            staged_new = output_dir / "binaries" / "new" / f"new_{new.name}"
+            staged_old.parent.mkdir(parents=True, exist_ok=True)
+            staged_new.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(old, staged_old)
+            shutil.copy2(new, staged_new)
+            old, new = staged_old, staged_new
 
     on_progress(0, f"Importando y analizando binarios {old} y {new} con motores: {', '.join(engines)}")
 
@@ -202,7 +230,8 @@ def run_pipeline(
     parsed_output = output_dir / "json" / "patchlens" / "normalized.json"
     parsed_output.parent.mkdir(parents=True, exist_ok=True)
     parsed_output.write_text(
-        json.dumps(result, indent=4, ensure_ascii=False), encoding="utf-8"
+        json.dumps(result, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
     )
     
     on_progress(2, f"Resultados normalizados guardados en {parsed_output}")
@@ -229,7 +258,8 @@ def run_pipeline(
 
         result["analyses"].update({"dynamic_analysis": dynamic_result})
         parsed_output.write_text(
-            json.dumps(result, indent=4, ensure_ascii=False), encoding="utf-8"
+            json.dumps(result, ensure_ascii=False, separators=(",", ":")),
+            encoding="utf-8",
         )
         on_progress(
             2,
@@ -273,7 +303,7 @@ def run_pipeline(
         if dynamic_runs:
             result["analyses"]["dynamic_runs"] = dynamic_runs
             parsed_output.write_text(
-                json.dumps(result, indent=4, ensure_ascii=False), encoding="utf-8"
+                json.dumps(result, separators=(",", ":"), ensure_ascii=False), encoding="utf-8"
             )
         report_md = output_dir / "agent" / "report.md"
         agent_history_json = output_dir / "agent" / "history" / "agent_run.json"
@@ -296,7 +326,7 @@ def main():
     parser.add_argument("--decompiler-timeout", type=int, default=60, help="Segundos máximos de descompilación por función")
     parser.add_argument("--bsim", action=argparse.BooleanOptionalAction, default=True, help="Activar correlación BSIM en VersionTrackingDiff")
     parser.add_argument("--bsim-full", action=argparse.BooleanOptionalAction, default=True, help="Usar correlación BSIM completa (por defecto activada)")
-    parser.add_argument("--force-diff", action="store_true", help="Forzar diff ignorando discrepancias de símbolos o arquitectura")
+    parser.add_argument("--force-diff", action="store_true", help="Forzar diff omitiendo comprobación de SHA-256 idéntico y discrepancias de símbolos o arquitectura")
     parser.add_argument("--min-func-len", type=int, default=10, help="Longitud mínima de función para correlacionar")
     parser.add_argument("--ba", "--base-address", dest="base_address", default=None, help="Dirección base para ambos binarios (ej. 0x400000 o 4194304)")
     parser.add_argument("--no-symbols", action="store_true", help="Desactivar resolución de símbolos durante el análisis")
@@ -318,6 +348,13 @@ def main():
         parser.error(str(exc))
     if args.context_threshold is not None and args.context_threshold <= 0:
         parser.error("--context-threshold debe ser positivo")
+    if not args.force_diff and args.old.is_file() and args.new.is_file():
+        old_sha256 = _sha256_file(args.old)
+        if old_sha256 == _sha256_file(args.new):
+            parser.error(
+                f"Los dos binarios son idénticos (mismo SHA-256: {old_sha256}). "
+                "Usa --force-diff para ejecutar el análisis igualmente."
+            )
     
     pipeline_kwargs: dict[str, Any] = {
         "decompiler_timeout": args.decompiler_timeout,
