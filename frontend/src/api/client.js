@@ -14,7 +14,12 @@ export async function request(path, { body, signal, method = 'GET' } = {}) {
   })
 
   if (!response.ok) {
-    throw new Error(`Error ${response.status} en ${method} ${path}`)
+    const responseBody = await response.json().catch(() => null)
+    const detail =
+      typeof responseBody?.error === 'string' && responseBody.error.trim()
+        ? responseBody.error
+        : `Error ${response.status} en ${method} ${path}`
+    throw new Error(detail, { cause: responseBody })
   }
   return response.json()
 }

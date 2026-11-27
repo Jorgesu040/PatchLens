@@ -43,3 +43,12 @@ test('una respuesta no 2xx lanza un error con estado y ruta', async () => {
   mockFetch({ ok: false, status: 404 })
   await assert.rejects(request('/analyses/x/report'), /Error 404 en GET \/analyses\/x\/report/)
 })
+
+test('una respuesta no 2xx con detalle del backend propaga error y conserva cause', async () => {
+  const payload = { error: 'Ya hay un análisis o consulta del agente en curso.' }
+  mockFetch({ ok: false, status: 409, json: async () => payload })
+  await assert.rejects(
+    request('/analyses/x/chat', { method: 'POST', body: { text: 'hola' } }),
+    (err) => err.message === payload.error && err.cause === payload,
+  )
+})

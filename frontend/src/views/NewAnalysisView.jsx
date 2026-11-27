@@ -122,7 +122,10 @@ export default function NewAnalysisView({ onStart }) {
   const canStart = files.old && files.new && engines.length > 0 && validLimits
   const buttonState = submitting ? 'loading' : canStart ? 'primary' : 'disabled'
 
-  const setFile = (side) => (file) => setFiles((current) => ({ ...current, [side]: file }))
+  const setFile = (side) => (file) => {
+    setError('')
+    setFiles((current) => ({ ...current, [side]: file }))
+  }
 
   function toggleEngine(engine, checked) {
     setEngines((current) => ENGINES.filter((item) => (item === engine ? checked : current.includes(item))))
@@ -273,7 +276,10 @@ export default function NewAnalysisView({ onStart }) {
                 <Checkbox
                   label="Forzar diff (--force-diff)"
                   checked={forceDiff}
-                  onChange={setForceDiff}
+                  onChange={(checked) => {
+                    setForceDiff(checked)
+                    if (checked) setError('')
+                  }}
                 />
                 <Checkbox
                   label="Sin símbolos (--no-symbols)"
@@ -281,6 +287,9 @@ export default function NewAnalysisView({ onStart }) {
                   onChange={setNoSymbols}
                 />
               </div>
+              <p className="text-xs text-muted">
+                Forzar diff omite la comprobación de SHA-256 idéntico e ignora discrepancias de símbolos o arquitectura.
+              </p>
             </div>
 
             <div className="grid gap-2 border-t border-border pt-4">
