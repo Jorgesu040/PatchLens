@@ -229,3 +229,4 @@ proyectos/
 /pruebas-end2end/
 patchlens-vm/*.qcow2
 patchlens-vm/*.iso
+/docs/

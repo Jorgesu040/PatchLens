@@ -21,9 +21,10 @@ No representa una aplicación comercial ni un benchmark general de seguridad.
 - `build.sh`, `run.sh`: recompilación opcional y comando de nueva ejecución.
 
 No se incluyen credenciales, entornos virtuales ni los proyectos completos de
-Ghidra. Una ejecución nueva genera sus propios proyectos bajo `resultados/`.
-Las rutas absolutas de los registros pertenecen al entorno de desarrollo;
-no son rutas de instalación que deba reproducir quien descargue este ejemplo.
+Ghidra. Una ejecución nueva genera su proyecto bajo `proyectos/` y conserva el
+log del script en `resultados/`. Las rutas absolutas de los registros pertenecen
+al entorno de desarrollo; no son rutas de instalación que deba reproducir quien
+descargue este ejemplo.
 
 ## Cambios conocidos para contrastar el informe
 
