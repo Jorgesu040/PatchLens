@@ -188,7 +188,8 @@ def find_conflicts(
 
     Recibe cambios y matches ya fusionados, con lados válidos. Indexa las
     funciones old/new para buscar added_vs_modified, deleted_vs_modified,
-    added_modified_deleted, same_old_to_multiple_new y multiple_old_to_same_new.
+    added_modified_deleted, same_old_to_multiple_new, multiple_old_to_same_new
+    y ambiguous_match_group (matches resumidos por exceso de candidatas).
     Devuelve alertas con tipo, funciones y change_indices/match_indices: posiciones
     en cada lista, no IDs. link_conflicts convierte esos índices en enlaces públicos.
     Las correspondencias ambiguas se revisan juntas, sin duplicar alertas.
@@ -254,7 +255,12 @@ def find_conflicts(
 
     # 3. Buscar una función antigua relacionada con varias nuevas.
     for old_function_key, related_changes in changes_by_old_function.items():
-        pair_indices = related_changes["modified"] + related_changes["match"]
+        # Los grupos ambiguos no tienen función nueva: se reportan aparte en el paso 5.
+        pair_indices = [
+            index
+            for index in related_changes["modified"] + related_changes["match"]
+            if records[index]["new_function"] is not None
+        ]
 
         new_function_keys = {
             function_key("new", records[index]["new_function"])
@@ -283,6 +289,18 @@ def find_conflicts(
                 "new_function": new_function_key,
                 "change_indices": pair_indices,
             })
+
+    # 5. Señalar grupos de correspondencia demasiado ambiguos para enumerarlos.
+    for index, record in enumerate(records):
+        if not any(source.get("ambiguous") for source in record.get("sources", [])):
+            continue
+        old_function_key = function_key("old", record["old_function"])
+        related_changes = changes_by_old_function[old_function_key]
+        conflicts.append({
+            "type": "ambiguous_match_group",
+            "old_function": old_function_key,
+            "change_indices": related_changes["deleted"] + related_changes["modified"] + [index],
+        })
 
     for conflict in conflicts:
         indices = conflict["change_indices"]

@@ -17,6 +17,8 @@ OPTIONAL_FUNCTION_FIELDS = ("sig", "called", "calling", "refcount", "length")
 REQUIRED_FUNCTION_FIELDS = ("name", "address", "code")
 FUNCTION_GROUPS = ("added", "deleted", "modified")
 ENGINES = ("VersionTrackingDiff", "SimpleDiff", "StructualGraphDiff")
+MAX_MATCH_CANDIDATES = 20
+AMBIGUOUS_SAMPLE_SIZE = 5
 METADATA_FIELDS = {
     "name": "Program Name",
     "sha256": "Executable SHA256",
@@ -101,20 +103,40 @@ def get_changes(data: dict[str, Any], engine: str) -> list[dict[str, Any]]:
 
 
 def get_matches(data: dict[str, Any], engine: str) -> list[dict[str, Any]]:
-    """Conservar cada pareja de direcciones con sus métodos y procedencia."""
-    return [
-        {
-            "old_function": {"address": old_address},
-            "new_function": {"address": new_address},
-            "sources": [{
-                "analysis": engine,
-                "json_path": f"$.matches.address_matches[{json.dumps(old_address)}][{index}]",
-                "match_types": list(dict.fromkeys(match_types)),
-            }],
-        }
-        for old_address, candidates in data["matches"]["address_matches"].items()
-        for index, (new_address, match_types) in enumerate(candidates)
-    ]
+    """Conservar cada pareja de direcciones con sus métodos y procedencia.
+
+    Si una función antigua tiene más de MAX_MATCH_CANDIDATES candidatas (p. ej.
+    stubs idénticos de VMProtect), sus parejas se resumen en una sola entrada
+    con new_function None y una fuente ambiguous con el recuento y una muestra.
+    """
+    matches = []
+    for old_address, candidates in data["matches"]["address_matches"].items():
+        path = f"$.matches.address_matches[{json.dumps(old_address)}]"
+        if len(candidates) > MAX_MATCH_CANDIDATES:
+            matches.append({
+                "old_function": {"address": old_address},
+                "new_function": None,
+                "sources": [{
+                    "analysis": engine,
+                    "json_path": path,
+                    "match_types": list(dict.fromkeys(t for _, types in candidates for t in types)),
+                    "ambiguous": True,
+                    "candidate_count": len(candidates),
+                    "sample_candidates": [address for address, _ in candidates[:AMBIGUOUS_SAMPLE_SIZE]],
+                }],
+            })
+            continue
+        for index, (new_address, match_types) in enumerate(candidates):
+            matches.append({
+                "old_function": {"address": old_address},
+                "new_function": {"address": new_address},
+                "sources": [{
+                    "analysis": engine,
+                    "json_path": f"{path}[{index}]",
+                    "match_types": list(dict.fromkeys(match_types)),
+                }],
+            })
+    return matches
 
 
 def parse_json(json_file: str | Path, engine: str) -> dict[str, Any]:
@@ -136,11 +158,19 @@ def parse_json(json_file: str | Path, engine: str) -> dict[str, Any]:
         if not binaries[side]["sha256"]:
             raise ValueError(f"Falta SHA256 {side} en {path}")
 
+    matches = get_matches(data, engine)
+    ambiguous_groups = sum(
+        1 for item in matches if any(s.get("ambiguous") for s in item["sources"])
+    )
+    analysis: dict[str, Any] = {"report": str(path), "stats": data["stats"]}
+    if ambiguous_groups:
+        analysis["ambiguous_groups"] = ambiguous_groups
+
     return {
         "binaries": binaries,
-        "analysis": {"report": str(path), "stats": data["stats"]},
+        "analysis": analysis,
         "changes": get_changes(data, engine),
-        "matches": get_matches(data, engine),
+        "matches": matches,
     }
 
 
