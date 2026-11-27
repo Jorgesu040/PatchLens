@@ -104,8 +104,9 @@ tools_schemas = [
         "description": (
             "Registrar entre 1 y 6 métricas de valoración del cambio (escala 0-100 o null si está pendiente de medir) "
             "para mostrarlas como tarjetas con indicador circular encima del informe final. "
-            "Incluye solo las dimensiones que apliquen al caso (p. ej. Seguridad, Funcionalidad, Rendimiento, "
-            "Seguridad al actualizar, Compatibilidad). Llámala antes de redactar la respuesta final."
+            "Elige libremente cuántas métricas incluir (pueden ser menos o más de 3, dentro de 1 a 6) y qué dimensiones "
+            "definir según el caso: nombres como Seguridad, Funcionalidad, Rendimiento, Confianza al actualizar o "
+            "Compatibilidad son solo ejemplos orientativos, no una lista cerrada. Llámala antes de redactar la respuesta final."
         ),
         "strict": True,
         "parameters": {
