@@ -1,4 +1,5 @@
 """Analyze an existing normalized Ghidriff JSON without rerunning Ghidra."""
+import env_store
 import argparse
 from copy import deepcopy
 from functools import lru_cache
@@ -28,6 +29,12 @@ REDUCED_MODE_NOTE = (
     "Llama a `get_change_code(change_id)` para consultar `old_code`, `new_code`, `diff` y `sources` "
     "(incluido `json_path` y `match_types`) del cambio que quieras investigar, y usa las herramientas "
     "de Ghidra para ampliar contexto.\n"
+)
+BUDGET_NOTE = (
+    "\n\n## Presupuesto\n\n"
+    "Dispones de un máximo de {max_iterations} iteraciones (respuestas del modelo); en cada una "
+    "puedes hacer varias llamadas a herramientas. Si se agotan antes de la respuesta final, "
+    "el análisis se detiene sin informe.\n"
 )
 REDUCED_DYNAMIC_NOTE = (
     "\n\n## Salida dinámica reducida\n\n"
@@ -163,6 +170,7 @@ def analyze_report(
     def build_prompt_and_instructions() -> tuple[str, str]:
         inst = (
             INSTRUCTIONS
+            + BUDGET_NOTE.format(max_iterations=max_iterations)
             + (REDUCED_DYNAMIC_NOTE if dynamic_reduced else "")
             + (REDUCED_MODE_NOTE if code_reduced else "")
         )
@@ -184,8 +192,8 @@ def analyze_report(
 
         reduction_steps = (
             lambda r: _strip_change_code(r, keep_diff=True),
-            lambda r: _strip_change_code(r, keep_diff=False),
             _omit_static_matches,
+            lambda r: _strip_change_code(r, keep_diff=False),
             _compact_static_changes,
         )
         for step in reduction_steps:
@@ -267,6 +275,7 @@ def final_report(run) -> str:
 
 
 def main():
+    env_store.load_env()
     parser = argparse.ArgumentParser(description="Inferencia de PatchLens")
     commands = parser.add_subparsers(dest="command", required=True)
     for name in ("login", "logout", "models", "analyze"):

@@ -18,7 +18,7 @@ from openai.types.responses import (
 )
 from openai.types.responses.response_usage import InputTokensDetails, OutputTokensDetails
 
-from AI import analyze_report, final_report, INSTRUCTIONS, REDUCED_MODE_NOTE
+from AI import analyze_report, final_report, BUDGET_NOTE, INSTRUCTIONS, REDUCED_MODE_NOTE
 from AIAdapters import APIKeyAdapter, ChatGPTAdapter, ResponsesAdapter, create_adapter
 from ChatGPTAuth import ChatGPTSession, REQUIRED_SCOPES
 from backend.models.analysis_model import AnalysisModel
@@ -86,7 +86,8 @@ class AdapterTests(unittest.TestCase):
         request = adapter.agent_loop.call_args.kwargs
         self.assertEqual(json.loads(request["prompt"]), report)
         self.assertEqual(request["tools"], [])
-        self.assertEqual(request["instructions"], INSTRUCTIONS)
+        self.assertEqual(request["instructions"], INSTRUCTIONS + BUDGET_NOTE.format(max_iterations=6))
+        self.assertIn("máximo de 6 iteraciones", request["instructions"])
 
     def test_reduced_mode_strips_code_keeps_original_and_loads_report(self):
         adapter = MagicMock()
@@ -359,6 +360,32 @@ class AdapterTests(unittest.TestCase):
         self.assertIn(REDUCED_DYNAMIC_NOTE.strip(), captured_trace["instructions"])
         self.assertEqual(captured_trace["search"]["match_count"], 1)
         self.assertTrue(captured_trace["prompt"]["analyses"]["dynamic_analysis"]["old"]["stdout_omitted"])
+
+    def test_progressive_reduction_drops_matches_before_diffs(self):
+        diff = "-return 0;\n+return 1;"
+        static = {
+            "engine_analyses": {},
+            "changes": [
+                {
+                    "change_id": "change_0001",
+                    "type": "modified",
+                    "old_function": {"name": "f", "address": "0x1", "code": "int f() { return 0; }" * 50},
+                    "new_function": {"name": "f", "address": "0x2", "code": "int f() { return 1; }" * 50},
+                    "diff": diff,
+                }
+            ],
+            "matches": [{"old": f"g{i}", "new": f"g{i}", "similarity": 1.0} for i in range(400)],
+            "conflicts": [],
+        }
+        report = {"schema_version": "3.0", "binaries": {}, "analyses": {"static_analysis": static}}
+        adapter = MagicMock()
+        adapter.agent_loop.return_value = {"history": [], "stop_reason": "completed", "iterations": {}}
+        analyze_report(report, adapter, initial_token_threshold=4500)
+        sent = json.loads(adapter.agent_loop.call_args.kwargs["prompt"])
+        sent_static = sent["analyses"]["static_analysis"]
+        self.assertTrue(sent_static.get("matches_omitted"))
+        self.assertEqual(sent_static["changes"][0].get("diff"), diff)
+        self.assertNotIn("code", sent_static["changes"][0]["new_function"])
 
     def test_progressive_reduction_keeps_single_deduplicated_diff_when_it_fits(self):
         from AI import _strip_change_code
@@ -641,7 +668,8 @@ class AdapterTests(unittest.TestCase):
             self.assertEqual(mock_openai.call_args.kwargs["base_url"], "https://api.openai.com/v1")
 
         # 3. AuthModel guarda/omite baseUrl en OPENAI_BASE_URL
-        with patch.dict(os.environ, {}, clear=True), patch("backend.models.auth_model.OpenAI") as mock_auth_openai:
+        env_file = os.path.join(tempfile.mkdtemp(), ".env")
+        with patch.dict(os.environ, {"PATCHLENS_ENV_FILE": env_file}, clear=True), patch("backend.models.auth_model.OpenAI") as mock_auth_openai:
             mock_auth_openai.return_value.__enter__.return_value.get.return_value = {"data": [{"id": "abl-1"}]}
             auth = AuthModel()
             self.assertTrue(auth.set_api_key("abl-secret", base_url=custom_url)["valid"])

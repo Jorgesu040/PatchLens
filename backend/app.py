@@ -10,6 +10,10 @@ from fastapi.responses import JSONResponse
 from backend.routes.analyses import router as analyses_router
 from backend.routes.auth import router as auth_router
 from backend.routes.models import router as models_router
+import env_store
+
+# Clave y endpoint del proveedor api-key guardados desde la interfaz.
+env_store.load_env()
 
 app = FastAPI(
     title="PatchLens API",

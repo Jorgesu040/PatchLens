@@ -1,4 +1,5 @@
 import argparse
+import env_store
 import hashlib
 import json
 import logging
@@ -318,6 +319,7 @@ def run_pipeline(
 
 
 def main():
+    env_store.load_env()
     parser = argparse.ArgumentParser(description="Compara binarios con varios motores y normaliza sus resultados.")
     parser.add_argument("old", type=Path, help="Ruta al binario antiguo")
     parser.add_argument("new", type=Path, help="Ruta al binario nuevo")

@@ -3,6 +3,7 @@
 - `AuthModel` encapsula:
   1. La sesión OAuth local de ChatGPT (`ChatGPTSession` de `ChatGPTAuth.py`).
   2. La `OPENAI_API_KEY` en el entorno del proceso y su validación contra OpenAI.
+     La clave y el endpoint se guardan en `.env` para sobrevivir a reinicios.
 """
 
 import os
@@ -15,6 +16,7 @@ import jwt
 from openai import OpenAI
 from AIAdapters import DEFAULT_OPENAI_BASE_URL
 from ChatGPTAuth import ChatGPTSession
+import env_store
 
 
 
@@ -51,6 +53,13 @@ class AuthModel:
     def get_api_key_status(self) -> dict[str, Any]:
         """Devuelve si hay `OPENAI_API_KEY` configurada, si fue validada y el `baseUrl` opcional."""
         key = os.environ.get("OPENAI_API_KEY", "").strip()
+        if key and self._api_key_valid is None:
+            # Clave cargada de `.env` al arrancar: se valida una vez contra el endpoint.
+            try:
+                self.fetch_models(key, base_url=self.get_base_url("api-key"))
+                self._api_key_valid = True
+            except Exception:
+                self._api_key_valid = False
         return {
             "configured": bool(key),
             "valid": self._api_key_valid if key else None,
@@ -113,12 +122,15 @@ class AuthModel:
         else:
             os.environ.pop("OPENAI_BASE_URL", None)
         self._api_key_valid = valid
+        if valid:
+            env_store.save_env({"OPENAI_API_KEY": api_key, "OPENAI_BASE_URL": cleaned_url})
         return {"completed": True, "valid": valid}
 
     def clear_api_key(self) -> dict[str, Any]:
-        """Elimina `OPENAI_API_KEY` y `OPENAI_BASE_URL` del entorno del proceso."""
+        """Elimina `OPENAI_API_KEY` y `OPENAI_BASE_URL` del entorno del proceso y de `.env`."""
         os.environ.pop("OPENAI_API_KEY", None)
         os.environ.pop("OPENAI_BASE_URL", None)
+        env_store.save_env({"OPENAI_API_KEY": None, "OPENAI_BASE_URL": None})
         self._api_key_valid = None
         return {"completed": True}
 
