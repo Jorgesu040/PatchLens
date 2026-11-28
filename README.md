@@ -19,10 +19,11 @@ seguridad tienen.
   correspondencias y conflictos de cada motor con su procedencia.
 - **JSON normalizado (esquema 3.0)** con identidad de los binarios, análisis
   estático, análisis dinámico y ejecuciones posteriores del agente.
-- **Agente investigador** con 23 herramientas de solo lectura sobre ambas versiones:
-  funciones, pseudocódigo, desensamblado, llamadas, referencias, cadenas, imports,
-  exports, memoria, datos y segmentos, además de cálculo de expresiones y
-  consulta de trazas dinámicas.
+- **Agente investigador** con 22 herramientas de consulta de solo lectura sobre
+  ambas versiones: funciones, pseudocódigo, desensamblado, llamadas, referencias,
+  cadenas, imports, exports, memoria, datos y segmentos, además de cálculo de
+  expresiones y consulta de trazas dinámicas. Si se activa el análisis dinámico,
+  dispone además de `run_dynamic_analysis`, que ejecuta los binarios en la VM.
 - **Informe en dos niveles**: valoración general con métricas por dimensión
   (0–100) y después el análisis detallado de cada cambio y sus evidencias.
 - **Chat posterior** con el mismo agente, que conserva el contexto del análisis
@@ -77,7 +78,7 @@ Entorno de referencia: Ubuntu 24.04 (también en WSL 2), Linux x86-64 y Python 3
 
 - **Ghidra 12.0.4** desde sus [releases oficiales](https://github.com/NationalSecurityAgency/ghidra/releases) y **JDK 21**.
 - Git, `patch` y, para recompilar el ejemplo, GCC.
-- **Node.js 20+** para la interfaz web.
+- **Node.js `^20.19` o `>=22.12`** para la interfaz web (lo exige Vite 7).
 - Solo para análisis dinámico: **QEMU** (`qemu-system-x86_64`, `qemu-img`),
   preferiblemente con acceso a `/dev/kvm`, y una imagen base preparada (ver abajo).
 
@@ -118,7 +119,9 @@ Hay dos proveedores:
 - **`chatgpt`**: sesión OAuth de ChatGPT. Desde la interfaz, en *Credenciales y API*,
   o desde la terminal con `python AI.py login` (`--no-browser` en WSL).
 - **`api-key`**: variable `OPENAI_API_KEY` y, opcionalmente, `OPENAI_BASE_URL`
-  para un endpoint compatible. También se puede introducir desde la interfaz.
+  para un endpoint compatible. También se puede introducir desde la interfaz; si la
+  clave es válida, se guarda con el endpoint en `.env` (fuera de Git, permisos 600),
+  que leen tanto el backend al arrancar como `Main.py` y `AI.py`.
 
 La sesión se guarda en `.patchlens-auth/`, que Git ignora. No escribas claves en
 scripts ni en el repositorio.
@@ -197,7 +200,7 @@ Sin esa imagen, el análisis estático funciona igual.
 ## Pruebas
 
 ```bash
-python -B -m unittest discover -s tests -v   # backend, parser, agente y herramientas (99 pruebas)
+python -B -m unittest discover -s tests -v   # backend, parser, agente y herramientas (104 pruebas)
 cd frontend && npm test && npm run lint       # utilidades y cliente de la API (8 pruebas)
 ```
 
