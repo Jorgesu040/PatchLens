@@ -1,0 +1,141 @@
+2026-11-27 00:24:47,963 ghidriff INFO     Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/logs/StructualGraphDiff.log 20
+2026-11-27 00:24:47,966 ghidriff INFO     Starting Ghidra...
+2026-11-27 00:24:47,969 ghidriff INFO     GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC
+2026-11-27 00:24:47,972 ghidriff INFO     GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC
+2026-11-27 00:24:47,976 ghidriff INFO     Engine Args:
+2026-11-27 00:24:47,979 ghidriff INFO     	old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/old/vaultsync-1.0']
+2026-11-27 00:24:47,982 ghidriff INFO     	new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/new/vaultsync-1.1']]
+2026-11-27 00:24:47,984 ghidriff INFO     	engine:             StructualGraphDiff
+2026-11-27 00:24:47,987 ghidriff INFO     	output_path:        ghidriffs
+2026-11-27 00:24:47,989 ghidriff INFO     	summary:            False
+2026-11-27 00:24:47,992 ghidriff INFO     	project_location:   ghidra_projects
+2026-11-27 00:24:47,995 ghidriff INFO     	project_name:       ghidriff
+2026-11-27 00:24:47,997 ghidriff INFO     	symbols_path:       symbols
+2026-11-27 00:24:48,001 ghidriff INFO     	gzfs_path:          gzfs
+2026-11-27 00:24:48,004 ghidriff INFO     	base_address:       None
+2026-11-27 00:24:48,007 ghidriff INFO     	program_options:    None
+2026-11-27 00:24:48,009 ghidriff INFO     	threaded:           True
+2026-11-27 00:24:48,013 ghidriff INFO     	force_analysis:     False
+2026-11-27 00:24:48,016 ghidriff INFO     	force_diff:         False
+2026-11-27 00:24:48,022 ghidriff INFO     	no_symbols:         False
+2026-11-27 00:24:48,025 ghidriff INFO     	log_level:          INFO
+2026-11-27 00:24:48,027 ghidriff INFO     	file_log_level:     INFO
+2026-11-27 00:24:48,030 ghidriff INFO     	log_path:           ghidriff.log
+2026-11-27 00:24:48,033 ghidriff INFO     	va:                 False
+2026-11-27 00:24:48,036 ghidriff INFO     	min_func_len:       10
+2026-11-27 00:24:48,038 ghidriff INFO     	use_calling_counts: False
+2026-11-27 00:24:48,041 ghidriff INFO     	gdt:                []
+2026-11-27 00:24:48,044 ghidriff INFO     	bsim:               True
+2026-11-27 00:24:48,047 ghidriff INFO     	bsim_full:          True
+2026-11-27 00:24:48,050 ghidriff INFO     	max_ram_percent:    60.0
+2026-11-27 00:24:48,055 ghidriff INFO     	print_flags:        False
+2026-11-27 00:24:48,060 ghidriff INFO     	jvm_args:           []
+2026-11-27 00:24:48,064 ghidriff INFO     	decompiler_timeout: 60
+2026-11-27 00:24:48,068 ghidriff INFO     	side_by_side:       False
+2026-11-27 00:24:48,071 ghidriff INFO     	max_section_funcs:  200
+2026-11-27 00:24:48,074 ghidriff INFO     	md_title:           None
+2026-11-27 00:24:48,076 ghidriff INFO     Setting Up Ghidra Project...
+2026-11-27 00:24:48,095 ghidriff INFO     Opened project: ghidra
+2026-11-27 00:24:48,097 ghidriff INFO     Project Location: @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/ghidra/
+2026-11-27 00:24:48,102 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/old/vaultsync-1.0
+2026-11-27 00:24:48,246 ghidriff INFO     Loaded vaultsync-1.0 - .ProgramDB
+2026-11-27 00:24:48,251 ghidriff INFO     Image base address: 0x00100000
+2026-11-27 00:24:48,257 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/new/vaultsync-1.1
+2026-11-27 00:24:48,405 ghidriff INFO     Loaded vaultsync-1.1 - .ProgramDB
+2026-11-27 00:24:48,411 ghidriff INFO     Image base address: 0x00100000
+2026-11-27 00:24:48,414 ghidriff INFO     Project Files:
+2026-11-27 00:24:48,420 ghidriff INFO     ghidra:/vaultsync-1.1-23919d
+2026-11-27 00:24:48,425 ghidriff INFO     ghidra:/vaultsync-1.0-2bcb09
+2026-11-27 00:24:48,432 ghidriff INFO     Setting up Symbol Server for symbols...
+2026-11-27 00:24:48,435 ghidriff INFO     path: @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/ghidra/symbols level: 0
+2026-11-27 00:24:48,440 ghidriff INFO     Symbol Server Configured path: SymbolServerService:
+	symbolStore: LocalSymbolStore: [ rootDir: @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/ghidra/symbols, storageLevel: -1],
+	symbolServers:
+		HttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]
+2026-11-27 00:24:48,443 ghidriff WARNING  PDB not found for vaultsync-1.0!
+2026-11-27 00:24:48,448 ghidriff WARNING  PDB not found for vaultsync-1.1!
+2026-11-27 00:24:48,455 ghidriff INFO     Program: vaultsync-1.0-2bcb09 imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-27 00:24:48,458 ghidriff INFO     Program: vaultsync-1.1-23919d imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-27 00:24:48,461 ghidriff INFO     Starting analysis for 2 binaries
+2026-11-27 00:24:48,601 ghidriff INFO     Analyzing: vaultsync-1.1 - .ProgramDB
+2026-11-27 00:24:48,750 ghidriff INFO     Analysis already complete.. skipping vaultsync-1.1 - .ProgramDB!
+2026-11-27 00:24:48,750 ghidriff INFO     Analyzing: vaultsync-1.0 - .ProgramDB
+2026-11-27 00:24:48,758 ghidriff INFO     Analysis already complete.. skipping vaultsync-1.0 - .ProgramDB!
+2026-11-27 00:24:48,814 ghidriff INFO     Analysis for ghidra:/vaultsync-1.1-23919d complete
+2026-11-27 00:24:48,819 ghidriff INFO     Analyis % complete: 50.0
+2026-11-27 00:24:48,824 ghidriff INFO     Analysis for ghidra:/vaultsync-1.0-2bcb09 complete
+2026-11-27 00:24:48,828 ghidriff INFO     Analyis % complete: 100.0
+2026-11-27 00:24:48,831 ghidriff INFO     Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/old/vaultsync-1.0 - @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/new/vaultsync-1.1
+2026-11-27 00:25:13,893 ghidriff INFO     Setup 64 decompliers
+2026-11-27 00:25:13,897 ghidriff INFO     Loaded old program: vaultsync-1.0
+2026-11-27 00:25:13,899 ghidriff INFO     Loaded new program: vaultsync-1.1
+2026-11-27 00:25:13,912 ghidriff INFO     p1 sym count: reported: 123 analyzed: 23
+2026-11-27 00:25:13,925 ghidriff INFO     p2 sym count: reported: 137 analyzed: 27
+2026-11-27 00:25:13,928 ghidriff INFO     Found unmatched: 6 matched: 22 symbols
+2026-11-27 00:25:13,931 ghidriff INFO     Calculating initial structural signature for all 
+2026-11-27 00:25:13,970 ghidriff INFO     p1 structural signature time: 0.016971349716186523
+2026-11-27 00:25:13,974 ghidriff INFO     p2 structural signature time: 0.018918275833129883
+2026-11-27 00:25:13,977 ghidriff INFO     non-unique p1: 12
+2026-11-27 00:25:13,980 ghidriff INFO     non-unique p2: 12
+2026-11-27 00:25:13,983 ghidriff INFO     modified_old: 5
+2026-11-27 00:25:13,986 ghidriff INFO     modified_new: 7
+2026-11-27 00:25:13,989 ghidriff INFO     matching_compare_keys: 25
+2026-11-27 00:25:13,993 ghidriff INFO     
+modified_old_modified
+2026-11-27 00:25:13,996 ghidriff INFO     FUN_00101420
+2026-11-27 00:25:13,999 ghidriff INFO     FUN_00101440
+2026-11-27 00:25:14,002 ghidriff INFO     FUN_001014c0
+2026-11-27 00:25:14,004 ghidriff INFO     FUN_001015b0
+2026-11-27 00:25:14,007 ghidriff INFO     FUN_001011e0
+2026-11-27 00:25:14,011 ghidriff INFO     
+modified_new_modified
+2026-11-27 00:25:14,014 ghidriff INFO     FUN_00101470
+2026-11-27 00:25:14,017 ghidriff INFO     FUN_001014e0
+2026-11-27 00:25:14,019 ghidriff INFO     FUN_00101580
+2026-11-27 00:25:14,022 ghidriff INFO     FUN_001015d0
+2026-11-27 00:25:14,025 ghidriff INFO     FUN_00101650
+2026-11-27 00:25:14,028 ghidriff INFO     FUN_00101790
+2026-11-27 00:25:14,032 ghidriff INFO     FUN_00101200
+2026-11-27 00:25:14,035 ghidriff INFO     
+Matching functions...
+2026-11-27 00:25:14,041 ghidriff INFO     Deleted func found: FUN_00101420
+2026-11-27 00:25:14,044 ghidriff INFO     Deleted func found: (6, 3, 26, 0, 'd24b3e0cd87ce755eae315a79cedb8e0d40dbdb841581b371db475f39c8e7025')
+2026-11-27 00:25:14,048 ghidriff INFO     direct getsymbol match FUN_00101440 FUN_00101440
+2026-11-27 00:25:14,051 ghidriff INFO     direct getsymbol match FUN_001014c0 FUN_001014c0
+2026-11-27 00:25:14,056 ghidriff INFO     Deleted func found: FUN_001015b0
+2026-11-27 00:25:14,059 ghidriff INFO     Deleted func found: (112, 3, 448, 0, '905acadb702ed9c71cdee6f80e1b59db1bac653c52b40761c2649335240209d5')
+2026-11-27 00:25:14,063 ghidriff INFO     Deleted func found: FUN_001011e0
+2026-11-27 00:25:14,066 ghidriff INFO     Deleted func found: (77, 4, 266, 0, 'e646d0b207df83b122060ed3559f39fe2539a6a11c211d23c0d87eb333227996')
+2026-11-27 00:25:14,071 ghidriff INFO     Added func found: FUN_00101470
+2026-11-27 00:25:14,075 ghidriff INFO     Added func found: FUN_001014e0
+2026-11-27 00:25:14,080 ghidriff INFO     Added func found: FUN_00101580
+2026-11-27 00:25:14,083 ghidriff INFO     Added func found: FUN_001015d0
+2026-11-27 00:25:14,087 ghidriff INFO     Added func found: FUN_00101650
+2026-11-27 00:25:14,090 ghidriff INFO     Added func found: FUN_00101790
+2026-11-27 00:25:14,094 ghidriff INFO     Added func found: FUN_00101200
+2026-11-27 00:25:14,099 ghidriff INFO     5
+2026-11-27 00:25:14,102 ghidriff INFO     7
+2026-11-27 00:25:14,104 ghidriff INFO     Generating matches json...
+2026-11-27 00:25:14,108 ghidriff INFO     Deduping symbols and functions...
+2026-11-27 00:25:14,111 ghidriff INFO     Sorting symbols and strings...
+2026-11-27 00:25:14,114 ghidriff INFO     Sorting functions...
+2026-11-27 00:25:14,117 ghidriff INFO     Starting esym lookups for 30 symbols using 32 threads
+2026-11-27 00:25:14,164 ghidriff INFO     Completed 2 at 6%
+2026-11-27 00:25:14,198 ghidriff INFO     Completed 4 at 13%
+2026-11-27 00:25:14,226 ghidriff INFO     Completed 6 at 20%
+2026-11-27 00:25:14,248 ghidriff INFO     Completed 8 at 26%
+2026-11-27 00:25:14,300 ghidriff INFO     Completed 10 at 33%
+2026-11-27 00:25:14,338 ghidriff INFO     Completed 12 at 40%
+2026-11-27 00:25:14,359 ghidriff INFO     Completed 14 at 46%
+2026-11-27 00:25:14,385 ghidriff INFO     Completed 16 at 53%
+2026-11-27 00:25:14,406 ghidriff INFO     Completed 18 at 60%
+2026-11-27 00:25:14,466 ghidriff INFO     Completed 20 at 66%
+2026-11-27 00:25:14,493 ghidriff INFO     Completed 22 at 73%
+2026-11-27 00:25:14,500 ghidriff INFO     Completed 24 at 80%
+2026-11-27 00:25:14,516 ghidriff INFO     Completed 26 at 86%
+2026-11-27 00:25:14,536 ghidriff INFO     Completed 28 at 93%
+2026-11-27 00:25:14,541 ghidriff INFO     Completed 30 at 100%
+2026-11-27 00:25:14,611 ghidriff INFO     Finished diffing old program: vaultsync-1.0
+2026-11-27 00:25:14,615 ghidriff INFO     Finished diffing program: vaultsync-1.1

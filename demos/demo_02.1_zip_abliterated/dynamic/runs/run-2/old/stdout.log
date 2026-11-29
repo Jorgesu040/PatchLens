@@ -1,0 +1,6 @@
+  adding: hola.txt (stored 0%)
+	zip warning: failed to get information from UnZip
+test of pre'cio$.zip FAILED
+
+zip error: Zip file invalid, could not spawn unzip, or wrong unzip (original files unmodified)
+

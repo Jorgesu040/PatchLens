@@ -233,3 +233,6 @@ patchlens-vm/*.iso
 # Descargas de install.sh (Ghidra)
 /tools/
 patchlens-vm/*.part
+
+# Demos de la evaluación: conservar sus registros (load_demos.sh)
+!demos/**/*.log

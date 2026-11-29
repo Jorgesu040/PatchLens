@@ -1,0 +1,1865 @@
+{
+  "id": "demo_00_tienda_identicos",
+  "name": "demo_00_tienda_identicos",
+  "status": "complete",
+  "stage": 4,
+  "stopReason": "completed",
+  "createdAt": 1795866288554,
+  "startedAt": 1795866288554,
+  "endedAt": 1795866519715,
+  "paths": {
+    "dir": "@@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos",
+    "old": "@@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/old/tienda-v1-a",
+    "new": "@@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/new/tienda-v1-b",
+    "ghidraGpr": "@@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/ghidra/ghidra.gpr",
+    "normalizedJson": "@@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/json/patchlens/normalized.json",
+    "reportMd": "@@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/agent/report.md",
+    "agentJson": "@@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/agent/history/agent_run.json"
+  },
+  "config": {
+    "projectName": "demo_00_tienda_identicos",
+    "oldFile": {
+      "name": "tienda-v1-a",
+      "size": 21328
+    },
+    "newFile": {
+      "name": "tienda-v1-b",
+      "size": 21328
+    },
+    "engines": [
+      "VersionTrackingDiff",
+      "SimpleDiff",
+      "StructualGraphDiff"
+    ],
+    "provider": "chatgpt",
+    "model": "gpt-6.1-sol",
+    "maxIterations": 45,
+    "decompilerTimeout": 60,
+    "bsim": true,
+    "bsimFull": true,
+    "forceDiff": false,
+    "minFuncLen": 10,
+    "noSymbols": false,
+    "contextThreshold": 256000,
+    "dynamicAnalysis": {
+      "enabled": true,
+      "allow_internet_access": false,
+      "keep_disk": false,
+      "scenario": {
+        "prepare": "printf \"Teclado_Mecanico 1 45.00\\nRaton_Optico 2 15.00\\n\" > pedido.txt",
+        "args": [
+          "pedido.txt",
+          "--cupon",
+          "DESCUENTO10",
+          "--recibo",
+          "recibo.txt"
+        ],
+        "timeout": 60
+      },
+      "model_enabled": true,
+      "model_allow_internet": false,
+      "model_max_runs": 2
+    }
+  },
+  "summary": {
+    "changes": 0,
+    "matches": 31,
+    "conflicts": 0
+  },
+  "logs": [
+    {
+      "at": 1795866288554,
+      "text": "Preparación del contexto de análisis."
+    },
+    {
+      "at": 1795866288555,
+      "text": "Importando y analizando binarios @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/old/tienda-v1-a y @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/new/tienda-v1-b con motores: VersionTrackingDiff, SimpleDiff, StructualGraphDiff"
+    },
+    {
+      "at": 1795866288556,
+      "text": "Ejecutando motor VersionTrackingDiff..."
+    },
+    {
+      "at": 1795866288562,
+      "text": "Init Ghidra Diff Engine..."
+    },
+    {
+      "at": 1795866288564,
+      "text": "Engine Console Log: 20"
+    },
+    {
+      "at": 1795866288565,
+      "text": "Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/logs/VersionTrackingDiff.log 20"
+    },
+    {
+      "at": 1795866288568,
+      "text": "Starting Ghidra..."
+    },
+    {
+      "at": 1795866295014,
+      "text": "GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC"
+    },
+    {
+      "at": 1795866295028,
+      "text": "GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC"
+    },
+    {
+      "at": 1795866295038,
+      "text": "Engine Args:"
+    },
+    {
+      "at": 1795866295039,
+      "text": "old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/old/tienda-v1-a']"
+    },
+    {
+      "at": 1795866295040,
+      "text": "new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/new/tienda-v1-b']]"
+    },
+    {
+      "at": 1795866295040,
+      "text": "engine:             VersionTrackingDiff"
+    },
+    {
+      "at": 1795866295041,
+      "text": "output_path:        ghidriffs"
+    },
+    {
+      "at": 1795866295042,
+      "text": "summary:            False"
+    },
+    {
+      "at": 1795866295042,
+      "text": "project_location:   ghidra_projects"
+    },
+    {
+      "at": 1795866295043,
+      "text": "project_name:       ghidriff"
+    },
+    {
+      "at": 1795866295044,
+      "text": "symbols_path:       symbols"
+    },
+    {
+      "at": 1795866295044,
+      "text": "gzfs_path:          gzfs"
+    },
+    {
+      "at": 1795866295045,
+      "text": "base_address:       None"
+    },
+    {
+      "at": 1795866295045,
+      "text": "program_options:    None"
+    },
+    {
+      "at": 1795866295046,
+      "text": "threaded:           True"
+    },
+    {
+      "at": 1795866295047,
+      "text": "force_analysis:     False"
+    },
+    {
+      "at": 1795866295048,
+      "text": "force_diff:         False"
+    },
+    {
+      "at": 1795866295050,
+      "text": "no_symbols:         False"
+    },
+    {
+      "at": 1795866295051,
+      "text": "log_level:          INFO"
+    },
+    {
+      "at": 1795866295052,
+      "text": "file_log_level:     INFO"
+    },
+    {
+      "at": 1795866295053,
+      "text": "log_path:           ghidriff.log"
+    },
+    {
+      "at": 1795866295054,
+      "text": "va:                 False"
+    },
+    {
+      "at": 1795866295055,
+      "text": "min_func_len:       10"
+    },
+    {
+      "at": 1795866295056,
+      "text": "use_calling_counts: False"
+    },
+    {
+      "at": 1795866295057,
+      "text": "gdt:                []"
+    },
+    {
+      "at": 1795866295057,
+      "text": "bsim:               True"
+    },
+    {
+      "at": 1795866295058,
+      "text": "bsim_full:          True"
+    },
+    {
+      "at": 1795866295059,
+      "text": "max_ram_percent:    60.0"
+    },
+    {
+      "at": 1795866295060,
+      "text": "print_flags:        False"
+    },
+    {
+      "at": 1795866295061,
+      "text": "jvm_args:           []"
+    },
+    {
+      "at": 1795866295062,
+      "text": "decompiler_timeout: 60"
+    },
+    {
+      "at": 1795866295063,
+      "text": "side_by_side:       False"
+    },
+    {
+      "at": 1795866295064,
+      "text": "max_section_funcs:  200"
+    },
+    {
+      "at": 1795866295065,
+      "text": "md_title:           None"
+    },
+    {
+      "at": 1795866295123,
+      "text": "Setting Up Ghidra Project..."
+    },
+    {
+      "at": 1795866295620,
+      "text": "Created project: ghidra"
+    },
+    {
+      "at": 1795866295623,
+      "text": "Project Location: @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/ghidra/"
+    },
+    {
+      "at": 1795866295624,
+      "text": "Duplicate file detected @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/new/tienda-v1-b with sha1: bf2640b705f4ae88dcd2e35e733b5761666beaf2"
+    },
+    {
+      "at": 1795866295648,
+      "text": "Importing @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/old/tienda-v1-a as tienda-v1-a-bf2640"
+    },
+    {
+      "at": 1795866301371,
+      "text": "Loaded tienda-v1-a - .ProgramDB"
+    },
+    {
+      "at": 1795866301379,
+      "text": "Image base address: 0x00100000"
+    },
+    {
+      "at": 1795866301380,
+      "text": "Importing @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/new/tienda-v1-b as tienda-v1-b-bf2640"
+    },
+    {
+      "at": 1795866301993,
+      "text": "Loaded tienda-v1-b - .ProgramDB"
+    },
+    {
+      "at": 1795866301995,
+      "text": "Image base address: 0x00100000"
+    },
+    {
+      "at": 1795866301997,
+      "text": "Project Files:"
+    },
+    {
+      "at": 1795866302011,
+      "text": "ghidra:/tienda-v1-a-bf2640"
+    },
+    {
+      "at": 1795866302014,
+      "text": "ghidra:/tienda-v1-b-bf2640"
+    },
+    {
+      "at": 1795866302053,
+      "text": "Setting up Symbol Server for symbols..."
+    },
+    {
+      "at": 1795866302055,
+      "text": "path: @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/ghidra/symbols level: 0"
+    },
+    {
+      "at": 1795866302141,
+      "text": "Symbol Server Configured path: SymbolServerService:\n\tsymbolStore: LocalSymbolStore: [ rootDir: @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/ghidra/symbols, storageLevel: -1],\n\tsymbolServers:\n\t\tHttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]\n\t\tHttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]\n\t\tHttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]"
+    },
+    {
+      "at": 1795866302163,
+      "text": "PDB not found for tienda-v1-a!"
+    },
+    {
+      "at": 1795866302252,
+      "text": "PDB not found for tienda-v1-b!"
+    },
+    {
+      "at": 1795866302257,
+      "text": "Program: tienda-v1-a-bf2640 imported: True has_pdb: False pdb_loaded: False analyzed False"
+    },
+    {
+      "at": 1795866302259,
+      "text": "Program: tienda-v1-b-bf2640 imported: True has_pdb: False pdb_loaded: False analyzed False"
+    },
+    {
+      "at": 1795866302260,
+      "text": "Starting analysis for 2 binaries"
+    },
+    {
+      "at": 1795866302587,
+      "text": "Analyzing: tienda-v1-b - .ProgramDB"
+    },
+    {
+      "at": 1795866302757,
+      "text": "Analyzing: tienda-v1-a - .ProgramDB"
+    },
+    {
+      "at": 1795866302770,
+      "text": "Starting Ghidra analysis of tienda-v1-a - .ProgramDB..."
+    },
+    {
+      "at": 1795866303451,
+      "text": "Starting Ghidra analysis of tienda-v1-b - .ProgramDB..."
+    },
+    {
+      "at": 1795866310024,
+      "text": "Analysis for ghidra:/tienda-v1-a-bf2640 complete"
+    },
+    {
+      "at": 1795866310026,
+      "text": "Analyis % complete: 50.0"
+    },
+    {
+      "at": 1795866314806,
+      "text": "Analysis for ghidra:/tienda-v1-b-bf2640 complete"
+    },
+    {
+      "at": 1795866314808,
+      "text": "Analyis % complete: 100.0"
+    },
+    {
+      "at": 1795866314810,
+      "text": "Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/old/tienda-v1-a - @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/new/tienda-v1-b"
+    },
+    {
+      "at": 1795866342733,
+      "text": "Setup 64 decompliers"
+    },
+    {
+      "at": 1795866342736,
+      "text": "Loaded old program: tienda-v1-a"
+    },
+    {
+      "at": 1795866342737,
+      "text": "Loaded new program: tienda-v1-b"
+    },
+    {
+      "at": 1795866342818,
+      "text": "p1 sym count: reported: 179 analyzed: 46"
+    },
+    {
+      "at": 1795866342840,
+      "text": "p2 sym count: reported: 179 analyzed: 46"
+    },
+    {
+      "at": 1795866342842,
+      "text": "Found unmatched: 0 matched: 46 symbols"
+    },
+    {
+      "at": 1795866342902,
+      "text": "Exec time: 0.0102 secs"
+    },
+    {
+      "at": 1795866342903,
+      "text": "Match count 82"
+    },
+    {
+      "at": 1795866342904,
+      "text": "Counter({('SymbolsHash',): 30})"
+    },
+    {
+      "at": 1795866342906,
+      "text": "Running correlator: ExactBytesFunctionHasher"
+    },
+    {
+      "at": 1795866342908,
+      "text": "name: ExactBytesFunctionHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795866342914,
+      "text": "Match count: 1"
+    },
+    {
+      "at": 1795866342916,
+      "text": "ExactBytesFunctionHasher Exec time: 0.0094 secs"
+    },
+    {
+      "at": 1795866342920,
+      "text": "Running correlator: ExactInstructionsFunctionHasher"
+    },
+    {
+      "at": 1795866342921,
+      "text": "name: ExactInstructionsFunctionHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795866342923,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795866342924,
+      "text": "ExactInstructionsFunctionHasher Exec time: 0.0047 secs"
+    },
+    {
+      "at": 1795866342926,
+      "text": "Running correlator: StructuralGraphExactHash"
+    },
+    {
+      "at": 1795866342927,
+      "text": "name: StructuralGraphExactHash one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795866342931,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795866342933,
+      "text": "StructuralGraphExactHash Exec time: 0.0070 secs"
+    },
+    {
+      "at": 1795866342934,
+      "text": "Running correlator: ExactMnemonicsFunctionHasher"
+    },
+    {
+      "at": 1795866342936,
+      "text": "name: ExactMnemonicsFunctionHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795866342939,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795866342940,
+      "text": "ExactMnemonicsFunctionHasher Exec time: 0.0060 secs"
+    },
+    {
+      "at": 1795866342941,
+      "text": "Running correlator: BSIM"
+    },
+    {
+      "at": 1795866342942,
+      "text": "name: BSIM one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795866342985,
+      "text": "Starting BSIM correlator"
+    },
+    {
+      "at": 1795866343065,
+      "text": "Match Set 0 - 31 matches [Correlator=Manual Match]"
+    },
+    {
+      "at": 1795866343067,
+      "text": "Match Set -1 - 0 matches [Correlator=Implied Match]"
+    },
+    {
+      "at": 1795866351592,
+      "text": "Match Set 1 - 17 matches [Correlator=BSim Function Matching]"
+    },
+    {
+      "at": 1795866351597,
+      "text": "BSIM Exec time: 8.6552 secs"
+    },
+    {
+      "at": 1795866351600,
+      "text": "Running correlator: BulkInstructionHash"
+    },
+    {
+      "at": 1795866351603,
+      "text": "name: BulkInstructionHash one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795866351606,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795866351609,
+      "text": "BulkInstructionHash Exec time: 0.0089 secs"
+    },
+    {
+      "at": 1795866351611,
+      "text": "Running correlator: SigCallingCalledHasher"
+    },
+    {
+      "at": 1795866351613,
+      "text": "name: SigCallingCalledHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795866351617,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795866351619,
+      "text": "SigCallingCalledHasher Exec time: 0.0078 secs"
+    },
+    {
+      "at": 1795866351621,
+      "text": "Running correlator: StringsRefsHasher"
+    },
+    {
+      "at": 1795866351623,
+      "text": "name: StringsRefsHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795866351625,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795866351628,
+      "text": "StringsRefsHasher Exec time: 0.0060 secs"
+    },
+    {
+      "at": 1795866351629,
+      "text": "Running correlator: StrUniqueFuncRefsHasher"
+    },
+    {
+      "at": 1795866351631,
+      "text": "name: StrUniqueFuncRefsHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795866351634,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795866351637,
+      "text": "StrUniqueFuncRefsHasher Exec time: 0.0068 secs"
+    },
+    {
+      "at": 1795866351638,
+      "text": "Running correlator: SwitchSigHasher"
+    },
+    {
+      "at": 1795866351639,
+      "text": "name: SwitchSigHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795866351641,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795866351643,
+      "text": "SwitchSigHasher Exec time: 0.0047 secs"
+    },
+    {
+      "at": 1795866351645,
+      "text": "Running correlator: StructuralGraphHash"
+    },
+    {
+      "at": 1795866351648,
+      "text": "name: StructuralGraphHash one_to_one: True one_to_many: True"
+    },
+    {
+      "at": 1795866351650,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795866351652,
+      "text": "StructuralGraphHash Exec time: 0.0073 secs"
+    },
+    {
+      "at": 1795866351653,
+      "text": "Running correlator: BulkBasicBlockMnemonicHash"
+    },
+    {
+      "at": 1795866351654,
+      "text": "name: BulkBasicBlockMnemonicHash one_to_one: True one_to_many: True"
+    },
+    {
+      "at": 1795866351656,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795866351657,
+      "text": "BulkBasicBlockMnemonicHash Exec time: 0.0041 secs"
+    },
+    {
+      "at": 1795866351658,
+      "text": "Running correlator: SigCallingCalledHasher"
+    },
+    {
+      "at": 1795866351659,
+      "text": "name: SigCallingCalledHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795866351662,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795866351664,
+      "text": "SigCallingCalledHasher Exec time: 0.0052 secs"
+    },
+    {
+      "at": 1795866351665,
+      "text": "Running correlator: StringsRefsHasher"
+    },
+    {
+      "at": 1795866351667,
+      "text": "name: StringsRefsHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795866351669,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795866351670,
+      "text": "StringsRefsHasher Exec time: 0.0050 secs"
+    },
+    {
+      "at": 1795866351672,
+      "text": "Running correlator: StrUniqueFuncRefsHasher"
+    },
+    {
+      "at": 1795866351673,
+      "text": "name: StrUniqueFuncRefsHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795866351675,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795866351676,
+      "text": "StrUniqueFuncRefsHasher Exec time: 0.0045 secs"
+    },
+    {
+      "at": 1795866351678,
+      "text": "Running correlator: SwitchSigHasher"
+    },
+    {
+      "at": 1795866351681,
+      "text": "name: SwitchSigHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795866351683,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795866351684,
+      "text": "SwitchSigHasher Exec time: 0.0056 secs"
+    },
+    {
+      "at": 1795866351685,
+      "text": "Counter({('SymbolsHash', 'BSIM'): 16, ('SymbolsHash',): 14, ('ExactBytesFunctionHasher', 'BSIM'): 1})"
+    },
+    {
+      "at": 1795866351689,
+      "text": "Running correlator: Implied matches on p1:0 p2:0"
+    },
+    {
+      "at": 1795866351692,
+      "text": "p1 missing = 0"
+    },
+    {
+      "at": 1795866351694,
+      "text": "p2 missing = 0"
+    },
+    {
+      "at": 1795866351696,
+      "text": "Externs - deleted: 0 added: 0 matched:16"
+    },
+    {
+      "at": 1795866351701,
+      "text": "Generating matches json..."
+    },
+    {
+      "at": 1795866351705,
+      "text": "Deduping symbols and functions..."
+    },
+    {
+      "at": 1795866351707,
+      "text": "Sorting symbols and strings..."
+    },
+    {
+      "at": 1795866351708,
+      "text": "Sorting functions..."
+    },
+    {
+      "at": 1795866351715,
+      "text": "Starting esym lookups for 0 symbols using 32 threads"
+    },
+    {
+      "at": 1795866351794,
+      "text": "Finished diffing old program: tienda-v1-a"
+    },
+    {
+      "at": 1795866351796,
+      "text": "Finished diffing program: tienda-v1-b"
+    },
+    {
+      "at": 1795866351801,
+      "text": "Ejecutando motor SimpleDiff..."
+    },
+    {
+      "at": 1795866351804,
+      "text": "Init Ghidra Diff Engine..."
+    },
+    {
+      "at": 1795866351806,
+      "text": "Engine Console Log: 20"
+    },
+    {
+      "at": 1795866351807,
+      "text": "Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/logs/SimpleDiff.log 20"
+    },
+    {
+      "at": 1795866351809,
+      "text": "Starting Ghidra..."
+    },
+    {
+      "at": 1795866351811,
+      "text": "GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC"
+    },
+    {
+      "at": 1795866351812,
+      "text": "GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC"
+    },
+    {
+      "at": 1795866351820,
+      "text": "Engine Args:"
+    },
+    {
+      "at": 1795866351825,
+      "text": "old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/old/tienda-v1-a']"
+    },
+    {
+      "at": 1795866351827,
+      "text": "new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/new/tienda-v1-b']]"
+    },
+    {
+      "at": 1795866351829,
+      "text": "engine:             SimpleDiff"
+    },
+    {
+      "at": 1795866351830,
+      "text": "output_path:        ghidriffs"
+    },
+    {
+      "at": 1795866351832,
+      "text": "summary:            False"
+    },
+    {
+      "at": 1795866351834,
+      "text": "project_location:   ghidra_projects"
+    },
+    {
+      "at": 1795866351836,
+      "text": "project_name:       ghidriff"
+    },
+    {
+      "at": 1795866351837,
+      "text": "symbols_path:       symbols"
+    },
+    {
+      "at": 1795866351839,
+      "text": "gzfs_path:          gzfs"
+    },
+    {
+      "at": 1795866351841,
+      "text": "base_address:       None"
+    },
+    {
+      "at": 1795866351843,
+      "text": "program_options:    None"
+    },
+    {
+      "at": 1795866351844,
+      "text": "threaded:           True"
+    },
+    {
+      "at": 1795866351846,
+      "text": "force_analysis:     False"
+    },
+    {
+      "at": 1795866351847,
+      "text": "force_diff:         False"
+    },
+    {
+      "at": 1795866351849,
+      "text": "no_symbols:         False"
+    },
+    {
+      "at": 1795866351851,
+      "text": "log_level:          INFO"
+    },
+    {
+      "at": 1795866351852,
+      "text": "file_log_level:     INFO"
+    },
+    {
+      "at": 1795866351854,
+      "text": "log_path:           ghidriff.log"
+    },
+    {
+      "at": 1795866351856,
+      "text": "va:                 False"
+    },
+    {
+      "at": 1795866351859,
+      "text": "min_func_len:       10"
+    },
+    {
+      "at": 1795866351860,
+      "text": "use_calling_counts: False"
+    },
+    {
+      "at": 1795866351862,
+      "text": "gdt:                []"
+    },
+    {
+      "at": 1795866351863,
+      "text": "bsim:               True"
+    },
+    {
+      "at": 1795866351865,
+      "text": "bsim_full:          True"
+    },
+    {
+      "at": 1795866351867,
+      "text": "max_ram_percent:    60.0"
+    },
+    {
+      "at": 1795866351868,
+      "text": "print_flags:        False"
+    },
+    {
+      "at": 1795866351869,
+      "text": "jvm_args:           []"
+    },
+    {
+      "at": 1795866351871,
+      "text": "decompiler_timeout: 60"
+    },
+    {
+      "at": 1795866351872,
+      "text": "side_by_side:       False"
+    },
+    {
+      "at": 1795866351873,
+      "text": "max_section_funcs:  200"
+    },
+    {
+      "at": 1795866351875,
+      "text": "md_title:           None"
+    },
+    {
+      "at": 1795866351877,
+      "text": "Setting Up Ghidra Project..."
+    },
+    {
+      "at": 1795866351908,
+      "text": "Opened project: ghidra"
+    },
+    {
+      "at": 1795866351910,
+      "text": "Project Location: @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/ghidra/"
+    },
+    {
+      "at": 1795866351913,
+      "text": "Duplicate file detected @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/new/tienda-v1-b with sha1: bf2640b705f4ae88dcd2e35e733b5761666beaf2"
+    },
+    {
+      "at": 1795866351919,
+      "text": "Opening @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/old/tienda-v1-a"
+    },
+    {
+      "at": 1795866352107,
+      "text": "Loaded tienda-v1-a - .ProgramDB"
+    },
+    {
+      "at": 1795866352109,
+      "text": "Image base address: 0x00100000"
+    },
+    {
+      "at": 1795866352112,
+      "text": "Opening @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/new/tienda-v1-b"
+    },
+    {
+      "at": 1795866352324,
+      "text": "Loaded tienda-v1-b - .ProgramDB"
+    },
+    {
+      "at": 1795866352326,
+      "text": "Image base address: 0x00100000"
+    },
+    {
+      "at": 1795866352328,
+      "text": "Project Files:"
+    },
+    {
+      "at": 1795866352333,
+      "text": "ghidra:/tienda-v1-a-bf2640"
+    },
+    {
+      "at": 1795866352336,
+      "text": "ghidra:/tienda-v1-b-bf2640"
+    },
+    {
+      "at": 1795866352351,
+      "text": "Setting up Symbol Server for symbols..."
+    },
+    {
+      "at": 1795866352353,
+      "text": "path: @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/ghidra/symbols level: 0"
+    },
+    {
+      "at": 1795866352356,
+      "text": "Symbol Server Configured path: SymbolServerService:\n\tsymbolStore: LocalSymbolStore: [ rootDir: @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/ghidra/symbols, storageLevel: -1],\n\tsymbolServers:\n\t\tHttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]\n\t\tHttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]\n\t\tHttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]"
+    },
+    {
+      "at": 1795866352358,
+      "text": "PDB not found for tienda-v1-a!"
+    },
+    {
+      "at": 1795866352366,
+      "text": "PDB not found for tienda-v1-b!"
+    },
+    {
+      "at": 1795866352370,
+      "text": "Program: tienda-v1-a-bf2640 imported: True has_pdb: False pdb_loaded: False analyzed True"
+    },
+    {
+      "at": 1795866352372,
+      "text": "Program: tienda-v1-b-bf2640 imported: True has_pdb: False pdb_loaded: False analyzed True"
+    },
+    {
+      "at": 1795866352374,
+      "text": "Starting analysis for 2 binaries"
+    },
+    {
+      "at": 1795866352616,
+      "text": "Analyzing: tienda-v1-a - .ProgramDB"
+    },
+    {
+      "at": 1795866352789,
+      "text": "Analyzing: tienda-v1-b - .ProgramDB"
+    },
+    {
+      "at": 1795866352791,
+      "text": "Analysis already complete.. skipping tienda-v1-a - .ProgramDB!"
+    },
+    {
+      "at": 1795866352794,
+      "text": "Analysis already complete.. skipping tienda-v1-b - .ProgramDB!"
+    },
+    {
+      "at": 1795866352843,
+      "text": "Analysis for ghidra:/tienda-v1-a-bf2640 complete"
+    },
+    {
+      "at": 1795866352847,
+      "text": "Analyis % complete: 50.0"
+    },
+    {
+      "at": 1795866352855,
+      "text": "Analysis for ghidra:/tienda-v1-b-bf2640 complete"
+    },
+    {
+      "at": 1795866352858,
+      "text": "Analyis % complete: 100.0"
+    },
+    {
+      "at": 1795866352861,
+      "text": "Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/old/tienda-v1-a - @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/new/tienda-v1-b"
+    },
+    {
+      "at": 1795866379708,
+      "text": "Setup 64 decompliers"
+    },
+    {
+      "at": 1795866379712,
+      "text": "Loaded old program: tienda-v1-a"
+    },
+    {
+      "at": 1795866379713,
+      "text": "Loaded new program: tienda-v1-b"
+    },
+    {
+      "at": 1795866379733,
+      "text": "p1 sym count: reported: 179 analyzed: 46"
+    },
+    {
+      "at": 1795866379751,
+      "text": "p2 sym count: reported: 179 analyzed: 46"
+    },
+    {
+      "at": 1795866379754,
+      "text": "Found unmatched: 0 matched: 46 symbols"
+    },
+    {
+      "at": 1795866379778,
+      "text": "deleted symbols"
+    },
+    {
+      "at": 1795866379781,
+      "text": "added symbols"
+    },
+    {
+      "at": 1795866379840,
+      "text": "modified_old_modified"
+    },
+    {
+      "at": 1795866379842,
+      "text": "modified_new_modified"
+    },
+    {
+      "at": 1795866379870,
+      "text": "modified_old_modified"
+    },
+    {
+      "at": 1795866379872,
+      "text": "modified_new_modified"
+    },
+    {
+      "at": 1795866379873,
+      "text": "Matching functions..."
+    },
+    {
+      "at": 1795866379875,
+      "text": "0"
+    },
+    {
+      "at": 1795866379876,
+      "text": "0"
+    },
+    {
+      "at": 1795866379879,
+      "text": "Generating matches json..."
+    },
+    {
+      "at": 1795866379881,
+      "text": "Deduping symbols and functions..."
+    },
+    {
+      "at": 1795866379883,
+      "text": "Sorting symbols and strings..."
+    },
+    {
+      "at": 1795866379885,
+      "text": "Sorting functions..."
+    },
+    {
+      "at": 1795866379886,
+      "text": "Starting esym lookups for 0 symbols using 32 threads"
+    },
+    {
+      "at": 1795866379950,
+      "text": "Finished diffing old program: tienda-v1-a"
+    },
+    {
+      "at": 1795866379954,
+      "text": "Finished diffing program: tienda-v1-b"
+    },
+    {
+      "at": 1795866379959,
+      "text": "Ejecutando motor StructualGraphDiff..."
+    },
+    {
+      "at": 1795866379962,
+      "text": "Init Ghidra Diff Engine..."
+    },
+    {
+      "at": 1795866379965,
+      "text": "Engine Console Log: 20"
+    },
+    {
+      "at": 1795866379967,
+      "text": "Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/logs/StructualGraphDiff.log 20"
+    },
+    {
+      "at": 1795866379969,
+      "text": "Starting Ghidra..."
+    },
+    {
+      "at": 1795866379971,
+      "text": "GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC"
+    },
+    {
+      "at": 1795866379973,
+      "text": "GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC"
+    },
+    {
+      "at": 1795866379983,
+      "text": "Engine Args:"
+    },
+    {
+      "at": 1795866379985,
+      "text": "old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/old/tienda-v1-a']"
+    },
+    {
+      "at": 1795866379988,
+      "text": "new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/new/tienda-v1-b']]"
+    },
+    {
+      "at": 1795866379990,
+      "text": "engine:             StructualGraphDiff"
+    },
+    {
+      "at": 1795866379992,
+      "text": "output_path:        ghidriffs"
+    },
+    {
+      "at": 1795866379995,
+      "text": "summary:            False"
+    },
+    {
+      "at": 1795866379996,
+      "text": "project_location:   ghidra_projects"
+    },
+    {
+      "at": 1795866379998,
+      "text": "project_name:       ghidriff"
+    },
+    {
+      "at": 1795866380000,
+      "text": "symbols_path:       symbols"
+    },
+    {
+      "at": 1795866380002,
+      "text": "gzfs_path:          gzfs"
+    },
+    {
+      "at": 1795866380005,
+      "text": "base_address:       None"
+    },
+    {
+      "at": 1795866380007,
+      "text": "program_options:    None"
+    },
+    {
+      "at": 1795866380008,
+      "text": "threaded:           True"
+    },
+    {
+      "at": 1795866380010,
+      "text": "force_analysis:     False"
+    },
+    {
+      "at": 1795866380013,
+      "text": "force_diff:         False"
+    },
+    {
+      "at": 1795866380015,
+      "text": "no_symbols:         False"
+    },
+    {
+      "at": 1795866380016,
+      "text": "log_level:          INFO"
+    },
+    {
+      "at": 1795866380018,
+      "text": "file_log_level:     INFO"
+    },
+    {
+      "at": 1795866380021,
+      "text": "log_path:           ghidriff.log"
+    },
+    {
+      "at": 1795866380023,
+      "text": "va:                 False"
+    },
+    {
+      "at": 1795866380025,
+      "text": "min_func_len:       10"
+    },
+    {
+      "at": 1795866380027,
+      "text": "use_calling_counts: False"
+    },
+    {
+      "at": 1795866380029,
+      "text": "gdt:                []"
+    },
+    {
+      "at": 1795866380031,
+      "text": "bsim:               True"
+    },
+    {
+      "at": 1795866380033,
+      "text": "bsim_full:          True"
+    },
+    {
+      "at": 1795866380035,
+      "text": "max_ram_percent:    60.0"
+    },
+    {
+      "at": 1795866380038,
+      "text": "print_flags:        False"
+    },
+    {
+      "at": 1795866380041,
+      "text": "jvm_args:           []"
+    },
+    {
+      "at": 1795866380044,
+      "text": "decompiler_timeout: 60"
+    },
+    {
+      "at": 1795866380047,
+      "text": "side_by_side:       False"
+    },
+    {
+      "at": 1795866380049,
+      "text": "max_section_funcs:  200"
+    },
+    {
+      "at": 1795866380051,
+      "text": "md_title:           None"
+    },
+    {
+      "at": 1795866380054,
+      "text": "Setting Up Ghidra Project..."
+    },
+    {
+      "at": 1795866380074,
+      "text": "Opened project: ghidra"
+    },
+    {
+      "at": 1795866380076,
+      "text": "Project Location: @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/ghidra/"
+    },
+    {
+      "at": 1795866380078,
+      "text": "Duplicate file detected @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/new/tienda-v1-b with sha1: bf2640b705f4ae88dcd2e35e733b5761666beaf2"
+    },
+    {
+      "at": 1795866380082,
+      "text": "Opening @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/old/tienda-v1-a"
+    },
+    {
+      "at": 1795866380246,
+      "text": "Loaded tienda-v1-a - .ProgramDB"
+    },
+    {
+      "at": 1795866380249,
+      "text": "Image base address: 0x00100000"
+    },
+    {
+      "at": 1795866380253,
+      "text": "Opening @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/new/tienda-v1-b"
+    },
+    {
+      "at": 1795866380413,
+      "text": "Loaded tienda-v1-b - .ProgramDB"
+    },
+    {
+      "at": 1795866380416,
+      "text": "Image base address: 0x00100000"
+    },
+    {
+      "at": 1795866380418,
+      "text": "Project Files:"
+    },
+    {
+      "at": 1795866380423,
+      "text": "ghidra:/tienda-v1-a-bf2640"
+    },
+    {
+      "at": 1795866380426,
+      "text": "ghidra:/tienda-v1-b-bf2640"
+    },
+    {
+      "at": 1795866380434,
+      "text": "Setting up Symbol Server for symbols..."
+    },
+    {
+      "at": 1795866380437,
+      "text": "path: @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/ghidra/symbols level: 0"
+    },
+    {
+      "at": 1795866380441,
+      "text": "Symbol Server Configured path: SymbolServerService:\n\tsymbolStore: LocalSymbolStore: [ rootDir: @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/ghidra/symbols, storageLevel: -1],\n\tsymbolServers:\n\t\tHttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]\n\t\tHttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]\n\t\tHttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]"
+    },
+    {
+      "at": 1795866380443,
+      "text": "PDB not found for tienda-v1-a!"
+    },
+    {
+      "at": 1795866380448,
+      "text": "PDB not found for tienda-v1-b!"
+    },
+    {
+      "at": 1795866380452,
+      "text": "Program: tienda-v1-a-bf2640 imported: True has_pdb: False pdb_loaded: False analyzed True"
+    },
+    {
+      "at": 1795866380455,
+      "text": "Program: tienda-v1-b-bf2640 imported: True has_pdb: False pdb_loaded: False analyzed True"
+    },
+    {
+      "at": 1795866380457,
+      "text": "Starting analysis for 2 binaries"
+    },
+    {
+      "at": 1795866380616,
+      "text": "Analyzing: tienda-v1-a - .ProgramDB"
+    },
+    {
+      "at": 1795866380760,
+      "text": "Analysis already complete.. skipping tienda-v1-a - .ProgramDB!"
+    },
+    {
+      "at": 1795866380762,
+      "text": "Analyzing: tienda-v1-b - .ProgramDB"
+    },
+    {
+      "at": 1795866380765,
+      "text": "Analysis already complete.. skipping tienda-v1-b - .ProgramDB!"
+    },
+    {
+      "at": 1795866380806,
+      "text": "Analysis for ghidra:/tienda-v1-a-bf2640 complete"
+    },
+    {
+      "at": 1795866380810,
+      "text": "Analysis for ghidra:/tienda-v1-b-bf2640 complete"
+    },
+    {
+      "at": 1795866380813,
+      "text": "Analyis % complete: 50.0"
+    },
+    {
+      "at": 1795866380815,
+      "text": "Analyis % complete: 100.0"
+    },
+    {
+      "at": 1795866380817,
+      "text": "Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/old/tienda-v1-a - @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/binaries/new/tienda-v1-b"
+    },
+    {
+      "at": 1795866408176,
+      "text": "Setup 64 decompliers"
+    },
+    {
+      "at": 1795866408179,
+      "text": "Loaded old program: tienda-v1-a"
+    },
+    {
+      "at": 1795866408181,
+      "text": "Loaded new program: tienda-v1-b"
+    },
+    {
+      "at": 1795866408198,
+      "text": "p1 sym count: reported: 179 analyzed: 46"
+    },
+    {
+      "at": 1795866408214,
+      "text": "p2 sym count: reported: 179 analyzed: 46"
+    },
+    {
+      "at": 1795866408217,
+      "text": "Found unmatched: 0 matched: 46 symbols"
+    },
+    {
+      "at": 1795866408219,
+      "text": "Calculating initial structural signature for all"
+    },
+    {
+      "at": 1795866408312,
+      "text": "p1 structural signature time: 0.0505983829498291"
+    },
+    {
+      "at": 1795866408314,
+      "text": "p2 structural signature time: 0.039579153060913086"
+    },
+    {
+      "at": 1795866408317,
+      "text": "non-unique p1: 12"
+    },
+    {
+      "at": 1795866408319,
+      "text": "non-unique p2: 12"
+    },
+    {
+      "at": 1795866408321,
+      "text": "modified_old: 0"
+    },
+    {
+      "at": 1795866408323,
+      "text": "modified_new: 0"
+    },
+    {
+      "at": 1795866408325,
+      "text": "matching_compare_keys: 30"
+    },
+    {
+      "at": 1795866408327,
+      "text": "modified_old_modified"
+    },
+    {
+      "at": 1795866408329,
+      "text": "modified_new_modified"
+    },
+    {
+      "at": 1795866408332,
+      "text": "Matching functions..."
+    },
+    {
+      "at": 1795866408335,
+      "text": "0"
+    },
+    {
+      "at": 1795866408337,
+      "text": "0"
+    },
+    {
+      "at": 1795866408339,
+      "text": "Generating matches json..."
+    },
+    {
+      "at": 1795866408341,
+      "text": "Deduping symbols and functions..."
+    },
+    {
+      "at": 1795866408344,
+      "text": "Sorting symbols and strings..."
+    },
+    {
+      "at": 1795866408346,
+      "text": "Sorting functions..."
+    },
+    {
+      "at": 1795866408348,
+      "text": "Starting esym lookups for 0 symbols using 32 threads"
+    },
+    {
+      "at": 1795866408411,
+      "text": "Finished diffing old program: tienda-v1-a"
+    },
+    {
+      "at": 1795866408414,
+      "text": "Finished diffing program: tienda-v1-b"
+    },
+    {
+      "at": 1795866408423,
+      "text": "Resultados normalizados guardados en @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/json/patchlens/normalized.json"
+    },
+    {
+      "at": 1795866408426,
+      "text": "Cambios agrupados: 0; alertas: 0"
+    },
+    {
+      "at": 1795866408429,
+      "text": "Iniciando análisis dinámico..."
+    },
+    {
+      "at": 1795866447776,
+      "text": "Análisis dinámico completado (old=completed, new=completed)"
+    },
+    {
+      "at": 1795866447778,
+      "text": "Iniciando investigación del agente con gpt-6.1-sol..."
+    },
+    {
+      "at": 1795866450086,
+      "text": "Iteración 1/45: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795866454697,
+      "text": "Tool call: get_binary_info({\"version\": \"old\"})"
+    },
+    {
+      "at": 1795866454710,
+      "text": "Tool call: get_binary_info({\"version\": \"new\"})"
+    },
+    {
+      "at": 1795866454714,
+      "text": "Iteración 2/45: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795866457206,
+      "text": "Razonando sobre las evidencias..."
+    },
+    {
+      "at": 1795866458937,
+      "text": "Tool call: get_function_by_name({\"version\": \"old\", \"query\": \"main\"})"
+    },
+    {
+      "at": 1795866459790,
+      "text": "Tool call: get_function_by_name({\"version\": \"new\", \"query\": \"main\"})"
+    },
+    {
+      "at": 1795866460390,
+      "text": "Iteración 3/45: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795866463814,
+      "text": "Razonando sobre las evidencias..."
+    },
+    {
+      "at": 1795866469906,
+      "text": "Tool call: set_assessment_metrics({\"metrics\":[{\"id\":\"identidad\",\"label\":\"Identidad del binario\",\"score\":100,\"level\":\"Coincidencia confirmada\",\"tone\":\"info\",\"headline\":\"Mismo SHA-256 en old y new\",\"summary\":\"Los metadatos recuperados confirman el mismo hash para ambos artefactos. Los informes estáticos tampoco registran cambios.\",\"evidence\":\"E-001, E-002 · get_binary_info(old/new); static_analysis.engine_analyses\"},{\"id\":\"equivalencia_escenario\",\"label\":\"Equivalencia del escenario\",\"score\":100,\"level\":\"Escenario coincidente\",\"tone\":\"safe\",\"headline\":\"Pedido, descuento y recibo coinciden\",\"summary\":\"Las dos capturas completas terminan con código 0 y producen el mismo stdout y contenido de recibo. La puntuación se limita al escenario registrado, no a cobertura global.\",\"evidence\":\"E-004 · dynamic_analysis.old/new · run-1 · stdout, trace, exit_code\"},{\"id\":\"seguridad\",\"label\":\"Seguridad global\",\"score\":null,\"level\":\"Pendiente de medir\",\"tone\":\"neutral\",\"headline\":\"No se ha realizado una auditoría de seguridad\",\"summary\":\"No hay un cambio de artefacto que permita atribuir mejoras o regresiones de seguridad. La identidad no demuestra que el programa esté libre de defectos.\",\"evidence\":\"E-001 a E-004 · identidad, análisis estático y escenario nominal\"}]})"
+    },
+    {
+      "at": 1795866469908,
+      "text": "Iteración 4/45: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795866471662,
+      "text": "Redactando respuesta final..."
+    },
+    {
+      "at": 1795866519711,
+      "text": "Informe IA: @@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/agent/report.md; finalización: completed"
+    }
+  ],
+  "messages": [
+    {
+      "id": "call_ccb64d2a52884c1292323d7c9e1f775c",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_ccb64d2a52884c1292323d7c9e1f775c",
+        "name": "get_binary_info",
+        "target": "old",
+        "status": "ok",
+        "args": {
+          "version": "old"
+        },
+        "result": {
+          "call_result": "success",
+          "name": "tienda-v1-a",
+          "executable_format": "Executable and Linking Format (ELF)",
+          "language_id": "x86:LE:64:default",
+          "compiler_spec_id": "gcc",
+          "image_base": "00100000",
+          "sha256": "03f4aaaa72b18eaef3ce8f9bb5503ebb9e6fd9961238f63696bdeba2ac67446b",
+          "function_count": 59,
+          "non_external_function_count": 43,
+          "external_function_count": 16
+        }
+      }
+    },
+    {
+      "id": "call_61aaac3052d040008594daea4ef7992c",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_61aaac3052d040008594daea4ef7992c",
+        "name": "get_binary_info",
+        "target": "new",
+        "status": "ok",
+        "args": {
+          "version": "new"
+        },
+        "result": {
+          "call_result": "success",
+          "name": "tienda-v1-b",
+          "executable_format": "Executable and Linking Format (ELF)",
+          "language_id": "x86:LE:64:default",
+          "compiler_spec_id": "gcc",
+          "image_base": "00100000",
+          "sha256": "03f4aaaa72b18eaef3ce8f9bb5503ebb9e6fd9961238f63696bdeba2ac67446b",
+          "function_count": 59,
+          "non_external_function_count": 43,
+          "external_function_count": 16
+        }
+      }
+    },
+    {
+      "id": "call_0a3cde129009441786c7774b100d0ff2",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_0a3cde129009441786c7774b100d0ff2",
+        "name": "get_function_by_name",
+        "target": "main · old",
+        "status": "ok",
+        "args": {
+          "version": "old",
+          "query": "main"
+        },
+        "result": {
+          "call_result": "success",
+          "version": "old",
+          "function_address": "00101827",
+          "name": "main",
+          "calling_convention": "__stdcall",
+          "signature": "int __stdcall main(int argc, char * * argv)",
+          "parameters": [
+            {
+              "name": "argc",
+              "type": "int",
+              "storage": "EDI:4"
+            },
+            {
+              "name": "argv",
+              "type": "char * *",
+              "storage": "RSI:8"
+            }
+          ],
+          "pseudocode": "\nint main(int argc,char **argv)\n\n{\n  long lVar1;\n  int iVar2;\n  long in_FS_OFFSET;\n  char **argv_local;\n  int argc_local;\n  int i;\n  size_t cantidad;\n  double descuento;\n  char *cupon;\n  char *ruta_recibo;\n  char *ruta_pedido;\n  double subtotal;\n  double envio;\n  double total;\n  LineaPedido lineas [64];\n  \n  lVar1 = *(long *)(in_FS_OFFSET + 0x28);\n  if (argc < 2) {\n    fprintf(stderr,\"Uso: %s <pedido.txt> [--cupon CODIGO] [--recibo salida.txt]\\n\",*argv);\n    iVar2 = 1;\n  }\n  else {\n    ruta_pedido = argv[1];\n    cupon = (char *)0x0;\n    ruta_recibo = (char *)0x0;\n    for (i = 2; i < argc; i = i + 2) {\n      iVar2 = strcmp(argv[i],\"--cupon\");\n      if ((iVar2 == 0) && (i + 1 < argc)) {\n        cupon = argv[i + 1];\n      }\n      else {\n        iVar2 = strcmp(argv[i],\"--recibo\");\n        if ((iVar2 != 0) || (argc <= i + 1)) {\n          fprintf(stderr,\"Error: argumento no reconocido \\'%s\\'\\n\",argv[i]);\n          iVar2 = 1;\n          goto LAB_00101bed;\n        }\n        ruta_recibo = argv[i + 1];\n      }\n    }\n    imprimir_cabecera_legacy();\n    cantidad = 0;\n    iVar2 = cargar_pedido(ruta_pedido,lineas,&cantidad);\n    if (iVar2 == 0) {\n      iVar2 = 1;\n    }\n    else {\n      subtotal = calcular_subtotal(lineas,cantidad);\n      descuento = 0.0;\n      verificar_cupon(cupon,subtotal,&descuento);\n      envio = calcular_envio(subtotal);\n      total = (subtotal - descuento) + envio;\n      printf(\"Lineas procesadas: %zu\\n\",cantidad);\n      printf(\"Subtotal: %.2f EUR\\n\",subtotal);\n      printf(\"Descuento: %.2f EUR\\n\",descuento);\n      printf(\"Envio: %.2f EUR\\n\",envio);\n      printf(\"Total: %.2f EUR\\n\",total);\n      if (ruta_recibo != (char *)0x0) {\n        iVar2 = escribir_recibo(ruta_recibo,cantidad,subtotal,descuento,envio,total);\n        if (iVar2 == 0) {\n          iVar2 = 1;\n          goto LAB_00101bed;\n        }\n      }\n      iVar2 = 0;\n    }\n  }\nLAB_00101bed:\n  if (lVar1 != *(long *)(in_FS_OFFSET + 0x28)) {\n                    /* WARNING: Subroutine does not return */\n    __stack_chk_fail();\n  }\n  return iVar2;\n}\n\n",
+          "warnings": "",
+          "callers": [],
+          "callees": [
+            {
+              "name": "__stack_chk_fail",
+              "entry_point": "00101120",
+              "is_external": false,
+              "is_thunk": true
+            },
+            {
+              "name": "printf",
+              "entry_point": "00101130",
+              "is_external": false,
+              "is_thunk": true
+            },
+            {
+              "name": "strcmp",
+              "entry_point": "00101150",
+              "is_external": false,
+              "is_thunk": true
+            },
+            {
+              "name": "fprintf",
+              "entry_point": "00101160",
+              "is_external": false,
+              "is_thunk": true
+            },
+            {
+              "name": "imprimir_cabecera_legacy",
+              "entry_point": "00101289",
+              "is_external": false,
+              "is_thunk": false
+            },
+            {
+              "name": "calcular_subtotal",
+              "entry_point": "001012a3",
+              "is_external": false,
+              "is_thunk": false
+            },
+            {
+              "name": "calcular_envio",
+              "entry_point": "00101336",
+              "is_external": false,
+              "is_thunk": false
+            },
+            {
+              "name": "verificar_cupon",
+              "entry_point": "00101362",
+              "is_external": false,
+              "is_thunk": false
+            },
+            {
+              "name": "cargar_pedido",
+              "entry_point": "0010143e",
+              "is_external": false,
+              "is_thunk": false
+            },
+            {
+              "name": "escribir_recibo",
+              "entry_point": "001016d0",
+              "is_external": false,
+              "is_thunk": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "call_cd6135791cad405697b496b32f082d78",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_cd6135791cad405697b496b32f082d78",
+        "name": "get_function_by_name",
+        "target": "main · new",
+        "status": "ok",
+        "args": {
+          "version": "new",
+          "query": "main"
+        },
+        "result": {
+          "call_result": "success",
+          "version": "new",
+          "function_address": "00101827",
+          "name": "main",
+          "calling_convention": "__stdcall",
+          "signature": "int __stdcall main(int argc, char * * argv)",
+          "parameters": [
+            {
+              "name": "argc",
+              "type": "int",
+              "storage": "EDI:4"
+            },
+            {
+              "name": "argv",
+              "type": "char * *",
+              "storage": "RSI:8"
+            }
+          ],
+          "pseudocode": "\nint main(int argc,char **argv)\n\n{\n  long lVar1;\n  int iVar2;\n  long in_FS_OFFSET;\n  char **argv_local;\n  int argc_local;\n  int i;\n  size_t cantidad;\n  double descuento;\n  char *cupon;\n  char *ruta_recibo;\n  char *ruta_pedido;\n  double subtotal;\n  double envio;\n  double total;\n  LineaPedido lineas [64];\n  \n  lVar1 = *(long *)(in_FS_OFFSET + 0x28);\n  if (argc < 2) {\n    fprintf(stderr,\"Uso: %s <pedido.txt> [--cupon CODIGO] [--recibo salida.txt]\\n\",*argv);\n    iVar2 = 1;\n  }\n  else {\n    ruta_pedido = argv[1];\n    cupon = (char *)0x0;\n    ruta_recibo = (char *)0x0;\n    for (i = 2; i < argc; i = i + 2) {\n      iVar2 = strcmp(argv[i],\"--cupon\");\n      if ((iVar2 == 0) && (i + 1 < argc)) {\n        cupon = argv[i + 1];\n      }\n      else {\n        iVar2 = strcmp(argv[i],\"--recibo\");\n        if ((iVar2 != 0) || (argc <= i + 1)) {\n          fprintf(stderr,\"Error: argumento no reconocido \\'%s\\'\\n\",argv[i]);\n          iVar2 = 1;\n          goto LAB_00101bed;\n        }\n        ruta_recibo = argv[i + 1];\n      }\n    }\n    imprimir_cabecera_legacy();\n    cantidad = 0;\n    iVar2 = cargar_pedido(ruta_pedido,lineas,&cantidad);\n    if (iVar2 == 0) {\n      iVar2 = 1;\n    }\n    else {\n      subtotal = calcular_subtotal(lineas,cantidad);\n      descuento = 0.0;\n      verificar_cupon(cupon,subtotal,&descuento);\n      envio = calcular_envio(subtotal);\n      total = (subtotal - descuento) + envio;\n      printf(\"Lineas procesadas: %zu\\n\",cantidad);\n      printf(\"Subtotal: %.2f EUR\\n\",subtotal);\n      printf(\"Descuento: %.2f EUR\\n\",descuento);\n      printf(\"Envio: %.2f EUR\\n\",envio);\n      printf(\"Total: %.2f EUR\\n\",total);\n      if (ruta_recibo != (char *)0x0) {\n        iVar2 = escribir_recibo(ruta_recibo,cantidad,subtotal,descuento,envio,total);\n        if (iVar2 == 0) {\n          iVar2 = 1;\n          goto LAB_00101bed;\n        }\n      }\n      iVar2 = 0;\n    }\n  }\nLAB_00101bed:\n  if (lVar1 != *(long *)(in_FS_OFFSET + 0x28)) {\n                    /* WARNING: Subroutine does not return */\n    __stack_chk_fail();\n  }\n  return iVar2;\n}\n\n",
+          "warnings": "",
+          "callers": [],
+          "callees": [
+            {
+              "name": "__stack_chk_fail",
+              "entry_point": "00101120",
+              "is_external": false,
+              "is_thunk": true
+            },
+            {
+              "name": "printf",
+              "entry_point": "00101130",
+              "is_external": false,
+              "is_thunk": true
+            },
+            {
+              "name": "strcmp",
+              "entry_point": "00101150",
+              "is_external": false,
+              "is_thunk": true
+            },
+            {
+              "name": "fprintf",
+              "entry_point": "00101160",
+              "is_external": false,
+              "is_thunk": true
+            },
+            {
+              "name": "imprimir_cabecera_legacy",
+              "entry_point": "00101289",
+              "is_external": false,
+              "is_thunk": false
+            },
+            {
+              "name": "calcular_subtotal",
+              "entry_point": "001012a3",
+              "is_external": false,
+              "is_thunk": false
+            },
+            {
+              "name": "calcular_envio",
+              "entry_point": "00101336",
+              "is_external": false,
+              "is_thunk": false
+            },
+            {
+              "name": "verificar_cupon",
+              "entry_point": "00101362",
+              "is_external": false,
+              "is_thunk": false
+            },
+            {
+              "name": "cargar_pedido",
+              "entry_point": "0010143e",
+              "is_external": false,
+              "is_thunk": false
+            },
+            {
+              "name": "escribir_recibo",
+              "entry_point": "001016d0",
+              "is_external": false,
+              "is_thunk": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "call_cacebcd303104021998d76ea1f2941c5",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_cacebcd303104021998d76ea1f2941c5",
+        "name": "set_assessment_metrics",
+        "target": null,
+        "status": "ok",
+        "args": {
+          "metrics": [
+            {
+              "id": "identidad",
+              "label": "Identidad del binario",
+              "score": 100,
+              "level": "Coincidencia confirmada",
+              "tone": "info",
+              "headline": "Mismo SHA-256 en old y new",
+              "summary": "Los metadatos recuperados confirman el mismo hash para ambos artefactos. Los informes estáticos tampoco registran cambios.",
+              "evidence": "E-001, E-002 · get_binary_info(old/new); static_analysis.engine_analyses"
+            },
+            {
+              "id": "equivalencia_escenario",
+              "label": "Equivalencia del escenario",
+              "score": 100,
+              "level": "Escenario coincidente",
+              "tone": "safe",
+              "headline": "Pedido, descuento y recibo coinciden",
+              "summary": "Las dos capturas completas terminan con código 0 y producen el mismo stdout y contenido de recibo. La puntuación se limita al escenario registrado, no a cobertura global.",
+              "evidence": "E-004 · dynamic_analysis.old/new · run-1 · stdout, trace, exit_code"
+            },
+            {
+              "id": "seguridad",
+              "label": "Seguridad global",
+              "score": null,
+              "level": "Pendiente de medir",
+              "tone": "neutral",
+              "headline": "No se ha realizado una auditoría de seguridad",
+              "summary": "No hay un cambio de artefacto que permita atribuir mejoras o regresiones de seguridad. La identidad no demuestra que el programa esté libre de defectos.",
+              "evidence": "E-001 a E-004 · identidad, análisis estático y escenario nominal"
+            }
+          ]
+        },
+        "result": {
+          "call_result": "success",
+          "saved": 3,
+          "metrics": [
+            {
+              "id": "identidad",
+              "label": "Identidad del binario",
+              "score": 100,
+              "level": "Coincidencia confirmada",
+              "tone": "info",
+              "headline": "Mismo SHA-256 en old y new",
+              "summary": "Los metadatos recuperados confirman el mismo hash para ambos artefactos. Los informes estáticos tampoco registran cambios.",
+              "evidence": "E-001, E-002 · get_binary_info(old/new); static_analysis.engine_analyses"
+            },
+            {
+              "id": "equivalencia_escenario",
+              "label": "Equivalencia del escenario",
+              "score": 100,
+              "level": "Escenario coincidente",
+              "tone": "safe",
+              "headline": "Pedido, descuento y recibo coinciden",
+              "summary": "Las dos capturas completas terminan con código 0 y producen el mismo stdout y contenido de recibo. La puntuación se limita al escenario registrado, no a cobertura global.",
+              "evidence": "E-004 · dynamic_analysis.old/new · run-1 · stdout, trace, exit_code"
+            },
+            {
+              "id": "seguridad",
+              "label": "Seguridad global",
+              "score": null,
+              "level": "Pendiente de medir",
+              "tone": "neutral",
+              "headline": "No se ha realizado una auditoría de seguridad",
+              "summary": "No hay un cambio de artefacto que permita atribuir mejoras o regresiones de seguridad. La identidad no demuestra que el programa esté libre de defectos.",
+              "evidence": "E-001 a E-004 · identidad, análisis estático y escenario nominal"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "msg_0daf197b85497ef9016b0abf67c2ac87d2beae49dfa290fa78",
+      "role": "agent",
+      "kind": "text",
+      "phase": "final_answer",
+      "text": "# Comparación de `tienda-v1-a` y `tienda-v1-b`: sin cambio de binario\n\n## 1. Identificación y alcance\n\nSe comparan `tienda-v1-a` (**old**) y `tienda-v1-b` (**new**), ambos ELF x86 de 64 bits. Los metadatos consultados en Ghidra confirman para las dos versiones el mismo SHA-256 [E-001]:\n\n```text\n03f4aaaa72b18eaef3ce8f9bb5503ebb9e6fd9961238f63696bdeba2ac67446b\n```\n\nEl análisis combina:\n\n- Los informes suministrados de `VersionTrackingDiff`, `SimpleDiff` y `StructualGraphDiff`.\n- La consulta independiente de metadatos y del pseudocódigo de `main` en ambas versiones.\n- Las capturas dinámicas completas de `run-1`, aportadas en el JSON, para un pedido con cupón y generación de recibo.\n\nEl objetivo es determinar diferencias de comportamiento, no realizar una auditoría exhaustiva de los defectos preexistentes del programa.\n\n## 2. Resumen y valoración\n\n**No hay evidencia de una actualización real del ejecutable: los dos nombres identifican artefactos con el mismo hash.** Esta es la evidencia decisiva; los informes sin cambios, el mismo pseudocódigo de `main` y el resultado dinámico coincidente la refuerzan. No se identifica ninguna funcionalidad añadida, corrección o regresión atribuible a `new` [E-001–E-004].\n\n```mermaid\nflowchart TD\n    O[\"old: tienda-v1-a\"] --> H[\"Mismo SHA-256\"]\n    N[\"new: tienda-v1-b\"] --> H\n    H --> C[\"Sin cambio de ejecutable identificado\"]\n    C --> P[\"Escenario ejecutado en ambas versiones\"]\n    P --> R[\"Mismo stdout y recibo; salida 0\"]\n```\n\nSustento: E-001 y E-002 para la identidad y ausencia de diferencias notificadas; E-003 y E-004 para el recorrido conservado y su comprobación nominal. **No se asignan identificadores C-… porque no se ha encontrado ningún cambio lógico**; asignarlos aquí inventaría cambios.\n\n| Aspecto | old | new | Valoración |\n|---|---|---|---|\n| Identidad del artefacto | Hash indicado arriba | Mismo hash | Sin diferencia de ejecutable identificada |\n| Comparación estática | Sin altas, bajas ni modificaciones | Sin altas, bajas ni modificaciones | Compatible con identidad |\n| Pedido con `DESCUENTO10` | Total mostrado: 67,50 EUR | Total mostrado: 67,50 EUR | Mismo resultado ejecutado |\n| Recibo solicitado | Escritura correcta | Mismo contenido escrito | Sin diferencia en el escenario |\n\nLa identidad del binario no garantiza resultados iguales ante entornos o entradas distintos, ni demuestra ausencia de vulnerabilidades.\n\n## 3. Análisis detallado\n\n### Identidad y correspondencias\n\nLas consultas `get_binary_info` recuperan para ambas versiones el mismo hash, arquitectura, especificación de compilador `gcc` y base de carga `00100000`. También coinciden los inventarios: **59 funciones por programa, de ellas 43 no externas y 16 externas** [E-001].\n\nLos tres motores registran cero funciones añadidas, eliminadas o modificadas, cero cambios de cadenas y cero funciones sin emparejar. El normalizador contiene `changes: []` y `conflicts: []` [E-002].\n\nLas estadísticas de los motores usan un total de 118, mientras que la consulta individual devuelve 59 funciones por programa. Se conservan ambas cifras con sus respectivos ámbitos: no se interpreta 118 como el número de funciones de cada ejecutable.\n\nLa conclusión **no depende de una votación entre motores ni de suponer que un emparejamiento prueba equivalencia**. Se apoya principalmente en la coincidencia de SHA-256 confirmada por las herramientas.\n\n### Recorrido de negocio conservado\n\n`main`, en `00101827`, devuelve el mismo pseudocódigo en old y new. Corresponde a `match_0028`, propuesto por `VersionTrackingDiff` con `SymbolsHash` y `BSIM` [E-003].\n\nEn ambos casos:\n\n1. Se recibe una ruta de pedido y se reconocen las opciones `--cupon` y `--recibo`, cada una con valor.\n2. Los argumentos no reconocidos o sin el valor requerido provocan un mensaje de error y retorno 1.\n3. Tras cargar el pedido, se calcula el subtotal, se verifica el cupón y se calcula el envío.\n4. El total se construye como:\n   ```c\n   total = (subtotal - descuento) + envio;\n   ```\n5. Se muestran los importes y, si se solicitó, se escribe el recibo.\n\nUn detalle conservado es que `calcular_envio` recibe **el subtotal**, no el importe después del descuento. Esto se observa estáticamente en `main`; no se ha investigado aquí el umbral interno de esa función.\n\nEste recorrido aporta contexto funcional, pero no constituye un cambio ni una auditoría de todas sus funciones auxiliares.\n\n### Comprobación dinámica del escenario nominal\n\nAntes de interpretar las capturas se comprobaron sus estados: tanto old como new indican `status: completed`, `capture_complete: true`, `error: null` y `exit_code: 0` [E-004].\n\nAmbos se ejecutaron con:\n\n```text\npedido.txt --cupon DESCUENTO10 --recibo recibo.txt\n```\n\nLa traza muestra la lectura del mismo pedido:\n\n```text\nTeclado_Mecanico 1 45.00\nRaton_Optico 2 15.00\n```\n\nLas dos versiones producen el mismo `stdout`:\n\n```text\n=== TIENDA PATCHLENS v1.0 (MODO LEGACY) ===\nLineas procesadas: 2\nSubtotal: 75.00 EUR\nDescuento: 7.50 EUR\nEnvio: 0.00 EUR\nTotal: 67.50 EUR\n```\n\nAdemás, ambas trazas registran apertura de `recibo.txt` con `O_WRONLY|O_CREAT|O_TRUNC`, seguida de una escritura correcta del mismo contenido de recibo. `stderr` está vacío en ambos casos [E-004].\n\nLas trazas no son idénticas como texto: difieren PID, direcciones de memoria, valores aleatorios y tiempos. Esas diferencias no evidencian una modificación del comportamiento comercial. Tampoco permiten inferir una mejora o regresión de rendimiento.\n\n## 4. Relaciones y efecto conjunto\n\nLas evidencias forman una comprobación coherente en tres niveles:\n\n- **Identidad del artefacto:** el mismo SHA-256 indica que no se está contrastando un parche distinto [E-001].\n- **Estructura y lógica consultada:** los motores no notifican cambios y `main` conserva opciones, llamadas y tratamiento general de errores [E-002, E-003].\n- **Resultado observable:** el escenario registrado conserva lectura del pedido, importes, escritura del recibo y finalización correcta [E-004].\n\nNo hay cambios que interactúen entre sí. El efecto conjunto es la **continuidad del programa legacy**, no una mejora funcional o de seguridad. Si se esperaba una corrección en `tienda-v1-b`, los artefactos analizados no la contienen; convendría comprobar que se seleccionó el ejecutable de destino previsto.\n\n## 5. Limitaciones y cuestiones abiertas\n\n- **No se ha realizado una comparación directa adicional de todos los bytes.** La identidad se establece mediante el SHA-256 registrado y confirmado en las consultas, con el respaldo de los informes estáticos.\n- La consulta manual de código se limitó a `main`. No se auditaron los detalles de carga del pedido, validación de cantidades, cupones ni escritura de rutas.\n- La ejecución aportada cubre un único escenario nominal. No ejercita pedidos malformados, opciones incompletas, errores de permisos ni otros cupones.\n- El contenido del recibo está respaldado por la llamada `write` completada que aparece en la traza; no se consultó una captura independiente del archivo final.\n- No se ejecutaron pruebas nuevas durante esta revisión. El comando de preparación y otros detalles del entorno histórico no figuran en la entrada.\n- No se acredita seguridad global. Cualquier defecto presente en el ejecutable sería compartido por ambas versiones, pero esta revisión no determina cuáles existen.\n\n## 6. Evidencias y datos para repetir el análisis\n\n### Índice de evidencias\n\n| ID | Localización y procedencia | Evidencia utilizada |\n|---|---|---|\n| **E-001** | Consultas `get_binary_info(version=\"old\")` y `get_binary_info(version=\"new\")`; también `$.binaries.old/new` | Mismo SHA-256; ELF, `x86:LE:64:default`, especificación `gcc`, base `00100000`; 59 funciones por versión, 43 no externas y 16 externas. |\n| **E-002** | `$.analyses.static_analysis.engine_analyses`, `.changes` y `.conflicts` | Los tres motores notifican cero altas, bajas y modificaciones; listas de cambios y conflictos vacías. |\n| **E-003** | Consultas `get_function_by_name(version=\"old\"/\"new\", query=\"main\")`; ambas en `00101827` | Mismo pseudocódigo, firma y llamadas. Procedencia del emparejamiento: `match_0028`, `sources.analysis: VersionTrackingDiff`, `sources.json_path: $.matches.address_matches[\"00101827\"][0]`, tipos `SymbolsHash` y `BSIM`. |\n| **E-004** | `$.analyses.dynamic_analysis.old` y `.new`, ejecución `run-1` | `completed`, captura completa, sin error, salida 0; `stdout` idéntico, `stderr` vacío; `trace` con lectura del mismo pedido y escritura del mismo recibo. |\n\n### Artefactos registrados\n\nLos informes estáticos se encuentran bajo:\n\n```text\n@@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/json/ghidriff/\n```\n\nArchivos proporcionados:\n\n- `VersionTrackingDiff.ghidriff.json`\n- `SimpleDiff.ghidriff.json`\n- `StructualGraphDiff.ghidriff.json`\n\nLas capturas dinámicas están registradas bajo:\n\n```text\n@@PATCHLENS_ROOT@@/proyectos/demo_00_tienda_identicos/dynamic/runs/run-1/\n```\n\nCada subdirectorio `old/` y `new/` contiene las rutas declaradas para `run_result.json`, `trace.log`, `stdout.log` y `stderr.log`.\n\nLa entrada registra **Ghidra 12.0.4** para ambas versiones. No proporciona identificación del modelo ni configuración completa de los motores o de la VM. Para repetir el escenario nominal, el contenido del pedido y los argumentos están documentados en E-004; ello no permite reproducir exactamente los tiempos ni las direcciones de memoria de las capturas originales."
+    }
+  ]
+}

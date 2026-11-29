@@ -1,0 +1,447 @@
+2026-11-26 23:18:32,869 ghidriff INFO     Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/demo_07_nacremesh/logs/StructualGraphDiff.log 20
+2026-11-26 23:18:32,881 ghidriff INFO     Starting Ghidra...
+2026-11-26 23:18:32,889 ghidriff INFO     GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC
+2026-11-26 23:18:32,896 ghidriff INFO     GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC
+2026-11-26 23:18:32,904 ghidriff INFO     Engine Args:
+2026-11-26 23:18:32,911 ghidriff INFO     	old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_07_nacremesh/binaries/old/libNacreMesh-A.so']
+2026-11-26 23:18:32,919 ghidriff INFO     	new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_07_nacremesh/binaries/new/libNacreMesh-B.so']]
+2026-11-26 23:18:32,927 ghidriff INFO     	engine:             StructualGraphDiff
+2026-11-26 23:18:32,936 ghidriff INFO     	output_path:        ghidriffs
+2026-11-26 23:18:32,943 ghidriff INFO     	summary:            False
+2026-11-26 23:18:32,950 ghidriff INFO     	project_location:   ghidra_projects
+2026-11-26 23:18:32,958 ghidriff INFO     	project_name:       ghidriff
+2026-11-26 23:18:32,964 ghidriff INFO     	symbols_path:       symbols
+2026-11-26 23:18:32,971 ghidriff INFO     	gzfs_path:          gzfs
+2026-11-26 23:18:32,979 ghidriff INFO     	base_address:       None
+2026-11-26 23:18:32,988 ghidriff INFO     	program_options:    None
+2026-11-26 23:18:32,998 ghidriff INFO     	threaded:           True
+2026-11-26 23:18:33,005 ghidriff INFO     	force_analysis:     False
+2026-11-26 23:18:33,014 ghidriff INFO     	force_diff:         False
+2026-11-26 23:18:33,021 ghidriff INFO     	no_symbols:         False
+2026-11-26 23:18:33,029 ghidriff INFO     	log_level:          INFO
+2026-11-26 23:18:33,036 ghidriff INFO     	file_log_level:     INFO
+2026-11-26 23:18:33,042 ghidriff INFO     	log_path:           ghidriff.log
+2026-11-26 23:18:33,051 ghidriff INFO     	va:                 False
+2026-11-26 23:18:33,058 ghidriff INFO     	min_func_len:       10
+2026-11-26 23:18:33,066 ghidriff INFO     	use_calling_counts: False
+2026-11-26 23:18:33,074 ghidriff INFO     	gdt:                []
+2026-11-26 23:18:33,081 ghidriff INFO     	bsim:               True
+2026-11-26 23:18:33,088 ghidriff INFO     	bsim_full:          True
+2026-11-26 23:18:33,097 ghidriff INFO     	max_ram_percent:    60.0
+2026-11-26 23:18:33,104 ghidriff INFO     	print_flags:        False
+2026-11-26 23:18:33,112 ghidriff INFO     	jvm_args:           []
+2026-11-26 23:18:33,120 ghidriff INFO     	decompiler_timeout: 90
+2026-11-26 23:18:33,129 ghidriff INFO     	side_by_side:       False
+2026-11-26 23:18:33,136 ghidriff INFO     	max_section_funcs:  200
+2026-11-26 23:18:33,143 ghidriff INFO     	md_title:           None
+2026-11-26 23:18:33,152 ghidriff INFO     Setting Up Ghidra Project...
+2026-11-26 23:18:33,175 ghidriff INFO     Opened project: ghidra
+2026-11-26 23:18:33,184 ghidriff INFO     Project Location: @@PATCHLENS_ROOT@@/proyectos/demo_07_nacremesh/ghidra/
+2026-11-26 23:18:33,195 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/demo_07_nacremesh/binaries/old/libNacreMesh-A.so
+2026-11-26 23:18:33,345 ghidriff INFO     Loaded libNacreMesh-A.so - .ProgramDB
+2026-11-26 23:18:33,353 ghidriff INFO     Image base address: 0x00100000
+2026-11-26 23:18:33,362 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/demo_07_nacremesh/binaries/new/libNacreMesh-B.so
+2026-11-26 23:18:33,508 ghidriff INFO     Loaded libNacreMesh-B.so - .ProgramDB
+2026-11-26 23:18:33,516 ghidriff INFO     Image base address: 0x00100000
+2026-11-26 23:18:33,523 ghidriff INFO     Project Files:
+2026-11-26 23:18:33,533 ghidriff INFO     ghidra:/libNacreMesh-A.so-412abd
+2026-11-26 23:18:33,543 ghidriff INFO     ghidra:/libNacreMesh-B.so-2498dc
+2026-11-26 23:18:33,556 ghidriff INFO     Setting up Symbol Server for symbols...
+2026-11-26 23:18:33,565 ghidriff INFO     path: @@PATCHLENS_ROOT@@/proyectos/demo_07_nacremesh/ghidra/symbols level: 0
+2026-11-26 23:18:33,574 ghidriff INFO     Symbol Server Configured path: SymbolServerService:
+	symbolStore: LocalSymbolStore: [ rootDir: @@PATCHLENS_ROOT@@/proyectos/demo_07_nacremesh/ghidra/symbols, storageLevel: -1],
+	symbolServers:
+		HttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]
+2026-11-26 23:18:33,582 ghidriff WARNING  PDB not found for libNacreMesh-A.so!
+2026-11-26 23:18:33,593 ghidriff WARNING  PDB not found for libNacreMesh-B.so!
+2026-11-26 23:18:33,604 ghidriff INFO     Program: libNacreMesh-A.so-412abd imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-26 23:18:33,613 ghidriff INFO     Program: libNacreMesh-B.so-2498dc imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-26 23:18:33,620 ghidriff INFO     Starting analysis for 2 binaries
+2026-11-26 23:18:33,762 ghidriff INFO     Analyzing: libNacreMesh-A.so - .ProgramDB
+2026-11-26 23:18:33,934 ghidriff INFO     Analyzing: libNacreMesh-B.so - .ProgramDB
+2026-11-26 23:18:33,941 ghidriff INFO     Analysis already complete.. skipping libNacreMesh-A.so - .ProgramDB!
+2026-11-26 23:18:33,954 ghidriff INFO     Analysis already complete.. skipping libNacreMesh-B.so - .ProgramDB!
+2026-11-26 23:18:34,180 ghidriff INFO     Analysis for ghidra:/libNacreMesh-A.so-412abd complete
+2026-11-26 23:18:34,190 ghidriff INFO     Analyis % complete: 50.0
+2026-11-26 23:18:34,245 ghidriff INFO     Analysis for ghidra:/libNacreMesh-B.so-2498dc complete
+2026-11-26 23:18:34,253 ghidriff INFO     Analyis % complete: 100.0
+2026-11-26 23:18:34,262 ghidriff INFO     Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_07_nacremesh/binaries/old/libNacreMesh-A.so - @@PATCHLENS_ROOT@@/proyectos/demo_07_nacremesh/binaries/new/libNacreMesh-B.so
+2026-11-26 23:18:59,208 ghidriff INFO     Setup 64 decompliers
+2026-11-26 23:18:59,220 ghidriff INFO     Loaded old program: libNacreMesh-A.so
+2026-11-26 23:18:59,228 ghidriff INFO     Loaded new program: libNacreMesh-B.so
+2026-11-26 23:18:59,440 ghidriff INFO     p1 sym count: reported: 1782 analyzed: 115
+2026-11-26 23:18:59,645 ghidriff INFO     p2 sym count: reported: 2408 analyzed: 72
+2026-11-26 23:18:59,653 ghidriff INFO     Found unmatched: 43 matched: 72 symbols
+2026-11-26 23:18:59,660 ghidriff INFO     Calculating initial structural signature for all 
+2026-11-26 23:19:01,667 ghidriff INFO     p1 structural signature time: 0.891897439956665
+2026-11-26 23:19:01,674 ghidriff INFO     p2 structural signature time: 1.1068713665008545
+2026-11-26 23:19:01,682 ghidriff INFO     non-unique p1: 29
+2026-11-26 23:19:01,690 ghidriff INFO     non-unique p2: 29
+2026-11-26 23:19:01,698 ghidriff INFO     modified_old: 21
+2026-11-26 23:19:01,705 ghidriff INFO     modified_new: 135
+2026-11-26 23:19:01,723 ghidriff INFO     matching_compare_keys: 373
+2026-11-26 23:19:01,735 ghidriff INFO     
+modified_old_modified
+2026-11-26 23:19:01,743 ghidriff INFO     nms_tqi9ty25im9edh06k
+2026-11-26 23:19:01,752 ghidriff INFO     nms_r2i1rf
+2026-11-26 23:19:01,760 ghidriff INFO     nms_gus350
+2026-11-26 23:19:01,769 ghidriff INFO     nms_eqe86o6d4avejpy
+2026-11-26 23:19:01,777 ghidriff INFO     nms_7exuhja8wx23snmtpb
+2026-11-26 23:19:01,784 ghidriff INFO     _INIT_1
+2026-11-26 23:19:01,792 ghidriff INFO     FUN_0010a870
+2026-11-26 23:19:01,801 ghidriff INFO     FUN_0010bdd0
+2026-11-26 23:19:01,808 ghidriff INFO     FUN_001140d0
+2026-11-26 23:19:01,817 ghidriff INFO     FUN_00115be0
+2026-11-26 23:19:01,824 ghidriff INFO     FUN_00117190
+2026-11-26 23:19:01,832 ghidriff INFO     FUN_001174c0
+2026-11-26 23:19:01,840 ghidriff INFO     FUN_00117ec0
+2026-11-26 23:19:01,849 ghidriff INFO     FUN_00118b30
+2026-11-26 23:19:01,858 ghidriff INFO     FUN_001195d0
+2026-11-26 23:19:01,866 ghidriff INFO     FUN_001196a0
+2026-11-26 23:19:01,874 ghidriff INFO     FUN_0011b820
+2026-11-26 23:19:01,882 ghidriff INFO     FUN_0011ba70
+2026-11-26 23:19:01,891 ghidriff INFO     FUN_0011fca0
+2026-11-26 23:19:01,899 ghidriff INFO     FUN_0011fdc0
+2026-11-26 23:19:01,907 ghidriff INFO     FUN_0011c538
+2026-11-26 23:19:01,914 ghidriff INFO     
+modified_new_modified
+2026-11-26 23:19:01,922 ghidriff INFO     nms_tqi9ty25im9edh06k
+2026-11-26 23:19:01,929 ghidriff INFO     nms_eqe86o6d4avejpy
+2026-11-26 23:19:01,936 ghidriff INFO     nms_7exuhja8wx23snmtpb
+2026-11-26 23:19:01,944 ghidriff INFO     nms_9fyttudav9ovsd
+2026-11-26 23:19:01,953 ghidriff INFO     FUN_00108ce0
+2026-11-26 23:19:01,961 ghidriff INFO     FUN_00106ad0
+2026-11-26 23:19:01,968 ghidriff INFO     FUN_001068c0
+2026-11-26 23:19:01,976 ghidriff INFO     nms_r2i1rf
+2026-11-26 23:19:01,983 ghidriff INFO     FUN_00106c70
+2026-11-26 23:19:01,992 ghidriff INFO     nms_gus350
+2026-11-26 23:19:02,000 ghidriff INFO     FUN_00117f50
+2026-11-26 23:19:02,007 ghidriff INFO     FUN_001072f0
+2026-11-26 23:19:02,015 ghidriff INFO     FUN_00117d30
+2026-11-26 23:19:02,024 ghidriff INFO     FUN_00118a00
+2026-11-26 23:19:02,031 ghidriff INFO     FUN_00119cc0
+2026-11-26 23:19:02,037 ghidriff INFO     FUN_00112c60
+2026-11-26 23:19:02,044 ghidriff INFO     FUN_00108c20
+2026-11-26 23:19:02,050 ghidriff INFO     FUN_0011a890
+2026-11-26 23:19:02,057 ghidriff INFO     FUN_00111f90
+2026-11-26 23:19:02,064 ghidriff INFO     FUN_0010ea50
+2026-11-26 23:19:02,070 ghidriff INFO     default
+2026-11-26 23:19:02,077 ghidriff INFO     FUN_001186c0
+2026-11-26 23:19:02,085 ghidriff INFO     FUN_0010c250
+2026-11-26 23:19:02,093 ghidriff INFO     FUN_001258e0
+2026-11-26 23:19:02,100 ghidriff INFO     FUN_00125720
+2026-11-26 23:19:02,108 ghidriff INFO     nms_9fyttudav9ovsd
+2026-11-26 23:19:02,115 ghidriff INFO     FUN_0010ee18
+2026-11-26 23:19:02,123 ghidriff INFO     FUN_001046f0
+2026-11-26 23:19:02,130 ghidriff INFO     FUN_00104710
+2026-11-26 23:19:02,138 ghidriff INFO     FUN_00104784
+2026-11-26 23:19:02,146 ghidriff INFO     FUN_001047f0
+2026-11-26 23:19:02,154 ghidriff INFO     FUN_00121660
+2026-11-26 23:19:02,161 ghidriff INFO     FUN_00124430
+2026-11-26 23:19:02,169 ghidriff INFO     FUN_00125240
+2026-11-26 23:19:02,177 ghidriff INFO     FUN_00105160
+2026-11-26 23:19:02,186 ghidriff INFO     FUN_001053a0
+2026-11-26 23:19:02,194 ghidriff INFO     FUN_00105510
+2026-11-26 23:19:02,202 ghidriff INFO     FUN_001063a0
+2026-11-26 23:19:02,208 ghidriff INFO     FUN_00106420
+2026-11-26 23:19:02,217 ghidriff INFO     FUN_00106e80
+2026-11-26 23:19:02,224 ghidriff INFO     FUN_00106eb0
+2026-11-26 23:19:02,232 ghidriff INFO     FUN_00107070
+2026-11-26 23:19:02,240 ghidriff INFO     FUN_00107610
+2026-11-26 23:19:02,248 ghidriff INFO     FUN_00107670
+2026-11-26 23:19:02,256 ghidriff INFO     FUN_00108770
+2026-11-26 23:19:02,264 ghidriff INFO     FUN_00108f40
+2026-11-26 23:19:02,272 ghidriff INFO     FUN_001093a0
+2026-11-26 23:19:02,279 ghidriff INFO     FUN_001097b0
+2026-11-26 23:19:02,287 ghidriff INFO     FUN_00109c90
+2026-11-26 23:19:02,294 ghidriff INFO     FUN_0010a550
+2026-11-26 23:19:02,303 ghidriff INFO     FUN_0010b240
+2026-11-26 23:19:02,312 ghidriff INFO     FUN_0010b730
+2026-11-26 23:19:02,320 ghidriff INFO     FUN_0010c5a0
+2026-11-26 23:19:02,329 ghidriff INFO     FUN_0010cb80
+2026-11-26 23:19:02,337 ghidriff INFO     FUN_0010d0d0
+2026-11-26 23:19:02,347 ghidriff INFO     FUN_0010d210
+2026-11-26 23:19:02,356 ghidriff INFO     FUN_0010d450
+2026-11-26 23:19:02,364 ghidriff INFO     FUN_0010d590
+2026-11-26 23:19:02,374 ghidriff INFO     FUN_0010d9e0
+2026-11-26 23:19:02,382 ghidriff INFO     FUN_0010df50
+2026-11-26 23:19:02,390 ghidriff INFO     FUN_0010e040
+2026-11-26 23:19:02,398 ghidriff INFO     FUN_0010e160
+2026-11-26 23:19:02,408 ghidriff INFO     FUN_0010e3c0
+2026-11-26 23:19:02,416 ghidriff INFO     FUN_0010e4a0
+2026-11-26 23:19:02,426 ghidriff INFO     FUN_0010e540
+2026-11-26 23:19:02,434 ghidriff INFO     FUN_00111de0
+2026-11-26 23:19:02,443 ghidriff INFO     FUN_00112220
+2026-11-26 23:19:02,451 ghidriff INFO     FUN_001123a0
+2026-11-26 23:19:02,459 ghidriff INFO     FUN_00112440
+2026-11-26 23:19:02,468 ghidriff INFO     FUN_00112620
+2026-11-26 23:19:02,477 ghidriff INFO     FUN_00112a60
+2026-11-26 23:19:02,489 ghidriff INFO     FUN_00112c00
+2026-11-26 23:19:02,498 ghidriff INFO     FUN_00112d60
+2026-11-26 23:19:02,507 ghidriff INFO     FUN_00112ec0
+2026-11-26 23:19:02,517 ghidriff INFO     FUN_00113240
+2026-11-26 23:19:02,524 ghidriff INFO     FUN_00113330
+2026-11-26 23:19:02,531 ghidriff INFO     FUN_001137a0
+2026-11-26 23:19:02,538 ghidriff INFO     FUN_00113b40
+2026-11-26 23:19:02,545 ghidriff INFO     FUN_00113c00
+2026-11-26 23:19:02,553 ghidriff INFO     FUN_00114310
+2026-11-26 23:19:02,560 ghidriff INFO     FUN_001148d0
+2026-11-26 23:19:02,569 ghidriff INFO     FUN_00114e90
+2026-11-26 23:19:02,577 ghidriff INFO     FUN_00114f60
+2026-11-26 23:19:02,584 ghidriff INFO     FUN_00115c70
+2026-11-26 23:19:02,591 ghidriff INFO     FUN_00116180
+2026-11-26 23:19:02,598 ghidriff INFO     FUN_00116900
+2026-11-26 23:19:02,606 ghidriff INFO     FUN_00116a00
+2026-11-26 23:19:02,613 ghidriff INFO     FUN_00116b70
+2026-11-26 23:19:02,622 ghidriff INFO     FUN_00117b00
+2026-11-26 23:19:02,630 ghidriff INFO     FUN_00118200
+2026-11-26 23:19:02,637 ghidriff INFO     FUN_00118260
+2026-11-26 23:19:02,644 ghidriff INFO     FUN_00118730
+2026-11-26 23:19:02,652 ghidriff INFO     FUN_00119800
+2026-11-26 23:19:02,659 ghidriff INFO     FUN_00119980
+2026-11-26 23:19:02,667 ghidriff INFO     FUN_0011a000
+2026-11-26 23:19:02,676 ghidriff INFO     FUN_0011cbb0
+2026-11-26 23:19:02,683 ghidriff INFO     FUN_0011ceb0
+2026-11-26 23:19:02,690 ghidriff INFO     FUN_0011d460
+2026-11-26 23:19:02,697 ghidriff INFO     FUN_0011e0c0
+2026-11-26 23:19:02,705 ghidriff INFO     FUN_0011e280
+2026-11-26 23:19:02,714 ghidriff INFO     FUN_0011e450
+2026-11-26 23:19:02,721 ghidriff INFO     FUN_0011ea90
+2026-11-26 23:19:02,732 ghidriff INFO     FUN_0011f0d0
+2026-11-26 23:19:02,741 ghidriff INFO     FUN_0011f2d0
+2026-11-26 23:19:02,759 ghidriff INFO     FUN_0011f440
+2026-11-26 23:19:02,770 ghidriff INFO     FUN_0011fb20
+2026-11-26 23:19:02,780 ghidriff INFO     FUN_0011fc20
+2026-11-26 23:19:02,787 ghidriff INFO     FUN_00121a60
+2026-11-26 23:19:02,797 ghidriff INFO     FUN_00121ce0
+2026-11-26 23:19:02,805 ghidriff INFO     FUN_001223e0
+2026-11-26 23:19:02,814 ghidriff INFO     FUN_00122830
+2026-11-26 23:19:02,822 ghidriff INFO     FUN_00122a90
+2026-11-26 23:19:02,831 ghidriff INFO     FUN_00124470
+2026-11-26 23:19:02,839 ghidriff INFO     FUN_001248d0
+2026-11-26 23:19:02,849 ghidriff INFO     FUN_001248f0
+2026-11-26 23:19:02,856 ghidriff INFO     FUN_00124ce0
+2026-11-26 23:19:02,865 ghidriff INFO     FUN_00125190
+2026-11-26 23:19:02,873 ghidriff INFO     FUN_00125660
+2026-11-26 23:19:02,880 ghidriff INFO     FUN_00125e70
+2026-11-26 23:19:02,888 ghidriff INFO     FUN_001279d0
+2026-11-26 23:19:02,896 ghidriff INFO     FUN_00127a40
+2026-11-26 23:19:02,904 ghidriff INFO     FUN_00127bd0
+2026-11-26 23:19:02,912 ghidriff INFO     FUN_00128120
+2026-11-26 23:19:02,919 ghidriff INFO     FUN_00129190
+2026-11-26 23:19:02,929 ghidriff INFO     FUN_001297d0
+2026-11-26 23:19:02,939 ghidriff INFO     FUN_001299e0
+2026-11-26 23:19:02,947 ghidriff INFO     FUN_00129f00
+2026-11-26 23:19:02,956 ghidriff INFO     FUN_0012a0a0
+2026-11-26 23:19:02,964 ghidriff INFO     FUN_0012bb70
+2026-11-26 23:19:02,971 ghidriff INFO     FUN_0010a990
+2026-11-26 23:19:02,979 ghidriff INFO     FUN_00116d00
+2026-11-26 23:19:02,988 ghidriff INFO     FUN_0011fae0
+2026-11-26 23:19:02,996 ghidriff INFO     FUN_0010ad80
+2026-11-26 23:19:03,004 ghidriff INFO     FUN_00116940
+2026-11-26 23:19:03,012 ghidriff INFO     FUN_00116a90
+2026-11-26 23:19:03,019 ghidriff INFO     FUN_0011fd00
+2026-11-26 23:19:03,026 ghidriff INFO     FUN_001262d0
+2026-11-26 23:19:03,035 ghidriff INFO     
+Matching functions...
+2026-11-26 23:19:03,043 ghidriff INFO     FullName + Paramcount nms_tqi9ty25im9edh06k nms_tqi9ty25im9edh06k
+2026-11-26 23:19:03,050 ghidriff INFO     FullName + Paramcount nms_r2i1rf nms_r2i1rf
+2026-11-26 23:19:03,058 ghidriff INFO     FullName + Paramcount nms_gus350 nms_gus350
+2026-11-26 23:19:03,068 ghidriff INFO     FullName + Paramcount nms_eqe86o6d4avejpy nms_eqe86o6d4avejpy
+2026-11-26 23:19:03,077 ghidriff INFO     FullName + Paramcount nms_7exuhja8wx23snmtpb nms_7exuhja8wx23snmtpb
+2026-11-26 23:19:03,226 ghidriff INFO     Deleted func found: _INIT_1
+2026-11-26 23:19:03,235 ghidriff INFO     Deleted func found: (17, 4, 55, 0, '1fd94c5d8330ae4884c5a66682fc3ed795ee333493e80084ae7f25b3e4ee306e')
+2026-11-26 23:19:03,252 ghidriff INFO     Deleted func found: FUN_0010a870
+2026-11-26 23:19:03,260 ghidriff INFO     Deleted func found: (47, 3, 138, 0, '26c4842d299acd9d117a257ec889850e076b37bd72fb94c0595ae8ad07db2131')
+2026-11-26 23:19:03,274 ghidriff INFO     Deleted func found: FUN_0010bdd0
+2026-11-26 23:19:03,282 ghidriff INFO     Deleted func found: (76, 4, 218, 0, '77ec46ab19c3e3aceb776ecb7e89711cb456fde9a428dc866da6616f78c787e5')
+2026-11-26 23:19:03,295 ghidriff INFO     Deleted func found: FUN_001140d0
+2026-11-26 23:19:03,303 ghidriff INFO     Deleted func found: (110, 3, 490, 0, '9a6997e995f2da213a6890b9153d2802efb9e0f0d49c1f694a1ad2d564ba9dd6')
+2026-11-26 23:19:03,318 ghidriff INFO     Deleted func found: FUN_00115be0
+2026-11-26 23:19:03,326 ghidriff INFO     Deleted func found: (151, 4, 657, 0, '2ef0284d69327c696a99d6294383aaaafc29819dfc3f293aab1a8c901f3460dc')
+2026-11-26 23:19:03,341 ghidriff INFO     Deleted func found: FUN_00117190
+2026-11-26 23:19:03,351 ghidriff INFO     Deleted func found: (87, 4, 329, 0, '2b42fdcf9045d78d37092f248aee1403796f9f475d7af99db96ff0241399db1d')
+2026-11-26 23:19:03,367 ghidriff INFO     Deleted func found: FUN_001174c0
+2026-11-26 23:19:03,378 ghidriff INFO     Deleted func found: (120, 4, 490, 0, '134b7a7e757c587ee27bc233249c19603b9ddf440aa866beb0af66b57c3be07d')
+2026-11-26 23:19:03,401 ghidriff INFO     Deleted func found: FUN_00117ec0
+2026-11-26 23:19:03,408 ghidriff INFO     Deleted func found: (707, 4, 3041, 0, '942edfee9174e12d00fc6ded2c0e64607f626e611b9ff0a8e0c2bc388867baf5')
+2026-11-26 23:19:03,429 ghidriff INFO     Deleted func found: FUN_00118b30
+2026-11-26 23:19:03,437 ghidriff INFO     Deleted func found: (152, 4, 663, 0, 'ad245b2d7d0ea8fe7bef7fdca8343094ba71bef775235b5cc2297cada9baa3c1')
+2026-11-26 23:19:03,453 ghidriff INFO     Deleted func found: FUN_001195d0
+2026-11-26 23:19:03,462 ghidriff INFO     Deleted func found: (61, 6, 200, 0, '1c64a926633f480b9db0f63b40bb0bbb137ec49986638c09497e302740b1b7e0')
+2026-11-26 23:19:03,549 ghidriff INFO     Deleted func found: FUN_001196a0
+2026-11-26 23:19:03,557 ghidriff INFO     Deleted func found: (1866, 3, 8409, 0, '8abf4fcb9b97bee5ad25088d7ee69733b5895c22224fbd41bb94f825eb1b20b5')
+2026-11-26 23:19:03,575 ghidriff INFO     Deleted func found: FUN_0011b820
+2026-11-26 23:19:03,583 ghidriff INFO     Deleted func found: (131, 5, 584, 0, '35824f3aee28fe5a6f71f324b317f44475447bcf1c2022867eeabdd73bc707ff')
+2026-11-26 23:19:03,629 ghidriff INFO     Deleted func found: FUN_0011ba70
+2026-11-26 23:19:03,637 ghidriff INFO     Deleted func found: (3427, 6, 13813, 0, '54605ebff521985c792659e10acb38dacd000186b63736568711a64a475ffa60')
+2026-11-26 23:19:03,649 ghidriff INFO     Deleted func found: FUN_0011fca0
+2026-11-26 23:19:03,657 ghidriff INFO     Deleted func found: (7, 3, 23, 0, '219fddb3dbf0644374240119a5a3cd5c2f3a235a7ef50fddc208b31526b6c878')
+2026-11-26 23:19:03,673 ghidriff INFO     Deleted func found: FUN_0011fdc0
+2026-11-26 23:19:03,683 ghidriff INFO     Deleted func found: (199, 4, 766, 0, '9c3e1064613984d05a73bed1b604db30bb3c413f4a504a1e92b93381ec8adf1d')
+2026-11-26 23:19:03,696 ghidriff INFO     Deleted func found: FUN_0011c538
+2026-11-26 23:19:03,704 ghidriff INFO     Deleted func found: (56, 80, 282, 0, '287964c3611fcf0b9f1af34cc2ffbbe2e8c9987e0b157ba00fe3c44ba97becee')
+2026-11-26 23:19:03,723 ghidriff INFO     Added func found: nms_9fyttudav9ovsd
+2026-11-26 23:19:03,732 ghidriff INFO     Added func found: FUN_00108ce0
+2026-11-26 23:19:03,740 ghidriff INFO     Added func found: FUN_00106ad0
+2026-11-26 23:19:03,748 ghidriff INFO     Added func found: FUN_001068c0
+2026-11-26 23:19:03,757 ghidriff INFO     Added func found: FUN_00106c70
+2026-11-26 23:19:03,766 ghidriff INFO     Added func found: FUN_00117f50
+2026-11-26 23:19:03,775 ghidriff INFO     Added func found: FUN_001072f0
+2026-11-26 23:19:03,784 ghidriff INFO     Added func found: FUN_00117d30
+2026-11-26 23:19:03,793 ghidriff INFO     Added func found: FUN_00118a00
+2026-11-26 23:19:03,802 ghidriff INFO     Added func found: FUN_00119cc0
+2026-11-26 23:19:03,809 ghidriff INFO     Added func found: FUN_00112c60
+2026-11-26 23:19:03,819 ghidriff INFO     Added func found: FUN_00108c20
+2026-11-26 23:19:03,828 ghidriff INFO     Added func found: FUN_0011a890
+2026-11-26 23:19:03,837 ghidriff INFO     Added func found: FUN_00111f90
+2026-11-26 23:19:03,847 ghidriff INFO     Added func found: FUN_0010ea50
+2026-11-26 23:19:03,855 ghidriff INFO     Added func found: default
+2026-11-26 23:19:03,864 ghidriff INFO     Added func found: FUN_001186c0
+2026-11-26 23:19:03,873 ghidriff INFO     Added func found: FUN_0010c250
+2026-11-26 23:19:03,881 ghidriff INFO     Added func found: FUN_001258e0
+2026-11-26 23:19:03,890 ghidriff INFO     Added func found: FUN_00125720
+2026-11-26 23:19:03,898 ghidriff INFO     Added func found: nms_9fyttudav9ovsd
+2026-11-26 23:19:03,907 ghidriff INFO     Added func found: FUN_0010ee18
+2026-11-26 23:19:03,916 ghidriff INFO     Added func found: FUN_001046f0
+2026-11-26 23:19:03,925 ghidriff INFO     direct getsymbol match FUN_00104710 FUN_00104710
+2026-11-26 23:19:03,933 ghidriff INFO     Added func found: FUN_00104784
+2026-11-26 23:19:03,942 ghidriff INFO     Added func found: FUN_001047f0
+2026-11-26 23:19:03,951 ghidriff INFO     direct getsymbol match FUN_00121660 FUN_00121660
+2026-11-26 23:19:03,959 ghidriff INFO     Added func found: FUN_00124430
+2026-11-26 23:19:03,967 ghidriff INFO     Added func found: FUN_00125240
+2026-11-26 23:19:03,976 ghidriff INFO     Added func found: FUN_00105160
+2026-11-26 23:19:03,985 ghidriff INFO     Added func found: FUN_001053a0
+2026-11-26 23:19:03,994 ghidriff INFO     Added func found: FUN_00105510
+2026-11-26 23:19:04,004 ghidriff INFO     Added func found: FUN_001063a0
+2026-11-26 23:19:04,012 ghidriff INFO     Added func found: FUN_00106420
+2026-11-26 23:19:04,020 ghidriff INFO     Added func found: FUN_00106e80
+2026-11-26 23:19:04,028 ghidriff INFO     Added func found: FUN_00106eb0
+2026-11-26 23:19:04,037 ghidriff INFO     Added func found: FUN_00107070
+2026-11-26 23:19:04,045 ghidriff INFO     Added func found: FUN_00107610
+2026-11-26 23:19:04,053 ghidriff INFO     Added func found: FUN_00107670
+2026-11-26 23:19:04,061 ghidriff INFO     Added func found: FUN_00108770
+2026-11-26 23:19:04,069 ghidriff INFO     Added func found: FUN_00108f40
+2026-11-26 23:19:04,077 ghidriff INFO     Added func found: FUN_001093a0
+2026-11-26 23:19:04,086 ghidriff INFO     Added func found: FUN_001097b0
+2026-11-26 23:19:04,094 ghidriff INFO     Added func found: FUN_00109c90
+2026-11-26 23:19:04,102 ghidriff INFO     Added func found: FUN_0010a550
+2026-11-26 23:19:04,111 ghidriff INFO     Added func found: FUN_0010b240
+2026-11-26 23:19:04,120 ghidriff INFO     Added func found: FUN_0010b730
+2026-11-26 23:19:04,130 ghidriff INFO     direct getsymbol match FUN_0010c5a0 FUN_0010c5a0
+2026-11-26 23:19:04,138 ghidriff INFO     Added func found: FUN_0010cb80
+2026-11-26 23:19:04,147 ghidriff INFO     Added func found: FUN_0010d0d0
+2026-11-26 23:19:04,157 ghidriff INFO     Added func found: FUN_0010d210
+2026-11-26 23:19:04,166 ghidriff INFO     Added func found: FUN_0010d450
+2026-11-26 23:19:04,175 ghidriff INFO     Added func found: FUN_0010d590
+2026-11-26 23:19:04,184 ghidriff INFO     Added func found: FUN_0010d9e0
+2026-11-26 23:19:04,193 ghidriff INFO     Added func found: FUN_0010df50
+2026-11-26 23:19:04,203 ghidriff INFO     Added func found: FUN_0010e040
+2026-11-26 23:19:04,212 ghidriff INFO     Added func found: FUN_0010e160
+2026-11-26 23:19:04,222 ghidriff INFO     Added func found: FUN_0010e3c0
+2026-11-26 23:19:04,230 ghidriff INFO     Added func found: FUN_0010e4a0
+2026-11-26 23:19:04,240 ghidriff INFO     Added func found: FUN_0010e540
+2026-11-26 23:19:04,249 ghidriff INFO     Added func found: FUN_00111de0
+2026-11-26 23:19:04,259 ghidriff INFO     Added func found: FUN_00112220
+2026-11-26 23:19:04,269 ghidriff INFO     Added func found: FUN_001123a0
+2026-11-26 23:19:04,280 ghidriff INFO     Added func found: FUN_00112440
+2026-11-26 23:19:04,289 ghidriff INFO     Added func found: FUN_00112620
+2026-11-26 23:19:04,297 ghidriff INFO     Added func found: FUN_00112a60
+2026-11-26 23:19:04,305 ghidriff INFO     Added func found: FUN_00112c00
+2026-11-26 23:19:04,315 ghidriff INFO     Added func found: FUN_00112d60
+2026-11-26 23:19:04,324 ghidriff INFO     Added func found: FUN_00112ec0
+2026-11-26 23:19:04,334 ghidriff INFO     Added func found: FUN_00113240
+2026-11-26 23:19:04,344 ghidriff INFO     Added func found: FUN_00113330
+2026-11-26 23:19:04,352 ghidriff INFO     Added func found: FUN_001137a0
+2026-11-26 23:19:04,362 ghidriff INFO     Added func found: FUN_00113b40
+2026-11-26 23:19:04,371 ghidriff INFO     Added func found: FUN_00113c00
+2026-11-26 23:19:04,381 ghidriff INFO     Added func found: FUN_00114310
+2026-11-26 23:19:04,391 ghidriff INFO     Added func found: FUN_001148d0
+2026-11-26 23:19:04,400 ghidriff INFO     Added func found: FUN_00114e90
+2026-11-26 23:19:04,410 ghidriff INFO     Added func found: FUN_00114f60
+2026-11-26 23:19:04,419 ghidriff INFO     Added func found: FUN_00115c70
+2026-11-26 23:19:04,429 ghidriff INFO     Added func found: FUN_00116180
+2026-11-26 23:19:04,438 ghidriff INFO     Added func found: FUN_00116900
+2026-11-26 23:19:04,446 ghidriff INFO     direct getsymbol match FUN_00116a00 FUN_00116a00
+2026-11-26 23:19:04,454 ghidriff INFO     Added func found: FUN_00116b70
+2026-11-26 23:19:04,463 ghidriff INFO     Added func found: FUN_00117b00
+2026-11-26 23:19:04,473 ghidriff INFO     Added func found: FUN_00118200
+2026-11-26 23:19:04,482 ghidriff INFO     Added func found: FUN_00118260
+2026-11-26 23:19:04,491 ghidriff INFO     Added func found: FUN_00118730
+2026-11-26 23:19:04,501 ghidriff INFO     Added func found: FUN_00119800
+2026-11-26 23:19:04,510 ghidriff INFO     Added func found: FUN_00119980
+2026-11-26 23:19:04,522 ghidriff INFO     Added func found: FUN_0011a000
+2026-11-26 23:19:04,530 ghidriff INFO     Added func found: FUN_0011cbb0
+2026-11-26 23:19:04,539 ghidriff INFO     Added func found: FUN_0011ceb0
+2026-11-26 23:19:04,552 ghidriff INFO     Added func found: FUN_0011d460
+2026-11-26 23:19:04,562 ghidriff INFO     Added func found: FUN_0011e0c0
+2026-11-26 23:19:04,571 ghidriff INFO     Added func found: FUN_0011e280
+2026-11-26 23:19:04,581 ghidriff INFO     Added func found: FUN_0011e450
+2026-11-26 23:19:04,592 ghidriff INFO     Added func found: FUN_0011ea90
+2026-11-26 23:19:04,603 ghidriff INFO     Added func found: FUN_0011f0d0
+2026-11-26 23:19:04,612 ghidriff INFO     direct getsymbol match FUN_0011f2d0 FUN_0011f2d0
+2026-11-26 23:19:04,622 ghidriff INFO     Added func found: FUN_0011f440
+2026-11-26 23:19:04,639 ghidriff INFO     Added func found: FUN_0011fb20
+2026-11-26 23:19:04,650 ghidriff INFO     Added func found: FUN_0011fc20
+2026-11-26 23:19:04,661 ghidriff INFO     Added func found: FUN_00121a60
+2026-11-26 23:19:04,669 ghidriff INFO     Added func found: FUN_00121ce0
+2026-11-26 23:19:04,680 ghidriff INFO     Added func found: FUN_001223e0
+2026-11-26 23:19:04,689 ghidriff INFO     Added func found: FUN_00122830
+2026-11-26 23:19:04,699 ghidriff INFO     Added func found: FUN_00122a90
+2026-11-26 23:19:04,711 ghidriff INFO     Added func found: FUN_00124470
+2026-11-26 23:19:04,720 ghidriff INFO     Added func found: FUN_001248d0
+2026-11-26 23:19:04,729 ghidriff INFO     Added func found: FUN_001248f0
+2026-11-26 23:19:04,737 ghidriff INFO     Added func found: FUN_00124ce0
+2026-11-26 23:19:04,746 ghidriff INFO     Added func found: FUN_00125190
+2026-11-26 23:19:04,756 ghidriff INFO     Added func found: FUN_00125660
+2026-11-26 23:19:04,765 ghidriff INFO     Added func found: FUN_00125e70
+2026-11-26 23:19:04,775 ghidriff INFO     Added func found: FUN_001279d0
+2026-11-26 23:19:04,785 ghidriff INFO     Added func found: FUN_00127a40
+2026-11-26 23:19:04,794 ghidriff INFO     Added func found: FUN_00127bd0
+2026-11-26 23:19:04,803 ghidriff INFO     Added func found: FUN_00128120
+2026-11-26 23:19:04,812 ghidriff INFO     Added func found: FUN_00129190
+2026-11-26 23:19:04,822 ghidriff INFO     Added func found: FUN_001297d0
+2026-11-26 23:19:04,832 ghidriff INFO     Added func found: FUN_001299e0
+2026-11-26 23:19:04,840 ghidriff INFO     Added func found: FUN_00129f00
+2026-11-26 23:19:04,850 ghidriff INFO     Added func found: FUN_0012a0a0
+2026-11-26 23:19:04,859 ghidriff INFO     Added func found: FUN_0012bb70
+2026-11-26 23:19:04,868 ghidriff INFO     Added func found: FUN_0010a990
+2026-11-26 23:19:04,877 ghidriff INFO     Added func found: FUN_00116d00
+2026-11-26 23:19:04,885 ghidriff INFO     Added func found: FUN_0011fae0
+2026-11-26 23:19:04,894 ghidriff INFO     Added func found: FUN_0010ad80
+2026-11-26 23:19:04,902 ghidriff INFO     Added func found: FUN_00116940
+2026-11-26 23:19:04,910 ghidriff INFO     Added func found: FUN_00116a90
+2026-11-26 23:19:04,918 ghidriff INFO     Added func found: FUN_0011fd00
+2026-11-26 23:19:04,926 ghidriff INFO     Added func found: FUN_001262d0
+2026-11-26 23:19:04,934 ghidriff INFO     21
+2026-11-26 23:19:04,941 ghidriff INFO     137
+2026-11-26 23:19:04,950 ghidriff INFO     Generating matches json...
+2026-11-26 23:19:04,958 ghidriff INFO     Deduping symbols and functions...
+2026-11-26 23:19:04,990 ghidriff INFO     Sorting symbols and strings...
+2026-11-26 23:19:04,999 ghidriff INFO     Sorting functions...
+2026-11-26 23:19:05,008 ghidriff INFO     Starting esym lookups for 306 symbols using 32 threads
+2026-11-26 23:19:06,146 ghidriff INFO     Completed 16 at 5%
+2026-11-26 23:19:06,755 ghidriff INFO     Completed 32 at 10%
+2026-11-26 23:19:07,351 ghidriff INFO     Completed 48 at 15%
+2026-11-26 23:19:07,937 ghidriff INFO     Completed 64 at 20%
+2026-11-26 23:19:08,594 ghidriff INFO     Completed 80 at 26%
+2026-11-26 23:19:09,513 ghidriff INFO     Completed 96 at 31%
+2026-11-26 23:19:10,252 ghidriff INFO     Completed 112 at 36%
+2026-11-26 23:19:10,504 ghidriff INFO     Completed 128 at 41%
+2026-11-26 23:19:10,563 ghidriff INFO     Completed 144 at 47%
+2026-11-26 23:19:10,615 ghidriff INFO     Completed 160 at 52%
+2026-11-26 23:19:10,668 ghidriff INFO     Completed 176 at 57%
+2026-11-26 23:19:10,712 ghidriff INFO     Completed 192 at 62%
+2026-11-26 23:19:10,768 ghidriff INFO     Completed 208 at 67%
+2026-11-26 23:19:10,890 ghidriff INFO     Completed 224 at 73%
+2026-11-26 23:19:10,984 ghidriff INFO     Completed 240 at 78%
+2026-11-26 23:19:11,119 ghidriff INFO     Completed 256 at 83%
+2026-11-26 23:19:11,517 ghidriff INFO     Completed 272 at 88%
+2026-11-26 23:19:13,518 ghidriff INFO     Completed 288 at 94%
+2026-11-26 23:19:17,282 ghidriff INFO     Completed 304 at 99%
+2026-11-26 23:19:19,150 ghidriff WARNING  Code diff type not appended for nms_7exuhja8wx23snmtpb due to jumptable decomp issue
+2026-11-26 23:19:19,170 ghidriff WARNING  Code diff type not appended for nms_gus350 due to jumptable decomp issue
+2026-11-26 23:19:19,267 ghidriff INFO     Finished diffing old program: libNacreMesh-A.so
+2026-11-26 23:19:19,276 ghidriff INFO     Finished diffing program: libNacreMesh-B.so

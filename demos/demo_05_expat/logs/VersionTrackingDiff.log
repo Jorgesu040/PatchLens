@@ -1,0 +1,2265 @@
+2026-11-26 22:00:04,920 ghidriff INFO     Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/logs/VersionTrackingDiff.log 20
+2026-11-26 22:00:04,922 ghidriff INFO     Starting Ghidra...
+2026-11-26 22:00:07 INFO  (LoggingInitialization) Using log config file: jar:file:/home/usuario/PatchLens/ghidra_12.0.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-26 22:00:07 INFO  (LoggingInitialization) Using log file: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/logs/VersionTrackingDiff.log  
+2026-11-26 22:00:07 INFO  (Preferences) Loading user preferences: /home/usuario/.config/ghidra/ghidra_12.0.4_PUBLIC/preferences  
+2026-11-26 22:00:07 INFO  (Preferences) Loading previous preferences: /home/usuario/.config/ghidra/ghidra_12.2_PUBLIC/preferences  
+2026-11-26 22:00:07 INFO  (ClassSearcher) Searching for classes...  
+2026-11-26 22:00:09 INFO  (ClassSearcher) Class search complete (1609 ms)  
+2026-11-26 22:00:09 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-26 22:00:09 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-26 22:00:09 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-11-26 22:00:09 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-26 22:00:09,556 ghidriff INFO     GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC
+2026-11-26 22:00:09,568 ghidriff INFO     GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC
+2026-11-26 22:00:09,571 ghidriff INFO     Engine Args:
+2026-11-26 22:00:09,572 ghidriff INFO     	old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/old/xmlwf-2.4.8']
+2026-11-26 22:00:09,572 ghidriff INFO     	new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/new/xmlwf-2.4.9']]
+2026-11-26 22:00:09,573 ghidriff INFO     	engine:             VersionTrackingDiff
+2026-11-26 22:00:09,574 ghidriff INFO     	output_path:        ghidriffs
+2026-11-26 22:00:09,575 ghidriff INFO     	summary:            False
+2026-11-26 22:00:09,576 ghidriff INFO     	project_location:   ghidra_projects
+2026-11-26 22:00:09,576 ghidriff INFO     	project_name:       ghidriff
+2026-11-26 22:00:09,577 ghidriff INFO     	symbols_path:       symbols
+2026-11-26 22:00:09,579 ghidriff INFO     	gzfs_path:          gzfs
+2026-11-26 22:00:09,579 ghidriff INFO     	base_address:       None
+2026-11-26 22:00:09,581 ghidriff INFO     	program_options:    None
+2026-11-26 22:00:09,581 ghidriff INFO     	threaded:           True
+2026-11-26 22:00:09,582 ghidriff INFO     	force_analysis:     False
+2026-11-26 22:00:09,583 ghidriff INFO     	force_diff:         False
+2026-11-26 22:00:09,584 ghidriff INFO     	no_symbols:         False
+2026-11-26 22:00:09,585 ghidriff INFO     	log_level:          INFO
+2026-11-26 22:00:09,586 ghidriff INFO     	file_log_level:     INFO
+2026-11-26 22:00:09,587 ghidriff INFO     	log_path:           ghidriff.log
+2026-11-26 22:00:09,588 ghidriff INFO     	va:                 False
+2026-11-26 22:00:09,589 ghidriff INFO     	min_func_len:       10
+2026-11-26 22:00:09,590 ghidriff INFO     	use_calling_counts: False
+2026-11-26 22:00:09,591 ghidriff INFO     	gdt:                []
+2026-11-26 22:00:09,591 ghidriff INFO     	bsim:               True
+2026-11-26 22:00:09,592 ghidriff INFO     	bsim_full:          True
+2026-11-26 22:00:09,594 ghidriff INFO     	max_ram_percent:    60.0
+2026-11-26 22:00:09,596 ghidriff INFO     	print_flags:        False
+2026-11-26 22:00:09,598 ghidriff INFO     	jvm_args:           []
+2026-11-26 22:00:09,599 ghidriff INFO     	decompiler_timeout: 60
+2026-11-26 22:00:09,600 ghidriff INFO     	side_by_side:       False
+2026-11-26 22:00:09,602 ghidriff INFO     	max_section_funcs:  200
+2026-11-26 22:00:09,603 ghidriff INFO     	md_title:           None
+2026-11-26 22:00:09,644 ghidriff INFO     Setting Up Ghidra Project...
+2026-11-26 22:00:09 INFO  (DefaultProject) Creating project: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/ghidra/ghidra  
+2026-11-26 22:00:09,923 ghidriff INFO     Created project: ghidra
+2026-11-26 22:00:09,925 ghidriff INFO     Project Location: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/ghidra/
+2026-11-26 22:00:09,944 ghidriff INFO     Importing @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/old/xmlwf-2.4.8 as xmlwf-2.4.8-560a2b
+2026-11-26 22:00:11 INFO  (ProgramLoader) Using Loader: Executable and Linking Format (ELF)  
+2026-11-26 22:00:11 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:64:default:gcc  
+2026-11-26 22:00:11 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib/x86_64-linux-gnu/jni, /usr/lib/x86_64-linux-gnu, /usr/lib/jni]  
+2026-11-26 22:00:12 DEBUG (ElfHeader) Elf symbol table section .dynsym linked to string table section .dynstr  
+2026-11-26 22:00:12 DEBUG (ElfHeader) Elf symbol table section .symtab linked to string table section .strtab  
+2026-11-26 22:00:12 DEBUG (ElfHeader) Elf relocation table section .rela.dyn linked to symbol table section .dynsym affecting PT_LOAD  
+2026-11-26 22:00:12 DEBUG (ElfHeader) Elf relocation table section .rela.plt linked to symbol table section .dynsym affecting .got  
+2026-11-26 22:00:12 DEBUG (ElfProgramBuilder) Discarding 24-byte alignment/filler segment_5.6 at 00131fe8  
+2026-11-26 22:00:12 DEBUG (ElfProgramBuilder) Discarding 2-byte alignment/filler segment_4.2 at 0012b462  
+2026-11-26 22:00:12 DEBUG (ElfProgramBuilder) Discarding 5-byte alignment/filler segment_3.2 at 0010401b  
+2026-11-26 22:00:12 DEBUG (ElfProgramBuilder) Discarding 2-byte alignment/filler segment_3.7 at 00125a9e  
+2026-11-26 22:00:12 DEBUG (ElfProgramBuilder) Discarding 4-byte alignment/filler segment_2.3 at 00100334  
+2026-11-26 22:00:12 DEBUG (ElfProgramBuilder) Discarding 4-byte alignment/filler segment_2.7 at 001003ac  
+2026-11-26 22:00:12 DEBUG (ElfProgramBuilder) Discarding 4-byte alignment/filler segment_2.9 at 0010064c  
+2026-11-26 22:00:12 DEBUG (ElfProgramBuilder) Discarding 2-byte alignment/filler segment_2.13 at 00101b06  
+2026-11-26 22:00:13 INFO  (ProgramLoader) Additional info:
+Loading file://@@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/old/xmlwf-2.4.8?MD5=1ab90d1b0b207e356de2951bf493961f...
+ELF Relocation Failure: R_X86_64_COPY (5, 0x5) at 00132020 (Symbol = stdout) - Runtime copy not supported (8-bytes)
+ELF Relocation Failure: R_X86_64_COPY (5, 0x5) at 00132040 (Symbol = stderr) - Runtime copy not supported (8-bytes)
+Setting block .init_array to read-only
+Setting block .fini_array to read-only
+Setting block .data.rel.ro to read-only
+Setting block .dynamic to read-only
+------------------------------------------------
+
+Linking the External Programs of 'xmlwf-2.4.8' to imported libraries...
+  [libc.so.6] -> not found in project
+------------------------------------------------
+
+Resolving External Symbols of [/xmlwf-2.4.8] - 39 unresolved symbols, no external libraries configured - skipping
+  
+2026-11-26 22:00:14 INFO  (LocalFileSystem) /xmlwf-2.4.8-560a2b: file created (jorge)  
+2026-11-26 22:00:14,546 ghidriff INFO     Loaded xmlwf-2.4.8 - .ProgramDB
+2026-11-26 22:00:14,552 ghidriff INFO     Image base address: 0x00100000
+2026-11-26 22:00:14,554 ghidriff INFO     Importing @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/new/xmlwf-2.4.9 as xmlwf-2.4.9-09b8fc
+2026-11-26 22:00:14 INFO  (ProgramLoader) Using Loader: Executable and Linking Format (ELF)  
+2026-11-26 22:00:14 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:64:default:gcc  
+2026-11-26 22:00:14 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib/x86_64-linux-gnu/jni, /usr/lib/x86_64-linux-gnu, /usr/lib/jni]  
+2026-11-26 22:00:14 DEBUG (ElfHeader) Elf symbol table section .dynsym linked to string table section .dynstr  
+2026-11-26 22:00:14 DEBUG (ElfHeader) Elf symbol table section .symtab linked to string table section .strtab  
+2026-11-26 22:00:14 DEBUG (ElfHeader) Elf relocation table section .rela.dyn linked to symbol table section .dynsym affecting PT_LOAD  
+2026-11-26 22:00:14 DEBUG (ElfHeader) Elf relocation table section .rela.plt linked to symbol table section .dynsym affecting .got  
+2026-11-26 22:00:14 DEBUG (ElfProgramBuilder) Discarding 24-byte alignment/filler segment_5.6 at 00130fe8  
+2026-11-26 22:00:14 DEBUG (ElfProgramBuilder) Discarding 2-byte alignment/filler segment_4.2 at 0012a462  
+2026-11-26 22:00:14 DEBUG (ElfProgramBuilder) Discarding 5-byte alignment/filler segment_3.2 at 0010301b  
+2026-11-26 22:00:14 DEBUG (ElfProgramBuilder) Discarding 2-byte alignment/filler segment_3.7 at 00124afe  
+2026-11-26 22:00:14 DEBUG (ElfProgramBuilder) Discarding 4-byte alignment/filler segment_2.3 at 00100334  
+2026-11-26 22:00:14 DEBUG (ElfProgramBuilder) Discarding 4-byte alignment/filler segment_2.7 at 001003ac  
+2026-11-26 22:00:14 DEBUG (ElfProgramBuilder) Discarding 4-byte alignment/filler segment_2.9 at 0010040c  
+2026-11-26 22:00:14 DEBUG (ElfProgramBuilder) Discarding 2-byte alignment/filler segment_2.13 at 00100b86  
+2026-11-26 22:00:14 INFO  (ProgramLoader) Additional info:
+Loading file://@@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/new/xmlwf-2.4.9?MD5=2fdd10ccc8d46b34ced68fa128e112bb...
+ELF Relocation Failure: R_X86_64_COPY (5, 0x5) at 00131020 (Symbol = stdout) - Runtime copy not supported (8-bytes)
+ELF Relocation Failure: R_X86_64_COPY (5, 0x5) at 00131040 (Symbol = stderr) - Runtime copy not supported (8-bytes)
+Setting block .init_array to read-only
+Setting block .fini_array to read-only
+Setting block .data.rel.ro to read-only
+Setting block .dynamic to read-only
+------------------------------------------------
+
+Linking the External Programs of 'xmlwf-2.4.9' to imported libraries...
+  [libc.so.6] -> not found in project
+------------------------------------------------
+
+Resolving External Symbols of [/xmlwf-2.4.9] - 39 unresolved symbols, no external libraries configured - skipping
+  
+2026-11-26 22:00:15 INFO  (LocalFileSystem) /xmlwf-2.4.9-09b8fc: file created (jorge)  
+2026-11-26 22:00:15,157 ghidriff INFO     Loaded xmlwf-2.4.9 - .ProgramDB
+2026-11-26 22:00:15,159 ghidriff INFO     Image base address: 0x00100000
+2026-11-26 22:00:15,159 ghidriff INFO     Project Files:
+2026-11-26 22:00:15,165 ghidriff INFO     ghidra:/xmlwf-2.4.8-560a2b
+2026-11-26 22:00:15,167 ghidriff INFO     ghidra:/xmlwf-2.4.9-09b8fc
+2026-11-26 22:00:15,185 ghidriff INFO     Setting up Symbol Server for symbols...
+2026-11-26 22:00:15,187 ghidriff INFO     path: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/ghidra/symbols level: 0
+2026-11-26 22:00:15,242 ghidriff INFO     Symbol Server Configured path: SymbolServerService:
+	symbolStore: LocalSymbolStore: [ rootDir: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/ghidra/symbols, storageLevel: -1],
+	symbolServers:
+		HttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]
+2026-11-26 22:00:15,255 ghidriff WARNING  PDB not found for xmlwf-2.4.8!
+2026-11-26 22:00:15,281 ghidriff WARNING  PDB not found for xmlwf-2.4.9!
+2026-11-26 22:00:15,285 ghidriff INFO     Program: xmlwf-2.4.8-560a2b imported: True has_pdb: False pdb_loaded: False analyzed False
+2026-11-26 22:00:15,287 ghidriff INFO     Program: xmlwf-2.4.9-09b8fc imported: True has_pdb: False pdb_loaded: False analyzed False
+2026-11-26 22:00:15,288 ghidriff INFO     Starting analysis for 2 binaries
+2026-11-26 22:00:15,536 ghidriff INFO     Analyzing: xmlwf-2.4.9 - .ProgramDB
+2026-11-26 22:00:15,650 ghidriff INFO     Analyzing: xmlwf-2.4.8 - .ProgramDB
+2026-11-26 22:00:15,665 ghidriff INFO     Starting Ghidra analysis of xmlwf-2.4.8 - .ProgramDB...
+2026-11-26 22:00:15 INFO  (ExternalDebugFileSectionProvider) DWARF external debug information found: ExternalDebugInfo [filename=null, crc=0, hash=fba07fc38ed29d463d860cb79ca8f8fd875bfe58]  
+2026-11-26 22:00:15 INFO  (DWARFAnalyzer) Unable to find DWARF information, skipping DWARF analysis  
+2026-11-26 22:00:16,197 ghidriff INFO     Starting Ghidra analysis of xmlwf-2.4.9 - .ProgramDB...
+2026-11-26 22:00:18 INFO  (DecompilerSwitchAnalyzer) hit non-returning function, restarting decompiler switch analyzer later  
+2026-11-26 22:00:33 INFO  (PackedDatabaseCache) Packed database cache: /var/tmp/jorge-ghidra/packed-db-cache  
+2026-11-26 22:00:33 DEBUG (PackedDatabaseCache) Using cached packed database: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib_64.gdt  
+2026-11-26 22:00:34 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib_64  
+2026-11-26 22:00:34 INFO  (ExternalSymbolResolverAnalyzer) Resolving External Symbols of [/xmlwf-2.4.8-560a2b] - 42 unresolved symbols, no external libraries configured - skipping  
+2026-11-26 22:00:37 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.360 secs
+    Apply Data Archives                        0.308 secs
+    Call Convention ID                         0.412 secs
+    Call-Fixup Installer                       0.011 secs
+    Create Address Tables                      0.061 secs
+    Create Address Tables - One Time           0.006 secs
+    Create Function                            0.016 secs
+    DWARF                                      0.009 secs
+    Data Reference                             0.067 secs
+    Decompiler Switch Analysis                 1.511 secs
+    Decompiler Switch Analysis - One Time      9.674 secs
+    Demangler GNU                              0.445 secs
+    Disassemble Entry Points                   1.919 secs
+    ELF Scalar Operand References              0.558 secs
+    Embedded Media                             0.006 secs
+    External Entry References                  0.007 secs
+    External Symbol Resolver                   0.003 secs
+    Function ID                                0.379 secs
+    Function Start Pre Search                  0.012 secs
+    Function Start Search                      0.065 secs
+    Function Start Search After Code           0.015 secs
+    Function Start Search After Data           0.011 secs
+    GCC Exception Handlers                     0.632 secs
+    Non-Returning Functions - Discovered       0.243 secs
+    Non-Returning Functions - Known            0.008 secs
+    Reference                                  0.164 secs
+    Shared Return Calls                        0.134 secs
+    Stack                                      1.605 secs
+    Subroutine References                      0.041 secs
+    Subroutine References - One Time           0.000 secs
+    x86 Constant Reference Analyzer            2.695 secs
+-----------------------------------------------------
+     Total Time   21 secs
+-----------------------------------------------------
+  
+2026-11-26 22:00:37 INFO  (ExternalDebugFileSectionProvider) DWARF external debug information found: ExternalDebugInfo [filename=null, crc=0, hash=f67fc32903c3c3b803b87171079a1a60754aaa13]  
+2026-11-26 22:00:37 INFO  (DWARFAnalyzer) Unable to find DWARF information, skipping DWARF analysis  
+2026-11-26 22:00:37,619 ghidriff INFO     Analysis for ghidra:/xmlwf-2.4.8-560a2b complete
+2026-11-26 22:00:37,620 ghidriff INFO     Analyis % complete: 50.0
+2026-11-26 22:00:38 INFO  (DecompilerSwitchAnalyzer) hit non-returning function, restarting decompiler switch analyzer later  
+2026-11-26 22:00:48 DEBUG (PackedDatabaseCache) Using cached packed database: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib_64.gdt  
+2026-11-26 22:00:48 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib_64  
+2026-11-26 22:00:48 INFO  (ExternalSymbolResolverAnalyzer) Resolving External Symbols of [/xmlwf-2.4.9-09b8fc] - 42 unresolved symbols, no external libraries configured - skipping  
+2026-11-26 22:00:50 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.023 secs
+    Apply Data Archives                        0.134 secs
+    Call Convention ID                         0.379 secs
+    Call-Fixup Installer                       0.006 secs
+    Create Address Tables                      0.051 secs
+    Create Address Tables - One Time           0.005 secs
+    Create Function                            0.011 secs
+    DWARF                                      0.002 secs
+    Data Reference                             0.030 secs
+    Decompiler Switch Analysis                 1.255 secs
+    Decompiler Switch Analysis - One Time      6.436 secs
+    Demangler GNU                              0.374 secs
+    Disassemble Entry Points                   0.732 secs
+    ELF Scalar Operand References              0.260 secs
+    Embedded Media                             0.006 secs
+    External Entry References                  0.000 secs
+    External Symbol Resolver                   0.001 secs
+    Function ID                                0.203 secs
+    Function Start Pre Search                  0.007 secs
+    Function Start Search                      0.060 secs
+    Function Start Search After Code           0.009 secs
+    Function Start Search After Data           0.008 secs
+    GCC Exception Handlers                     0.227 secs
+    Non-Returning Functions - Discovered       0.101 secs
+    Non-Returning Functions - Known            0.004 secs
+    Reference                                  0.073 secs
+    Shared Return Calls                        0.065 secs
+    Stack                                      1.511 secs
+    Subroutine References                      0.036 secs
+    Subroutine References - One Time           0.000 secs
+    x86 Constant Reference Analyzer            1.734 secs
+-----------------------------------------------------
+     Total Time   13 secs
+-----------------------------------------------------
+  
+2026-11-26 22:00:51,122 ghidriff INFO     Analysis for ghidra:/xmlwf-2.4.9-09b8fc complete
+2026-11-26 22:00:51,124 ghidriff INFO     Analyis % complete: 100.0
+2026-11-26 22:00:51,126 ghidriff INFO     Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/old/xmlwf-2.4.8 - @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/new/xmlwf-2.4.9
+2026-11-26 22:01:17,133 ghidriff INFO     Setup 64 decompliers
+2026-11-26 22:01:17,135 ghidriff INFO     Loaded old program: xmlwf-2.4.8
+2026-11-26 22:01:17,136 ghidriff INFO     Loaded new program: xmlwf-2.4.9
+2026-11-26 22:01:17,473 ghidriff INFO     p1 sym count: reported: 2981 analyzed: 291
+2026-11-26 22:01:17,760 ghidriff INFO     p2 sym count: reported: 2981 analyzed: 291
+2026-11-26 22:01:17,761 ghidriff INFO     Found unmatched: 4 matched: 289 symbols
+2026-11-26 22:01:17 INFO  (ConsoleTaskMonitor) Hashing symbols in xmlwf-2.4.8  
+2026-11-26 22:01:17 INFO  (ConsoleTaskMonitor) Hashing symbols in xmlwf-2.4.9  
+2026-11-26 22:01:17 INFO  (ConsoleTaskMonitor) Eliminate non-unique matches  
+2026-11-26 22:01:17 INFO  (ConsoleTaskMonitor) Finding symbol matches  
+2026-11-26 22:01:17,943 ghidriff INFO     Exec time: 0.0424 secs
+2026-11-26 22:01:17,945 ghidriff INFO     Match count 585
+2026-11-26 22:01:17,946 ghidriff INFO     Counter({('SymbolsHash',): 374})
+2026-11-26 22:01:17,947 ghidriff INFO     Running correlator: ExactBytesFunctionHasher
+2026-11-26 22:01:17,949 ghidriff INFO     name: ExactBytesFunctionHasher one_to_one: True one_to_many: False
+2026-11-26 22:01:17 INFO  (ConsoleTaskMonitor) Hashing functions in xmlwf-2.4.8  
+2026-11-26 22:01:17 INFO  (ConsoleTaskMonitor) Hashing functions in xmlwf-2.4.9  
+2026-11-26 22:01:17 INFO  (ConsoleTaskMonitor) Finding function matches  
+2026-11-26 22:01:17,967 ghidriff INFO     Match count: 2
+2026-11-26 22:01:17,969 ghidriff INFO     ExactBytesFunctionHasher Exec time: 0.0211 secs
+2026-11-26 22:01:17,972 ghidriff INFO     Running correlator: ExactInstructionsFunctionHasher
+2026-11-26 22:01:17,973 ghidriff INFO     name: ExactInstructionsFunctionHasher one_to_one: True one_to_many: False
+2026-11-26 22:01:17,985 ghidriff INFO     Match count: 0
+2026-11-26 22:01:17,987 ghidriff INFO     ExactInstructionsFunctionHasher Exec time: 0.0144 secs
+2026-11-26 22:01:17,988 ghidriff INFO     Running correlator: StructuralGraphExactHash
+2026-11-26 22:01:17,989 ghidriff INFO     name: StructuralGraphExactHash one_to_one: True one_to_many: False
+2026-11-26 22:01:18,021 ghidriff INFO     Match count: 0
+2026-11-26 22:01:18,023 ghidriff INFO     StructuralGraphExactHash Exec time: 0.0343 secs
+2026-11-26 22:01:18,024 ghidriff INFO     Running correlator: ExactMnemonicsFunctionHasher
+2026-11-26 22:01:18,025 ghidriff INFO     name: ExactMnemonicsFunctionHasher one_to_one: True one_to_many: False
+2026-11-26 22:01:18,033 ghidriff INFO     Match count: 0
+2026-11-26 22:01:18,035 ghidriff INFO     ExactMnemonicsFunctionHasher Exec time: 0.0109 secs
+2026-11-26 22:01:18,036 ghidriff INFO     Running correlator: BSIM
+2026-11-26 22:01:18,037 ghidriff INFO     name: BSIM one_to_one: True one_to_many: False
+2026-11-26 22:01:18,072 ghidriff INFO     Starting BSIM correlator
+2026-11-26 22:01:18,197 ghidriff INFO     Match Set 0 - 376 matches [Correlator=Manual Match]
+2026-11-26 22:01:18,199 ghidriff INFO     Match Set -1 - 0 matches [Correlator=Implied Match]
+2026-11-26 22:01:35,244 ghidriff INFO     Match Set 1 - 177 matches [Correlator=BSim Function Matching]
+2026-11-26 22:01:35,253 ghidriff INFO     BSIM Exec time: 17.2166 secs
+2026-11-26 22:01:35,254 ghidriff INFO     Running correlator: BulkInstructionHash
+2026-11-26 22:01:35,256 ghidriff INFO     name: BulkInstructionHash one_to_one: True one_to_many: False
+2026-11-26 22:01:35,268 ghidriff INFO     Match count: 0
+2026-11-26 22:01:35,269 ghidriff INFO     BulkInstructionHash Exec time: 0.0148 secs
+2026-11-26 22:01:35,271 ghidriff INFO     Running correlator: SigCallingCalledHasher
+2026-11-26 22:01:35,272 ghidriff INFO     name: SigCallingCalledHasher one_to_one: True one_to_many: False
+2026-11-26 22:01:35,296 ghidriff INFO     Match count: 0
+2026-11-26 22:01:35,298 ghidriff INFO     SigCallingCalledHasher Exec time: 0.0270 secs
+2026-11-26 22:01:35,299 ghidriff INFO     Running correlator: StringsRefsHasher
+2026-11-26 22:01:35,300 ghidriff INFO     name: StringsRefsHasher one_to_one: True one_to_many: False
+2026-11-26 22:01:35,796 ghidriff INFO     Match count: 0
+2026-11-26 22:01:35,798 ghidriff INFO     StringsRefsHasher Exec time: 0.4992 secs
+2026-11-26 22:01:35,799 ghidriff INFO     Running correlator: StrUniqueFuncRefsHasher
+2026-11-26 22:01:35,801 ghidriff INFO     name: StrUniqueFuncRefsHasher one_to_one: True one_to_many: False
+2026-11-26 22:01:35,811 ghidriff INFO     Match count: 0
+2026-11-26 22:01:35,812 ghidriff INFO     StrUniqueFuncRefsHasher Exec time: 0.0128 secs
+2026-11-26 22:01:35,814 ghidriff INFO     Running correlator: SwitchSigHasher
+2026-11-26 22:01:35,815 ghidriff INFO     name: SwitchSigHasher one_to_one: True one_to_many: False
+2026-11-26 22:01:36,061 ghidriff INFO     Match count: 0
+2026-11-26 22:01:36,062 ghidriff INFO     SwitchSigHasher Exec time: 0.2487 secs
+2026-11-26 22:01:36,064 ghidriff INFO     Running correlator: StructuralGraphHash
+2026-11-26 22:01:36,065 ghidriff INFO     name: StructuralGraphHash one_to_one: True one_to_many: True
+2026-11-26 22:01:36,077 ghidriff INFO     Match count: 4
+2026-11-26 22:01:36,079 ghidriff INFO     StructuralGraphHash Exec time: 0.0150 secs
+2026-11-26 22:01:36,080 ghidriff INFO     Running correlator: BulkBasicBlockMnemonicHash
+2026-11-26 22:01:36,081 ghidriff INFO     name: BulkBasicBlockMnemonicHash one_to_one: True one_to_many: True
+2026-11-26 22:01:36,089 ghidriff INFO     Match count: 0
+2026-11-26 22:01:36,090 ghidriff INFO     BulkBasicBlockMnemonicHash Exec time: 0.0104 secs
+2026-11-26 22:01:36,092 ghidriff INFO     Running correlator: SigCallingCalledHasher
+2026-11-26 22:01:36,093 ghidriff INFO     name: SigCallingCalledHasher one_to_one: True one_to_many: False
+2026-11-26 22:01:36,101 ghidriff INFO     Match count: 0
+2026-11-26 22:01:36,103 ghidriff INFO     SigCallingCalledHasher Exec time: 0.0107 secs
+2026-11-26 22:01:36,104 ghidriff INFO     Running correlator: StringsRefsHasher
+2026-11-26 22:01:36,105 ghidriff INFO     name: StringsRefsHasher one_to_one: True one_to_many: False
+2026-11-26 22:01:36,113 ghidriff INFO     Match count: 0
+2026-11-26 22:01:36,116 ghidriff INFO     StringsRefsHasher Exec time: 0.0118 secs
+2026-11-26 22:01:36,117 ghidriff INFO     Running correlator: StrUniqueFuncRefsHasher
+2026-11-26 22:01:36,118 ghidriff INFO     name: StrUniqueFuncRefsHasher one_to_one: True one_to_many: False
+2026-11-26 22:01:36,126 ghidriff INFO     Match count: 0
+2026-11-26 22:01:36,128 ghidriff INFO     StrUniqueFuncRefsHasher Exec time: 0.0107 secs
+2026-11-26 22:01:36,129 ghidriff INFO     Running correlator: SwitchSigHasher
+2026-11-26 22:01:36,130 ghidriff INFO     name: SwitchSigHasher one_to_one: True one_to_many: False
+2026-11-26 22:01:36,139 ghidriff INFO     Match count: 0
+2026-11-26 22:01:36,140 ghidriff INFO     SwitchSigHasher Exec time: 0.0110 secs
+2026-11-26 22:01:36,142 ghidriff INFO     Counter({('SymbolsHash',): 197, ('SymbolsHash', 'BSIM'): 177, ('StructuralGraphHash',): 4, ('ExactBytesFunctionHasher',): 2})
+2026-11-26 22:01:36,153 ghidriff INFO     Running correlator: Implied matches on p1:0 p2:0
+2026-11-26 22:01:36,169 ghidriff INFO     p1 missing = 0
+2026-11-26 22:01:36,171 ghidriff INFO     p2 missing = 0
+2026-11-26 22:01:36,173 ghidriff INFO     Externs - deleted: 0 added: 0 matched:42
+2026-11-26 22:01:36,200 ghidriff INFO     Generating matches json...
+2026-11-26 22:01:36,209 ghidriff INFO     Deduping symbols and functions...
+2026-11-26 22:01:36,210 ghidriff INFO     Sorting symbols and strings...
+2026-11-26 22:01:36,212 ghidriff INFO     Sorting functions...
+2026-11-26 22:01:36,292 ghidriff INFO     Starting esym lookups for 148 symbols using 32 threads
+2026-11-26 22:01:36,651 ghidriff INFO     Completed 8 at 5%
+2026-11-26 22:01:36,701 ghidriff INFO     Completed 16 at 10%
+2026-11-26 22:01:36,745 ghidriff INFO     Completed 24 at 16%
+2026-11-26 22:01:36,840 ghidriff INFO     Completed 32 at 21%
+2026-11-26 22:01:36,925 ghidriff INFO     Completed 40 at 27%
+2026-11-26 22:01:37,002 ghidriff INFO     Completed 48 at 32%
+2026-11-26 22:01:37,065 ghidriff INFO     Completed 56 at 37%
+2026-11-26 22:01:37,164 ghidriff INFO     Completed 64 at 43%
+2026-11-26 22:01:37,246 ghidriff INFO     Completed 72 at 48%
+2026-11-26 22:01:37,414 ghidriff INFO     Completed 80 at 54%
+2026-11-26 22:01:37,540 ghidriff INFO     Completed 88 at 59%
+2026-11-26 22:01:37,641 ghidriff INFO     Completed 96 at 64%
+2026-11-26 22:01:37,830 ghidriff INFO     Completed 104 at 70%
+2026-11-26 22:01:37,999 ghidriff INFO     Completed 112 at 75%
+2026-11-26 22:01:38,294 ghidriff INFO     Completed 120 at 81%
+2026-11-26 22:01:38,613 ghidriff INFO     Completed 128 at 86%
+2026-11-26 22:01:38,835 ghidriff INFO     Completed 136 at 91%
+2026-11-26 22:01:39,131 ghidriff INFO     Completed 144 at 97%
+2026-11-26 22:01:39,482 ghidriff INFO     Finished diffing old program: xmlwf-2.4.8
+2026-11-26 22:01:39,485 ghidriff INFO     Finished diffing program: xmlwf-2.4.9
+2026-11-26 22:01:39,507 ghidriff INFO     Init Ghidra Diff Engine...
+2026-11-26 22:01:39,509 ghidriff INFO     Engine Console Log: 20
+2026-11-26 22:01:39,511 ghidriff INFO     Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/logs/SimpleDiff.log 20
+2026-11-26 22:01:39,513 ghidriff INFO     Starting Ghidra...
+2026-11-26 22:01:39,514 ghidriff INFO     GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC
+2026-11-26 22:01:39,517 ghidriff INFO     GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC
+2026-11-26 22:01:39,519 ghidriff INFO     Engine Args:
+2026-11-26 22:01:39,521 ghidriff INFO     	old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/old/xmlwf-2.4.8']
+2026-11-26 22:01:39,522 ghidriff INFO     	new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/new/xmlwf-2.4.9']]
+2026-11-26 22:01:39,524 ghidriff INFO     	engine:             SimpleDiff
+2026-11-26 22:01:39,525 ghidriff INFO     	output_path:        ghidriffs
+2026-11-26 22:01:39,527 ghidriff INFO     	summary:            False
+2026-11-26 22:01:39,528 ghidriff INFO     	project_location:   ghidra_projects
+2026-11-26 22:01:39,532 ghidriff INFO     	project_name:       ghidriff
+2026-11-26 22:01:39,533 ghidriff INFO     	symbols_path:       symbols
+2026-11-26 22:01:39,534 ghidriff INFO     	gzfs_path:          gzfs
+2026-11-26 22:01:39,536 ghidriff INFO     	base_address:       None
+2026-11-26 22:01:39,537 ghidriff INFO     	program_options:    None
+2026-11-26 22:01:39,538 ghidriff INFO     	threaded:           True
+2026-11-26 22:01:39,540 ghidriff INFO     	force_analysis:     False
+2026-11-26 22:01:39,541 ghidriff INFO     	force_diff:         False
+2026-11-26 22:01:39,542 ghidriff INFO     	no_symbols:         False
+2026-11-26 22:01:39,543 ghidriff INFO     	log_level:          INFO
+2026-11-26 22:01:39,545 ghidriff INFO     	file_log_level:     INFO
+2026-11-26 22:01:39,546 ghidriff INFO     	log_path:           ghidriff.log
+2026-11-26 22:01:39,547 ghidriff INFO     	va:                 False
+2026-11-26 22:01:39,549 ghidriff INFO     	min_func_len:       10
+2026-11-26 22:01:39,550 ghidriff INFO     	use_calling_counts: False
+2026-11-26 22:01:39,552 ghidriff INFO     	gdt:                []
+2026-11-26 22:01:39,553 ghidriff INFO     	bsim:               True
+2026-11-26 22:01:39,555 ghidriff INFO     	bsim_full:          True
+2026-11-26 22:01:39,558 ghidriff INFO     	max_ram_percent:    60.0
+2026-11-26 22:01:39,559 ghidriff INFO     	print_flags:        False
+2026-11-26 22:01:39,561 ghidriff INFO     	jvm_args:           []
+2026-11-26 22:01:39,562 ghidriff INFO     	decompiler_timeout: 60
+2026-11-26 22:01:39,563 ghidriff INFO     	side_by_side:       False
+2026-11-26 22:01:39,565 ghidriff INFO     	max_section_funcs:  200
+2026-11-26 22:01:39,566 ghidriff INFO     	md_title:           None
+2026-11-26 22:01:39,568 ghidriff INFO     Setting Up Ghidra Project...
+2026-11-26 22:01:39 INFO  (DefaultProject) Opening project: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/ghidra/ghidra  
+2026-11-26 22:01:39,604 ghidriff INFO     Opened project: ghidra
+2026-11-26 22:01:39,606 ghidriff INFO     Project Location: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/ghidra/
+2026-11-26 22:01:39,609 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/old/xmlwf-2.4.8
+2026-11-26 22:01:39,760 ghidriff INFO     Loaded xmlwf-2.4.8 - .ProgramDB
+2026-11-26 22:01:39,762 ghidriff INFO     Image base address: 0x00100000
+2026-11-26 22:01:39,765 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/new/xmlwf-2.4.9
+2026-11-26 22:01:39,916 ghidriff INFO     Loaded xmlwf-2.4.9 - .ProgramDB
+2026-11-26 22:01:39,918 ghidriff INFO     Image base address: 0x00100000
+2026-11-26 22:01:39,920 ghidriff INFO     Project Files:
+2026-11-26 22:01:39,924 ghidriff INFO     ghidra:/xmlwf-2.4.8-560a2b
+2026-11-26 22:01:39,925 ghidriff INFO     ghidra:/xmlwf-2.4.9-09b8fc
+2026-11-26 22:01:39,936 ghidriff INFO     Setting up Symbol Server for symbols...
+2026-11-26 22:01:39,938 ghidriff INFO     path: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/ghidra/symbols level: 0
+2026-11-26 22:01:39,940 ghidriff INFO     Symbol Server Configured path: SymbolServerService:
+	symbolStore: LocalSymbolStore: [ rootDir: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/ghidra/symbols, storageLevel: -1],
+	symbolServers:
+		HttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]
+2026-11-26 22:01:39,943 ghidriff WARNING  PDB not found for xmlwf-2.4.8!
+2026-11-26 22:01:39,951 ghidriff WARNING  PDB not found for xmlwf-2.4.9!
+2026-11-26 22:01:39,955 ghidriff INFO     Program: xmlwf-2.4.8-560a2b imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-26 22:01:39,957 ghidriff INFO     Program: xmlwf-2.4.9-09b8fc imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-26 22:01:39,959 ghidriff INFO     Starting analysis for 2 binaries
+2026-11-26 22:01:40,104 ghidriff INFO     Analyzing: xmlwf-2.4.8 - .ProgramDB
+2026-11-26 22:01:40,229 ghidriff INFO     Analysis already complete.. skipping xmlwf-2.4.8 - .ProgramDB!
+2026-11-26 22:01:40,230 ghidriff INFO     Analyzing: xmlwf-2.4.9 - .ProgramDB
+2026-11-26 22:01:40,234 ghidriff INFO     Analysis already complete.. skipping xmlwf-2.4.9 - .ProgramDB!
+2026-11-26 22:01:40,507 ghidriff INFO     Analysis for ghidra:/xmlwf-2.4.8-560a2b complete
+2026-11-26 22:01:40,509 ghidriff INFO     Analyis % complete: 50.0
+2026-11-26 22:01:40,550 ghidriff INFO     Analysis for ghidra:/xmlwf-2.4.9-09b8fc complete
+2026-11-26 22:01:40,553 ghidriff INFO     Analyis % complete: 100.0
+2026-11-26 22:01:40,556 ghidriff INFO     Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/old/xmlwf-2.4.8 - @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/new/xmlwf-2.4.9
+2026-11-26 22:02:03,897 ghidriff INFO     Setup 64 decompliers
+2026-11-26 22:02:03,899 ghidriff INFO     Loaded old program: xmlwf-2.4.8
+2026-11-26 22:02:03,901 ghidriff INFO     Loaded new program: xmlwf-2.4.9
+2026-11-26 22:02:04,060 ghidriff INFO     p1 sym count: reported: 2981 analyzed: 291
+2026-11-26 22:02:04,213 ghidriff INFO     p2 sym count: reported: 2981 analyzed: 291
+2026-11-26 22:02:04,215 ghidriff INFO     Found unmatched: 4 matched: 289 symbols
+2026-11-26 22:02:04,271 ghidriff INFO     
+deleted symbols
+
+2026-11-26 22:02:04,275 ghidriff INFO     fde_0012e368
+2026-11-26 22:02:04,277 ghidriff INFO     fde_0012ebd0
+2026-11-26 22:02:04,279 ghidriff INFO     fde_0012edd8
+2026-11-26 22:02:04,281 ghidriff INFO     fde_0012bed0
+2026-11-26 22:02:04,282 ghidriff INFO     fde_0012ec70
+2026-11-26 22:02:04,284 ghidriff INFO     fde_0012d3e4
+2026-11-26 22:02:04,285 ghidriff INFO     fde_0012f780
+2026-11-26 22:02:04,287 ghidriff INFO     fde_0012c46c
+2026-11-26 22:02:04,288 ghidriff INFO     fde_0012d1dc
+2026-11-26 22:02:04,290 ghidriff INFO     fde_0012eedc
+2026-11-26 22:02:04,291 ghidriff INFO     fde_0012ed9c
+2026-11-26 22:02:04,293 ghidriff INFO     fde_0012f0cc
+2026-11-26 22:02:04,295 ghidriff INFO     fde_0012e4fc
+2026-11-26 22:02:04,296 ghidriff INFO     fde_0012ccf8
+2026-11-26 22:02:04,298 ghidriff INFO     fde_0012c8b8
+2026-11-26 22:02:04,303 ghidriff INFO     fde_0012e59c
+2026-11-26 22:02:04,305 ghidriff INFO     fde_0012d2b8
+2026-11-26 22:02:04,306 ghidriff INFO     fde_0012cb70
+2026-11-26 22:02:04,308 ghidriff INFO     fde_0012d2a4
+2026-11-26 22:02:04,310 ghidriff INFO     fde_0012d824
+2026-11-26 22:02:04,313 ghidriff INFO     fde_0012ee50
+2026-11-26 22:02:04,317 ghidriff INFO     fde_0012ed24
+2026-11-26 22:02:04,319 ghidriff INFO     fde_0012e99c
+2026-11-26 22:02:04,321 ghidriff INFO     fde_0012d330
+2026-11-26 22:02:04,323 ghidriff INFO     fde_0012d7cc
+2026-11-26 22:02:04,325 ghidriff INFO     fde_0012e988
+2026-11-26 22:02:04,327 ghidriff INFO     fde_0012ece8
+2026-11-26 22:02:04,330 ghidriff INFO     fde_0012ef7c
+2026-11-26 22:02:04,332 ghidriff INFO     fde_0012c0b4
+2026-11-26 22:02:04,334 ghidriff INFO     fde_0012d144
+2026-11-26 22:02:04,337 ghidriff INFO     fde_0012c40c
+2026-11-26 22:02:04,339 ghidriff INFO     fde_0012c928
+2026-11-26 22:02:04,341 ghidriff INFO     fde_0012ec20
+2026-11-26 22:02:04,342 ghidriff INFO     fde_0012f02c
+2026-11-26 22:02:04,345 ghidriff INFO     fde_0012f6c0
+2026-11-26 22:02:04,347 ghidriff INFO     fde_0012edb0
+2026-11-26 22:02:04,349 ghidriff INFO     fde_0012d05c
+2026-11-26 22:02:04,351 ghidriff INFO     fde_0012e9b0
+2026-11-26 22:02:04,354 ghidriff INFO     fde_0012e144
+2026-11-26 22:02:04,355 ghidriff INFO     fde_0012e70c
+2026-11-26 22:02:04,357 ghidriff INFO     fde_0012d3f8
+2026-11-26 22:02:04,360 ghidriff INFO     fde_0012da68
+2026-11-26 22:02:04,362 ghidriff INFO     fde_0012d108
+2026-11-26 22:02:04,364 ghidriff INFO     fde_0012ee8c
+2026-11-26 22:02:04,366 ghidriff INFO     fde_0012ea60
+2026-11-26 22:02:04,370 ghidriff INFO     fde_0012e308
+2026-11-26 22:02:04,372 ghidriff INFO     fde_0012dd24
+2026-11-26 22:02:04,373 ghidriff INFO     fde_0012e4c0
+2026-11-26 22:02:04,375 ghidriff INFO     fde_0012f014
+2026-11-26 22:02:04,377 ghidriff INFO     fde_0012c178
+2026-11-26 22:02:04,378 ghidriff INFO     fde_0012bf40
+2026-11-26 22:02:04,380 ghidriff INFO     fde_0012e560
+2026-11-26 22:02:04,382 ghidriff INFO     fde_0012f378
+2026-11-26 22:02:04,383 ghidriff INFO     fde_0012f4d8
+2026-11-26 22:02:04,385 ghidriff INFO     fde_0012e690
+2026-11-26 22:02:04,386 ghidriff INFO     fde_0012c12c
+2026-11-26 22:02:04,388 ghidriff INFO     fde_0012e4ac
+2026-11-26 22:02:04,390 ghidriff INFO     fde_0012ec84
+2026-11-26 22:02:04,392 ghidriff INFO     fde_0012d420
+2026-11-26 22:02:04,394 ghidriff INFO     fde_0012edec
+2026-11-26 22:02:04,398 ghidriff INFO     fde_0012cb84
+2026-11-26 22:02:04,400 ghidriff INFO     fde_0012e5c4
+2026-11-26 22:02:04,402 ghidriff INFO     fde_0012d3bc
+2026-11-26 22:02:04,403 ghidriff INFO     fde_0012bf10
+2026-11-26 22:02:04,405 ghidriff INFO     fde_0012f050
+2026-11-26 22:02:04,407 ghidriff INFO     fde_0012ebf8
+2026-11-26 22:02:04,409 ghidriff INFO     fde_0012ec0c
+2026-11-26 22:02:04,410 ghidriff INFO     fde_0012f1f4
+2026-11-26 22:02:04,412 ghidriff INFO     fde_0012dec4
+2026-11-26 22:02:04,414 ghidriff INFO     fde_0012f5d8
+2026-11-26 22:02:04,415 ghidriff INFO     fde_0012d218
+2026-11-26 22:02:04,417 ghidriff INFO     fde_0012f734
+2026-11-26 22:02:04,419 ghidriff INFO     fde_0012e45c
+2026-11-26 22:02:04,421 ghidriff INFO     fde_0012c4a4
+2026-11-26 22:02:04,425 ghidriff INFO     fde_0012cba4
+2026-11-26 22:02:04,427 ghidriff INFO     fde_0012d630
+2026-11-26 22:02:04,429 ghidriff INFO     fde_0012cec8
+2026-11-26 22:02:04,431 ghidriff INFO     fde_0012c380
+2026-11-26 22:02:04,433 ghidriff INFO     fde_0012e574
+2026-11-26 22:02:04,435 ghidriff INFO     fde_0012e5ec
+2026-11-26 22:02:04,437 ghidriff INFO     fde_0012c56c
+2026-11-26 22:02:04,439 ghidriff INFO     fde_0012e910
+2026-11-26 22:02:04,441 ghidriff INFO     fde_0012eb94
+2026-11-26 22:02:04,443 ghidriff INFO     fde_0012dab4
+2026-11-26 22:02:04,445 ghidriff INFO     fde_0012e924
+2026-11-26 22:02:04,447 ghidriff INFO     fde_0012d268
+2026-11-26 22:02:04,449 ghidriff INFO     fde_0012e67c
+2026-11-26 22:02:04,451 ghidriff INFO     fde_0012ecac
+2026-11-26 22:02:04,455 ghidriff INFO     fde_0012e734
+2026-11-26 22:02:04,456 ghidriff INFO     fde_0012eba8
+2026-11-26 22:02:04,458 ghidriff INFO     fde_0012f1a8
+2026-11-26 22:02:04,460 ghidriff INFO     fde_0012e668
+2026-11-26 22:02:04,462 ghidriff INFO     fde_0012f6e8
+2026-11-26 22:02:04,465 ghidriff INFO     fde_0012e510
+2026-11-26 22:02:04,467 ghidriff INFO     fde_0012f588
+2026-11-26 22:02:04,469 ghidriff INFO     fde_0012ec5c
+2026-11-26 22:02:04,471 ghidriff INFO     fde_0012f59c
+2026-11-26 22:02:04,473 ghidriff INFO     fde_0012f0f4
+2026-11-26 22:02:04,475 ghidriff INFO     fde_0012e470
+2026-11-26 22:02:04,476 ghidriff INFO     fde_0012e4e8
+2026-11-26 22:02:04,478 ghidriff INFO     fde_0012d2e0
+2026-11-26 22:02:04,480 ghidriff INFO     fde_0012cd60
+2026-11-26 22:02:04,484 ghidriff INFO     fde_0012d764
+2026-11-26 22:02:04,486 ghidriff INFO     fde_0012e538
+2026-11-26 22:02:04,488 ghidriff INFO     fde_0012e014
+2026-11-26 22:02:04,489 ghidriff INFO     fde_0012ee14
+2026-11-26 22:02:04,491 ghidriff INFO     fde_0012c848
+2026-11-26 22:02:06,828 ghidriff INFO     fde_0012ce7c
+2026-11-26 22:02:06,830 ghidriff INFO     fde_0012bf68
+2026-11-26 22:02:06,832 ghidriff INFO     fde_0012c030
+2026-11-26 22:02:06,834 ghidriff INFO     fde_0012c1d8
+2026-11-26 22:02:06,835 ghidriff INFO     fde_0012e2a8
+2026-11-26 22:02:06,837 ghidriff INFO     fde_0012cff8
+2026-11-26 22:02:06,839 ghidriff INFO     fde_0012e484
+2026-11-26 22:02:06,841 ghidriff INFO     fde_0012f108
+2026-11-26 22:02:06,845 ghidriff INFO     fde_0012ec48
+2026-11-26 22:02:06,847 ghidriff INFO     fde_0012e4d4
+2026-11-26 22:02:06,849 ghidriff INFO     fde_0012ef2c
+2026-11-26 22:02:06,851 ghidriff INFO     fde_0012e654
+2026-11-26 22:02:06,854 ghidriff INFO     fde_0012eaa0
+2026-11-26 22:02:06,856 ghidriff INFO     fde_0012edc4
+2026-11-26 22:02:06,858 ghidriff INFO     fde_0012e974
+2026-11-26 22:02:06,860 ghidriff INFO     fde_0012f748
+2026-11-26 22:02:06,862 ghidriff INFO     fde_0012e600
+2026-11-26 22:02:06,864 ghidriff INFO     fde_0012f480
+2026-11-26 22:02:06,866 ghidriff INFO     fde_0012eb48
+2026-11-26 22:02:06,868 ghidriff INFO     fde_0012d0a8
+2026-11-26 22:02:06,870 ghidriff INFO     fde_0012eafc
+2026-11-26 22:02:06,874 ghidriff INFO     fde_0012d344
+2026-11-26 22:02:06,876 ghidriff INFO     fde_0012bf28
+2026-11-26 22:02:06,878 ghidriff INFO     fde_0012d00c
+2026-11-26 22:02:06,880 ghidriff INFO     fde_0012c988
+2026-11-26 22:02:06,882 ghidriff INFO     fde_0012cf24
+2026-11-26 22:02:06,884 ghidriff INFO     fde_0012c1a8
+2026-11-26 22:02:06,886 ghidriff INFO     fde_0012e588
+2026-11-26 22:02:06,888 ghidriff INFO     fde_0012bf54
+2026-11-26 22:02:06,890 ghidriff INFO     fde_0012eec8
+2026-11-26 22:02:06,892 ghidriff INFO     fde_0012f6d4
+2026-11-26 22:02:06,894 ghidriff INFO     fde_0012d568
+2026-11-26 22:02:06,896 ghidriff INFO     fde_0012f7a8
+2026-11-26 22:02:06,900 ghidriff INFO     fde_0012f154
+2026-11-26 22:02:06,902 ghidriff INFO     fde_0012f340
+2026-11-26 22:02:06,904 ghidriff INFO     fde_0012ebe4
+2026-11-26 22:02:06,906 ghidriff INFO     fde_0012dc6c
+2026-11-26 22:02:06,908 ghidriff INFO     fde_0012d914
+2026-11-26 22:02:06,910 ghidriff INFO     fde_0012d2cc
+2026-11-26 22:02:06,914 ghidriff INFO     fde_0012ee78
+2026-11-26 22:02:06,916 ghidriff INFO     fde_0012d308
+2026-11-26 22:02:06,918 ghidriff INFO     fde_0012f0a0
+2026-11-26 22:02:06,920 ghidriff INFO     fde_0012f70c
+2026-11-26 22:02:06,922 ghidriff INFO     fde_0012d40c
+2026-11-26 22:02:06,924 ghidriff INFO     fde_0012f194
+2026-11-26 22:02:06,928 ghidriff INFO     fde_0012e8a0
+2026-11-26 22:02:06,930 ghidriff INFO     fde_0012dfc8
+2026-11-26 22:02:06,932 ghidriff INFO     fde_0012e6b8
+2026-11-26 22:02:06,934 ghidriff INFO     cie_0012beb8
+2026-11-26 22:02:06,936 ghidriff INFO     fde_0012dcf8
+2026-11-26 22:02:06,938 ghidriff INFO     fde_0012e9f8
+2026-11-26 22:02:06,941 ghidriff INFO     fde_0012cc94
+2026-11-26 22:02:06,943 ghidriff INFO     fde_0012bf90
+2026-11-26 22:02:06,945 ghidriff INFO     fde_0012bff0
+2026-11-26 22:02:06,948 ghidriff INFO     fde_0012c684
+2026-11-26 22:02:06,950 ghidriff INFO     fde_0012f5ec
+2026-11-26 22:02:06,952 ghidriff INFO     fde_0012d31c
+2026-11-26 22:02:06,956 ghidriff INFO     fde_0012c434
+2026-11-26 22:02:06,959 ghidriff INFO     fde_0012bf7c
+2026-11-26 22:02:06,961 ghidriff INFO     fde_0012d600
+2026-11-26 22:02:06,963 ghidriff INFO     fde_0012d728
+2026-11-26 22:02:06,965 ghidriff INFO     fde_0012c904
+2026-11-26 22:02:06,968 ghidriff INFO     fde_0012e7a8
+2026-11-26 22:02:06,970 ghidriff INFO     fde_0012eeb4
+2026-11-26 22:02:06,972 ghidriff INFO     fde_0012ed4c
+2026-11-26 22:02:06,974 ghidriff INFO     fde_0012e1b8
+2026-11-26 22:02:06,977 ghidriff INFO     fde_0012ecd4
+2026-11-26 22:02:06,979 ghidriff INFO     fde_0012e85c
+2026-11-26 22:02:06,983 ghidriff INFO     fde_0012d5d8
+2026-11-26 22:02:06,985 ghidriff INFO     fde_0012d5b0
+2026-11-26 22:02:06,987 ghidriff INFO     fde_0012e080
+2026-11-26 22:02:06,989 ghidriff INFO     fde_0012de1c
+2026-11-26 22:02:06,992 ghidriff INFO     fde_0012e748
+2026-11-26 22:02:06,995 ghidriff INFO     fde_0012d6ec
+2026-11-26 22:02:06,997 ghidriff INFO     fde_0012d254
+2026-11-26 22:02:06,999 ghidriff INFO     fde_0012d660
+2026-11-26 22:02:07,001 ghidriff INFO     fde_0012c4cc
+2026-11-26 22:02:07,003 ghidriff INFO     fde_0012e5b0
+2026-11-26 22:02:07,006 ghidriff INFO     fde_0012c52c
+2026-11-26 22:02:07,010 ghidriff INFO     fde_0012f11c
+2026-11-26 22:02:07,012 ghidriff INFO     fde_0012d0f4
+2026-11-26 22:02:07,014 ghidriff INFO     fde_0012c540
+2026-11-26 22:02:07,017 ghidriff INFO     fde_0012e524
+2026-11-26 22:02:07,019 ghidriff INFO     fde_0012ecc0
+2026-11-26 22:02:07,022 ghidriff INFO     fde_0012d394
+2026-11-26 22:02:07,024 ghidriff INFO     fde_0012d1c8
+2026-11-26 22:02:07,026 ghidriff INFO     fde_0012d1f0
+2026-11-26 22:02:07,029 ghidriff INFO     fde_0012d1b4
+2026-11-26 22:02:07,031 ghidriff INFO     fde_0012cdf8
+2026-11-26 22:02:07,035 ghidriff INFO     fde_0012f08c
+2026-11-26 22:02:07,038 ghidriff INFO     fde_0012ee3c
+2026-11-26 22:02:07,040 ghidriff INFO     fde_0012d448
+2026-11-26 22:02:07,042 ghidriff INFO     fde_0012d22c
+2026-11-26 22:02:07,044 ghidriff INFO     fde_0012f530
+2026-11-26 22:02:07,046 ghidriff INFO     fde_0012ec98
+2026-11-26 22:02:07,049 ghidriff INFO     fde_0012f0e0
+2026-11-26 22:02:07,051 ghidriff INFO     fde_0012ec34
+2026-11-26 22:02:07,054 ghidriff INFO     fde_0012c3e4
+2026-11-26 22:02:07,056 ghidriff INFO     fde_0012d3d0
+2026-11-26 22:02:07,060 ghidriff INFO     fde_0012ce5c
+2026-11-26 22:02:07,062 ghidriff INFO     fde_0012e720
+2026-11-26 22:02:07,064 ghidriff INFO     fde_0012f660
+2026-11-26 22:02:07,067 ghidriff INFO     fde_0012cc14
+2026-11-26 22:02:07,070 ghidriff INFO     fde_0012c9c4
+2026-11-26 22:02:07,072 ghidriff INFO     fde_0012c358
+2026-11-26 22:02:07,074 ghidriff INFO     fde_0012e8e4
+2026-11-26 22:02:07,076 ghidriff INFO     fde_0012e81c
+2026-11-26 22:02:07,079 ghidriff INFO     fde_0012f64c
+2026-11-26 22:02:07,082 ghidriff INFO     fde_0012cfa8
+2026-11-26 22:02:07,086 ghidriff INFO     fde_0012e8f8
+2026-11-26 22:02:07,088 ghidriff INFO     fde_0012de68
+2026-11-26 22:02:07,090 ghidriff INFO     fde_0012e3dc
+2026-11-26 22:02:07,092 ghidriff INFO     fde_0012d5ec
+2026-11-26 22:02:07,095 ghidriff INFO     fde_0012f5c4
+2026-11-26 22:02:07,097 ghidriff INFO     fde_0012f600
+2026-11-26 22:02:07,100 ghidriff INFO     fde_0012e6a4
+2026-11-26 22:02:07,102 ghidriff INFO     fde_0012ed10
+2026-11-26 22:02:07,104 ghidriff INFO     fde_0012c30c
+2026-11-26 22:02:07,108 ghidriff INFO     fde_0012f5b0
+2026-11-26 22:02:07,111 ghidriff INFO     fde_0012ed38
+2026-11-26 22:02:07,113 ghidriff INFO     fde_0012cc44
+2026-11-26 22:02:07,116 ghidriff INFO     fde_0012e498
+2026-11-26 22:02:07,118 ghidriff INFO     fde_0012eef0
+2026-11-26 22:02:07,120 ghidriff INFO     fde_0012d64c
+2026-11-26 22:02:07,123 ghidriff INFO     fde_0012e5d8
+2026-11-26 22:02:07,125 ghidriff INFO     fde_0012e22c
+2026-11-26 22:02:07,128 ghidriff INFO     fde_0012d27c
+2026-11-26 22:02:07,132 ghidriff INFO     fde_0012e404
+2026-11-26 22:02:07,135 ghidriff INFO     fde_0012d204
+2026-11-26 22:02:07,138 ghidriff INFO     fde_0012d2f4
+2026-11-26 22:02:07,140 ghidriff INFO     fde_0012c518
+2026-11-26 22:02:07,143 ghidriff INFO     fde_0012ee64
+2026-11-26 22:02:07,145 ghidriff INFO     fde_0012ecfc
+2026-11-26 22:02:07,148 ghidriff INFO     fde_0012c3a8
+2026-11-26 22:02:07,150 ghidriff INFO     fde_0012effc
+2026-11-26 22:02:07,152 ghidriff INFO     fde_0012d750
+2026-11-26 22:02:07,156 ghidriff INFO     fde_0012c93c
+2026-11-26 22:02:07,159 ghidriff INFO     fde_0012ca54
+2026-11-26 22:02:07,161 ghidriff INFO     fde_0012d5c4
+2026-11-26 22:02:07,164 ghidriff INFO     fde_0012c058
+2026-11-26 22:02:07,166 ghidriff INFO     fde_0012cb20
+2026-11-26 22:02:07,168 ghidriff INFO     fde_0012cf58
+2026-11-26 22:02:07,171 ghidriff INFO     fde_0012c0cc
+2026-11-26 22:02:07,174 ghidriff INFO     fde_0012d240
+2026-11-26 22:02:07,176 ghidriff INFO     fde_0012e960
+2026-11-26 22:02:07,180 ghidriff INFO     fde_0012d358
+2026-11-26 22:02:07,182 ghidriff INFO     fde_0012d57c
+2026-11-26 22:02:07,185 ghidriff INFO     fde_0012d3a8
+2026-11-26 22:02:07,187 ghidriff INFO     fde_0012ca24
+2026-11-26 22:02:07,190 ghidriff INFO     fde_0012f0b8
+2026-11-26 22:02:07,192 ghidriff INFO     fde_0012e808
+2026-11-26 22:02:07,195 ghidriff INFO     fde_0012c6f4
+2026-11-26 22:02:07,198 ghidriff INFO     fde_0012d130
+2026-11-26 22:02:07,202 ghidriff INFO     fde_0012c2d0
+2026-11-26 22:02:07,205 ghidriff INFO     fde_0012d380
+2026-11-26 22:02:07,207 ghidriff INFO     fde_0012c7b8
+2026-11-26 22:02:07,209 ghidriff INFO     fde_0012cbd8
+2026-11-26 22:02:07,212 ghidriff INFO     fde_0012d36c
+2026-11-26 22:02:07,214 ghidriff INFO     fde_0012cdac
+2026-11-26 22:02:07,217 ghidriff INFO     fde_0012df80
+2026-11-26 22:02:07,219 ghidriff INFO     fde_0012ef04
+2026-11-26 22:02:07,223 ghidriff INFO     fde_0012dbc4
+2026-11-26 22:02:07,226 ghidriff INFO     fde_0012ed88
+2026-11-26 22:02:07,228 ghidriff INFO     fde_0012f674
+2026-11-26 22:02:07,231 ghidriff INFO     fde_0012d700
+2026-11-26 22:02:07,233 ghidriff INFO     fde_0012c088
+2026-11-26 22:02:07,236 ghidriff INFO     fde_0012d434
+2026-11-26 22:02:07,238 ghidriff INFO     fde_0012c5b8
+2026-11-26 22:02:07,241 ghidriff INFO     fde_0012c004
+2026-11-26 22:02:07,245 ghidriff INFO     fde_0012c9f0
+2026-11-26 22:02:07,247 ghidriff INFO     fde_0012f28c
+2026-11-26 22:02:07,250 ghidriff INFO     fde_0012f3d0
+2026-11-26 22:02:07,253 ghidriff INFO     fde_0012f428
+2026-11-26 22:02:07,255 ghidriff INFO     fde_0012ef18
+2026-11-26 22:02:07,257 ghidriff INFO     fde_0012d714
+2026-11-26 22:02:07,260 ghidriff INFO     fde_0012ed60
+2026-11-26 22:02:07,262 ghidriff INFO     fde_0012e3b4
+2026-11-26 22:02:07,267 ghidriff INFO     fde_0012c890
+2026-11-26 22:02:07,269 ghidriff INFO     fde_0012bfa4
+2026-11-26 22:02:07,271 ghidriff INFO     fde_0012db78
+2026-11-26 22:02:07,274 ghidriff INFO     fde_0012e434
+2026-11-26 22:02:07,276 ghidriff INFO     fde_0012e54c
+2026-11-26 22:02:07,278 ghidriff INFO     fde_0012c764
+2026-11-26 22:02:07,281 ghidriff INFO     fde_0012e938
+2026-11-26 22:02:07,285 ghidriff INFO     fde_0012d290
+2026-11-26 22:02:07,287 ghidriff INFO     fde_0012c8a4
+2026-11-26 22:02:07,290 ghidriff INFO     fde_0012d614
+2026-11-26 22:02:07,292 ghidriff INFO     fde_0012caa0
+2026-11-26 22:02:07,295 ghidriff INFO     fde_0012d73c
+2026-11-26 22:02:07,297 ghidriff INFO     fde_0012e3c8
+2026-11-26 22:02:07,300 ghidriff INFO     fde_0012ee28
+2026-11-26 22:02:07,304 ghidriff INFO     fde_0012c0e0
+2026-11-26 22:02:07,306 ghidriff INFO     fde_0012ee00
+2026-11-26 22:02:07,309 ghidriff INFO     fde_0012d11c
+2026-11-26 22:02:07,311 ghidriff INFO     fde_0012e94c
+2026-11-26 22:02:07,314 ghidriff INFO     fde_0012f75c
+2026-11-26 22:02:07,316 ghidriff INFO     
+added symbols
+
+2026-11-26 22:02:07,319 ghidriff INFO     fde_0012c378
+2026-11-26 22:02:07,323 ghidriff INFO     fde_0012c89c
+2026-11-26 22:02:07,326 ghidriff INFO     fde_0012b3cc
+2026-11-26 22:02:07,329 ghidriff INFO     fde_0012cd8c
+2026-11-26 22:02:07,331 ghidriff INFO     fde_0012c3f0
+2026-11-26 22:02:07,334 ghidriff INFO     fde_0012b284
+2026-11-26 22:02:07,337 ghidriff INFO     fde_0012af54
+2026-11-26 22:02:07,339 ghidriff INFO     fde_0012c314
+2026-11-26 22:02:07,344 ghidriff INFO     fde_0012c59c
+2026-11-26 22:02:07,347 ghidriff INFO     fde_0012b458
+2026-11-26 22:02:07,349 ghidriff INFO     fde_0012bba4
+2026-11-26 22:02:07,352 ghidriff INFO     fde_0012dee8
+2026-11-26 22:02:07,354 ghidriff INFO     fde_0012b5dc
+2026-11-26 22:02:07,357 ghidriff INFO     fde_0012c42c
+2026-11-26 22:02:07,361 ghidriff INFO     fde_0012e398
+2026-11-26 22:02:07,364 ghidriff INFO     fde_0012d4b8
+2026-11-26 22:02:07,366 ghidriff INFO     fde_0012d530
+2026-11-26 22:02:07,370 ghidriff INFO     fde_0012dcb8
+2026-11-26 22:02:07,373 ghidriff INFO     fde_0012df9c
+2026-11-26 22:02:07,376 ghidriff INFO     fde_0012e0d8
+2026-11-26 22:02:07,380 ghidriff INFO     fde_0012c6d0
+2026-11-26 22:02:07,383 ghidriff INFO     fde_0012d96c
+2026-11-26 22:02:07,386 ghidriff INFO     fde_0012e5a8
+2026-11-26 22:02:07,388 ghidriff INFO     fde_0012bf78
+2026-11-26 22:02:07,391 ghidriff INFO     fde_0012dd44
+2026-11-26 22:02:07,394 ghidriff INFO     fde_0012d740
+2026-11-26 22:02:07,398 ghidriff INFO     fde_0012dca4
+2026-11-26 22:02:07,401 ghidriff INFO     fde_0012b564
+2026-11-26 22:02:07,403 ghidriff INFO     fde_0012d9bc
+2026-11-26 22:02:07,406 ghidriff INFO     fde_0012b004
+2026-11-26 22:02:07,408 ghidriff INFO     fde_0012e680
+2026-11-26 22:02:07,411 ghidriff INFO     fde_0012ded4
+2026-11-26 22:02:07,416 ghidriff INFO     fde_0012bbc4
+2026-11-26 22:02:07,418 ghidriff INFO     fde_0012cbe4
+2026-11-26 22:02:07,421 ghidriff INFO     fde_0012deac
+2026-11-26 22:02:07,424 ghidriff INFO     fde_0012d468
+2026-11-26 22:02:07,426 ghidriff INFO     fde_0012bf44
+2026-11-26 22:02:07,429 ghidriff INFO     fde_0012b178
+2026-11-26 22:02:07,434 ghidriff INFO     fde_0012db1c
+2026-11-26 22:02:07,437 ghidriff INFO     fde_0012c07c
+2026-11-26 22:02:07,439 ghidriff INFO     fde_0012d388
+2026-11-26 22:02:07,442 ghidriff INFO     fde_0012e708
+2026-11-26 22:02:07,445 ghidriff INFO     fde_0012d5e4
+2026-11-26 22:02:07,450 ghidriff INFO     fde_0012e04c
+2026-11-26 22:02:07,452 ghidriff INFO     fde_0012d558
+2026-11-26 22:02:07,455 ghidriff INFO     fde_0012d3e8
+2026-11-26 22:02:07,458 ghidriff INFO     fde_0012e768
+2026-11-26 22:02:07,461 ghidriff INFO     fde_0012ce88
+2026-11-26 22:02:07,465 ghidriff INFO     fde_0012e66c
+2026-11-26 22:02:07,468 ghidriff INFO     fde_0012c4c4
+2026-11-26 22:02:07,471 ghidriff INFO     fde_0012e01c
+2026-11-26 22:02:07,473 ghidriff INFO     fde_0012af10
+2026-11-26 22:02:07,476 ghidriff INFO     fde_0012cf44
+2026-11-26 22:02:07,481 ghidriff INFO     fde_0012ddd0
+2026-11-26 22:02:07,483 ghidriff INFO     fde_0012b784
+2026-11-26 22:02:07,486 ghidriff INFO     fde_0012bac0
+2026-11-26 22:02:07,489 ghidriff INFO     fde_0012d768
+2026-11-26 22:02:07,491 ghidriff INFO     fde_0012c02c
+2026-11-26 22:02:07,496 ghidriff INFO     fde_0012b6c8
+2026-11-26 22:02:07,498 ghidriff INFO     fde_0012b658
+2026-11-26 22:02:07,501 ghidriff INFO     fde_0012dbb4
+2026-11-26 22:02:07,504 ghidriff INFO     fde_0012d034
+2026-11-26 22:02:07,506 ghidriff INFO     fde_0012d828
+2026-11-26 22:02:07,511 ghidriff INFO     fde_0012c114
+2026-11-26 22:02:07,513 ghidriff INFO     fde_0012c404
+2026-11-26 22:02:07,516 ghidriff INFO     fde_0012e174
+2026-11-26 22:02:07,519 ghidriff INFO     fde_0012cd18
+2026-11-26 22:02:07,522 ghidriff INFO     fde_0012b490
+2026-11-26 22:02:07,526 ghidriff INFO     fde_0012c018
+2026-11-26 22:02:07,529 ghidriff INFO     fde_0012c9b4
+2026-11-26 22:02:07,531 ghidriff INFO     fde_0012e360
+2026-11-26 22:02:07,534 ghidriff INFO     fde_0012b0cc
+2026-11-26 22:02:07,538 ghidriff INFO     fde_0012de70
+2026-11-26 22:02:07,541 ghidriff INFO     fde_0012b3a4
+2026-11-26 22:02:07,544 ghidriff INFO     fde_0012c210
+2026-11-26 22:02:07,547 ghidriff INFO     fde_0012cad4
+2026-11-26 22:02:07,552 ghidriff INFO     fde_0012afa4
+2026-11-26 22:02:07,554 ghidriff INFO     fde_0012c440
+2026-11-26 22:02:07,557 ghidriff INFO     fde_0012c5e4
+2026-11-26 22:02:07,560 ghidriff INFO     fde_0012be18
+2026-11-26 22:02:07,565 ghidriff INFO     fde_0012c128
+2026-11-26 22:02:07,568 ghidriff INFO     fde_0012c6f8
+2026-11-26 22:02:07,570 ghidriff INFO     fde_0012c3c8
+2026-11-26 22:02:07,573 ghidriff INFO     fde_0012e694
+2026-11-26 22:02:07,578 ghidriff INFO     fde_0012ca88
+2026-11-26 22:02:07,581 ghidriff INFO     fde_0012dc54
+2026-11-26 22:02:07,584 ghidriff INFO     fde_0012dd30
+2026-11-26 22:02:07,587 ghidriff INFO     fde_0012b088
+2026-11-26 22:02:07,592 ghidriff INFO     fde_0012da18
+2026-11-26 22:02:07,595 ghidriff INFO     fde_0012dcf4
+2026-11-26 22:02:07,598 ghidriff INFO     fde_0012e754
+2026-11-26 22:02:07,602 ghidriff INFO     fde_0012b924
+2026-11-26 22:02:07,607 ghidriff INFO     fde_0012cfa0
+2026-11-26 22:02:07,610 ghidriff INFO     fde_0012d4cc
+2026-11-26 22:02:07,613 ghidriff INFO     fde_0012d56c
+2026-11-26 22:02:07,615 ghidriff INFO     fde_0012e0ec
+2026-11-26 22:02:07,620 ghidriff INFO     fde_0012cc8c
+2026-11-26 22:02:07,623 ghidriff INFO     fde_0012bcb4
+2026-11-26 22:02:07,626 ghidriff INFO     fde_0012d410
+2026-11-26 22:02:07,629 ghidriff INFO     fde_0012c720
+2026-11-26 22:02:07,633 ghidriff INFO     fde_0012d164
+2026-11-26 22:02:07,637 ghidriff INFO     fde_0012c734
+2026-11-26 22:02:07,640 ghidriff INFO     fde_0012c418
+2026-11-26 22:02:07,644 ghidriff INFO     fde_0012dd58
+2026-11-26 22:02:07,647 ghidriff INFO     fde_0012d7c8
+2026-11-26 22:02:07,650 ghidriff INFO     fde_0012e1b4
+2026-11-26 22:02:07,654 ghidriff INFO     fde_0012cee4
+2026-11-26 22:02:07,657 ghidriff INFO     fde_0012d508
+2026-11-26 22:02:07,660 ghidriff INFO     fde_0012b1a8
+2026-11-26 22:02:07,665 ghidriff INFO     fde_0012c514
+2026-11-26 22:02:07,668 ghidriff INFO     fde_0012d328
+2026-11-26 22:02:07,671 ghidriff INFO     fde_0012d24c
+2026-11-26 22:02:07,675 ghidriff INFO     fde_0012be7c
+2026-11-26 22:02:07,678 ghidriff INFO     fde_0012d1d8
+2026-11-26 22:02:07,681 ghidriff INFO     fde_0012c2c4
+2026-11-26 22:02:07,686 ghidriff INFO     fde_0012b37c
+2026-11-26 22:02:07,689 ghidriff INFO     fde_0012dc90
+2026-11-26 22:02:07,692 ghidriff INFO     fde_0012b8c4
+2026-11-26 22:02:07,696 ghidriff INFO     fde_0012cd44
+2026-11-26 22:02:07,699 ghidriff INFO     fde_0012e5bc
+2026-11-26 22:02:07,702 ghidriff INFO     fde_0012b030
+2026-11-26 22:02:07,706 ghidriff INFO     fde_0012c3b4
+2026-11-26 22:02:07,709 ghidriff INFO     fde_0012d72c
+2026-11-26 22:02:07,712 ghidriff INFO     fde_0012bfc8
+2026-11-26 22:02:07,717 ghidriff INFO     fde_0012d4e0
+2026-11-26 22:02:07,720 ghidriff INFO     fde_0012c29c
+2026-11-26 22:02:07,722 ghidriff INFO     fde_0012c300
+2026-11-26 22:02:07,727 ghidriff INFO     fde_0012ddbc
+2026-11-26 22:02:07,730 ghidriff INFO     fde_0012c150
+2026-11-26 22:02:07,733 ghidriff INFO     fde_0012de34
+2026-11-26 22:02:07,737 ghidriff INFO     fde_0012e13c
+2026-11-26 22:02:07,740 ghidriff INFO     fde_0012d580
+2026-11-26 22:02:07,744 ghidriff INFO     fde_0012af7c
+2026-11-26 22:02:07,747 ghidriff INFO     fde_0012d83c
+2026-11-26 22:02:07,752 ghidriff INFO     fde_0012c164
+2026-11-26 22:02:07,755 ghidriff INFO     fde_0012c6e4
+2026-11-26 22:02:07,760 ghidriff INFO     fde_0012b7d8
+2026-11-26 22:02:07,763 ghidriff INFO     fde_0012c748
+2026-11-26 22:02:07,767 ghidriff INFO     fde_0012dda8
+2026-11-26 22:02:07,770 ghidriff INFO     fde_0012df10
+2026-11-26 22:02:07,775 ghidriff INFO     fde_0012b9a8
+2026-11-26 22:02:07,778 ghidriff INFO     fde_0012af90
+2026-11-26 22:02:07,782 ghidriff INFO     fde_0012dde4
+2026-11-26 22:02:07,786 ghidriff INFO     fde_0012c844
+2026-11-26 22:02:07,791 ghidriff INFO     fde_0012d930
+2026-11-26 22:02:07,794 ghidriff INFO     fde_0012b238
+2026-11-26 22:02:07,798 ghidriff INFO     fde_0012e550
+2026-11-26 22:02:07,802 ghidriff INFO     fde_0012af40
+2026-11-26 22:02:07,806 ghidriff INFO     fde_0012d5bc
+2026-11-26 22:02:07,809 ghidriff INFO     fde_0012d5d0
+2026-11-26 22:02:07,814 ghidriff INFO     fde_0012de48
+2026-11-26 22:02:07,817 ghidriff INFO     fde_0012b0e0
+2026-11-26 22:02:07,822 ghidriff INFO     fde_0012c5d0
+2026-11-26 22:02:07,825 ghidriff INFO     fde_0012e214
+2026-11-26 22:02:07,830 ghidriff INFO     fde_0012c6bc
+2026-11-26 22:02:07,834 ghidriff INFO     fde_0012c934
+2026-11-26 22:02:07,838 ghidriff INFO     fde_0012e0ac
+2026-11-26 22:02:07,842 ghidriff INFO     fde_0012c364
+2026-11-26 22:02:07,847 ghidriff INFO     fde_0012d490
+2026-11-26 22:02:07,850 ghidriff INFO     fde_0012bc64
+2026-11-26 22:02:07,855 ghidriff INFO     fde_0012c650
+2026-11-26 22:02:07,860 ghidriff INFO     fde_0012d958
+2026-11-26 22:02:07,865 ghidriff INFO     fde_0012b270
+2026-11-26 22:02:07,869 ghidriff INFO     fde_0012b95c
+2026-11-26 22:02:07,874 ghidriff INFO     fde_0012c13c
+2026-11-26 22:02:07,879 ghidriff INFO     fde_0012d8c0
+2026-11-26 22:02:07,884 ghidriff INFO     fde_0012d594
+2026-11-26 22:02:07,889 ghidriff INFO     fde_0012b2f4
+2026-11-26 22:02:07,894 ghidriff INFO     fde_0012b330
+2026-11-26 22:02:07,899 ghidriff INFO     fde_0012dc2c
+2026-11-26 22:02:07,904 ghidriff INFO     fde_0012e070
+2026-11-26 22:02:07,909 ghidriff INFO     fde_0012bbf8
+2026-11-26 22:02:07,914 ghidriff INFO     fde_0012d2c8
+2026-11-26 22:02:07,918 ghidriff INFO     fde_0012e6f4
+2026-11-26 22:02:07,923 ghidriff INFO     fde_0012c66c
+2026-11-26 22:02:07,928 ghidriff INFO     fde_0012c3dc
+2026-11-26 22:02:07,933 ghidriff INFO     fde_0012c75c
+2026-11-26 22:02:07,939 ghidriff INFO     fde_0012b298
+2026-11-26 22:02:07,943 ghidriff INFO     cie_0012aeb8
+2026-11-26 22:02:07,948 ghidriff INFO     fde_0012c1fc
+2026-11-26 22:02:07,954 ghidriff INFO     fde_0012b1d8
+2026-11-26 22:02:07,959 ghidriff INFO     fde_0012d424
+2026-11-26 22:02:07,963 ghidriff INFO     fde_0012c2ec
+2026-11-26 22:02:07,968 ghidriff INFO     fde_0012dac0
+2026-11-26 22:02:07,973 ghidriff INFO     fde_0012d944
+2026-11-26 22:02:07,977 ghidriff INFO     fde_0012b80c
+2026-11-26 22:02:07,982 ghidriff INFO     fde_0012c33c
+2026-11-26 22:02:07,987 ghidriff INFO     fde_0012c2d8
+2026-11-26 22:02:07,991 ghidriff INFO     fde_0012de98
+2026-11-26 22:02:07,996 ghidriff INFO     fde_0012e034
+2026-11-26 22:02:08,001 ghidriff INFO     fde_0012e1c8
+2026-11-26 22:02:08,005 ghidriff INFO     fde_0012d454
+2026-11-26 22:02:08,010 ghidriff INFO     fde_0012dc04
+2026-11-26 22:02:08,015 ghidriff INFO     fde_0012b408
+2026-11-26 22:02:08,020 ghidriff INFO     fde_0012c454
+2026-11-26 22:02:08,025 ghidriff INFO     fde_0012ccec
+2026-11-26 22:02:08,030 ghidriff INFO     fde_0012b550
+2026-11-26 22:02:08,036 ghidriff INFO     fde_0012b53c
+2026-11-26 22:02:08,041 ghidriff INFO     fde_0012b0b4
+2026-11-26 22:02:08,047 ghidriff INFO     fde_0012bdcc
+2026-11-26 22:02:08,052 ghidriff INFO     fde_0012d904
+2026-11-26 22:02:08,056 ghidriff INFO     fde_0012c588
+2026-11-26 22:02:08,061 ghidriff INFO     fde_0012c468
+2026-11-26 22:02:08,066 ghidriff INFO     fde_0012dc7c
+2026-11-26 22:02:08,071 ghidriff INFO     fde_0012e77c
+2026-11-26 22:02:08,076 ghidriff INFO     fde_0012b948
+2026-11-26 22:02:08,081 ghidriff INFO     fde_0012cb98
+2026-11-26 22:02:08,086 ghidriff INFO     fde_0012d3d4
+2026-11-26 22:02:08,091 ghidriff INFO     fde_0012dc40
+2026-11-26 22:02:08,096 ghidriff INFO     fde_0012e72c
+2026-11-26 22:02:08,101 ghidriff INFO     fde_0012dce0
+2026-11-26 22:02:08,106 ghidriff INFO     fde_0012e5e4
+2026-11-26 22:02:08,111 ghidriff INFO     fde_0012c3a0
+2026-11-26 22:02:08,116 ghidriff INFO     fde_0012c350
+2026-11-26 22:02:08,122 ghidriff INFO     fde_0012e128
+2026-11-26 22:02:08,127 ghidriff INFO     fde_0012b430
+2026-11-26 22:02:08,132 ghidriff INFO     fde_0012bc34
+2026-11-26 22:02:08,136 ghidriff INFO     fde_0012c70c
+2026-11-26 22:02:08,141 ghidriff INFO     fde_0012c694
+2026-11-26 22:02:08,146 ghidriff INFO     fde_0012ddf8
+2026-11-26 22:02:08,150 ghidriff INFO     fde_0012e620
+2026-11-26 22:02:08,155 ghidriff INFO     fde_0012af68
+2026-11-26 22:02:08,160 ghidriff INFO     fde_0012d620
+2026-11-26 22:02:08,165 ghidriff INFO     fde_0012b058
+2026-11-26 22:02:08,170 ghidriff INFO     fde_0012e7a0
+2026-11-26 22:02:08,175 ghidriff INFO     fde_0012e6e0
+2026-11-26 22:02:08,180 ghidriff INFO     fde_0012bd18
+2026-11-26 22:02:08,185 ghidriff INFO     fde_0012dbf0
+2026-11-26 22:02:08,189 ghidriff INFO     fde_0012bd80
+2026-11-26 22:02:08,194 ghidriff INFO     fde_0012de20
+2026-11-26 22:02:08,200 ghidriff INFO     fde_0012b714
+2026-11-26 22:02:08,204 ghidriff INFO     fde_0012b224
+2026-11-26 22:02:08,209 ghidriff INFO     fde_0012d3fc
+2026-11-26 22:02:08,214 ghidriff INFO     fde_0012b7a4
+2026-11-26 22:02:08,220 ghidriff INFO     fde_0012b4c8
+2026-11-26 22:02:08,225 ghidriff INFO     fde_0012ba10
+2026-11-26 22:02:08,230 ghidriff INFO     fde_0012df4c
+2026-11-26 22:02:08,235 ghidriff INFO     fde_0012c328
+2026-11-26 22:02:08,240 ghidriff INFO     fde_0012b4f0
+2026-11-26 22:02:08,245 ghidriff INFO     fde_0012aff0
+2026-11-26 22:02:08,250 ghidriff INFO     fde_0012dbc8
+2026-11-26 22:02:08,256 ghidriff INFO     fde_0012e5d0
+2026-11-26 22:02:08,261 ghidriff INFO     fde_0012d120
+2026-11-26 22:02:08,266 ghidriff INFO     fde_0012b8d8
+2026-11-26 22:02:08,271 ghidriff INFO     fde_0012d754
+2026-11-26 22:02:08,276 ghidriff INFO     fde_0012ce3c
+2026-11-26 22:02:08,280 ghidriff INFO     fde_0012b590
+2026-11-26 22:02:08,285 ghidriff INFO     fde_0012d544
+2026-11-26 22:02:08,290 ghidriff INFO     fde_0012d9d0
+2026-11-26 22:02:08,295 ghidriff INFO     fde_0012d5f8
+2026-11-26 22:02:08,300 ghidriff INFO     fde_0012d51c
+2026-11-26 22:02:08,305 ghidriff INFO     fde_0012e4f8
+2026-11-26 22:02:08,310 ghidriff INFO     fde_0012d47c
+2026-11-26 22:02:08,315 ghidriff INFO     fde_0012af28
+2026-11-26 22:02:08,320 ghidriff INFO     fde_0012d980
+2026-11-26 22:02:08,324 ghidriff INFO     fde_0012e5f8
+2026-11-26 22:02:08,329 ghidriff INFO     fde_0012b868
+2026-11-26 22:02:08,335 ghidriff INFO     fde_0012c5f8
+2026-11-26 22:02:08,341 ghidriff INFO     fde_0012b6a8
+2026-11-26 22:02:08,346 ghidriff INFO     fde_0012c1d4
+2026-11-26 22:02:08,352 ghidriff INFO     fde_0012dc18
+2026-11-26 22:02:08,357 ghidriff INFO     fde_0012c60c
+2026-11-26 22:02:08,362 ghidriff INFO     fde_0012b9e4
+2026-11-26 22:02:08,367 ghidriff INFO     fde_0012e114
+2026-11-26 22:02:08,373 ghidriff INFO     fde_0012c0c8
+2026-11-26 22:02:08,378 ghidriff INFO     fde_0012dd1c
+2026-11-26 22:02:08,383 ghidriff INFO     fde_0012de0c
+2026-11-26 22:02:08,388 ghidriff INFO     fde_0012e60c
+2026-11-26 22:02:08,393 ghidriff INFO     fde_0012dd80
+2026-11-26 22:02:08,398 ghidriff INFO     fde_0012d5a8
+2026-11-26 22:02:08,403 ghidriff INFO     fde_0012e0c0
+2026-11-26 22:02:08,409 ghidriff INFO     fde_0012defc
+2026-11-26 22:02:08,414 ghidriff INFO     fde_0012b12c
+2026-11-26 22:02:08,420 ghidriff INFO     fde_0012c2b0
+2026-11-26 22:02:08,426 ghidriff INFO     fde_0012c770
+2026-11-26 22:02:08,431 ghidriff INFO     fde_0012d0a0
+2026-11-26 22:02:08,436 ghidriff INFO     fde_0012bb40
+2026-11-26 22:02:08,441 ghidriff INFO     fde_0012dc68
+2026-11-26 22:02:08,446 ghidriff INFO     fde_0012bb90
+2026-11-26 22:02:08,451 ghidriff INFO     fde_0012d60c
+2026-11-26 22:02:08,456 ghidriff INFO     fde_0012db68
+2026-11-26 22:02:08,461 ghidriff INFO     fde_0012b2ac
+2026-11-26 22:02:08,466 ghidriff INFO     fde_0012aed0
+2026-11-26 22:02:08,471 ghidriff INFO     fde_0012cfe8
+2026-11-26 22:02:08,475 ghidriff INFO     fde_0012e2ac
+2026-11-26 22:02:08,481 ghidriff INFO     fde_0012b8b0
+2026-11-26 22:02:08,486 ghidriff INFO     fde_0012da80
+2026-11-26 22:02:08,490 ghidriff INFO     fde_0012e7c8
+2026-11-26 22:02:08,496 ghidriff INFO     fde_0012ba44
+2026-11-26 22:02:08,501 ghidriff INFO     fde_0012be9c
+2026-11-26 22:02:08,507 ghidriff INFO     fde_0012c38c
+2026-11-26 22:02:08,513 ghidriff INFO     fde_0012c620
+2026-11-26 22:02:08,518 ghidriff INFO     fde_0012de5c
+2026-11-26 22:02:08,524 ghidriff INFO     fde_0012e4a0
+2026-11-26 22:02:08,530 ghidriff INFO     fde_0012ba74
+2026-11-26 22:02:08,536 ghidriff INFO     fde_0012aee8
+2026-11-26 22:02:08,541 ghidriff INFO     fde_0012c680
+2026-11-26 22:02:08,546 ghidriff INFO     fde_0012c1e8
+2026-11-26 22:02:08,552 ghidriff INFO     fde_0012d918
+2026-11-26 22:02:08,557 ghidriff INFO     fde_0012de84
+2026-11-26 22:02:08,563 ghidriff INFO     fde_0012dd08
+2026-11-26 22:02:08,569 ghidriff INFO     fde_0012df38
+2026-11-26 22:02:08,574 ghidriff INFO     fde_0012d9a8
+2026-11-26 22:02:08,911 ghidriff INFO     cie_0012beb8 0012beb8 Global
+2026-11-26 22:02:08,917 ghidriff INFO     fde_0012bed0 0012bed0 Global
+2026-11-26 22:02:08,924 ghidriff INFO     fde_0012bf10 0012bf10 Global
+2026-11-26 22:02:08,929 ghidriff INFO     fde_0012bf28 0012bf28 Global
+2026-11-26 22:02:08,935 ghidriff INFO     fde_0012bf40 0012bf40 Global
+2026-11-26 22:02:08,941 ghidriff INFO     fde_0012bf54 0012bf54 Global
+2026-11-26 22:02:08,946 ghidriff INFO     fde_0012bf68 0012bf68 Global
+2026-11-26 22:02:08,952 ghidriff INFO     fde_0012bf7c 0012bf7c Global
+2026-11-26 22:02:08,957 ghidriff INFO     fde_0012bf90 0012bf90 Global
+2026-11-26 22:02:08,963 ghidriff INFO     fde_0012bfa4 0012bfa4 Global
+2026-11-26 22:02:08,968 ghidriff INFO     fde_0012bff0 0012bff0 Global
+2026-11-26 22:02:08,974 ghidriff INFO     fde_0012c004 0012c004 Global
+2026-11-26 22:02:08,980 ghidriff INFO     fde_0012c030 0012c030 Global
+2026-11-26 22:02:08,986 ghidriff INFO     fde_0012c058 0012c058 Global
+2026-11-26 22:02:08,991 ghidriff INFO     fde_0012c088 0012c088 Global
+2026-11-26 22:02:08,998 ghidriff INFO     fde_0012c0b4 0012c0b4 Global
+2026-11-26 22:02:09,003 ghidriff INFO     fde_0012c0cc 0012c0cc Global
+2026-11-26 22:02:09,010 ghidriff INFO     fde_0012c0e0 0012c0e0 Global
+2026-11-26 22:02:09,015 ghidriff INFO     fde_0012c12c 0012c12c Global
+2026-11-26 22:02:09,021 ghidriff INFO     fde_0012c178 0012c178 Global
+2026-11-26 22:02:09,027 ghidriff INFO     fde_0012c1a8 0012c1a8 Global
+2026-11-26 22:02:09,032 ghidriff INFO     fde_0012c1d8 0012c1d8 Global
+2026-11-26 22:02:09,038 ghidriff INFO     fde_0012c2d0 0012c2d0 Global
+2026-11-26 22:02:09,043 ghidriff INFO     fde_0012c30c 0012c30c Global
+2026-11-26 22:02:09,049 ghidriff INFO     fde_0012c358 0012c358 Global
+2026-11-26 22:02:09,055 ghidriff INFO     fde_0012c380 0012c380 Global
+2026-11-26 22:02:09,060 ghidriff INFO     fde_0012c3a8 0012c3a8 Global
+2026-11-26 22:02:09,066 ghidriff INFO     fde_0012c3e4 0012c3e4 Global
+2026-11-26 22:02:09,071 ghidriff INFO     fde_0012c40c 0012c40c Global
+2026-11-26 22:02:09,077 ghidriff INFO     fde_0012c434 0012c434 Global
+2026-11-26 22:02:09,083 ghidriff INFO     fde_0012c46c 0012c46c Global
+2026-11-26 22:02:09,088 ghidriff INFO     fde_0012c4a4 0012c4a4 Global
+2026-11-26 22:02:09,094 ghidriff INFO     fde_0012c4cc 0012c4cc Global
+2026-11-26 22:02:09,099 ghidriff INFO     fde_0012c518 0012c518 Global
+2026-11-26 22:02:09,105 ghidriff INFO     fde_0012c52c 0012c52c Global
+2026-11-26 22:02:09,111 ghidriff INFO     fde_0012c540 0012c540 Global
+2026-11-26 22:02:09,116 ghidriff INFO     fde_0012c56c 0012c56c Global
+2026-11-26 22:02:09,122 ghidriff INFO     fde_0012c5b8 0012c5b8 Global
+2026-11-26 22:02:09,127 ghidriff INFO     fde_0012c684 0012c684 Global
+2026-11-26 22:02:09,133 ghidriff INFO     fde_0012c6f4 0012c6f4 Global
+2026-11-26 22:02:09,138 ghidriff INFO     fde_0012c764 0012c764 Global
+2026-11-26 22:02:09,144 ghidriff INFO     fde_0012c7b8 0012c7b8 Global
+2026-11-26 22:02:09,150 ghidriff INFO     fde_0012c848 0012c848 Global
+2026-11-26 22:02:09,156 ghidriff INFO     fde_0012c890 0012c890 Global
+2026-11-26 22:02:09,162 ghidriff INFO     fde_0012c8a4 0012c8a4 Global
+2026-11-26 22:02:09,168 ghidriff INFO     fde_0012c8b8 0012c8b8 Global
+2026-11-26 22:02:09,174 ghidriff INFO     fde_0012c904 0012c904 Global
+2026-11-26 22:02:09,180 ghidriff INFO     fde_0012c928 0012c928 Global
+2026-11-26 22:02:09,186 ghidriff INFO     fde_0012c93c 0012c93c Global
+2026-11-26 22:02:09,192 ghidriff INFO     fde_0012c988 0012c988 Global
+2026-11-26 22:02:09,198 ghidriff INFO     fde_0012c9c4 0012c9c4 Global
+2026-11-26 22:02:09,203 ghidriff INFO     fde_0012c9f0 0012c9f0 Global
+2026-11-26 22:02:09,209 ghidriff INFO     fde_0012ca24 0012ca24 Global
+2026-11-26 22:02:09,215 ghidriff INFO     fde_0012ca54 0012ca54 Global
+2026-11-26 22:02:09,221 ghidriff INFO     fde_0012caa0 0012caa0 Global
+2026-11-26 22:02:09,227 ghidriff INFO     fde_0012cb20 0012cb20 Global
+2026-11-26 22:02:09,233 ghidriff INFO     fde_0012cb70 0012cb70 Global
+2026-11-26 22:02:09,240 ghidriff INFO     fde_0012cb84 0012cb84 Global
+2026-11-26 22:02:09,245 ghidriff INFO     fde_0012cba4 0012cba4 Global
+2026-11-26 22:02:09,251 ghidriff INFO     fde_0012cbd8 0012cbd8 Global
+2026-11-26 22:02:09,257 ghidriff INFO     fde_0012cc14 0012cc14 Global
+2026-11-26 22:02:09,263 ghidriff INFO     fde_0012cc44 0012cc44 Global
+2026-11-26 22:02:09,269 ghidriff INFO     fde_0012cc94 0012cc94 Global
+2026-11-26 22:02:09,275 ghidriff INFO     fde_0012ccf8 0012ccf8 Global
+2026-11-26 22:02:09,281 ghidriff INFO     fde_0012cd60 0012cd60 Global
+2026-11-26 22:02:09,287 ghidriff INFO     fde_0012cdac 0012cdac Global
+2026-11-26 22:02:09,293 ghidriff INFO     fde_0012cdf8 0012cdf8 Global
+2026-11-26 22:02:09,299 ghidriff INFO     fde_0012ce5c 0012ce5c Global
+2026-11-26 22:02:09,305 ghidriff INFO     fde_0012ce7c 0012ce7c Global
+2026-11-26 22:02:09,311 ghidriff INFO     fde_0012cec8 0012cec8 Global
+2026-11-26 22:02:09,317 ghidriff INFO     fde_0012cf24 0012cf24 Global
+2026-11-26 22:02:09,323 ghidriff INFO     fde_0012cf58 0012cf58 Global
+2026-11-26 22:02:09,329 ghidriff INFO     fde_0012cfa8 0012cfa8 Global
+2026-11-26 22:02:09,335 ghidriff INFO     fde_0012cff8 0012cff8 Global
+2026-11-26 22:02:09,342 ghidriff INFO     fde_0012d00c 0012d00c Global
+2026-11-26 22:02:09,348 ghidriff INFO     fde_0012d05c 0012d05c Global
+2026-11-26 22:02:09,354 ghidriff INFO     fde_0012d0a8 0012d0a8 Global
+2026-11-26 22:02:09,360 ghidriff INFO     fde_0012d0f4 0012d0f4 Global
+2026-11-26 22:02:09,366 ghidriff INFO     fde_0012d108 0012d108 Global
+2026-11-26 22:02:09,372 ghidriff INFO     fde_0012d11c 0012d11c Global
+2026-11-26 22:02:09,378 ghidriff INFO     fde_0012d130 0012d130 Global
+2026-11-26 22:02:09,384 ghidriff INFO     fde_0012d144 0012d144 Global
+2026-11-26 22:02:09,390 ghidriff INFO     fde_0012d1b4 0012d1b4 Global
+2026-11-26 22:02:09,396 ghidriff INFO     fde_0012d1c8 0012d1c8 Global
+2026-11-26 22:02:09,401 ghidriff INFO     fde_0012d1dc 0012d1dc Global
+2026-11-26 22:02:09,407 ghidriff INFO     fde_0012d1f0 0012d1f0 Global
+2026-11-26 22:02:09,413 ghidriff INFO     fde_0012d204 0012d204 Global
+2026-11-26 22:02:09,419 ghidriff INFO     fde_0012d218 0012d218 Global
+2026-11-26 22:02:09,424 ghidriff INFO     fde_0012d22c 0012d22c Global
+2026-11-26 22:02:09,430 ghidriff INFO     fde_0012d240 0012d240 Global
+2026-11-26 22:02:09,435 ghidriff INFO     fde_0012d254 0012d254 Global
+2026-11-26 22:02:09,441 ghidriff INFO     fde_0012d268 0012d268 Global
+2026-11-26 22:02:09,447 ghidriff INFO     fde_0012d27c 0012d27c Global
+2026-11-26 22:02:09,453 ghidriff INFO     fde_0012d290 0012d290 Global
+2026-11-26 22:02:09,459 ghidriff INFO     fde_0012d2a4 0012d2a4 Global
+2026-11-26 22:02:09,465 ghidriff INFO     fde_0012d2b8 0012d2b8 Global
+2026-11-26 22:02:09,471 ghidriff INFO     fde_0012d2cc 0012d2cc Global
+2026-11-26 22:02:09,477 ghidriff INFO     fde_0012d2e0 0012d2e0 Global
+2026-11-26 22:02:09,483 ghidriff INFO     fde_0012d2f4 0012d2f4 Global
+2026-11-26 22:02:09,490 ghidriff INFO     fde_0012d308 0012d308 Global
+2026-11-26 22:02:09,496 ghidriff INFO     fde_0012d31c 0012d31c Global
+2026-11-26 22:02:09,503 ghidriff INFO     fde_0012d330 0012d330 Global
+2026-11-26 22:02:09,508 ghidriff INFO     fde_0012d344 0012d344 Global
+2026-11-26 22:02:09,514 ghidriff INFO     fde_0012d358 0012d358 Global
+2026-11-26 22:02:09,520 ghidriff INFO     fde_0012d36c 0012d36c Global
+2026-11-26 22:02:09,527 ghidriff INFO     fde_0012d380 0012d380 Global
+2026-11-26 22:02:09,533 ghidriff INFO     fde_0012d394 0012d394 Global
+2026-11-26 22:02:09,539 ghidriff INFO     fde_0012d3a8 0012d3a8 Global
+2026-11-26 22:02:09,545 ghidriff INFO     fde_0012d3bc 0012d3bc Global
+2026-11-26 22:02:09,551 ghidriff INFO     fde_0012d3d0 0012d3d0 Global
+2026-11-26 22:02:09,558 ghidriff INFO     fde_0012d3e4 0012d3e4 Global
+2026-11-26 22:02:09,565 ghidriff INFO     fde_0012d3f8 0012d3f8 Global
+2026-11-26 22:02:09,570 ghidriff INFO     fde_0012d40c 0012d40c Global
+2026-11-26 22:02:09,577 ghidriff INFO     fde_0012d420 0012d420 Global
+2026-11-26 22:02:09,583 ghidriff INFO     fde_0012d434 0012d434 Global
+2026-11-26 22:02:09,589 ghidriff INFO     fde_0012d448 0012d448 Global
+2026-11-26 22:02:09,595 ghidriff INFO     fde_0012d568 0012d568 Global
+2026-11-26 22:02:09,601 ghidriff INFO     fde_0012d57c 0012d57c Global
+2026-11-26 22:02:09,607 ghidriff INFO     fde_0012d5b0 0012d5b0 Global
+2026-11-26 22:02:09,613 ghidriff INFO     fde_0012d5c4 0012d5c4 Global
+2026-11-26 22:02:09,620 ghidriff INFO     fde_0012d5d8 0012d5d8 Global
+2026-11-26 22:02:09,626 ghidriff INFO     fde_0012d5ec 0012d5ec Global
+2026-11-26 22:02:09,632 ghidriff INFO     fde_0012d600 0012d600 Global
+2026-11-26 22:02:09,637 ghidriff INFO     fde_0012d614 0012d614 Global
+2026-11-26 22:02:09,643 ghidriff INFO     fde_0012d630 0012d630 Global
+2026-11-26 22:02:09,649 ghidriff INFO     fde_0012d64c 0012d64c Global
+2026-11-26 22:02:09,655 ghidriff INFO     fde_0012d660 0012d660 Global
+2026-11-26 22:02:09,660 ghidriff INFO     fde_0012d6ec 0012d6ec Global
+2026-11-26 22:02:09,666 ghidriff INFO     fde_0012d700 0012d700 Global
+2026-11-26 22:02:09,672 ghidriff INFO     fde_0012d714 0012d714 Global
+2026-11-26 22:02:09,678 ghidriff INFO     fde_0012d728 0012d728 Global
+2026-11-26 22:02:09,684 ghidriff INFO     fde_0012d73c 0012d73c Global
+2026-11-26 22:02:09,691 ghidriff INFO     fde_0012d750 0012d750 Global
+2026-11-26 22:02:09,698 ghidriff INFO     fde_0012d764 0012d764 Global
+2026-11-26 22:02:09,703 ghidriff INFO     fde_0012d7cc 0012d7cc Global
+2026-11-26 22:02:09,709 ghidriff INFO     fde_0012d824 0012d824 Global
+2026-11-26 22:02:09,715 ghidriff INFO     fde_0012d914 0012d914 Global
+2026-11-26 22:02:09,723 ghidriff INFO     fde_0012da68 0012da68 Global
+2026-11-26 22:02:09,730 ghidriff INFO     fde_0012dab4 0012dab4 Global
+2026-11-26 22:02:09,737 ghidriff INFO     fde_0012db78 0012db78 Global
+2026-11-26 22:02:09,744 ghidriff INFO     fde_0012dbc4 0012dbc4 Global
+2026-11-26 22:02:09,752 ghidriff INFO     fde_0012dc6c 0012dc6c Global
+2026-11-26 22:02:09,759 ghidriff INFO     fde_0012dcf8 0012dcf8 Global
+2026-11-26 22:02:09,767 ghidriff INFO     fde_0012dd24 0012dd24 Global
+2026-11-26 22:02:09,773 ghidriff INFO     fde_0012de1c 0012de1c Global
+2026-11-26 22:02:09,780 ghidriff INFO     fde_0012de68 0012de68 Global
+2026-11-26 22:02:09,786 ghidriff INFO     fde_0012dec4 0012dec4 Global
+2026-11-26 22:02:09,792 ghidriff INFO     fde_0012df80 0012df80 Global
+2026-11-26 22:02:09,799 ghidriff INFO     fde_0012dfc8 0012dfc8 Global
+2026-11-26 22:02:09,806 ghidriff INFO     fde_0012e014 0012e014 Global
+2026-11-26 22:02:09,813 ghidriff INFO     fde_0012e080 0012e080 Global
+2026-11-26 22:02:09,820 ghidriff INFO     fde_0012e144 0012e144 Global
+2026-11-26 22:02:09,827 ghidriff INFO     fde_0012e1b8 0012e1b8 Global
+2026-11-26 22:02:09,834 ghidriff INFO     fde_0012e22c 0012e22c Global
+2026-11-26 22:02:09,841 ghidriff INFO     fde_0012e2a8 0012e2a8 Global
+2026-11-26 22:02:09,848 ghidriff INFO     fde_0012e308 0012e308 Global
+2026-11-26 22:02:09,855 ghidriff INFO     fde_0012e368 0012e368 Global
+2026-11-26 22:02:09,862 ghidriff INFO     fde_0012e3b4 0012e3b4 Global
+2026-11-26 22:02:09,869 ghidriff INFO     fde_0012e3c8 0012e3c8 Global
+2026-11-26 22:02:09,876 ghidriff INFO     fde_0012e3dc 0012e3dc Global
+2026-11-26 22:02:09,883 ghidriff INFO     fde_0012e404 0012e404 Global
+2026-11-26 22:02:09,890 ghidriff INFO     fde_0012e434 0012e434 Global
+2026-11-26 22:02:09,898 ghidriff INFO     fde_0012e45c 0012e45c Global
+2026-11-26 22:02:09,904 ghidriff INFO     fde_0012e470 0012e470 Global
+2026-11-26 22:02:09,910 ghidriff INFO     fde_0012e484 0012e484 Global
+2026-11-26 22:02:09,917 ghidriff INFO     fde_0012e498 0012e498 Global
+2026-11-26 22:02:09,924 ghidriff INFO     fde_0012e4ac 0012e4ac Global
+2026-11-26 22:02:09,931 ghidriff INFO     fde_0012e4c0 0012e4c0 Global
+2026-11-26 22:02:09,937 ghidriff INFO     fde_0012e4d4 0012e4d4 Global
+2026-11-26 22:02:09,945 ghidriff INFO     fde_0012e4e8 0012e4e8 Global
+2026-11-26 22:02:09,951 ghidriff INFO     fde_0012e4fc 0012e4fc Global
+2026-11-26 22:02:09,958 ghidriff INFO     fde_0012e510 0012e510 Global
+2026-11-26 22:02:09,964 ghidriff INFO     fde_0012e524 0012e524 Global
+2026-11-26 22:02:09,971 ghidriff INFO     fde_0012e538 0012e538 Global
+2026-11-26 22:02:09,978 ghidriff INFO     fde_0012e54c 0012e54c Global
+2026-11-26 22:02:09,985 ghidriff INFO     fde_0012e560 0012e560 Global
+2026-11-26 22:02:09,991 ghidriff INFO     fde_0012e574 0012e574 Global
+2026-11-26 22:02:09,997 ghidriff INFO     fde_0012e588 0012e588 Global
+2026-11-26 22:02:10,004 ghidriff INFO     fde_0012e59c 0012e59c Global
+2026-11-26 22:02:10,011 ghidriff INFO     fde_0012e5b0 0012e5b0 Global
+2026-11-26 22:02:10,018 ghidriff INFO     fde_0012e5c4 0012e5c4 Global
+2026-11-26 22:02:10,024 ghidriff INFO     fde_0012e5d8 0012e5d8 Global
+2026-11-26 22:02:10,031 ghidriff INFO     fde_0012e5ec 0012e5ec Global
+2026-11-26 22:02:10,038 ghidriff INFO     fde_0012e600 0012e600 Global
+2026-11-26 22:02:10,044 ghidriff INFO     fde_0012e654 0012e654 Global
+2026-11-26 22:02:10,050 ghidriff INFO     fde_0012e668 0012e668 Global
+2026-11-26 22:02:10,058 ghidriff INFO     fde_0012e67c 0012e67c Global
+2026-11-26 22:02:10,064 ghidriff INFO     fde_0012e690 0012e690 Global
+2026-11-26 22:02:10,069 ghidriff INFO     fde_0012e6a4 0012e6a4 Global
+2026-11-26 22:02:10,075 ghidriff INFO     fde_0012e6b8 0012e6b8 Global
+2026-11-26 22:02:10,081 ghidriff INFO     fde_0012e70c 0012e70c Global
+2026-11-26 22:02:10,088 ghidriff INFO     fde_0012e720 0012e720 Global
+2026-11-26 22:02:10,095 ghidriff INFO     fde_0012e734 0012e734 Global
+2026-11-26 22:02:10,102 ghidriff INFO     fde_0012e748 0012e748 Global
+2026-11-26 22:02:10,109 ghidriff INFO     fde_0012e7a8 0012e7a8 Global
+2026-11-26 22:02:10,115 ghidriff INFO     fde_0012e808 0012e808 Global
+2026-11-26 22:02:10,122 ghidriff INFO     fde_0012e81c 0012e81c Global
+2026-11-26 22:02:10,127 ghidriff INFO     fde_0012e85c 0012e85c Global
+2026-11-26 22:02:10,134 ghidriff INFO     fde_0012e8a0 0012e8a0 Global
+2026-11-26 22:02:10,140 ghidriff INFO     fde_0012e8e4 0012e8e4 Global
+2026-11-26 22:02:10,145 ghidriff INFO     fde_0012e8f8 0012e8f8 Global
+2026-11-26 22:02:10,151 ghidriff INFO     fde_0012e910 0012e910 Global
+2026-11-26 22:02:10,157 ghidriff INFO     fde_0012e924 0012e924 Global
+2026-11-26 22:02:10,163 ghidriff INFO     fde_0012e938 0012e938 Global
+2026-11-26 22:02:10,169 ghidriff INFO     fde_0012e94c 0012e94c Global
+2026-11-26 22:02:10,175 ghidriff INFO     fde_0012e960 0012e960 Global
+2026-11-26 22:02:10,181 ghidriff INFO     fde_0012e974 0012e974 Global
+2026-11-26 22:02:10,187 ghidriff INFO     fde_0012e988 0012e988 Global
+2026-11-26 22:02:10,194 ghidriff INFO     fde_0012e99c 0012e99c Global
+2026-11-26 22:02:10,200 ghidriff INFO     fde_0012e9b0 0012e9b0 Global
+2026-11-26 22:02:10,207 ghidriff INFO     fde_0012e9f8 0012e9f8 Global
+2026-11-26 22:02:10,213 ghidriff INFO     fde_0012ea60 0012ea60 Global
+2026-11-26 22:02:10,221 ghidriff INFO     fde_0012eaa0 0012eaa0 Global
+2026-11-26 22:02:10,229 ghidriff INFO     fde_0012eafc 0012eafc Global
+2026-11-26 22:02:10,236 ghidriff INFO     fde_0012eb48 0012eb48 Global
+2026-11-26 22:02:10,242 ghidriff INFO     fde_0012eb94 0012eb94 Global
+2026-11-26 22:02:10,250 ghidriff INFO     fde_0012eba8 0012eba8 Global
+2026-11-26 22:02:10,257 ghidriff INFO     fde_0012ebd0 0012ebd0 Global
+2026-11-26 22:02:10,263 ghidriff INFO     fde_0012ebe4 0012ebe4 Global
+2026-11-26 22:02:10,269 ghidriff INFO     fde_0012ebf8 0012ebf8 Global
+2026-11-26 22:02:10,275 ghidriff INFO     fde_0012ec0c 0012ec0c Global
+2026-11-26 22:02:10,281 ghidriff INFO     fde_0012ec20 0012ec20 Global
+2026-11-26 22:02:10,287 ghidriff INFO     fde_0012ec34 0012ec34 Global
+2026-11-26 22:02:10,294 ghidriff INFO     fde_0012ec48 0012ec48 Global
+2026-11-26 22:02:10,300 ghidriff INFO     fde_0012ec5c 0012ec5c Global
+2026-11-26 22:02:10,306 ghidriff INFO     fde_0012ec70 0012ec70 Global
+2026-11-26 22:02:10,313 ghidriff INFO     fde_0012ec84 0012ec84 Global
+2026-11-26 22:02:10,319 ghidriff INFO     fde_0012ec98 0012ec98 Global
+2026-11-26 22:02:10,325 ghidriff INFO     fde_0012ecac 0012ecac Global
+2026-11-26 22:02:10,332 ghidriff INFO     fde_0012ecc0 0012ecc0 Global
+2026-11-26 22:02:10,338 ghidriff INFO     fde_0012ecd4 0012ecd4 Global
+2026-11-26 22:02:10,344 ghidriff INFO     fde_0012ece8 0012ece8 Global
+2026-11-26 22:02:10,351 ghidriff INFO     fde_0012ecfc 0012ecfc Global
+2026-11-26 22:02:10,357 ghidriff INFO     fde_0012ed10 0012ed10 Global
+2026-11-26 22:02:10,364 ghidriff INFO     fde_0012ed24 0012ed24 Global
+2026-11-26 22:02:10,369 ghidriff INFO     fde_0012ed38 0012ed38 Global
+2026-11-26 22:02:10,375 ghidriff INFO     fde_0012ed4c 0012ed4c Global
+2026-11-26 22:02:10,382 ghidriff INFO     fde_0012ed60 0012ed60 Global
+2026-11-26 22:02:10,388 ghidriff INFO     fde_0012ed88 0012ed88 Global
+2026-11-26 22:02:10,394 ghidriff INFO     fde_0012ed9c 0012ed9c Global
+2026-11-26 22:02:10,400 ghidriff INFO     fde_0012edb0 0012edb0 Global
+2026-11-26 22:02:10,407 ghidriff INFO     fde_0012edc4 0012edc4 Global
+2026-11-26 22:02:10,413 ghidriff INFO     fde_0012edd8 0012edd8 Global
+2026-11-26 22:02:10,419 ghidriff INFO     fde_0012edec 0012edec Global
+2026-11-26 22:02:10,427 ghidriff INFO     fde_0012ee00 0012ee00 Global
+2026-11-26 22:02:10,433 ghidriff INFO     fde_0012ee14 0012ee14 Global
+2026-11-26 22:02:10,441 ghidriff INFO     fde_0012ee28 0012ee28 Global
+2026-11-26 22:02:10,447 ghidriff INFO     fde_0012ee3c 0012ee3c Global
+2026-11-26 22:02:10,454 ghidriff INFO     fde_0012ee50 0012ee50 Global
+2026-11-26 22:02:10,461 ghidriff INFO     fde_0012ee64 0012ee64 Global
+2026-11-26 22:02:10,468 ghidriff INFO     fde_0012ee78 0012ee78 Global
+2026-11-26 22:02:10,474 ghidriff INFO     fde_0012ee8c 0012ee8c Global
+2026-11-26 22:02:10,480 ghidriff INFO     fde_0012eeb4 0012eeb4 Global
+2026-11-26 22:02:10,486 ghidriff INFO     fde_0012eec8 0012eec8 Global
+2026-11-26 22:02:10,491 ghidriff INFO     fde_0012eedc 0012eedc Global
+2026-11-26 22:02:10,497 ghidriff INFO     fde_0012eef0 0012eef0 Global
+2026-11-26 22:02:10,503 ghidriff INFO     fde_0012ef04 0012ef04 Global
+2026-11-26 22:02:10,509 ghidriff INFO     fde_0012ef18 0012ef18 Global
+2026-11-26 22:02:10,516 ghidriff INFO     fde_0012ef2c 0012ef2c Global
+2026-11-26 22:02:10,522 ghidriff INFO     fde_0012ef7c 0012ef7c Global
+2026-11-26 22:02:10,530 ghidriff INFO     fde_0012effc 0012effc Global
+2026-11-26 22:02:10,537 ghidriff INFO     fde_0012f014 0012f014 Global
+2026-11-26 22:02:10,546 ghidriff INFO     fde_0012f02c 0012f02c Global
+2026-11-26 22:02:10,552 ghidriff INFO     fde_0012f050 0012f050 Global
+2026-11-26 22:02:10,559 ghidriff INFO     fde_0012f08c 0012f08c Global
+2026-11-26 22:02:10,565 ghidriff INFO     fde_0012f0a0 0012f0a0 Global
+2026-11-26 22:02:10,573 ghidriff INFO     fde_0012f0b8 0012f0b8 Global
+2026-11-26 22:02:10,579 ghidriff INFO     fde_0012f0cc 0012f0cc Global
+2026-11-26 22:02:10,585 ghidriff INFO     fde_0012f0e0 0012f0e0 Global
+2026-11-26 22:02:10,591 ghidriff INFO     fde_0012f0f4 0012f0f4 Global
+2026-11-26 22:02:10,597 ghidriff INFO     fde_0012f108 0012f108 Global
+2026-11-26 22:02:10,603 ghidriff INFO     fde_0012f11c 0012f11c Global
+2026-11-26 22:02:10,608 ghidriff INFO     fde_0012f154 0012f154 Global
+2026-11-26 22:02:10,614 ghidriff INFO     fde_0012f194 0012f194 Global
+2026-11-26 22:02:10,620 ghidriff INFO     fde_0012f1a8 0012f1a8 Global
+2026-11-26 22:02:10,627 ghidriff INFO     fde_0012f1f4 0012f1f4 Global
+2026-11-26 22:02:10,634 ghidriff INFO     fde_0012f28c 0012f28c Global
+2026-11-26 22:02:10,641 ghidriff INFO     fde_0012f340 0012f340 Global
+2026-11-26 22:02:10,647 ghidriff INFO     fde_0012f378 0012f378 Global
+2026-11-26 22:02:10,655 ghidriff INFO     fde_0012f3d0 0012f3d0 Global
+2026-11-26 22:02:10,661 ghidriff INFO     fde_0012f428 0012f428 Global
+2026-11-26 22:02:10,669 ghidriff INFO     fde_0012f480 0012f480 Global
+2026-11-26 22:02:10,675 ghidriff INFO     fde_0012f4d8 0012f4d8 Global
+2026-11-26 22:02:10,682 ghidriff INFO     fde_0012f530 0012f530 Global
+2026-11-26 22:02:10,689 ghidriff INFO     fde_0012f588 0012f588 Global
+2026-11-26 22:02:10,696 ghidriff INFO     fde_0012f59c 0012f59c Global
+2026-11-26 22:02:10,703 ghidriff INFO     fde_0012f5b0 0012f5b0 Global
+2026-11-26 22:02:10,710 ghidriff INFO     fde_0012f5c4 0012f5c4 Global
+2026-11-26 22:02:10,717 ghidriff INFO     fde_0012f5d8 0012f5d8 Global
+2026-11-26 22:02:10,724 ghidriff INFO     fde_0012f5ec 0012f5ec Global
+2026-11-26 22:02:10,730 ghidriff INFO     fde_0012f600 0012f600 Global
+2026-11-26 22:02:10,736 ghidriff INFO     fde_0012f64c 0012f64c Global
+2026-11-26 22:02:10,742 ghidriff INFO     fde_0012f660 0012f660 Global
+2026-11-26 22:02:10,748 ghidriff INFO     fde_0012f674 0012f674 Global
+2026-11-26 22:02:10,755 ghidriff INFO     fde_0012f6c0 0012f6c0 Global
+2026-11-26 22:02:10,762 ghidriff INFO     fde_0012f6d4 0012f6d4 Global
+2026-11-26 22:02:10,768 ghidriff INFO     fde_0012f6e8 0012f6e8 Global
+2026-11-26 22:02:10,773 ghidriff INFO     fde_0012f70c 0012f70c Global
+2026-11-26 22:02:10,780 ghidriff INFO     fde_0012f734 0012f734 Global
+2026-11-26 22:02:10,786 ghidriff INFO     fde_0012f748 0012f748 Global
+2026-11-26 22:02:10,794 ghidriff INFO     fde_0012f75c 0012f75c Global
+2026-11-26 22:02:10,800 ghidriff INFO     fde_0012f780 0012f780 Global
+2026-11-26 22:02:10,808 ghidriff INFO     fde_0012f7a8 0012f7a8 Global
+2026-11-26 22:02:11,139 ghidriff INFO     cie_0012aeb8 0012aeb8
+2026-11-26 22:02:11,146 ghidriff INFO     fde_0012aed0 0012aed0
+2026-11-26 22:02:11,153 ghidriff INFO     fde_0012aee8 0012aee8
+2026-11-26 22:02:11,159 ghidriff INFO     fde_0012af10 0012af10
+2026-11-26 22:02:11,165 ghidriff INFO     fde_0012af28 0012af28
+2026-11-26 22:02:11,172 ghidriff INFO     fde_0012af40 0012af40
+2026-11-26 22:02:11,178 ghidriff INFO     fde_0012af54 0012af54
+2026-11-26 22:02:11,185 ghidriff INFO     fde_0012af68 0012af68
+2026-11-26 22:02:11,191 ghidriff INFO     fde_0012af7c 0012af7c
+2026-11-26 22:02:11,198 ghidriff INFO     fde_0012af90 0012af90
+2026-11-26 22:02:11,204 ghidriff INFO     fde_0012afa4 0012afa4
+2026-11-26 22:02:11,210 ghidriff INFO     fde_0012aff0 0012aff0
+2026-11-26 22:02:11,216 ghidriff INFO     fde_0012b004 0012b004
+2026-11-26 22:02:11,222 ghidriff INFO     fde_0012b030 0012b030
+2026-11-26 22:02:11,229 ghidriff INFO     fde_0012b058 0012b058
+2026-11-26 22:02:11,235 ghidriff INFO     fde_0012b088 0012b088
+2026-11-26 22:02:11,241 ghidriff INFO     fde_0012b0b4 0012b0b4
+2026-11-26 22:02:11,247 ghidriff INFO     fde_0012b0cc 0012b0cc
+2026-11-26 22:02:11,254 ghidriff INFO     fde_0012b0e0 0012b0e0
+2026-11-26 22:02:11,260 ghidriff INFO     fde_0012b12c 0012b12c
+2026-11-26 22:02:11,266 ghidriff INFO     fde_0012b178 0012b178
+2026-11-26 22:02:11,273 ghidriff INFO     fde_0012b1a8 0012b1a8
+2026-11-26 22:02:11,279 ghidriff INFO     fde_0012b1d8 0012b1d8
+2026-11-26 22:02:11,286 ghidriff INFO     fde_0012b224 0012b224
+2026-11-26 22:02:11,292 ghidriff INFO     fde_0012b238 0012b238
+2026-11-26 22:02:11,299 ghidriff INFO     fde_0012b270 0012b270
+2026-11-26 22:02:11,306 ghidriff INFO     fde_0012b284 0012b284
+2026-11-26 22:02:11,314 ghidriff INFO     fde_0012b298 0012b298
+2026-11-26 22:02:11,320 ghidriff INFO     fde_0012b2ac 0012b2ac
+2026-11-26 22:02:11,328 ghidriff INFO     fde_0012b2f4 0012b2f4
+2026-11-26 22:02:11,334 ghidriff INFO     fde_0012b330 0012b330
+2026-11-26 22:02:11,342 ghidriff INFO     fde_0012b37c 0012b37c
+2026-11-26 22:02:11,348 ghidriff INFO     fde_0012b3a4 0012b3a4
+2026-11-26 22:02:11,355 ghidriff INFO     fde_0012b3cc 0012b3cc
+2026-11-26 22:02:11,362 ghidriff INFO     fde_0012b408 0012b408
+2026-11-26 22:02:11,369 ghidriff INFO     fde_0012b430 0012b430
+2026-11-26 22:02:11,375 ghidriff INFO     fde_0012b458 0012b458
+2026-11-26 22:02:11,382 ghidriff INFO     fde_0012b490 0012b490
+2026-11-26 22:02:11,389 ghidriff INFO     fde_0012b4c8 0012b4c8
+2026-11-26 22:02:11,395 ghidriff INFO     fde_0012b4f0 0012b4f0
+2026-11-26 22:02:11,402 ghidriff INFO     fde_0012b53c 0012b53c
+2026-11-26 22:02:11,409 ghidriff INFO     fde_0012b550 0012b550
+2026-11-26 22:02:11,416 ghidriff INFO     fde_0012b564 0012b564
+2026-11-26 22:02:11,422 ghidriff INFO     fde_0012b590 0012b590
+2026-11-26 22:02:11,429 ghidriff INFO     fde_0012b5dc 0012b5dc
+2026-11-26 22:02:11,435 ghidriff INFO     fde_0012b658 0012b658
+2026-11-26 22:02:11,443 ghidriff INFO     fde_0012b6a8 0012b6a8
+2026-11-26 22:02:11,449 ghidriff INFO     fde_0012b6c8 0012b6c8
+2026-11-26 22:02:11,457 ghidriff INFO     fde_0012b714 0012b714
+2026-11-26 22:02:11,464 ghidriff INFO     fde_0012b784 0012b784
+2026-11-26 22:02:11,470 ghidriff INFO     fde_0012b7a4 0012b7a4
+2026-11-26 22:02:11,477 ghidriff INFO     fde_0012b7d8 0012b7d8
+2026-11-26 22:02:11,483 ghidriff INFO     fde_0012b80c 0012b80c
+2026-11-26 22:02:11,490 ghidriff INFO     fde_0012b868 0012b868
+2026-11-26 22:02:11,498 ghidriff INFO     fde_0012b8b0 0012b8b0
+2026-11-26 22:02:11,507 ghidriff INFO     fde_0012b8c4 0012b8c4
+2026-11-26 22:02:11,513 ghidriff INFO     fde_0012b8d8 0012b8d8
+2026-11-26 22:02:11,521 ghidriff INFO     fde_0012b924 0012b924
+2026-11-26 22:02:11,527 ghidriff INFO     fde_0012b948 0012b948
+2026-11-26 22:02:11,534 ghidriff INFO     fde_0012b95c 0012b95c
+2026-11-26 22:02:11,540 ghidriff INFO     fde_0012b9a8 0012b9a8
+2026-11-26 22:02:11,548 ghidriff INFO     fde_0012b9e4 0012b9e4
+2026-11-26 22:02:11,554 ghidriff INFO     fde_0012ba10 0012ba10
+2026-11-26 22:02:11,560 ghidriff INFO     fde_0012ba44 0012ba44
+2026-11-26 22:02:11,567 ghidriff INFO     fde_0012ba74 0012ba74
+2026-11-26 22:02:11,573 ghidriff INFO     fde_0012bac0 0012bac0
+2026-11-26 22:02:11,579 ghidriff INFO     fde_0012bb40 0012bb40
+2026-11-26 22:02:11,586 ghidriff INFO     fde_0012bb90 0012bb90
+2026-11-26 22:02:11,593 ghidriff INFO     fde_0012bba4 0012bba4
+2026-11-26 22:02:11,600 ghidriff INFO     fde_0012bbc4 0012bbc4
+2026-11-26 22:02:11,608 ghidriff INFO     fde_0012bbf8 0012bbf8
+2026-11-26 22:02:11,614 ghidriff INFO     fde_0012bc34 0012bc34
+2026-11-26 22:02:11,621 ghidriff INFO     fde_0012bc64 0012bc64
+2026-11-26 22:02:11,627 ghidriff INFO     fde_0012bcb4 0012bcb4
+2026-11-26 22:02:11,633 ghidriff INFO     fde_0012bd18 0012bd18
+2026-11-26 22:02:11,639 ghidriff INFO     fde_0012bd80 0012bd80
+2026-11-26 22:02:11,645 ghidriff INFO     fde_0012bdcc 0012bdcc
+2026-11-26 22:02:11,651 ghidriff INFO     fde_0012be18 0012be18
+2026-11-26 22:02:11,657 ghidriff INFO     fde_0012be7c 0012be7c
+2026-11-26 22:02:11,664 ghidriff INFO     fde_0012be9c 0012be9c
+2026-11-26 22:02:11,671 ghidriff INFO     fde_0012bf44 0012bf44
+2026-11-26 22:02:11,677 ghidriff INFO     fde_0012bf78 0012bf78
+2026-11-26 22:02:11,683 ghidriff INFO     fde_0012bfc8 0012bfc8
+2026-11-26 22:02:11,689 ghidriff INFO     fde_0012c018 0012c018
+2026-11-26 22:02:11,696 ghidriff INFO     fde_0012c02c 0012c02c
+2026-11-26 22:02:11,702 ghidriff INFO     fde_0012c07c 0012c07c
+2026-11-26 22:02:11,709 ghidriff INFO     fde_0012c0c8 0012c0c8
+2026-11-26 22:02:11,715 ghidriff INFO     fde_0012c114 0012c114
+2026-11-26 22:02:11,722 ghidriff INFO     fde_0012c128 0012c128
+2026-11-26 22:02:11,728 ghidriff INFO     fde_0012c13c 0012c13c
+2026-11-26 22:02:11,735 ghidriff INFO     fde_0012c150 0012c150
+2026-11-26 22:02:11,741 ghidriff INFO     fde_0012c164 0012c164
+2026-11-26 22:02:11,747 ghidriff INFO     fde_0012c1d4 0012c1d4
+2026-11-26 22:02:11,754 ghidriff INFO     fde_0012c1e8 0012c1e8
+2026-11-26 22:02:11,761 ghidriff INFO     fde_0012c1fc 0012c1fc
+2026-11-26 22:02:11,768 ghidriff INFO     fde_0012c210 0012c210
+2026-11-26 22:02:11,775 ghidriff INFO     fde_0012c29c 0012c29c
+2026-11-26 22:02:11,785 ghidriff INFO     fde_0012c2b0 0012c2b0
+2026-11-26 22:02:11,796 ghidriff INFO     fde_0012c2c4 0012c2c4
+2026-11-26 22:02:11,802 ghidriff INFO     fde_0012c2d8 0012c2d8
+2026-11-26 22:02:11,810 ghidriff INFO     fde_0012c2ec 0012c2ec
+2026-11-26 22:02:11,817 ghidriff INFO     fde_0012c300 0012c300
+2026-11-26 22:02:11,825 ghidriff INFO     fde_0012c314 0012c314
+2026-11-26 22:02:11,831 ghidriff INFO     fde_0012c328 0012c328
+2026-11-26 22:02:11,839 ghidriff INFO     fde_0012c33c 0012c33c
+2026-11-26 22:02:11,845 ghidriff INFO     fde_0012c350 0012c350
+2026-11-26 22:02:11,853 ghidriff INFO     fde_0012c364 0012c364
+2026-11-26 22:02:11,859 ghidriff INFO     fde_0012c378 0012c378
+2026-11-26 22:02:11,866 ghidriff INFO     fde_0012c38c 0012c38c
+2026-11-26 22:02:11,873 ghidriff INFO     fde_0012c3a0 0012c3a0
+2026-11-26 22:02:11,880 ghidriff INFO     fde_0012c3b4 0012c3b4
+2026-11-26 22:02:11,887 ghidriff INFO     fde_0012c3c8 0012c3c8
+2026-11-26 22:02:11,894 ghidriff INFO     fde_0012c3dc 0012c3dc
+2026-11-26 22:02:11,900 ghidriff INFO     fde_0012c3f0 0012c3f0
+2026-11-26 22:02:11,906 ghidriff INFO     fde_0012c404 0012c404
+2026-11-26 22:02:11,913 ghidriff INFO     fde_0012c418 0012c418
+2026-11-26 22:02:11,918 ghidriff INFO     fde_0012c42c 0012c42c
+2026-11-26 22:02:11,924 ghidriff INFO     fde_0012c440 0012c440
+2026-11-26 22:02:11,930 ghidriff INFO     fde_0012c454 0012c454
+2026-11-26 22:02:11,936 ghidriff INFO     fde_0012c468 0012c468
+2026-11-26 22:02:11,942 ghidriff INFO     fde_0012c4c4 0012c4c4
+2026-11-26 22:02:11,948 ghidriff INFO     fde_0012c514 0012c514
+2026-11-26 22:02:11,955 ghidriff INFO     fde_0012c588 0012c588
+2026-11-26 22:02:11,962 ghidriff INFO     fde_0012c59c 0012c59c
+2026-11-26 22:02:11,968 ghidriff INFO     fde_0012c5d0 0012c5d0
+2026-11-26 22:02:11,976 ghidriff INFO     fde_0012c5e4 0012c5e4
+2026-11-26 22:02:11,983 ghidriff INFO     fde_0012c5f8 0012c5f8
+2026-11-26 22:02:11,990 ghidriff INFO     fde_0012c60c 0012c60c
+2026-11-26 22:02:11,996 ghidriff INFO     fde_0012c620 0012c620
+2026-11-26 22:02:12,003 ghidriff INFO     fde_0012c650 0012c650
+2026-11-26 22:02:12,009 ghidriff INFO     fde_0012c66c 0012c66c
+2026-11-26 22:02:12,015 ghidriff INFO     fde_0012c680 0012c680
+2026-11-26 22:02:12,022 ghidriff INFO     fde_0012c694 0012c694
+2026-11-26 22:02:12,029 ghidriff INFO     fde_0012c6bc 0012c6bc
+2026-11-26 22:02:12,035 ghidriff INFO     fde_0012c6d0 0012c6d0
+2026-11-26 22:02:12,041 ghidriff INFO     fde_0012c6e4 0012c6e4
+2026-11-26 22:02:12,048 ghidriff INFO     fde_0012c6f8 0012c6f8
+2026-11-26 22:02:12,054 ghidriff INFO     fde_0012c70c 0012c70c
+2026-11-26 22:02:12,067 ghidriff INFO     fde_0012c720 0012c720
+2026-11-26 22:02:12,074 ghidriff INFO     fde_0012c734 0012c734
+2026-11-26 22:02:12,080 ghidriff INFO     fde_0012c748 0012c748
+2026-11-26 22:02:12,087 ghidriff INFO     fde_0012c75c 0012c75c
+2026-11-26 22:02:12,094 ghidriff INFO     fde_0012c770 0012c770
+2026-11-26 22:02:12,100 ghidriff INFO     fde_0012c844 0012c844
+2026-11-26 22:02:12,107 ghidriff INFO     fde_0012c89c 0012c89c
+2026-11-26 22:02:12,113 ghidriff INFO     fde_0012c934 0012c934
+2026-11-26 22:02:12,120 ghidriff INFO     fde_0012c9b4 0012c9b4
+2026-11-26 22:02:12,127 ghidriff INFO     fde_0012ca88 0012ca88
+2026-11-26 22:02:12,134 ghidriff INFO     fde_0012cad4 0012cad4
+2026-11-26 22:02:12,140 ghidriff INFO     fde_0012cb98 0012cb98
+2026-11-26 22:02:12,147 ghidriff INFO     fde_0012cbe4 0012cbe4
+2026-11-26 22:02:12,153 ghidriff INFO     fde_0012cc8c 0012cc8c
+2026-11-26 22:02:12,159 ghidriff INFO     fde_0012ccec 0012ccec
+2026-11-26 22:02:12,165 ghidriff INFO     fde_0012cd18 0012cd18
+2026-11-26 22:02:12,171 ghidriff INFO     fde_0012cd44 0012cd44
+2026-11-26 22:02:12,177 ghidriff INFO     fde_0012cd8c 0012cd8c
+2026-11-26 22:02:12,183 ghidriff INFO     fde_0012ce3c 0012ce3c
+2026-11-26 22:02:12,188 ghidriff INFO     fde_0012ce88 0012ce88
+2026-11-26 22:02:12,195 ghidriff INFO     fde_0012cee4 0012cee4
+2026-11-26 22:02:12,201 ghidriff INFO     fde_0012cf44 0012cf44
+2026-11-26 22:02:12,207 ghidriff INFO     fde_0012cfa0 0012cfa0
+2026-11-26 22:02:12,213 ghidriff INFO     fde_0012cfe8 0012cfe8
+2026-11-26 22:02:12,218 ghidriff INFO     fde_0012d034 0012d034
+2026-11-26 22:02:12,225 ghidriff INFO     fde_0012d0a0 0012d0a0
+2026-11-26 22:02:12,230 ghidriff INFO     fde_0012d120 0012d120
+2026-11-26 22:02:12,236 ghidriff INFO     fde_0012d164 0012d164
+2026-11-26 22:02:12,242 ghidriff INFO     fde_0012d1d8 0012d1d8
+2026-11-26 22:02:12,247 ghidriff INFO     fde_0012d24c 0012d24c
+2026-11-26 22:02:12,254 ghidriff INFO     fde_0012d2c8 0012d2c8
+2026-11-26 22:02:12,260 ghidriff INFO     fde_0012d328 0012d328
+2026-11-26 22:02:12,266 ghidriff INFO     fde_0012d388 0012d388
+2026-11-26 22:02:12,272 ghidriff INFO     fde_0012d3d4 0012d3d4
+2026-11-26 22:02:12,277 ghidriff INFO     fde_0012d3e8 0012d3e8
+2026-11-26 22:02:12,283 ghidriff INFO     fde_0012d3fc 0012d3fc
+2026-11-26 22:02:12,289 ghidriff INFO     fde_0012d410 0012d410
+2026-11-26 22:02:12,295 ghidriff INFO     fde_0012d424 0012d424
+2026-11-26 22:02:12,301 ghidriff INFO     fde_0012d454 0012d454
+2026-11-26 22:02:12,306 ghidriff INFO     fde_0012d468 0012d468
+2026-11-26 22:02:12,313 ghidriff INFO     fde_0012d47c 0012d47c
+2026-11-26 22:02:12,318 ghidriff INFO     fde_0012d490 0012d490
+2026-11-26 22:02:12,325 ghidriff INFO     fde_0012d4b8 0012d4b8
+2026-11-26 22:02:12,331 ghidriff INFO     fde_0012d4cc 0012d4cc
+2026-11-26 22:02:12,338 ghidriff INFO     fde_0012d4e0 0012d4e0
+2026-11-26 22:02:12,344 ghidriff INFO     fde_0012d508 0012d508
+2026-11-26 22:02:12,349 ghidriff INFO     fde_0012d51c 0012d51c
+2026-11-26 22:02:12,355 ghidriff INFO     fde_0012d530 0012d530
+2026-11-26 22:02:12,360 ghidriff INFO     fde_0012d544 0012d544
+2026-11-26 22:02:12,365 ghidriff INFO     fde_0012d558 0012d558
+2026-11-26 22:02:12,371 ghidriff INFO     fde_0012d56c 0012d56c
+2026-11-26 22:02:12,376 ghidriff INFO     fde_0012d580 0012d580
+2026-11-26 22:02:12,381 ghidriff INFO     fde_0012d594 0012d594
+2026-11-26 22:02:12,386 ghidriff INFO     fde_0012d5a8 0012d5a8
+2026-11-26 22:02:12,392 ghidriff INFO     fde_0012d5bc 0012d5bc
+2026-11-26 22:02:12,397 ghidriff INFO     fde_0012d5d0 0012d5d0
+2026-11-26 22:02:12,402 ghidriff INFO     fde_0012d5e4 0012d5e4
+2026-11-26 22:02:12,407 ghidriff INFO     fde_0012d5f8 0012d5f8
+2026-11-26 22:02:12,413 ghidriff INFO     fde_0012d60c 0012d60c
+2026-11-26 22:02:12,418 ghidriff INFO     fde_0012d620 0012d620
+2026-11-26 22:02:12,423 ghidriff INFO     fde_0012d72c 0012d72c
+2026-11-26 22:02:12,429 ghidriff INFO     fde_0012d740 0012d740
+2026-11-26 22:02:12,434 ghidriff INFO     fde_0012d754 0012d754
+2026-11-26 22:02:12,440 ghidriff INFO     fde_0012d768 0012d768
+2026-11-26 22:02:12,446 ghidriff INFO     fde_0012d7c8 0012d7c8
+2026-11-26 22:02:12,451 ghidriff INFO     fde_0012d828 0012d828
+2026-11-26 22:02:12,456 ghidriff INFO     fde_0012d83c 0012d83c
+2026-11-26 22:02:12,461 ghidriff INFO     fde_0012d8c0 0012d8c0
+2026-11-26 22:02:12,467 ghidriff INFO     fde_0012d904 0012d904
+2026-11-26 22:02:12,472 ghidriff INFO     fde_0012d918 0012d918
+2026-11-26 22:02:12,477 ghidriff INFO     fde_0012d930 0012d930
+2026-11-26 22:02:12,482 ghidriff INFO     fde_0012d944 0012d944
+2026-11-26 22:02:12,487 ghidriff INFO     fde_0012d958 0012d958
+2026-11-26 22:02:12,492 ghidriff INFO     fde_0012d96c 0012d96c
+2026-11-26 22:02:12,497 ghidriff INFO     fde_0012d980 0012d980
+2026-11-26 22:02:12,502 ghidriff INFO     fde_0012d9a8 0012d9a8
+2026-11-26 22:02:12,508 ghidriff INFO     fde_0012d9bc 0012d9bc
+2026-11-26 22:02:12,513 ghidriff INFO     fde_0012d9d0 0012d9d0
+2026-11-26 22:02:12,519 ghidriff INFO     fde_0012da18 0012da18
+2026-11-26 22:02:12,524 ghidriff INFO     fde_0012da80 0012da80
+2026-11-26 22:02:12,530 ghidriff INFO     fde_0012dac0 0012dac0
+2026-11-26 22:02:12,535 ghidriff INFO     fde_0012db1c 0012db1c
+2026-11-26 22:02:12,541 ghidriff INFO     fde_0012db68 0012db68
+2026-11-26 22:02:12,546 ghidriff INFO     fde_0012dbb4 0012dbb4
+2026-11-26 22:02:12,551 ghidriff INFO     fde_0012dbc8 0012dbc8
+2026-11-26 22:02:12,557 ghidriff INFO     fde_0012dbf0 0012dbf0
+2026-11-26 22:02:12,563 ghidriff INFO     fde_0012dc04 0012dc04
+2026-11-26 22:02:12,569 ghidriff INFO     fde_0012dc18 0012dc18
+2026-11-26 22:02:12,575 ghidriff INFO     fde_0012dc2c 0012dc2c
+2026-11-26 22:02:12,580 ghidriff INFO     fde_0012dc40 0012dc40
+2026-11-26 22:02:12,585 ghidriff INFO     fde_0012dc54 0012dc54
+2026-11-26 22:02:12,591 ghidriff INFO     fde_0012dc68 0012dc68
+2026-11-26 22:02:12,596 ghidriff INFO     fde_0012dc7c 0012dc7c
+2026-11-26 22:02:12,602 ghidriff INFO     fde_0012dc90 0012dc90
+2026-11-26 22:02:12,608 ghidriff INFO     fde_0012dca4 0012dca4
+2026-11-26 22:02:12,613 ghidriff INFO     fde_0012dcb8 0012dcb8
+2026-11-26 22:02:12,618 ghidriff INFO     fde_0012dce0 0012dce0
+2026-11-26 22:02:12,624 ghidriff INFO     fde_0012dcf4 0012dcf4
+2026-11-26 22:02:12,629 ghidriff INFO     fde_0012dd08 0012dd08
+2026-11-26 22:02:12,634 ghidriff INFO     fde_0012dd1c 0012dd1c
+2026-11-26 22:02:12,639 ghidriff INFO     fde_0012dd30 0012dd30
+2026-11-26 22:02:12,645 ghidriff INFO     fde_0012dd44 0012dd44
+2026-11-26 22:02:12,650 ghidriff INFO     fde_0012dd58 0012dd58
+2026-11-26 22:02:12,655 ghidriff INFO     fde_0012dd80 0012dd80
+2026-11-26 22:02:12,660 ghidriff INFO     fde_0012dda8 0012dda8
+2026-11-26 22:02:12,666 ghidriff INFO     fde_0012ddbc 0012ddbc
+2026-11-26 22:02:12,671 ghidriff INFO     fde_0012ddd0 0012ddd0
+2026-11-26 22:02:12,677 ghidriff INFO     fde_0012dde4 0012dde4
+2026-11-26 22:02:12,682 ghidriff INFO     fde_0012ddf8 0012ddf8
+2026-11-26 22:02:12,688 ghidriff INFO     fde_0012de0c 0012de0c
+2026-11-26 22:02:12,693 ghidriff INFO     fde_0012de20 0012de20
+2026-11-26 22:02:12,699 ghidriff INFO     fde_0012de34 0012de34
+2026-11-26 22:02:12,704 ghidriff INFO     fde_0012de48 0012de48
+2026-11-26 22:02:12,710 ghidriff INFO     fde_0012de5c 0012de5c
+2026-11-26 22:02:12,716 ghidriff INFO     fde_0012de70 0012de70
+2026-11-26 22:02:12,722 ghidriff INFO     fde_0012de84 0012de84
+2026-11-26 22:02:12,729 ghidriff INFO     fde_0012de98 0012de98
+2026-11-26 22:02:12,735 ghidriff INFO     fde_0012deac 0012deac
+2026-11-26 22:02:12,740 ghidriff INFO     fde_0012ded4 0012ded4
+2026-11-26 22:02:12,746 ghidriff INFO     fde_0012dee8 0012dee8
+2026-11-26 22:02:12,752 ghidriff INFO     fde_0012defc 0012defc
+2026-11-26 22:02:12,757 ghidriff INFO     fde_0012df10 0012df10
+2026-11-26 22:02:12,763 ghidriff INFO     fde_0012df38 0012df38
+2026-11-26 22:02:12,769 ghidriff INFO     fde_0012df4c 0012df4c
+2026-11-26 22:02:12,774 ghidriff INFO     fde_0012df9c 0012df9c
+2026-11-26 22:02:12,780 ghidriff INFO     fde_0012e01c 0012e01c
+2026-11-26 22:02:12,787 ghidriff INFO     fde_0012e034 0012e034
+2026-11-26 22:02:12,792 ghidriff INFO     fde_0012e04c 0012e04c
+2026-11-26 22:02:12,798 ghidriff INFO     fde_0012e070 0012e070
+2026-11-26 22:02:12,804 ghidriff INFO     fde_0012e0ac 0012e0ac
+2026-11-26 22:02:12,810 ghidriff INFO     fde_0012e0c0 0012e0c0
+2026-11-26 22:02:12,816 ghidriff INFO     fde_0012e0d8 0012e0d8
+2026-11-26 22:02:12,822 ghidriff INFO     fde_0012e0ec 0012e0ec
+2026-11-26 22:02:12,828 ghidriff INFO     fde_0012e114 0012e114
+2026-11-26 22:02:12,833 ghidriff INFO     fde_0012e128 0012e128
+2026-11-26 22:02:12,840 ghidriff INFO     fde_0012e13c 0012e13c
+2026-11-26 22:02:12,846 ghidriff INFO     fde_0012e174 0012e174
+2026-11-26 22:02:12,854 ghidriff INFO     fde_0012e1b4 0012e1b4
+2026-11-26 22:02:12,863 ghidriff INFO     fde_0012e1c8 0012e1c8
+2026-11-26 22:02:12,873 ghidriff INFO     fde_0012e214 0012e214
+2026-11-26 22:02:12,882 ghidriff INFO     fde_0012e2ac 0012e2ac
+2026-11-26 22:02:12,892 ghidriff INFO     fde_0012e360 0012e360
+2026-11-26 22:02:12,901 ghidriff INFO     fde_0012e398 0012e398
+2026-11-26 22:02:12,907 ghidriff INFO     fde_0012e4a0 0012e4a0
+2026-11-26 22:02:12,913 ghidriff INFO     fde_0012e4f8 0012e4f8
+2026-11-26 22:02:12,919 ghidriff INFO     fde_0012e550 0012e550
+2026-11-26 22:02:12,926 ghidriff INFO     fde_0012e5a8 0012e5a8
+2026-11-26 22:02:12,931 ghidriff INFO     fde_0012e5bc 0012e5bc
+2026-11-26 22:02:12,937 ghidriff INFO     fde_0012e5d0 0012e5d0
+2026-11-26 22:02:12,943 ghidriff INFO     fde_0012e5e4 0012e5e4
+2026-11-26 22:02:12,949 ghidriff INFO     fde_0012e5f8 0012e5f8
+2026-11-26 22:02:12,955 ghidriff INFO     fde_0012e60c 0012e60c
+2026-11-26 22:02:12,961 ghidriff INFO     fde_0012e620 0012e620
+2026-11-26 22:02:12,967 ghidriff INFO     fde_0012e66c 0012e66c
+2026-11-26 22:02:12,973 ghidriff INFO     fde_0012e680 0012e680
+2026-11-26 22:02:12,980 ghidriff INFO     fde_0012e694 0012e694
+2026-11-26 22:02:12,986 ghidriff INFO     fde_0012e6e0 0012e6e0
+2026-11-26 22:02:12,992 ghidriff INFO     fde_0012e6f4 0012e6f4
+2026-11-26 22:02:12,998 ghidriff INFO     fde_0012e708 0012e708
+2026-11-26 22:02:13,004 ghidriff INFO     fde_0012e72c 0012e72c
+2026-11-26 22:02:13,010 ghidriff INFO     fde_0012e754 0012e754
+2026-11-26 22:02:13,016 ghidriff INFO     fde_0012e768 0012e768
+2026-11-26 22:02:13,028 ghidriff INFO     fde_0012e77c 0012e77c
+2026-11-26 22:02:13,035 ghidriff INFO     fde_0012e7a0 0012e7a0
+2026-11-26 22:02:13,043 ghidriff INFO     fde_0012e7c8 0012e7c8
+2026-11-26 22:02:13,075 ghidriff INFO     
+modified_old_modified
+2026-11-26 22:02:13,081 ghidriff INFO     ('<EXTERNAL>', '<EXTERNAL>::strrchr', 5, 10, 2, '')
+2026-11-26 22:02:13,086 ghidriff INFO     ('Global', 'FUN_00104020', 37, 12, 0, '056891270b8abfb939ab162221bfd84b6f41512a29fa461a1ffe087e7df6a299')
+2026-11-26 22:02:13,092 ghidriff INFO     ('Global', 'FUN_0011a367', 2, 19, 0, 'cfc252c9b4c7409312b45256c2c9f1a3866e786f226ebf46a41f677baab4cb64')
+2026-11-26 22:02:13,098 ghidriff INFO     ('Global', 'FUN_0011bf9e', 2, 19, 0, 'cfc252c9b4c7409312b45256c2c9f1a3866e786f226ebf46a41f677baab4cb64')
+2026-11-26 22:02:13,105 ghidriff INFO     ('Global', 'FUN_0011d3ce', 2, 19, 0, 'cfc252c9b4c7409312b45256c2c9f1a3866e786f226ebf46a41f677baab4cb64')
+2026-11-26 22:02:13,111 ghidriff INFO     ('Global', 'XML_DefaultCurrent', 11, 77, 0, '1a633084a341829d1b27b1b6663e46d1ed126d29f042a61aa00dfd209d1077b5')
+2026-11-26 22:02:13,117 ghidriff INFO     ('Global', 'XML_ErrorString', 5, 379, 0, 'af7aed0c2c2efe017672aa679812fb6c89a2ab555b03fe412f58ee310557c61a')
+2026-11-26 22:02:13,123 ghidriff INFO     ('Global', 'XML_ExpatVersion', 4, 12, 0, '5e0908aca03ea6dce592309eaab5fa0d9c5dd47be17b436d0e6e165c0634c5e5')
+2026-11-26 22:02:13,128 ghidriff INFO     ('Global', 'XML_ExpatVersionInfo', 3, 20, 0, 'e973750a7f69bf08e34271f39679f94e893ba4b1dddf0044f2d263055d8f5f6f')
+2026-11-26 22:02:13,135 ghidriff INFO     ('Global', 'XML_ExternalEntityParserCreate', 5, 2476, 0, '6374ea83faba94e8da12ad9635dddede5345b0d09631433231c634f8eac88183')
+2026-11-26 22:02:13,140 ghidriff INFO     ('Global', 'XML_FreeContentModel', 3, 19, 0, '44d460a25f23b13df0c3d4ec9d6272b714efc7bffe05b722e5e7a7c2833a28e6')
+2026-11-26 22:02:13,147 ghidriff INFO     ('Global', 'XML_GetBase', 4, 20, 0, '35834624c7642f8821695351c1d35bd125d66d3beeaf1d01a3fd189b48603fe7')
+2026-11-26 22:02:13,153 ghidriff INFO     ('Global', 'XML_GetBuffer', 5, 766, 0, '313b901f4ae47efa057ef0b9352d1016d147c01826cab8ae1beb2f37fd6a4943')
+2026-11-26 22:02:13,158 ghidriff INFO     ('Global', 'XML_GetCurrentByteCount', 4, 47, 0, '84e4818e74c693372691575a66e94589e7c793ff7fee017c62d3d237cdf6bf1b')
+2026-11-26 22:02:13,165 ghidriff INFO     ('Global', 'XML_GetCurrentByteIndex', 4, 38, 0, '20a91bf533e1e93c55a0b3d3d9515b69d559fa3e84e6eba734fee3cffe60458c')
+2026-11-26 22:02:13,171 ghidriff INFO     ('Global', 'XML_GetCurrentColumnNumber', 6, 83, 0, '650ea66ac14a7e1527dac9ae618888f72a957bc8651ac854103e3312ea4cf6a7')
+2026-11-26 22:02:13,177 ghidriff INFO     ('Global', 'XML_GetCurrentLineNumber', 6, 87, 0, 'd89c90f6877813f19ba73657220ce978116e761325b50d1c9d5864f215e30709')
+2026-11-26 22:02:13,183 ghidriff INFO     ('Global', 'XML_GetErrorCode', 5, 22, 0, 'd2df29b7042a9c594e39b06fee65b00c1b9565519df20c97fb530eda56f5104f')
+2026-11-26 22:02:13,190 ghidriff INFO     ('Global', 'XML_GetFeatureList', 4, 12, 0, '5e0908aca03ea6dce592309eaab5fa0d9c5dd47be17b436d0e6e165c0634c5e5')
+2026-11-26 22:02:13,196 ghidriff INFO     ('Global', 'XML_GetIdAttributeIndex', 4, 22, 0, 'd2df29b7042a9c594e39b06fee65b00c1b9565519df20c97fb530eda56f5104f')
+2026-11-26 22:02:13,202 ghidriff INFO     ('Global', 'XML_GetInputContext', 3, 66, 0, '1ce989c4a4c18bdcaa4338c82ede964001fa0461fbc314898436f46d9d5b771a')
+2026-11-26 22:02:13,209 ghidriff INFO     ('Global', 'XML_GetParsingStatus', 3, 20, 0, 'ffb2ed7dd0bc21162a1601981c50e8d492ebf65078ec878ae23f3fc7679bea51')
+2026-11-26 22:02:13,214 ghidriff INFO     ('Global', 'XML_GetSpecifiedAttributeCount', 4, 22, 0, 'd2df29b7042a9c594e39b06fee65b00c1b9565519df20c97fb530eda56f5104f')
+2026-11-26 22:02:13,221 ghidriff INFO     ('Global', 'XML_MemFree', 3, 19, 0, '44d460a25f23b13df0c3d4ec9d6272b714efc7bffe05b722e5e7a7c2833a28e6')
+2026-11-26 22:02:13,227 ghidriff INFO     ('Global', 'XML_MemMalloc', 3, 21, 0, 'c9ef043cd0aced5e51611440e833e8174b18360d9e701a13e0eca15f81bce14e')
+2026-11-26 22:02:13,232 ghidriff INFO     ('Global', 'XML_MemRealloc', 3, 24, 0, '9f52aefdaf3ba45a44cb9310427a75c437c1b3a3cfdc37957904ac6507bc9998')
+2026-11-26 22:02:13,238 ghidriff INFO     ('Global', 'XML_Parse', 4, 738, 0, '303ed6bfebf5f53a5f7fca5873042a409d27abdad93608ee13685ba1c3f3346f')
+2026-11-26 22:02:13,244 ghidriff INFO     ('Global', 'XML_ParseBuffer', 5, 620, 0, '0bc764f3e1d9d0929035c314b925edc1bb3dbe10df5c68db13b9582cfe29fbf2')
+2026-11-26 22:02:13,251 ghidriff INFO     ('Global', 'XML_ParserCreate', 4, 898, 0, 'ca592e95bcaf723fd9c1d051170d95a6c3fd8df83ad5c55af8b3e30ff3d99e67')
+2026-11-26 22:02:13,257 ghidriff INFO     ('Global', 'XML_ParserCreateNS', 4, 924, 0, 'e1008bd66193dd8dbb651c7a4f0c8a33bd085e3ec1cba47ef4038c72ee8911d4')
+2026-11-26 22:02:13,264 ghidriff INFO     ('Global', 'XML_ParserCreate_MM', 3, 11, 0, '23a6865c6da941f9cb033e2fbef174782578dbc23790d0a253c39fcc8e707af7')
+2026-11-26 22:02:13,270 ghidriff INFO     ('Global', 'XML_ParserFree', 15, 1094, 0, '453aca12c4ed56523e05ff97e6ed4fea55f240fcd33f679251829d8bb80b5890')
+2026-11-26 22:02:13,277 ghidriff INFO     ('Global', 'XML_ParserReset', 3, 1262, 0, '351d0735f76b01c4db121ff6968fb30e5238ef04cdd298b94e0f74f60fe90258')
+2026-11-26 22:02:13,284 ghidriff INFO     ('Global', 'XML_ResumeParser', 3, 225, 0, 'a49805b21785c491821fd7b490cc55635ee77eb7714f426b56a5107513a7a427')
+2026-11-26 22:02:13,290 ghidriff INFO     ('Global', 'XML_SetAttlistDeclHandler', 3, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,295 ghidriff INFO     ('Global', 'XML_SetBase', 6, 717, 0, '2e200119300291da20128ec2205cd4b94127da6b496d8966990125e1c3641fe8')
+2026-11-26 22:02:13,301 ghidriff INFO     ('Global', 'XML_SetBillionLaughsAttackProtectionActivationThreshold', 4, 35, 0, '9d1ef2270f86ceffb252a9f54b788990c9376c949feb7ba5c3ce99dd60ccd414')
+2026-11-26 22:02:13,306 ghidriff INFO     ('Global', 'XML_SetBillionLaughsAttackProtectionMaximumAmplification', 4, 55, 0, '5b740a7df0f722cdba088e0f60436f4d0ce98c10afdd1676b5f6b05afe217597')
+2026-11-26 22:02:13,311 ghidriff INFO     ('Global', 'XML_SetCdataSectionHandler', 4, 24, 0, 'ffb2ed7dd0bc21162a1601981c50e8d492ebf65078ec878ae23f3fc7679bea51')
+2026-11-26 22:02:13,317 ghidriff INFO     ('Global', 'XML_SetCharacterDataHandler', 7, 14, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,322 ghidriff INFO     ('Global', 'XML_SetCommentHandler', 4, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,328 ghidriff INFO     ('Global', 'XML_SetDefaultHandler', 4, 24, 0, 'ffb2ed7dd0bc21162a1601981c50e8d492ebf65078ec878ae23f3fc7679bea51')
+2026-11-26 22:02:13,333 ghidriff INFO     ('Global', 'XML_SetDefaultHandlerExpand', 3, 24, 0, 'ffb2ed7dd0bc21162a1601981c50e8d492ebf65078ec878ae23f3fc7679bea51')
+2026-11-26 22:02:13,338 ghidriff INFO     ('Global', 'XML_SetDoctypeDeclHandler', 5, 24, 0, 'ffb2ed7dd0bc21162a1601981c50e8d492ebf65078ec878ae23f3fc7679bea51')
+2026-11-26 22:02:13,344 ghidriff INFO     ('Global', 'XML_SetElementDeclHandler', 3, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,349 ghidriff INFO     ('Global', 'XML_SetElementHandler', 8, 18, 0, 'ffb2ed7dd0bc21162a1601981c50e8d492ebf65078ec878ae23f3fc7679bea51')
+2026-11-26 22:02:13,355 ghidriff INFO     ('Global', 'XML_SetEncoding', 3, 140, 0, '64a535f85730a86746fd192b076fd1388f434da861bf824d7aa59bdc195c39bf')
+2026-11-26 22:02:13,360 ghidriff INFO     ('Global', 'XML_SetEndCdataSectionHandler', 3, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,366 ghidriff INFO     ('Global', 'XML_SetEndDoctypeDeclHandler', 3, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,371 ghidriff INFO     ('Global', 'XML_SetEndElementHandler', 3, 14, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,377 ghidriff INFO     ('Global', 'XML_SetEndNamespaceDeclHandler', 3, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,382 ghidriff INFO     ('Global', 'XML_SetEntityDeclHandler', 4, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,388 ghidriff INFO     ('Global', 'XML_SetExternalEntityRefHandler', 5, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,394 ghidriff INFO     ('Global', 'XML_SetExternalEntityRefHandlerArg', 3, 24, 0, 'f2e8abd279c3d028803aebff081ed257ce170a9fcca507b371d3a2cb92003d91')
+2026-11-26 22:02:13,401 ghidriff INFO     ('Global', 'XML_SetHashSalt', 3, 67, 0, '5785a37b6d65cbdc1e651b11b44fbe522ec703dd30634f16ead2a29965aebcfc')
+2026-11-26 22:02:13,407 ghidriff INFO     ('Global', 'XML_SetNamespaceDeclHandler', 4, 24, 0, 'ffb2ed7dd0bc21162a1601981c50e8d492ebf65078ec878ae23f3fc7679bea51')
+2026-11-26 22:02:13,413 ghidriff INFO     ('Global', 'XML_SetNotStandaloneHandler', 4, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,419 ghidriff INFO     ('Global', 'XML_SetNotationDeclHandler', 5, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,425 ghidriff INFO     ('Global', 'XML_SetParamEntityParsing', 4, 44, 0, '2bc120aa0a047334c13b3616f92d15e7f903d5c0546285b14eedfcf00bc15f1e')
+2026-11-26 22:02:13,430 ghidriff INFO     ('Global', 'XML_SetProcessingInstructionHandler', 7, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,436 ghidriff INFO     ('Global', 'XML_SetReturnNSTriplet', 3, 33, 0, 'a2dfb0430b0d27e76eb6006afe240a593e53d512f33e73190d1a3b775937ad18')
+2026-11-26 22:02:13,441 ghidriff INFO     ('Global', 'XML_SetSkippedEntityHandler', 3, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,447 ghidriff INFO     ('Global', 'XML_SetStartCdataSectionHandler', 3, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,452 ghidriff INFO     ('Global', 'XML_SetStartDoctypeDeclHandler', 3, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,458 ghidriff INFO     ('Global', 'XML_SetStartElementHandler', 3, 14, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,464 ghidriff INFO     ('Global', 'XML_SetStartNamespaceDeclHandler', 3, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,471 ghidriff INFO     ('Global', 'XML_SetUnknownEncodingHandler', 4, 24, 0, 'ffb2ed7dd0bc21162a1601981c50e8d492ebf65078ec878ae23f3fc7679bea51')
+2026-11-26 22:02:13,477 ghidriff INFO     ('Global', 'XML_SetUnparsedEntityDeclHandler', 3, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,482 ghidriff INFO     ('Global', 'XML_SetUserData', 4, 35, 0, '0d096f9efd2dac0e393f75609872bbed636279ddbbf9c704f5cbd2fd09f52023')
+2026-11-26 22:02:13,488 ghidriff INFO     ('Global', 'XML_SetXmlDeclHandler', 3, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,494 ghidriff INFO     ('Global', 'XML_StopParser', 3, 109, 0, '689e7006bb8b43e0f2590fc39e639e90470a6692dbccef8a91771fda13969919')
+2026-11-26 22:02:13,499 ghidriff INFO     ('Global', 'XML_UseForeignDTD', 3, 48, 0, '5e76e1b18db76496f1b1b3dfda5a7002a5cd893c406dc8529c9f7230fa22a371')
+2026-11-26 22:02:13,505 ghidriff INFO     ('Global', 'XML_UseParserAsHandlerArg', 5, 14, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,510 ghidriff INFO     ('Global', 'internalEntityProcessor', 4, 683, 0, '267d1d699287eb49d32c6f694a1436cd852be8b58aac237dd6334e47c97f36f0')
+2026-11-26 22:02:13,516 ghidriff INFO     ('Global', 'nsattcmp', 3, 15, 0, 'a2e47b52acf3e36a25c7cb92ca1e6416eeb985477cb99f3247f8b81188f49760')
+2026-11-26 22:02:13,522 ghidriff INFO     ('Global', 'processXmlDecl', 5, 1206, 0, '1a8ec2a4f4430cb7780e3362d58a5952e49bf4fab0757fae6160adeae32bd4d5')
+2026-11-26 22:02:13,527 ghidriff INFO     ('Global', 'storeRawNames', 7, 217, 0, '91f366d11d2f76de2668c3bc1186c22a56be66d9612b210988157268e968b850')
+2026-11-26 22:02:13,533 ghidriff INFO     ('Global', 'unknown_isNmstrt', 4, 90, 0, 'cc0b574d6fdb23b6d6cea0e8ed0d868b49ec3cabfb3332f03bb8210e12332690')
+2026-11-26 22:02:13,539 ghidriff INFO     
+modified_new_modified
+2026-11-26 22:02:13,545 ghidriff INFO     ('<EXTERNAL>', '<EXTERNAL>::strrchr', 7, 10, 2, '')
+2026-11-26 22:02:13,551 ghidriff INFO     ('Global', 'FUN_00103020', 37, 12, 0, '056891270b8abfb939ab162221bfd84b6f41512a29fa461a1ffe087e7df6a299')
+2026-11-26 22:02:13,556 ghidriff INFO     ('Global', 'FUN_001193c7', 2, 19, 0, 'cfc252c9b4c7409312b45256c2c9f1a3866e786f226ebf46a41f677baab4cb64')
+2026-11-26 22:02:13,562 ghidriff INFO     ('Global', 'FUN_0011affe', 2, 19, 0, 'cfc252c9b4c7409312b45256c2c9f1a3866e786f226ebf46a41f677baab4cb64')
+2026-11-26 22:02:13,568 ghidriff INFO     ('Global', 'FUN_0011c42e', 2, 19, 0, 'cfc252c9b4c7409312b45256c2c9f1a3866e786f226ebf46a41f677baab4cb64')
+2026-11-26 22:02:13,574 ghidriff INFO     ('Global', 'XML_DefaultCurrent', 10, 77, 0, '1a633084a341829d1b27b1b6663e46d1ed126d29f042a61aa00dfd209d1077b5')
+2026-11-26 22:02:13,580 ghidriff INFO     ('Global', 'XML_ErrorString', 4, 379, 0, 'af7aed0c2c2efe017672aa679812fb6c89a2ab555b03fe412f58ee310557c61a')
+2026-11-26 22:02:13,585 ghidriff INFO     ('Global', 'XML_ExpatVersion', 3, 12, 0, '5e0908aca03ea6dce592309eaab5fa0d9c5dd47be17b436d0e6e165c0634c5e5')
+2026-11-26 22:02:13,591 ghidriff INFO     ('Global', 'XML_ExpatVersionInfo', 2, 20, 0, 'e973750a7f69bf08e34271f39679f94e893ba4b1dddf0044f2d263055d8f5f6f')
+2026-11-26 22:02:13,597 ghidriff INFO     ('Global', 'XML_ExternalEntityParserCreate', 4, 2476, 0, '6374ea83faba94e8da12ad9635dddede5345b0d09631433231c634f8eac88183')
+2026-11-26 22:02:13,602 ghidriff INFO     ('Global', 'XML_FreeContentModel', 2, 19, 0, '44d460a25f23b13df0c3d4ec9d6272b714efc7bffe05b722e5e7a7c2833a28e6')
+2026-11-26 22:02:13,608 ghidriff INFO     ('Global', 'XML_GetBase', 3, 20, 0, '35834624c7642f8821695351c1d35bd125d66d3beeaf1d01a3fd189b48603fe7')
+2026-11-26 22:02:13,614 ghidriff INFO     ('Global', 'XML_GetBuffer', 4, 766, 0, '313b901f4ae47efa057ef0b9352d1016d147c01826cab8ae1beb2f37fd6a4943')
+2026-11-26 22:02:13,620 ghidriff INFO     ('Global', 'XML_GetCurrentByteCount', 3, 47, 0, '84e4818e74c693372691575a66e94589e7c793ff7fee017c62d3d237cdf6bf1b')
+2026-11-26 22:02:13,626 ghidriff INFO     ('Global', 'XML_GetCurrentByteIndex', 3, 38, 0, '20a91bf533e1e93c55a0b3d3d9515b69d559fa3e84e6eba734fee3cffe60458c')
+2026-11-26 22:02:13,632 ghidriff INFO     ('Global', 'XML_GetCurrentColumnNumber', 5, 83, 0, '650ea66ac14a7e1527dac9ae618888f72a957bc8651ac854103e3312ea4cf6a7')
+2026-11-26 22:02:13,638 ghidriff INFO     ('Global', 'XML_GetCurrentLineNumber', 5, 87, 0, 'd89c90f6877813f19ba73657220ce978116e761325b50d1c9d5864f215e30709')
+2026-11-26 22:02:13,643 ghidriff INFO     ('Global', 'XML_GetErrorCode', 4, 22, 0, 'd2df29b7042a9c594e39b06fee65b00c1b9565519df20c97fb530eda56f5104f')
+2026-11-26 22:02:13,650 ghidriff INFO     ('Global', 'XML_GetFeatureList', 3, 12, 0, '5e0908aca03ea6dce592309eaab5fa0d9c5dd47be17b436d0e6e165c0634c5e5')
+2026-11-26 22:02:13,655 ghidriff INFO     ('Global', 'XML_GetIdAttributeIndex', 3, 22, 0, 'd2df29b7042a9c594e39b06fee65b00c1b9565519df20c97fb530eda56f5104f')
+2026-11-26 22:02:13,661 ghidriff INFO     ('Global', 'XML_GetInputContext', 2, 66, 0, '1ce989c4a4c18bdcaa4338c82ede964001fa0461fbc314898436f46d9d5b771a')
+2026-11-26 22:02:13,668 ghidriff INFO     ('Global', 'XML_GetParsingStatus', 2, 20, 0, 'ffb2ed7dd0bc21162a1601981c50e8d492ebf65078ec878ae23f3fc7679bea51')
+2026-11-26 22:02:13,675 ghidriff INFO     ('Global', 'XML_GetSpecifiedAttributeCount', 3, 22, 0, 'd2df29b7042a9c594e39b06fee65b00c1b9565519df20c97fb530eda56f5104f')
+2026-11-26 22:02:13,681 ghidriff INFO     ('Global', 'XML_MemFree', 2, 19, 0, '44d460a25f23b13df0c3d4ec9d6272b714efc7bffe05b722e5e7a7c2833a28e6')
+2026-11-26 22:02:13,688 ghidriff INFO     ('Global', 'XML_MemMalloc', 2, 21, 0, 'c9ef043cd0aced5e51611440e833e8174b18360d9e701a13e0eca15f81bce14e')
+2026-11-26 22:02:13,695 ghidriff INFO     ('Global', 'XML_MemRealloc', 2, 24, 0, '9f52aefdaf3ba45a44cb9310427a75c437c1b3a3cfdc37957904ac6507bc9998')
+2026-11-26 22:02:13,701 ghidriff INFO     ('Global', 'XML_Parse', 3, 738, 0, '303ed6bfebf5f53a5f7fca5873042a409d27abdad93608ee13685ba1c3f3346f')
+2026-11-26 22:02:13,708 ghidriff INFO     ('Global', 'XML_ParseBuffer', 4, 620, 0, '0bc764f3e1d9d0929035c314b925edc1bb3dbe10df5c68db13b9582cfe29fbf2')
+2026-11-26 22:02:13,715 ghidriff INFO     ('Global', 'XML_ParserCreate', 3, 898, 0, 'ca592e95bcaf723fd9c1d051170d95a6c3fd8df83ad5c55af8b3e30ff3d99e67')
+2026-11-26 22:02:13,722 ghidriff INFO     ('Global', 'XML_ParserCreateNS', 3, 924, 0, 'e1008bd66193dd8dbb651c7a4f0c8a33bd085e3ec1cba47ef4038c72ee8911d4')
+2026-11-26 22:02:13,728 ghidriff INFO     ('Global', 'XML_ParserCreate_MM', 2, 11, 0, '23a6865c6da941f9cb033e2fbef174782578dbc23790d0a253c39fcc8e707af7')
+2026-11-26 22:02:13,735 ghidriff INFO     ('Global', 'XML_ParserFree', 14, 1094, 0, '453aca12c4ed56523e05ff97e6ed4fea55f240fcd33f679251829d8bb80b5890')
+2026-11-26 22:02:13,742 ghidriff INFO     ('Global', 'XML_ParserReset', 2, 1262, 0, '351d0735f76b01c4db121ff6968fb30e5238ef04cdd298b94e0f74f60fe90258')
+2026-11-26 22:02:13,749 ghidriff INFO     ('Global', 'XML_ResumeParser', 2, 225, 0, 'a49805b21785c491821fd7b490cc55635ee77eb7714f426b56a5107513a7a427')
+2026-11-26 22:02:13,755 ghidriff INFO     ('Global', 'XML_SetAttlistDeclHandler', 2, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,762 ghidriff INFO     ('Global', 'XML_SetBase', 5, 717, 0, '2e200119300291da20128ec2205cd4b94127da6b496d8966990125e1c3641fe8')
+2026-11-26 22:02:13,768 ghidriff INFO     ('Global', 'XML_SetBillionLaughsAttackProtectionActivationThreshold', 3, 35, 0, '9d1ef2270f86ceffb252a9f54b788990c9376c949feb7ba5c3ce99dd60ccd414')
+2026-11-26 22:02:13,774 ghidriff INFO     ('Global', 'XML_SetBillionLaughsAttackProtectionMaximumAmplification', 3, 55, 0, '5b740a7df0f722cdba088e0f60436f4d0ce98c10afdd1676b5f6b05afe217597')
+2026-11-26 22:02:13,781 ghidriff INFO     ('Global', 'XML_SetCdataSectionHandler', 3, 24, 0, 'ffb2ed7dd0bc21162a1601981c50e8d492ebf65078ec878ae23f3fc7679bea51')
+2026-11-26 22:02:13,787 ghidriff INFO     ('Global', 'XML_SetCharacterDataHandler', 6, 14, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,794 ghidriff INFO     ('Global', 'XML_SetCommentHandler', 3, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,800 ghidriff INFO     ('Global', 'XML_SetDefaultHandler', 3, 24, 0, 'ffb2ed7dd0bc21162a1601981c50e8d492ebf65078ec878ae23f3fc7679bea51')
+2026-11-26 22:02:13,808 ghidriff INFO     ('Global', 'XML_SetDefaultHandlerExpand', 2, 24, 0, 'ffb2ed7dd0bc21162a1601981c50e8d492ebf65078ec878ae23f3fc7679bea51')
+2026-11-26 22:02:13,814 ghidriff INFO     ('Global', 'XML_SetDoctypeDeclHandler', 4, 24, 0, 'ffb2ed7dd0bc21162a1601981c50e8d492ebf65078ec878ae23f3fc7679bea51')
+2026-11-26 22:02:13,822 ghidriff INFO     ('Global', 'XML_SetElementDeclHandler', 2, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,827 ghidriff INFO     ('Global', 'XML_SetElementHandler', 7, 18, 0, 'ffb2ed7dd0bc21162a1601981c50e8d492ebf65078ec878ae23f3fc7679bea51')
+2026-11-26 22:02:13,833 ghidriff INFO     ('Global', 'XML_SetEncoding', 2, 140, 0, '64a535f85730a86746fd192b076fd1388f434da861bf824d7aa59bdc195c39bf')
+2026-11-26 22:02:13,839 ghidriff INFO     ('Global', 'XML_SetEndCdataSectionHandler', 2, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,844 ghidriff INFO     ('Global', 'XML_SetEndDoctypeDeclHandler', 2, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,850 ghidriff INFO     ('Global', 'XML_SetEndElementHandler', 2, 14, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,855 ghidriff INFO     ('Global', 'XML_SetEndNamespaceDeclHandler', 2, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,861 ghidriff INFO     ('Global', 'XML_SetEntityDeclHandler', 3, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,867 ghidriff INFO     ('Global', 'XML_SetExternalEntityRefHandler', 4, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,873 ghidriff INFO     ('Global', 'XML_SetExternalEntityRefHandlerArg', 2, 24, 0, 'f2e8abd279c3d028803aebff081ed257ce170a9fcca507b371d3a2cb92003d91')
+2026-11-26 22:02:13,879 ghidriff INFO     ('Global', 'XML_SetHashSalt', 2, 67, 0, '5785a37b6d65cbdc1e651b11b44fbe522ec703dd30634f16ead2a29965aebcfc')
+2026-11-26 22:02:13,886 ghidriff INFO     ('Global', 'XML_SetNamespaceDeclHandler', 3, 24, 0, 'ffb2ed7dd0bc21162a1601981c50e8d492ebf65078ec878ae23f3fc7679bea51')
+2026-11-26 22:02:13,892 ghidriff INFO     ('Global', 'XML_SetNotStandaloneHandler', 3, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,899 ghidriff INFO     ('Global', 'XML_SetNotationDeclHandler', 4, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,906 ghidriff INFO     ('Global', 'XML_SetParamEntityParsing', 3, 44, 0, '2bc120aa0a047334c13b3616f92d15e7f903d5c0546285b14eedfcf00bc15f1e')
+2026-11-26 22:02:13,914 ghidriff INFO     ('Global', 'XML_SetProcessingInstructionHandler', 6, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,920 ghidriff INFO     ('Global', 'XML_SetReturnNSTriplet', 2, 33, 0, 'a2dfb0430b0d27e76eb6006afe240a593e53d512f33e73190d1a3b775937ad18')
+2026-11-26 22:02:13,928 ghidriff INFO     ('Global', 'XML_SetSkippedEntityHandler', 2, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,934 ghidriff INFO     ('Global', 'XML_SetStartCdataSectionHandler', 2, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,941 ghidriff INFO     ('Global', 'XML_SetStartDoctypeDeclHandler', 2, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,948 ghidriff INFO     ('Global', 'XML_SetStartElementHandler', 2, 14, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,955 ghidriff INFO     ('Global', 'XML_SetStartNamespaceDeclHandler', 2, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,962 ghidriff INFO     ('Global', 'XML_SetUnknownEncodingHandler', 3, 24, 0, 'ffb2ed7dd0bc21162a1601981c50e8d492ebf65078ec878ae23f3fc7679bea51')
+2026-11-26 22:02:13,970 ghidriff INFO     ('Global', 'XML_SetUnparsedEntityDeclHandler', 2, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,981 ghidriff INFO     ('Global', 'XML_SetUserData', 3, 35, 0, '0d096f9efd2dac0e393f75609872bbed636279ddbbf9c704f5cbd2fd09f52023')
+2026-11-26 22:02:13,988 ghidriff INFO     ('Global', 'XML_SetXmlDeclHandler', 2, 17, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:13,994 ghidriff INFO     ('Global', 'XML_StopParser', 2, 109, 0, '689e7006bb8b43e0f2590fc39e639e90470a6692dbccef8a91771fda13969919')
+2026-11-26 22:02:14,001 ghidriff INFO     ('Global', 'XML_UseForeignDTD', 2, 48, 0, '5e76e1b18db76496f1b1b3dfda5a7002a5cd893c406dc8529c9f7230fa22a371')
+2026-11-26 22:02:14,007 ghidriff INFO     ('Global', 'XML_UseParserAsHandlerArg', 4, 14, 0, '2fb470de7b69a626d13cae49ac2332e4d028dfd803f785e7b544ed0b83c11225')
+2026-11-26 22:02:14,013 ghidriff INFO     ('Global', 'internalEntityProcessor', 4, 703, 0, '30c55134efb7a0448d7623af7f0c85ab4e7e4ae2d9640883a28609a90a35137a')
+2026-11-26 22:02:14,020 ghidriff INFO     ('Global', 'nsattcmp', 3, 84, 0, '5b8b7aa9ab919b2bb683247a6dda012b8ce0bc00a6331fab68e10d0c852a2e75')
+2026-11-26 22:02:14,026 ghidriff INFO     ('Global', 'processXmlDecl', 5, 1211, 0, 'd30be12902903bb987790b0b0c96d42c11e97e5748f02c76727c08f79a0d7879')
+2026-11-26 22:02:14,032 ghidriff INFO     ('Global', 'storeRawNames', 8, 217, 0, '91f366d11d2f76de2668c3bc1186c22a56be66d9612b210988157268e968b850')
+2026-11-26 22:02:14,038 ghidriff INFO     ('Global', 'unknown_isNmstrt', 5, 90, 0, 'cc0b574d6fdb23b6d6cea0e8ed0d868b49ec3cabfb3332f03bb8210e12332690')
+2026-11-26 22:02:14,521 ghidriff INFO     
+modified_old_modified
+2026-11-26 22:02:14,527 ghidriff INFO     ('XML_FreeContentModel', 0)
+2026-11-26 22:02:14,533 ghidriff INFO     ('XML_SetEndDoctypeDeclHandler', 0)
+2026-11-26 22:02:14,539 ghidriff INFO     ('XML_GetParsingStatus', 0)
+2026-11-26 22:02:14,544 ghidriff INFO     ('XML_MemRealloc', 0)
+2026-11-26 22:02:14,549 ghidriff INFO     ('XML_SetBillionLaughsAttackProtectionActivationThreshold', 0)
+2026-11-26 22:02:14,555 ghidriff INFO     ('XML_ExpatVersion', 0)
+2026-11-26 22:02:14,560 ghidriff INFO     ('XML_SetHashSalt', 0)
+2026-11-26 22:02:14,566 ghidriff INFO     ('XML_SetStartDoctypeDeclHandler', 0)
+2026-11-26 22:02:14,572 ghidriff INFO     ('XML_ExternalEntityParserCreate', 0)
+2026-11-26 22:02:14,578 ghidriff INFO     ('XML_GetBuffer', 0)
+2026-11-26 22:02:14,583 ghidriff INFO     ('XML_GetCurrentColumnNumber', 0)
+2026-11-26 22:02:14,588 ghidriff INFO     ('XML_SetEndCdataSectionHandler', 0)
+2026-11-26 22:02:14,595 ghidriff INFO     ('XML_SetStartCdataSectionHandler', 0)
+2026-11-26 22:02:14,600 ghidriff INFO     ('XML_GetCurrentByteCount', 0)
+2026-11-26 22:02:14,606 ghidriff INFO     ('XML_DefaultCurrent', 0)
+2026-11-26 22:02:14,612 ghidriff INFO     ('XML_ExpatVersionInfo', 0)
+2026-11-26 22:02:14,617 ghidriff INFO     ('XML_GetInputContext', 0)
+2026-11-26 22:02:14,623 ghidriff INFO     ('XML_SetExternalEntityRefHandler', 0)
+2026-11-26 22:02:14,629 ghidriff INFO     ('XML_GetSpecifiedAttributeCount', 0)
+2026-11-26 22:02:14,634 ghidriff INFO     ('XML_SetUserData', 0)
+2026-11-26 22:02:14,640 ghidriff INFO     ('XML_ErrorString', 0)
+2026-11-26 22:02:14,645 ghidriff INFO     ('XML_SetElementHandler', 0)
+2026-11-26 22:02:14,650 ghidriff INFO     ('XML_SetNamespaceDeclHandler', 0)
+2026-11-26 22:02:14,656 ghidriff INFO     ('XML_GetIdAttributeIndex', 0)
+2026-11-26 22:02:14,661 ghidriff INFO     ('XML_SetAttlistDeclHandler', 0)
+2026-11-26 22:02:14,666 ghidriff INFO     ('XML_SetReturnNSTriplet', 0)
+2026-11-26 22:02:14,672 ghidriff INFO     ('XML_SetUnknownEncodingHandler', 0)
+2026-11-26 22:02:14,677 ghidriff INFO     ('XML_SetCdataSectionHandler', 0)
+2026-11-26 22:02:14,684 ghidriff INFO     ('XML_SetDoctypeDeclHandler', 0)
+2026-11-26 22:02:14,691 ghidriff INFO     ('XML_SetDefaultHandler', 0)
+2026-11-26 22:02:14,697 ghidriff INFO     ('XML_SetCharacterDataHandler', 0)
+2026-11-26 22:02:14,703 ghidriff INFO     ('XML_ParserCreate', 0)
+2026-11-26 22:02:14,708 ghidriff INFO     ('XML_SetParamEntityParsing', 0)
+2026-11-26 22:02:14,714 ghidriff INFO     ('XML_MemFree', 0)
+2026-11-26 22:02:14,720 ghidriff INFO     ('XML_SetElementDeclHandler', 0)
+2026-11-26 22:02:14,725 ghidriff INFO     ('XML_MemMalloc', 0)
+2026-11-26 22:02:14,731 ghidriff INFO     ('XML_SetStartNamespaceDeclHandler', 0)
+2026-11-26 22:02:14,737 ghidriff INFO     ('XML_ParseBuffer', 0)
+2026-11-26 22:02:14,742 ghidriff INFO     ('XML_UseForeignDTD', 0)
+2026-11-26 22:02:14,748 ghidriff INFO     ('XML_SetEncoding', 0)
+2026-11-26 22:02:14,754 ghidriff INFO     ('XML_UseParserAsHandlerArg', 0)
+2026-11-26 22:02:14,760 ghidriff INFO     ('XML_SetEndNamespaceDeclHandler', 0)
+2026-11-26 22:02:14,766 ghidriff INFO     ('XML_SetEndElementHandler', 0)
+2026-11-26 22:02:14,771 ghidriff INFO     ('XML_GetCurrentLineNumber', 0)
+2026-11-26 22:02:14,777 ghidriff INFO     ('XML_SetXmlDeclHandler', 0)
+2026-11-26 22:02:14,783 ghidriff INFO     ('XML_SetProcessingInstructionHandler', 0)
+2026-11-26 22:02:14,788 ghidriff INFO     ('XML_SetStartElementHandler', 0)
+2026-11-26 22:02:14,794 ghidriff INFO     ('XML_SetSkippedEntityHandler', 0)
+2026-11-26 22:02:14,799 ghidriff INFO     ('XML_ResumeParser', 0)
+2026-11-26 22:02:14,805 ghidriff INFO     ('XML_SetEntityDeclHandler', 0)
+2026-11-26 22:02:14,810 ghidriff INFO     ('XML_ParserFree', 0)
+2026-11-26 22:02:14,816 ghidriff INFO     ('XML_SetNotStandaloneHandler', 0)
+2026-11-26 22:02:14,821 ghidriff INFO     ('XML_ParserCreate_MM', 0)
+2026-11-26 22:02:14,827 ghidriff INFO     ('XML_ParserCreateNS', 0)
+2026-11-26 22:02:14,833 ghidriff INFO     ('XML_SetUnparsedEntityDeclHandler', 0)
+2026-11-26 22:02:14,838 ghidriff INFO     ('XML_SetBase', 0)
+2026-11-26 22:02:14,844 ghidriff INFO     ('XML_GetBase', 0)
+2026-11-26 22:02:14,850 ghidriff INFO     ('XML_SetExternalEntityRefHandlerArg', 0)
+2026-11-26 22:02:14,856 ghidriff INFO     ('XML_SetCommentHandler', 0)
+2026-11-26 22:02:14,862 ghidriff INFO     ('XML_StopParser', 0)
+2026-11-26 22:02:14,867 ghidriff INFO     ('XML_GetErrorCode', 0)
+2026-11-26 22:02:14,873 ghidriff INFO     ('XML_GetFeatureList', 0)
+2026-11-26 22:02:14,879 ghidriff INFO     ('XML_SetDefaultHandlerExpand', 0)
+2026-11-26 22:02:14,885 ghidriff INFO     ('XML_SetBillionLaughsAttackProtectionMaximumAmplification', 0)
+2026-11-26 22:02:14,891 ghidriff INFO     ('XML_Parse', 0)
+2026-11-26 22:02:14,897 ghidriff INFO     ('XML_ParserReset', 0)
+2026-11-26 22:02:14,902 ghidriff INFO     ('XML_SetNotationDeclHandler', 0)
+2026-11-26 22:02:14,908 ghidriff INFO     ('XML_GetCurrentByteIndex', 0)
+2026-11-26 22:02:14,914 ghidriff INFO     ('nsattcmp', 0)
+2026-11-26 22:02:14,920 ghidriff INFO     ('storeRawNames', 0)
+2026-11-26 22:02:14,926 ghidriff INFO     ('processXmlDecl', 0)
+2026-11-26 22:02:14,932 ghidriff INFO     ('internalEntityProcessor', 0)
+2026-11-26 22:02:14,938 ghidriff INFO     ('unknown_isNmstrt', 0)
+2026-11-26 22:02:14,943 ghidriff INFO     ('FUN_00104020', 0)
+2026-11-26 22:02:14,949 ghidriff INFO     ('FUN_0011a367', 0)
+2026-11-26 22:02:14,955 ghidriff INFO     ('FUN_0011bf9e', 0)
+2026-11-26 22:02:14,961 ghidriff INFO     ('FUN_0011d3ce', 0)
+2026-11-26 22:02:14,966 ghidriff INFO     ('<EXTERNAL>::strrchr', 2)
+2026-11-26 22:02:14,972 ghidriff INFO     
+modified_new_modified
+2026-11-26 22:02:14,978 ghidriff INFO     ('nsattcmp', 0)
+2026-11-26 22:02:14,983 ghidriff INFO     ('storeRawNames', 0)
+2026-11-26 22:02:14,989 ghidriff INFO     ('processXmlDecl', 0)
+2026-11-26 22:02:14,995 ghidriff INFO     ('internalEntityProcessor', 0)
+2026-11-26 22:02:15,001 ghidriff INFO     ('unknown_isNmstrt', 0)
+2026-11-26 22:02:15,007 ghidriff INFO     ('XML_SetCommentHandler', 0)
+2026-11-26 22:02:15,012 ghidriff INFO     ('XML_ParserCreateNS', 0)
+2026-11-26 22:02:15,018 ghidriff INFO     ('XML_GetBuffer', 0)
+2026-11-26 22:02:15,023 ghidriff INFO     ('XML_SetNamespaceDeclHandler', 0)
+2026-11-26 22:02:15,029 ghidriff INFO     ('XML_SetExternalEntityRefHandlerArg', 0)
+2026-11-26 22:02:15,036 ghidriff INFO     ('XML_SetUnknownEncodingHandler', 0)
+2026-11-26 22:02:15,041 ghidriff INFO     ('XML_GetErrorCode', 0)
+2026-11-26 22:02:15,047 ghidriff INFO     ('XML_ResumeParser', 0)
+2026-11-26 22:02:15,053 ghidriff INFO     ('XML_SetBillionLaughsAttackProtectionMaximumAmplification', 0)
+2026-11-26 22:02:15,058 ghidriff INFO     ('XML_GetCurrentByteIndex', 0)
+2026-11-26 22:02:15,065 ghidriff INFO     ('XML_SetEntityDeclHandler', 0)
+2026-11-26 22:02:15,071 ghidriff INFO     ('XML_SetEndElementHandler', 0)
+2026-11-26 22:02:15,077 ghidriff INFO     ('XML_ExternalEntityParserCreate', 0)
+2026-11-26 22:02:15,083 ghidriff INFO     ('XML_SetDoctypeDeclHandler', 0)
+2026-11-26 22:02:15,089 ghidriff INFO     ('XML_ParserCreate', 0)
+2026-11-26 22:02:15,095 ghidriff INFO     ('XML_GetInputContext', 0)
+2026-11-26 22:02:15,101 ghidriff INFO     ('XML_MemFree', 0)
+2026-11-26 22:02:15,107 ghidriff INFO     ('XML_GetBase', 0)
+2026-11-26 22:02:15,112 ghidriff INFO     ('XML_GetCurrentLineNumber', 0)
+2026-11-26 22:02:15,119 ghidriff INFO     ('XML_SetNotationDeclHandler', 0)
+2026-11-26 22:02:15,126 ghidriff INFO     ('XML_SetExternalEntityRefHandler', 0)
+2026-11-26 22:02:15,132 ghidriff INFO     ('XML_SetElementDeclHandler', 0)
+2026-11-26 22:02:15,139 ghidriff INFO     ('XML_SetEndDoctypeDeclHandler', 0)
+2026-11-26 22:02:15,144 ghidriff INFO     ('XML_SetUnparsedEntityDeclHandler', 0)
+2026-11-26 22:02:15,150 ghidriff INFO     ('XML_ExpatVersionInfo', 0)
+2026-11-26 22:02:15,156 ghidriff INFO     ('XML_SetCdataSectionHandler', 0)
+2026-11-26 22:02:15,161 ghidriff INFO     ('XML_MemMalloc', 0)
+2026-11-26 22:02:15,167 ghidriff INFO     ('XML_GetCurrentColumnNumber', 0)
+2026-11-26 22:02:15,173 ghidriff INFO     ('XML_SetCharacterDataHandler', 0)
+2026-11-26 22:02:15,180 ghidriff INFO     ('XML_SetStartNamespaceDeclHandler', 0)
+2026-11-26 22:02:15,186 ghidriff INFO     ('XML_ParserFree', 0)
+2026-11-26 22:02:15,192 ghidriff INFO     ('XML_SetXmlDeclHandler', 0)
+2026-11-26 22:02:15,198 ghidriff INFO     ('XML_GetIdAttributeIndex', 0)
+2026-11-26 22:02:15,204 ghidriff INFO     ('XML_SetDefaultHandler', 0)
+2026-11-26 22:02:15,210 ghidriff INFO     ('XML_SetUserData', 0)
+2026-11-26 22:02:15,215 ghidriff INFO     ('XML_StopParser', 0)
+2026-11-26 22:02:15,220 ghidriff INFO     ('XML_UseForeignDTD', 0)
+2026-11-26 22:02:15,226 ghidriff INFO     ('XML_SetHashSalt', 0)
+2026-11-26 22:02:15,231 ghidriff INFO     ('XML_Parse', 0)
+2026-11-26 22:02:15,238 ghidriff INFO     ('XML_SetStartDoctypeDeclHandler', 0)
+2026-11-26 22:02:15,244 ghidriff INFO     ('XML_GetParsingStatus', 0)
+2026-11-26 22:02:15,251 ghidriff INFO     ('XML_ParseBuffer', 0)
+2026-11-26 22:02:15,257 ghidriff INFO     ('XML_ParserCreate_MM', 0)
+2026-11-26 22:02:15,263 ghidriff INFO     ('XML_MemRealloc', 0)
+2026-11-26 22:02:15,269 ghidriff INFO     ('XML_SetEndCdataSectionHandler', 0)
+2026-11-26 22:02:15,275 ghidriff INFO     ('XML_SetAttlistDeclHandler', 0)
+2026-11-26 22:02:15,283 ghidriff INFO     ('XML_SetNotStandaloneHandler', 0)
+2026-11-26 22:02:15,289 ghidriff INFO     ('XML_UseParserAsHandlerArg', 0)
+2026-11-26 22:02:15,295 ghidriff INFO     ('XML_SetEndNamespaceDeclHandler', 0)
+2026-11-26 22:02:15,301 ghidriff INFO     ('XML_SetBase', 0)
+2026-11-26 22:02:15,306 ghidriff INFO     ('XML_GetFeatureList', 0)
+2026-11-26 22:02:15,312 ghidriff INFO     ('XML_SetParamEntityParsing', 0)
+2026-11-26 22:02:15,319 ghidriff INFO     ('XML_ErrorString', 0)
+2026-11-26 22:02:15,325 ghidriff INFO     ('XML_SetProcessingInstructionHandler', 0)
+2026-11-26 22:02:15,331 ghidriff INFO     ('XML_SetDefaultHandlerExpand', 0)
+2026-11-26 22:02:15,337 ghidriff INFO     ('XML_GetSpecifiedAttributeCount', 0)
+2026-11-26 22:02:15,343 ghidriff INFO     ('XML_SetElementHandler', 0)
+2026-11-26 22:02:15,349 ghidriff INFO     ('XML_SetStartCdataSectionHandler', 0)
+2026-11-26 22:02:15,355 ghidriff INFO     ('XML_FreeContentModel', 0)
+2026-11-26 22:02:15,362 ghidriff INFO     ('XML_SetSkippedEntityHandler', 0)
+2026-11-26 22:02:15,368 ghidriff INFO     ('XML_SetReturnNSTriplet', 0)
+2026-11-26 22:02:15,374 ghidriff INFO     ('XML_ParserReset', 0)
+2026-11-26 22:02:15,380 ghidriff INFO     ('XML_SetBillionLaughsAttackProtectionActivationThreshold', 0)
+2026-11-26 22:02:15,386 ghidriff INFO     ('XML_ExpatVersion', 0)
+2026-11-26 22:02:15,391 ghidriff INFO     ('XML_SetEncoding', 0)
+2026-11-26 22:02:15,397 ghidriff INFO     ('XML_GetCurrentByteCount', 0)
+2026-11-26 22:02:15,403 ghidriff INFO     ('XML_DefaultCurrent', 0)
+2026-11-26 22:02:15,409 ghidriff INFO     ('XML_SetStartElementHandler', 0)
+2026-11-26 22:02:15,414 ghidriff INFO     ('FUN_00103020', 0)
+2026-11-26 22:02:15,420 ghidriff INFO     ('FUN_0011c42e', 0)
+2026-11-26 22:02:15,425 ghidriff INFO     ('FUN_001193c7', 0)
+2026-11-26 22:02:15,431 ghidriff INFO     ('FUN_0011affe', 0)
+2026-11-26 22:02:15,436 ghidriff INFO     ('<EXTERNAL>::strrchr', 2)
+2026-11-26 22:02:15,442 ghidriff INFO     
+Matching functions...
+2026-11-26 22:02:15,448 ghidriff INFO     FullName + Paramcount XML_FreeContentModel XML_FreeContentModel
+2026-11-26 22:02:15,454 ghidriff INFO     FullName + Paramcount XML_SetEndDoctypeDeclHandler XML_SetEndDoctypeDeclHandler
+2026-11-26 22:02:15,459 ghidriff INFO     FullName + Paramcount XML_GetParsingStatus XML_GetParsingStatus
+2026-11-26 22:02:15,465 ghidriff INFO     FullName + Paramcount XML_MemRealloc XML_MemRealloc
+2026-11-26 22:02:15,471 ghidriff INFO     FullName + Paramcount XML_SetBillionLaughsAttackProtectionActivationThreshold XML_SetBillionLaughsAttackProtectionActivationThreshold
+2026-11-26 22:02:15,477 ghidriff INFO     FullName + Paramcount XML_ExpatVersion XML_ExpatVersion
+2026-11-26 22:02:15,482 ghidriff INFO     FullName + Paramcount XML_SetHashSalt XML_SetHashSalt
+2026-11-26 22:02:15,488 ghidriff INFO     FullName + Paramcount XML_SetStartDoctypeDeclHandler XML_SetStartDoctypeDeclHandler
+2026-11-26 22:02:15,494 ghidriff INFO     FullName + Paramcount XML_ExternalEntityParserCreate XML_ExternalEntityParserCreate
+2026-11-26 22:02:15,500 ghidriff INFO     FullName + Paramcount XML_GetBuffer XML_GetBuffer
+2026-11-26 22:02:15,506 ghidriff INFO     FullName + Paramcount XML_GetCurrentColumnNumber XML_GetCurrentColumnNumber
+2026-11-26 22:02:15,512 ghidriff INFO     FullName + Paramcount XML_SetEndCdataSectionHandler XML_SetEndCdataSectionHandler
+2026-11-26 22:02:15,518 ghidriff INFO     FullName + Paramcount XML_SetStartCdataSectionHandler XML_SetStartCdataSectionHandler
+2026-11-26 22:02:15,524 ghidriff INFO     FullName + Paramcount XML_GetCurrentByteCount XML_GetCurrentByteCount
+2026-11-26 22:02:15,531 ghidriff INFO     FullName + Paramcount XML_DefaultCurrent XML_DefaultCurrent
+2026-11-26 22:02:15,537 ghidriff INFO     FullName + Paramcount XML_ExpatVersionInfo XML_ExpatVersionInfo
+2026-11-26 22:02:15,543 ghidriff INFO     FullName + Paramcount XML_GetInputContext XML_GetInputContext
+2026-11-26 22:02:15,549 ghidriff INFO     FullName + Paramcount XML_SetExternalEntityRefHandler XML_SetExternalEntityRefHandler
+2026-11-26 22:02:15,555 ghidriff INFO     FullName + Paramcount XML_GetSpecifiedAttributeCount XML_GetSpecifiedAttributeCount
+2026-11-26 22:02:15,561 ghidriff INFO     FullName + Paramcount XML_SetUserData XML_SetUserData
+2026-11-26 22:02:15,567 ghidriff INFO     FullName + Paramcount XML_ErrorString XML_ErrorString
+2026-11-26 22:02:15,573 ghidriff INFO     FullName + Paramcount XML_SetElementHandler XML_SetElementHandler
+2026-11-26 22:02:15,579 ghidriff INFO     FullName + Paramcount XML_SetNamespaceDeclHandler XML_SetNamespaceDeclHandler
+2026-11-26 22:02:15,585 ghidriff INFO     FullName + Paramcount XML_GetIdAttributeIndex XML_GetIdAttributeIndex
+2026-11-26 22:02:15,594 ghidriff INFO     FullName + Paramcount XML_SetAttlistDeclHandler XML_SetAttlistDeclHandler
+2026-11-26 22:02:15,600 ghidriff INFO     FullName + Paramcount XML_SetReturnNSTriplet XML_SetReturnNSTriplet
+2026-11-26 22:02:15,606 ghidriff INFO     FullName + Paramcount XML_SetUnknownEncodingHandler XML_SetUnknownEncodingHandler
+2026-11-26 22:02:15,612 ghidriff INFO     FullName + Paramcount XML_SetCdataSectionHandler XML_SetCdataSectionHandler
+2026-11-26 22:02:15,618 ghidriff INFO     FullName + Paramcount XML_SetDoctypeDeclHandler XML_SetDoctypeDeclHandler
+2026-11-26 22:02:15,624 ghidriff INFO     FullName + Paramcount XML_SetDefaultHandler XML_SetDefaultHandler
+2026-11-26 22:02:15,629 ghidriff INFO     FullName + Paramcount XML_SetCharacterDataHandler XML_SetCharacterDataHandler
+2026-11-26 22:02:15,636 ghidriff INFO     FullName + Paramcount XML_ParserCreate XML_ParserCreate
+2026-11-26 22:02:15,642 ghidriff INFO     FullName + Paramcount XML_SetParamEntityParsing XML_SetParamEntityParsing
+2026-11-26 22:02:15,648 ghidriff INFO     FullName + Paramcount XML_MemFree XML_MemFree
+2026-11-26 22:02:15,654 ghidriff INFO     FullName + Paramcount XML_SetElementDeclHandler XML_SetElementDeclHandler
+2026-11-26 22:02:15,660 ghidriff INFO     FullName + Paramcount XML_MemMalloc XML_MemMalloc
+2026-11-26 22:02:15,666 ghidriff INFO     FullName + Paramcount XML_SetStartNamespaceDeclHandler XML_SetStartNamespaceDeclHandler
+2026-11-26 22:02:15,672 ghidriff INFO     FullName + Paramcount XML_ParseBuffer XML_ParseBuffer
+2026-11-26 22:02:15,677 ghidriff INFO     FullName + Paramcount XML_UseForeignDTD XML_UseForeignDTD
+2026-11-26 22:02:15,683 ghidriff INFO     FullName + Paramcount XML_SetEncoding XML_SetEncoding
+2026-11-26 22:02:15,690 ghidriff INFO     FullName + Paramcount XML_UseParserAsHandlerArg XML_UseParserAsHandlerArg
+2026-11-26 22:02:15,696 ghidriff INFO     FullName + Paramcount XML_SetEndNamespaceDeclHandler XML_SetEndNamespaceDeclHandler
+2026-11-26 22:02:15,702 ghidriff INFO     FullName + Paramcount XML_SetEndElementHandler XML_SetEndElementHandler
+2026-11-26 22:02:15,709 ghidriff INFO     FullName + Paramcount XML_GetCurrentLineNumber XML_GetCurrentLineNumber
+2026-11-26 22:02:15,715 ghidriff INFO     FullName + Paramcount XML_SetXmlDeclHandler XML_SetXmlDeclHandler
+2026-11-26 22:02:15,721 ghidriff INFO     FullName + Paramcount XML_SetProcessingInstructionHandler XML_SetProcessingInstructionHandler
+2026-11-26 22:02:15,727 ghidriff INFO     FullName + Paramcount XML_SetStartElementHandler XML_SetStartElementHandler
+2026-11-26 22:02:15,734 ghidriff INFO     FullName + Paramcount XML_SetSkippedEntityHandler XML_SetSkippedEntityHandler
+2026-11-26 22:02:15,740 ghidriff INFO     FullName + Paramcount XML_ResumeParser XML_ResumeParser
+2026-11-26 22:02:15,746 ghidriff INFO     FullName + Paramcount XML_SetEntityDeclHandler XML_SetEntityDeclHandler
+2026-11-26 22:02:15,752 ghidriff INFO     FullName + Paramcount XML_ParserFree XML_ParserFree
+2026-11-26 22:02:15,759 ghidriff INFO     FullName + Paramcount XML_SetNotStandaloneHandler XML_SetNotStandaloneHandler
+2026-11-26 22:02:15,765 ghidriff INFO     FullName + Paramcount XML_ParserCreate_MM XML_ParserCreate_MM
+2026-11-26 22:02:15,771 ghidriff INFO     FullName + Paramcount XML_ParserCreateNS XML_ParserCreateNS
+2026-11-26 22:02:15,777 ghidriff INFO     FullName + Paramcount XML_SetUnparsedEntityDeclHandler XML_SetUnparsedEntityDeclHandler
+2026-11-26 22:02:15,784 ghidriff INFO     FullName + Paramcount XML_SetBase XML_SetBase
+2026-11-26 22:02:15,791 ghidriff INFO     FullName + Paramcount XML_GetBase XML_GetBase
+2026-11-26 22:02:15,797 ghidriff INFO     FullName + Paramcount XML_SetExternalEntityRefHandlerArg XML_SetExternalEntityRefHandlerArg
+2026-11-26 22:02:15,804 ghidriff INFO     FullName + Paramcount XML_SetCommentHandler XML_SetCommentHandler
+2026-11-26 22:02:15,811 ghidriff INFO     FullName + Paramcount XML_StopParser XML_StopParser
+2026-11-26 22:02:15,817 ghidriff INFO     FullName + Paramcount XML_GetErrorCode XML_GetErrorCode
+2026-11-26 22:02:15,825 ghidriff INFO     FullName + Paramcount XML_GetFeatureList XML_GetFeatureList
+2026-11-26 22:02:15,831 ghidriff INFO     FullName + Paramcount XML_SetDefaultHandlerExpand XML_SetDefaultHandlerExpand
+2026-11-26 22:02:15,839 ghidriff INFO     FullName + Paramcount XML_SetBillionLaughsAttackProtectionMaximumAmplification XML_SetBillionLaughsAttackProtectionMaximumAmplification
+2026-11-26 22:02:15,845 ghidriff INFO     FullName + Paramcount XML_Parse XML_Parse
+2026-11-26 22:02:15,852 ghidriff INFO     FullName + Paramcount XML_ParserReset XML_ParserReset
+2026-11-26 22:02:15,859 ghidriff INFO     FullName + Paramcount XML_SetNotationDeclHandler XML_SetNotationDeclHandler
+2026-11-26 22:02:15,866 ghidriff INFO     FullName + Paramcount XML_GetCurrentByteIndex XML_GetCurrentByteIndex
+2026-11-26 22:02:15,873 ghidriff INFO     FullName + Paramcount nsattcmp nsattcmp
+2026-11-26 22:02:15,880 ghidriff INFO     FullName + Paramcount storeRawNames storeRawNames
+2026-11-26 22:02:15,887 ghidriff INFO     FullName + Paramcount processXmlDecl processXmlDecl
+2026-11-26 22:02:15,894 ghidriff INFO     FullName + Paramcount internalEntityProcessor internalEntityProcessor
+2026-11-26 22:02:15,900 ghidriff INFO     FullName + Paramcount unknown_isNmstrt unknown_isNmstrt
+2026-11-26 22:02:15,906 ghidriff INFO     FullName + Paramcount <EXTERNAL>::strrchr <EXTERNAL>::strrchr
+2026-11-26 22:02:15,916 ghidriff INFO     param count + func len FUN_00104020 FUN_00103020
+2026-11-26 22:02:15,927 ghidriff INFO     Address + Length FUN_0011a367 FUN_0011c42e
+2026-11-26 22:02:15,936 ghidriff INFO     Address + Length FUN_0011bf9e FUN_001193c7
+2026-11-26 22:02:15,946 ghidriff INFO     Address + Length FUN_0011d3ce FUN_0011affe
+2026-11-26 22:02:15,955 ghidriff INFO     78
+2026-11-26 22:02:15,962 ghidriff INFO     78
+2026-11-26 22:02:15,969 ghidriff INFO     FUN_00104020 FUN_00103020 ['Param:Length']
+2026-11-26 22:02:15,976 ghidriff INFO     FUN_0011a367 FUN_0011c42e ['Address:Length']
+2026-11-26 22:02:15,983 ghidriff INFO     FUN_0011bf9e FUN_001193c7 ['Address:Length']
+2026-11-26 22:02:15,989 ghidriff INFO     FUN_0011d3ce FUN_0011affe ['Address:Length']
+2026-11-26 22:02:15,997 ghidriff INFO     XML_DefaultCurrent XML_DefaultCurrent ['FullName:Param']
+2026-11-26 22:02:16,003 ghidriff INFO     XML_ErrorString XML_ErrorString ['FullName:Param']
+2026-11-26 22:02:16,010 ghidriff INFO     XML_ExpatVersion XML_ExpatVersion ['FullName:Param']
+2026-11-26 22:02:16,016 ghidriff INFO     XML_ExpatVersionInfo XML_ExpatVersionInfo ['FullName:Param']
+2026-11-26 22:02:16,022 ghidriff INFO     XML_ExternalEntityParserCreate XML_ExternalEntityParserCreate ['FullName:Param']
+2026-11-26 22:02:16,030 ghidriff INFO     XML_FreeContentModel XML_FreeContentModel ['FullName:Param']
+2026-11-26 22:02:16,036 ghidriff INFO     XML_GetBase XML_GetBase ['FullName:Param']
+2026-11-26 22:02:16,043 ghidriff INFO     XML_GetBuffer XML_GetBuffer ['FullName:Param']
+2026-11-26 22:02:16,050 ghidriff INFO     XML_GetCurrentByteCount XML_GetCurrentByteCount ['FullName:Param']
+2026-11-26 22:02:16,057 ghidriff INFO     XML_GetCurrentByteIndex XML_GetCurrentByteIndex ['FullName:Param']
+2026-11-26 22:02:16,064 ghidriff INFO     XML_GetCurrentColumnNumber XML_GetCurrentColumnNumber ['FullName:Param']
+2026-11-26 22:02:16,071 ghidriff INFO     XML_GetCurrentLineNumber XML_GetCurrentLineNumber ['FullName:Param']
+2026-11-26 22:02:16,077 ghidriff INFO     XML_GetErrorCode XML_GetErrorCode ['FullName:Param']
+2026-11-26 22:02:16,085 ghidriff INFO     XML_GetFeatureList XML_GetFeatureList ['FullName:Param']
+2026-11-26 22:02:16,091 ghidriff INFO     XML_GetIdAttributeIndex XML_GetIdAttributeIndex ['FullName:Param']
+2026-11-26 22:02:16,098 ghidriff INFO     XML_GetInputContext XML_GetInputContext ['FullName:Param']
+2026-11-26 22:02:16,105 ghidriff INFO     XML_GetParsingStatus XML_GetParsingStatus ['FullName:Param']
+2026-11-26 22:02:16,110 ghidriff INFO     XML_GetSpecifiedAttributeCount XML_GetSpecifiedAttributeCount ['FullName:Param']
+2026-11-26 22:02:16,116 ghidriff INFO     XML_MemFree XML_MemFree ['FullName:Param']
+2026-11-26 22:02:16,122 ghidriff INFO     XML_MemMalloc XML_MemMalloc ['FullName:Param']
+2026-11-26 22:02:16,128 ghidriff INFO     XML_MemRealloc XML_MemRealloc ['FullName:Param']
+2026-11-26 22:02:16,137 ghidriff INFO     XML_Parse XML_Parse ['FullName:Param']
+2026-11-26 22:02:16,147 ghidriff INFO     XML_ParseBuffer XML_ParseBuffer ['FullName:Param']
+2026-11-26 22:02:16,154 ghidriff INFO     XML_ParserCreate XML_ParserCreate ['FullName:Param']
+2026-11-26 22:02:16,161 ghidriff INFO     XML_ParserCreateNS XML_ParserCreateNS ['FullName:Param']
+2026-11-26 22:02:16,168 ghidriff INFO     XML_ParserCreate_MM XML_ParserCreate_MM ['FullName:Param']
+2026-11-26 22:02:16,176 ghidriff INFO     XML_ParserFree XML_ParserFree ['FullName:Param']
+2026-11-26 22:02:16,183 ghidriff INFO     XML_ParserReset XML_ParserReset ['FullName:Param']
+2026-11-26 22:02:16,190 ghidriff INFO     XML_ResumeParser XML_ResumeParser ['FullName:Param']
+2026-11-26 22:02:16,197 ghidriff INFO     XML_SetAttlistDeclHandler XML_SetAttlistDeclHandler ['FullName:Param']
+2026-11-26 22:02:16,204 ghidriff INFO     XML_SetBase XML_SetBase ['FullName:Param']
+2026-11-26 22:02:16,211 ghidriff INFO     XML_SetBillionLaughsAttackProtectionActivationThreshold XML_SetBillionLaughsAttackProtectionActivationThreshold ['FullName:Param']
+2026-11-26 22:02:16,218 ghidriff INFO     XML_SetBillionLaughsAttackProtectionMaximumAmplification XML_SetBillionLaughsAttackProtectionMaximumAmplification ['FullName:Param']
+2026-11-26 22:02:16,224 ghidriff INFO     XML_SetCdataSectionHandler XML_SetCdataSectionHandler ['FullName:Param']
+2026-11-26 22:02:16,233 ghidriff INFO     XML_SetCharacterDataHandler XML_SetCharacterDataHandler ['FullName:Param']
+2026-11-26 22:02:16,239 ghidriff INFO     XML_SetCommentHandler XML_SetCommentHandler ['FullName:Param']
+2026-11-26 22:02:16,247 ghidriff INFO     XML_SetDefaultHandler XML_SetDefaultHandler ['FullName:Param']
+2026-11-26 22:02:16,253 ghidriff INFO     XML_SetDefaultHandlerExpand XML_SetDefaultHandlerExpand ['FullName:Param']
+2026-11-26 22:02:16,261 ghidriff INFO     XML_SetDoctypeDeclHandler XML_SetDoctypeDeclHandler ['FullName:Param']
+2026-11-26 22:02:16,267 ghidriff INFO     XML_SetElementDeclHandler XML_SetElementDeclHandler ['FullName:Param']
+2026-11-26 22:02:16,274 ghidriff INFO     XML_SetElementHandler XML_SetElementHandler ['FullName:Param']
+2026-11-26 22:02:16,282 ghidriff INFO     XML_SetEncoding XML_SetEncoding ['FullName:Param']
+2026-11-26 22:02:16,289 ghidriff INFO     XML_SetEndCdataSectionHandler XML_SetEndCdataSectionHandler ['FullName:Param']
+2026-11-26 22:02:16,296 ghidriff INFO     XML_SetEndDoctypeDeclHandler XML_SetEndDoctypeDeclHandler ['FullName:Param']
+2026-11-26 22:02:16,303 ghidriff INFO     XML_SetEndElementHandler XML_SetEndElementHandler ['FullName:Param']
+2026-11-26 22:02:16,309 ghidriff INFO     XML_SetEndNamespaceDeclHandler XML_SetEndNamespaceDeclHandler ['FullName:Param']
+2026-11-26 22:02:16,315 ghidriff INFO     XML_SetEntityDeclHandler XML_SetEntityDeclHandler ['FullName:Param']
+2026-11-26 22:02:16,322 ghidriff INFO     XML_SetExternalEntityRefHandler XML_SetExternalEntityRefHandler ['FullName:Param']
+2026-11-26 22:02:16,328 ghidriff INFO     XML_SetExternalEntityRefHandlerArg XML_SetExternalEntityRefHandlerArg ['FullName:Param']
+2026-11-26 22:02:16,335 ghidriff INFO     XML_SetHashSalt XML_SetHashSalt ['FullName:Param']
+2026-11-26 22:02:16,341 ghidriff INFO     XML_SetNamespaceDeclHandler XML_SetNamespaceDeclHandler ['FullName:Param']
+2026-11-26 22:02:16,348 ghidriff INFO     XML_SetNotStandaloneHandler XML_SetNotStandaloneHandler ['FullName:Param']
+2026-11-26 22:02:16,355 ghidriff INFO     XML_SetNotationDeclHandler XML_SetNotationDeclHandler ['FullName:Param']
+2026-11-26 22:02:16,362 ghidriff INFO     XML_SetParamEntityParsing XML_SetParamEntityParsing ['FullName:Param']
+2026-11-26 22:02:16,369 ghidriff INFO     XML_SetProcessingInstructionHandler XML_SetProcessingInstructionHandler ['FullName:Param']
+2026-11-26 22:02:16,375 ghidriff INFO     XML_SetReturnNSTriplet XML_SetReturnNSTriplet ['FullName:Param']
+2026-11-26 22:02:16,383 ghidriff INFO     XML_SetSkippedEntityHandler XML_SetSkippedEntityHandler ['FullName:Param']
+2026-11-26 22:02:16,389 ghidriff INFO     XML_SetStartCdataSectionHandler XML_SetStartCdataSectionHandler ['FullName:Param']
+2026-11-26 22:02:16,396 ghidriff INFO     XML_SetStartDoctypeDeclHandler XML_SetStartDoctypeDeclHandler ['FullName:Param']
+2026-11-26 22:02:16,402 ghidriff INFO     XML_SetStartElementHandler XML_SetStartElementHandler ['FullName:Param']
+2026-11-26 22:02:16,409 ghidriff INFO     XML_SetStartNamespaceDeclHandler XML_SetStartNamespaceDeclHandler ['FullName:Param']
+2026-11-26 22:02:16,416 ghidriff INFO     XML_SetUnknownEncodingHandler XML_SetUnknownEncodingHandler ['FullName:Param']
+2026-11-26 22:02:16,422 ghidriff INFO     XML_SetUnparsedEntityDeclHandler XML_SetUnparsedEntityDeclHandler ['FullName:Param']
+2026-11-26 22:02:16,429 ghidriff INFO     XML_SetUserData XML_SetUserData ['FullName:Param']
+2026-11-26 22:02:16,435 ghidriff INFO     XML_SetXmlDeclHandler XML_SetXmlDeclHandler ['FullName:Param']
+2026-11-26 22:02:16,442 ghidriff INFO     XML_StopParser XML_StopParser ['FullName:Param']
+2026-11-26 22:02:16,448 ghidriff INFO     XML_UseForeignDTD XML_UseForeignDTD ['FullName:Param']
+2026-11-26 22:02:16,455 ghidriff INFO     XML_UseParserAsHandlerArg XML_UseParserAsHandlerArg ['FullName:Param']
+2026-11-26 22:02:16,461 ghidriff INFO     internalEntityProcessor internalEntityProcessor ['FullName:Param']
+2026-11-26 22:02:16,470 ghidriff INFO     nsattcmp nsattcmp ['FullName:Param']
+2026-11-26 22:02:16,477 ghidriff INFO     processXmlDecl processXmlDecl ['FullName:Param']
+2026-11-26 22:02:16,484 ghidriff INFO     storeRawNames storeRawNames ['FullName:Param']
+2026-11-26 22:02:16,490 ghidriff INFO     <EXTERNAL>::strrchr <EXTERNAL>::strrchr ['FullName:Param']
+2026-11-26 22:02:16,498 ghidriff INFO     unknown_isNmstrt unknown_isNmstrt ['FullName:Param']
+2026-11-26 22:02:16,505 ghidriff INFO     Generating matches json...
+2026-11-26 22:02:16,513 ghidriff INFO     Deduping symbols and functions...
+2026-11-26 22:02:16,520 ghidriff INFO     Sorting symbols and strings...
+2026-11-26 22:02:16,528 ghidriff INFO     Sorting functions...
+2026-11-26 22:02:16,541 ghidriff INFO     Starting esym lookups for 150 symbols using 32 threads
+2026-11-26 22:02:16,744 ghidriff INFO     Completed 8 at 5%
+2026-11-26 22:02:16,817 ghidriff INFO     Completed 16 at 10%
+2026-11-26 22:02:16,877 ghidriff INFO     Completed 24 at 16%
+2026-11-26 22:02:16,982 ghidriff INFO     Completed 32 at 21%
+2026-11-26 22:02:17,119 ghidriff INFO     Completed 40 at 26%
+2026-11-26 22:02:17,358 ghidriff INFO     Completed 48 at 32%
+2026-11-26 22:02:17,520 ghidriff INFO     Completed 56 at 37%
+2026-11-26 22:02:17,710 ghidriff INFO     Completed 64 at 42%
+2026-11-26 22:02:17,825 ghidriff INFO     Completed 72 at 48%
+2026-11-26 22:02:18,009 ghidriff INFO     Completed 80 at 53%
+2026-11-26 22:02:18,125 ghidriff INFO     Completed 88 at 58%
+2026-11-26 22:02:18,199 ghidriff INFO     Completed 96 at 64%
+2026-11-26 22:02:18,299 ghidriff INFO     Completed 104 at 69%
+2026-11-26 22:02:18,436 ghidriff INFO     Completed 112 at 74%
+2026-11-26 22:02:18,561 ghidriff INFO     Completed 120 at 80%
+2026-11-26 22:02:18,684 ghidriff INFO     Completed 128 at 85%
+2026-11-26 22:02:18,977 ghidriff INFO     Completed 136 at 90%
+2026-11-26 22:02:19,317 ghidriff INFO     Completed 144 at 96%
+2026-11-26 22:02:19,760 ghidriff INFO     Finished diffing old program: xmlwf-2.4.8
+2026-11-26 22:02:19,767 ghidriff INFO     Finished diffing program: xmlwf-2.4.9
+2026-11-26 22:02:19,795 ghidriff INFO     Init Ghidra Diff Engine...
+2026-11-26 22:02:19,802 ghidriff INFO     Engine Console Log: 20
+2026-11-26 22:02:19,808 ghidriff INFO     Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/logs/StructualGraphDiff.log 20
+2026-11-26 22:02:19,815 ghidriff INFO     Starting Ghidra...
+2026-11-26 22:02:19,823 ghidriff INFO     GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC
+2026-11-26 22:02:19,829 ghidriff INFO     GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC
+2026-11-26 22:02:19,835 ghidriff INFO     Engine Args:
+2026-11-26 22:02:19,841 ghidriff INFO     	old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/old/xmlwf-2.4.8']
+2026-11-26 22:02:19,848 ghidriff INFO     	new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/new/xmlwf-2.4.9']]
+2026-11-26 22:02:19,856 ghidriff INFO     	engine:             StructualGraphDiff
+2026-11-26 22:02:19,862 ghidriff INFO     	output_path:        ghidriffs
+2026-11-26 22:02:19,869 ghidriff INFO     	summary:            False
+2026-11-26 22:02:19,875 ghidriff INFO     	project_location:   ghidra_projects
+2026-11-26 22:02:19,883 ghidriff INFO     	project_name:       ghidriff
+2026-11-26 22:02:19,889 ghidriff INFO     	symbols_path:       symbols
+2026-11-26 22:02:19,895 ghidriff INFO     	gzfs_path:          gzfs
+2026-11-26 22:02:19,901 ghidriff INFO     	base_address:       None
+2026-11-26 22:02:19,906 ghidriff INFO     	program_options:    None
+2026-11-26 22:02:19,912 ghidriff INFO     	threaded:           True
+2026-11-26 22:02:19,918 ghidriff INFO     	force_analysis:     False
+2026-11-26 22:02:19,924 ghidriff INFO     	force_diff:         False
+2026-11-26 22:02:19,930 ghidriff INFO     	no_symbols:         False
+2026-11-26 22:02:19,936 ghidriff INFO     	log_level:          INFO
+2026-11-26 22:02:19,944 ghidriff INFO     	file_log_level:     INFO
+2026-11-26 22:02:19,950 ghidriff INFO     	log_path:           ghidriff.log
+2026-11-26 22:02:19,957 ghidriff INFO     	va:                 False
+2026-11-26 22:02:19,963 ghidriff INFO     	min_func_len:       10
+2026-11-26 22:02:19,970 ghidriff INFO     	use_calling_counts: False
+2026-11-26 22:02:19,976 ghidriff INFO     	gdt:                []
+2026-11-26 22:02:19,983 ghidriff INFO     	bsim:               True
+2026-11-26 22:02:19,990 ghidriff INFO     	bsim_full:          True
+2026-11-26 22:02:19,997 ghidriff INFO     	max_ram_percent:    60.0
+2026-11-26 22:02:20,004 ghidriff INFO     	print_flags:        False
+2026-11-26 22:02:20,009 ghidriff INFO     	jvm_args:           []
+2026-11-26 22:02:20,016 ghidriff INFO     	decompiler_timeout: 60
+2026-11-26 22:02:20,023 ghidriff INFO     	side_by_side:       False
+2026-11-26 22:02:20,029 ghidriff INFO     	max_section_funcs:  200
+2026-11-26 22:02:20,035 ghidriff INFO     	md_title:           None
+2026-11-26 22:02:20,042 ghidriff INFO     Setting Up Ghidra Project...
+2026-11-26 22:02:20 INFO  (DefaultProject) Opening project: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/ghidra/ghidra  
+2026-11-26 22:02:20,066 ghidriff INFO     Opened project: ghidra
+2026-11-26 22:02:20,073 ghidriff INFO     Project Location: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/ghidra/
+2026-11-26 22:02:20,080 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/old/xmlwf-2.4.8
+2026-11-26 22:02:20,226 ghidriff INFO     Loaded xmlwf-2.4.8 - .ProgramDB
+2026-11-26 22:02:20,233 ghidriff INFO     Image base address: 0x00100000
+2026-11-26 22:02:20,241 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/new/xmlwf-2.4.9
+2026-11-26 22:02:20,393 ghidriff INFO     Loaded xmlwf-2.4.9 - .ProgramDB
+2026-11-26 22:02:20,400 ghidriff INFO     Image base address: 0x00100000
+2026-11-26 22:02:20,406 ghidriff INFO     Project Files:
+2026-11-26 22:02:20,415 ghidriff INFO     ghidra:/xmlwf-2.4.8-560a2b
+2026-11-26 22:02:20,421 ghidriff INFO     ghidra:/xmlwf-2.4.9-09b8fc
+2026-11-26 22:02:20,433 ghidriff INFO     Setting up Symbol Server for symbols...
+2026-11-26 22:02:20,439 ghidriff INFO     path: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/ghidra/symbols level: 0
+2026-11-26 22:02:20,446 ghidriff INFO     Symbol Server Configured path: SymbolServerService:
+	symbolStore: LocalSymbolStore: [ rootDir: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/ghidra/symbols, storageLevel: -1],
+	symbolServers:
+		HttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]
+2026-11-26 22:02:20,452 ghidriff WARNING  PDB not found for xmlwf-2.4.8!
+2026-11-26 22:02:20,462 ghidriff WARNING  PDB not found for xmlwf-2.4.9!
+2026-11-26 22:02:20,471 ghidriff INFO     Program: xmlwf-2.4.8-560a2b imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-26 22:02:20,477 ghidriff INFO     Program: xmlwf-2.4.9-09b8fc imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-26 22:02:20,483 ghidriff INFO     Starting analysis for 2 binaries
+2026-11-26 22:02:20,625 ghidriff INFO     Analyzing: xmlwf-2.4.8 - .ProgramDB
+2026-11-26 22:02:20,749 ghidriff INFO     Analysis already complete.. skipping xmlwf-2.4.8 - .ProgramDB!
+2026-11-26 22:02:20,750 ghidriff INFO     Analyzing: xmlwf-2.4.9 - .ProgramDB
+2026-11-26 22:02:20,763 ghidriff INFO     Analysis already complete.. skipping xmlwf-2.4.9 - .ProgramDB!
+2026-11-26 22:02:20,990 ghidriff INFO     Analysis for ghidra:/xmlwf-2.4.8-560a2b complete
+2026-11-26 22:02:20,996 ghidriff INFO     Analyis % complete: 50.0
+2026-11-26 22:02:21,019 ghidriff INFO     Analysis for ghidra:/xmlwf-2.4.9-09b8fc complete
+2026-11-26 22:02:21,025 ghidriff INFO     Analyis % complete: 100.0
+2026-11-26 22:02:21,032 ghidriff INFO     Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/old/xmlwf-2.4.8 - @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/new/xmlwf-2.4.9
+2026-11-26 22:02:46,929 ghidriff INFO     Setup 64 decompliers
+2026-11-26 22:02:46,936 ghidriff INFO     Loaded old program: xmlwf-2.4.8
+2026-11-26 22:02:46,942 ghidriff INFO     Loaded new program: xmlwf-2.4.9
+2026-11-26 22:02:47,110 ghidriff INFO     p1 sym count: reported: 2981 analyzed: 291
+2026-11-26 22:02:47,272 ghidriff INFO     p2 sym count: reported: 2981 analyzed: 291
+2026-11-26 22:02:47,280 ghidriff INFO     Found unmatched: 4 matched: 289 symbols
+2026-11-26 22:02:47,286 ghidriff INFO     Calculating initial structural signature for all 
+2026-11-26 22:02:48,721 ghidriff INFO     p1 structural signature time: 0.7292912006378174
+2026-11-26 22:02:48,728 ghidriff INFO     p2 structural signature time: 0.6988952159881592
+2026-11-26 22:02:48,734 ghidriff INFO     non-unique p1: 16
+2026-11-26 22:02:48,741 ghidriff INFO     non-unique p2: 16
+2026-11-26 22:02:48,748 ghidriff INFO     modified_old: 3
+2026-11-26 22:02:48,754 ghidriff INFO     modified_new: 3
+2026-11-26 22:02:48,761 ghidriff INFO     matching_compare_keys: 346
+2026-11-26 22:02:48,768 ghidriff INFO     
+modified_old_modified
+2026-11-26 22:02:48,774 ghidriff INFO     nsattcmp
+2026-11-26 22:02:48,780 ghidriff INFO     processXmlDecl
+2026-11-26 22:02:48,786 ghidriff INFO     internalEntityProcessor
+2026-11-26 22:02:48,793 ghidriff INFO     
+modified_new_modified
+2026-11-26 22:02:48,799 ghidriff INFO     nsattcmp
+2026-11-26 22:02:48,805 ghidriff INFO     processXmlDecl
+2026-11-26 22:02:48,811 ghidriff INFO     internalEntityProcessor
+2026-11-26 22:02:48,818 ghidriff INFO     
+Matching functions...
+2026-11-26 22:02:48,824 ghidriff INFO     FullName + Paramcount nsattcmp nsattcmp
+2026-11-26 22:02:48,830 ghidriff INFO     FullName + Paramcount processXmlDecl processXmlDecl
+2026-11-26 22:02:48,837 ghidriff INFO     FullName + Paramcount internalEntityProcessor internalEntityProcessor
+2026-11-26 22:02:48,843 ghidriff INFO     3
+2026-11-26 22:02:48,849 ghidriff INFO     3
+2026-11-26 22:02:48,856 ghidriff INFO     Generating matches json...
+2026-11-26 22:02:48,862 ghidriff INFO     Deduping symbols and functions...
+2026-11-26 22:02:48,868 ghidriff INFO     Sorting symbols and strings...
+2026-11-26 22:02:48,875 ghidriff INFO     Sorting functions...
+2026-11-26 22:02:48,883 ghidriff INFO     Starting esym lookups for 8 symbols using 32 threads
+2026-11-26 22:02:48,898 ghidriff INFO     Completed 1 at 12%
+2026-11-26 22:02:48,919 ghidriff INFO     Completed 2 at 25%
+2026-11-26 22:02:48,949 ghidriff INFO     Completed 3 at 37%
+2026-11-26 22:02:49,014 ghidriff INFO     Completed 4 at 50%
+2026-11-26 22:02:49,195 ghidriff INFO     Completed 5 at 62%
+2026-11-26 22:02:49,203 ghidriff INFO     Completed 6 at 75%
+2026-11-26 22:02:49,252 ghidriff INFO     Completed 7 at 87%
+2026-11-26 22:02:49,260 ghidriff INFO     Completed 8 at 100%
+2026-11-26 22:02:49,329 ghidriff INFO     Finished diffing old program: xmlwf-2.4.8
+2026-11-26 22:02:49,337 ghidriff INFO     Finished diffing program: xmlwf-2.4.9
+2026-11-26 22:03:22 INFO  (DefaultProject) Opening project: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/ghidra/ghidra  

@@ -1,0 +1,6006 @@
+{
+  "program_options": {
+    "zip-3.0-15": {
+      "Decompiler": {
+        "Prototype Evaluation": "__stdcall"
+      },
+      "Specification Extensions": {
+        "FormatVersion": "0",
+        "VersionCounter": "0"
+      },
+      "Analyzers": {
+        "ASCII Strings": "true",
+        "ASCII Strings.Create Strings Containing Existing Strings": "true",
+        "ASCII Strings.Create Strings Containing References": "true",
+        "ASCII Strings.Force Model Reload": "false",
+        "ASCII Strings.Minimum String Length": "LEN_5",
+        "ASCII Strings.Model File": "StringModel.sng",
+        "ASCII Strings.Require Null Termination for String": "true",
+        "ASCII Strings.Search Only in Accessible Memory Blocks": "true",
+        "ASCII Strings.String Start Alignment": "ALIGN_1",
+        "ASCII Strings.String end alignment": "4",
+        "Aggressive Instruction Finder": "false",
+        "Aggressive Instruction Finder.Create Analysis Bookmarks": "true",
+        "Apply Data Archives": "true",
+        "Apply Data Archives.Archive Chooser": "[Auto-Detect]",
+        "Apply Data Archives.Create Analysis Bookmarks": "true",
+        "Apply Data Archives.GDT User File Archive Path": null,
+        "Apply Data Archives.User Project Archive Path": null,
+        "Call Convention ID": "true",
+        "Call Convention ID.Analysis Decompiler Timeout (sec)": "60",
+        "Call-Fixup Installer": "true",
+        "Condense Filler Bytes": "false",
+        "Condense Filler Bytes.Filler Value": "Auto",
+        "Condense Filler Bytes.Minimum number of sequential bytes": "1",
+        "Create Address Tables": "true",
+        "Create Address Tables.Allow Offcut References": "false",
+        "Create Address Tables.Auto Label Table": "false",
+        "Create Address Tables.Create Analysis Bookmarks": "true",
+        "Create Address Tables.Maxmimum Pointer Distance": "16777215",
+        "Create Address Tables.Minimum Pointer Address": "4132",
+        "Create Address Tables.Minimum Table Size": "2",
+        "Create Address Tables.Pointer Alignment": "1",
+        "Create Address Tables.Relocation Table Guide": "true",
+        "Create Address Tables.Table Alignment": "4",
+        "DWARF": "true",
+        "DWARF.Add Inlined Functions Comments": "false",
+        "DWARF.Add Lexical Block Comments": "false",
+        "DWARF.Copy External Debug File Symbols": "true",
+        "DWARF.Create Enums from Macros": "IGNORE_COMMAND_LINE",
+        "DWARF.Create Function Signatures": "true",
+        "DWARF.Debug Strings Charset": "",
+        "DWARF.Default Calling Convention": "",
+        "DWARF.Ignore Parameter Storage Info": "false",
+        "DWARF.Import Data Types": "true",
+        "DWARF.Import Functions": "true",
+        "DWARF.Import Local Variable Info": "true",
+        "DWARF.Import Source Line Info": "true",
+        "DWARF.Maximum Source Map Entry Length": "2000",
+        "DWARF.Output DWARF DIE Info": "false",
+        "DWARF.Output Source Info": "false",
+        "DWARF.Output Storage Info": "false",
+        "DWARF.Try To Pack Structs": "true",
+        "Data Reference": "true",
+        "Data Reference.Address Table Alignment": "1",
+        "Data Reference.Address Table Minimum Size": "2",
+        "Data Reference.Align End of Strings": "false",
+        "Data Reference.Ascii String References": "true",
+        "Data Reference.Create Address Tables": "false",
+        "Data Reference.Minimum String Length": "5",
+        "Data Reference.References to Pointers": "true",
+        "Data Reference.Relocation Table Guide": "true",
+        "Data Reference.Respect Execute Flag": "true",
+        "Data Reference.Subroutine References": "true",
+        "Data Reference.Switch Table References": "false",
+        "Data Reference.Unicode String References": "true",
+        "Decompiler Parameter ID": "false",
+        "Decompiler Parameter ID.Analysis Clear Level": "ANALYSIS",
+        "Decompiler Parameter ID.Analysis Decompiler Timeout (sec)": "60",
+        "Decompiler Parameter ID.Commit Data Types": "true",
+        "Decompiler Parameter ID.Commit Void Return Values": "false",
+        "Decompiler Parameter ID.Prototype Evaluation": "__stdcall",
+        "Decompiler Switch Analysis": "true",
+        "Decompiler Switch Analysis.Analysis Decompiler Timeout (sec)": "60",
+        "Demangler GNU": "true",
+        "Demangler GNU.Apply Function Calling Conventions": "true",
+        "Demangler GNU.Apply Function Signatures": "true",
+        "Demangler GNU.Demangle Only Known Mangled Symbols": "false",
+        "Demangler GNU.Demangler Format": "AUTO",
+        "Demangler GNU.Timeout (seconds)": "3",
+        "Demangler GNU.Use Deprecated Demangler": "false",
+        "Demangler GNU.Use Standard Text Replacements": "true",
+        "Disassemble Entry Points": "true",
+        "Disassemble Entry Points.Respect Execute Flag": "true",
+        "ELF Scalar Operand References": "true",
+        "ELF Scalar Operand References.Relocation Table Guide": "true",
+        "Embedded Media": "true",
+        "Embedded Media.Create Analysis Bookmarks": "true",
+        "External Entry References": "true",
+        "External Symbol Resolver": "true",
+        "Function ID": "true",
+        "Function ID.Always Apply FID Labels": "false",
+        "Function ID.Create Analysis Bookmarks": "true",
+        "Function ID.Instruction Count Threshold": "14.6",
+        "Function ID.Multiple Match Threshold": "30.0",
+        "Function Start Pre Search": "true",
+        "Function Start Pre Search.Bookmark Functions": "false",
+        "Function Start Pre Search.Search Data Blocks": "false",
+        "Function Start Search": "true",
+        "Function Start Search After Code": "true",
+        "Function Start Search After Code.Bookmark Functions": "false",
+        "Function Start Search After Code.Search Data Blocks": "false",
+        "Function Start Search After Data": "true",
+        "Function Start Search After Data.Bookmark Functions": "false",
+        "Function Start Search After Data.Search Data Blocks": "false",
+        "Function Start Search.Bookmark Functions": "false",
+        "Function Start Search.Search Data Blocks": "false",
+        "GCC Exception Handlers": "true",
+        "GCC Exception Handlers.Create Try Catch Comments": "true",
+        "Non-Returning Functions - Discovered": "true",
+        "Non-Returning Functions - Discovered.Create Analysis Bookmarks": "true",
+        "Non-Returning Functions - Discovered.Function Non-return Threshold": "3",
+        "Non-Returning Functions - Discovered.Repair Flow Damage": "true",
+        "Non-Returning Functions - Known": "true",
+        "Non-Returning Functions - Known.Create Analysis Bookmarks": "true",
+        "Reference": "true",
+        "Reference.Address Table Alignment": "1",
+        "Reference.Address Table Minimum Size": "2",
+        "Reference.Align End of Strings": "false",
+        "Reference.Ascii String References": "true",
+        "Reference.Create Address Tables": "false",
+        "Reference.Minimum String Length": "5",
+        "Reference.References to Pointers": "true",
+        "Reference.Relocation Table Guide": "true",
+        "Reference.Respect Execute Flag": "true",
+        "Reference.Subroutine References": "true",
+        "Reference.Switch Table References": "false",
+        "Reference.Unicode String References": "true",
+        "Shared Return Calls": "true",
+        "Shared Return Calls.Allow Conditional Jumps": "false",
+        "Shared Return Calls.Assume Contiguous Functions Only": "true",
+        "Stack": "true",
+        "Stack.Create Local Variables": "true",
+        "Stack.Create Param Variables": "false",
+        "Stack.Max Threads": "2",
+        "Subroutine References": "true",
+        "Subroutine References.Create Thunks Early": "true",
+        "Variadic Function Signature Override": "false",
+        "Variadic Function Signature Override.Create Analysis Bookmarks": "false",
+        "x86 Constant Reference Analyzer": "true",
+        "x86 Constant Reference Analyzer.Create Data from pointer": "false",
+        "x86 Constant Reference Analyzer.Function parameter/return Pointer analysis": "true",
+        "x86 Constant Reference Analyzer.Max Threads": "2",
+        "x86 Constant Reference Analyzer.Min absolute reference": "4",
+        "x86 Constant Reference Analyzer.Require pointer param data type": "false",
+        "x86 Constant Reference Analyzer.Speculative reference max": "256",
+        "x86 Constant Reference Analyzer.Speculative reference min": "1024",
+        "x86 Constant Reference Analyzer.Stored Value Pointer analysis": "true",
+        "x86 Constant Reference Analyzer.Trust values read from writable memory": "true"
+      },
+      "Program Information": {
+        "Analyzed": "true",
+        "Compiler": "unknown",
+        "Created With Ghidra Version": "12.0.4",
+        "Date Created": "Wed Nov 25 20:44:24 CET 2026",
+        "ELF File Type": "shared object",
+        "ELF GNU Program Prop[processor opt 0xc0008002]": "01 00 00 00",
+        "ELF Note[GNU BuildId]": "ac98ded572aac9d60026455f9a0efce72ee59637",
+        "ELF Note[required kernel ABI]": "Linux 3.2.0",
+        "ELF Original Image Base": "0x0",
+        "ELF Prelinked": "false",
+        "Executable Format": "Executable and Linking Format (ELF)",
+        "Executable Location": "@@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/old/zip-3.0-15",
+        "Executable MD5": "6fc04b559a99c1d941cde4c05648ddce",
+        "Executable SHA256": "f01786f08d338918849a29d6acdce5cf4643db3eca51d6f4dedc1c86772298c0",
+        "FSRL": "file://@@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/old/zip-3.0-15?MD5=6fc04b559a99c1d941cde4c05648ddce",
+        "GNU DebugLink": "98ded572aac9d60026455f9a0efce72ee59637.debug",
+        "Preferred Root Namespace Category": "",
+        "Relocatable": "true",
+        "Required Library [    0]": "libbz2.so.1.0",
+        "Required Library [    1]": "libc.so.6",
+        "Should Ask To Analyze": "false"
+      }
+    },
+    "zip-3.0-15+deb13u1": {
+      "Decompiler": {
+        "Prototype Evaluation": "__stdcall"
+      },
+      "Specification Extensions": {
+        "FormatVersion": "0",
+        "VersionCounter": "0"
+      },
+      "Analyzers": {
+        "ASCII Strings": "true",
+        "ASCII Strings.Create Strings Containing Existing Strings": "true",
+        "ASCII Strings.Create Strings Containing References": "true",
+        "ASCII Strings.Force Model Reload": "false",
+        "ASCII Strings.Minimum String Length": "LEN_5",
+        "ASCII Strings.Model File": "StringModel.sng",
+        "ASCII Strings.Require Null Termination for String": "true",
+        "ASCII Strings.Search Only in Accessible Memory Blocks": "true",
+        "ASCII Strings.String Start Alignment": "ALIGN_1",
+        "ASCII Strings.String end alignment": "4",
+        "Aggressive Instruction Finder": "false",
+        "Aggressive Instruction Finder.Create Analysis Bookmarks": "true",
+        "Apply Data Archives": "true",
+        "Apply Data Archives.Archive Chooser": "[Auto-Detect]",
+        "Apply Data Archives.Create Analysis Bookmarks": "true",
+        "Apply Data Archives.GDT User File Archive Path": null,
+        "Apply Data Archives.User Project Archive Path": null,
+        "Call Convention ID": "true",
+        "Call Convention ID.Analysis Decompiler Timeout (sec)": "60",
+        "Call-Fixup Installer": "true",
+        "Condense Filler Bytes": "false",
+        "Condense Filler Bytes.Filler Value": "Auto",
+        "Condense Filler Bytes.Minimum number of sequential bytes": "1",
+        "Create Address Tables": "true",
+        "Create Address Tables.Allow Offcut References": "false",
+        "Create Address Tables.Auto Label Table": "false",
+        "Create Address Tables.Create Analysis Bookmarks": "true",
+        "Create Address Tables.Maxmimum Pointer Distance": "16777215",
+        "Create Address Tables.Minimum Pointer Address": "4132",
+        "Create Address Tables.Minimum Table Size": "2",
+        "Create Address Tables.Pointer Alignment": "1",
+        "Create Address Tables.Relocation Table Guide": "true",
+        "Create Address Tables.Table Alignment": "4",
+        "DWARF": "true",
+        "DWARF.Add Inlined Functions Comments": "false",
+        "DWARF.Add Lexical Block Comments": "false",
+        "DWARF.Copy External Debug File Symbols": "true",
+        "DWARF.Create Enums from Macros": "IGNORE_COMMAND_LINE",
+        "DWARF.Create Function Signatures": "true",
+        "DWARF.Debug Strings Charset": "",
+        "DWARF.Default Calling Convention": "",
+        "DWARF.Ignore Parameter Storage Info": "false",
+        "DWARF.Import Data Types": "true",
+        "DWARF.Import Functions": "true",
+        "DWARF.Import Local Variable Info": "true",
+        "DWARF.Import Source Line Info": "true",
+        "DWARF.Maximum Source Map Entry Length": "2000",
+        "DWARF.Output DWARF DIE Info": "false",
+        "DWARF.Output Source Info": "false",
+        "DWARF.Output Storage Info": "false",
+        "DWARF.Try To Pack Structs": "true",
+        "Data Reference": "true",
+        "Data Reference.Address Table Alignment": "1",
+        "Data Reference.Address Table Minimum Size": "2",
+        "Data Reference.Align End of Strings": "false",
+        "Data Reference.Ascii String References": "true",
+        "Data Reference.Create Address Tables": "false",
+        "Data Reference.Minimum String Length": "5",
+        "Data Reference.References to Pointers": "true",
+        "Data Reference.Relocation Table Guide": "true",
+        "Data Reference.Respect Execute Flag": "true",
+        "Data Reference.Subroutine References": "true",
+        "Data Reference.Switch Table References": "false",
+        "Data Reference.Unicode String References": "true",
+        "Decompiler Parameter ID": "false",
+        "Decompiler Parameter ID.Analysis Clear Level": "ANALYSIS",
+        "Decompiler Parameter ID.Analysis Decompiler Timeout (sec)": "60",
+        "Decompiler Parameter ID.Commit Data Types": "true",
+        "Decompiler Parameter ID.Commit Void Return Values": "false",
+        "Decompiler Parameter ID.Prototype Evaluation": "__stdcall",
+        "Decompiler Switch Analysis": "true",
+        "Decompiler Switch Analysis.Analysis Decompiler Timeout (sec)": "60",
+        "Demangler GNU": "true",
+        "Demangler GNU.Apply Function Calling Conventions": "true",
+        "Demangler GNU.Apply Function Signatures": "true",
+        "Demangler GNU.Demangle Only Known Mangled Symbols": "false",
+        "Demangler GNU.Demangler Format": "AUTO",
+        "Demangler GNU.Timeout (seconds)": "3",
+        "Demangler GNU.Use Deprecated Demangler": "false",
+        "Demangler GNU.Use Standard Text Replacements": "true",
+        "Disassemble Entry Points": "true",
+        "Disassemble Entry Points.Respect Execute Flag": "true",
+        "ELF Scalar Operand References": "true",
+        "ELF Scalar Operand References.Relocation Table Guide": "true",
+        "Embedded Media": "true",
+        "Embedded Media.Create Analysis Bookmarks": "true",
+        "External Entry References": "true",
+        "External Symbol Resolver": "true",
+        "Function ID": "true",
+        "Function ID.Always Apply FID Labels": "false",
+        "Function ID.Create Analysis Bookmarks": "true",
+        "Function ID.Instruction Count Threshold": "14.6",
+        "Function ID.Multiple Match Threshold": "30.0",
+        "Function Start Pre Search": "true",
+        "Function Start Pre Search.Bookmark Functions": "false",
+        "Function Start Pre Search.Search Data Blocks": "false",
+        "Function Start Search": "true",
+        "Function Start Search After Code": "true",
+        "Function Start Search After Code.Bookmark Functions": "false",
+        "Function Start Search After Code.Search Data Blocks": "false",
+        "Function Start Search After Data": "true",
+        "Function Start Search After Data.Bookmark Functions": "false",
+        "Function Start Search After Data.Search Data Blocks": "false",
+        "Function Start Search.Bookmark Functions": "false",
+        "Function Start Search.Search Data Blocks": "false",
+        "GCC Exception Handlers": "true",
+        "GCC Exception Handlers.Create Try Catch Comments": "true",
+        "Non-Returning Functions - Discovered": "true",
+        "Non-Returning Functions - Discovered.Create Analysis Bookmarks": "true",
+        "Non-Returning Functions - Discovered.Function Non-return Threshold": "3",
+        "Non-Returning Functions - Discovered.Repair Flow Damage": "true",
+        "Non-Returning Functions - Known": "true",
+        "Non-Returning Functions - Known.Create Analysis Bookmarks": "true",
+        "Reference": "true",
+        "Reference.Address Table Alignment": "1",
+        "Reference.Address Table Minimum Size": "2",
+        "Reference.Align End of Strings": "false",
+        "Reference.Ascii String References": "true",
+        "Reference.Create Address Tables": "false",
+        "Reference.Minimum String Length": "5",
+        "Reference.References to Pointers": "true",
+        "Reference.Relocation Table Guide": "true",
+        "Reference.Respect Execute Flag": "true",
+        "Reference.Subroutine References": "true",
+        "Reference.Switch Table References": "false",
+        "Reference.Unicode String References": "true",
+        "Shared Return Calls": "true",
+        "Shared Return Calls.Allow Conditional Jumps": "false",
+        "Shared Return Calls.Assume Contiguous Functions Only": "true",
+        "Stack": "true",
+        "Stack.Create Local Variables": "true",
+        "Stack.Create Param Variables": "false",
+        "Stack.Max Threads": "2",
+        "Subroutine References": "true",
+        "Subroutine References.Create Thunks Early": "true",
+        "Variadic Function Signature Override": "false",
+        "Variadic Function Signature Override.Create Analysis Bookmarks": "false",
+        "x86 Constant Reference Analyzer": "true",
+        "x86 Constant Reference Analyzer.Create Data from pointer": "false",
+        "x86 Constant Reference Analyzer.Function parameter/return Pointer analysis": "true",
+        "x86 Constant Reference Analyzer.Max Threads": "2",
+        "x86 Constant Reference Analyzer.Min absolute reference": "4",
+        "x86 Constant Reference Analyzer.Require pointer param data type": "false",
+        "x86 Constant Reference Analyzer.Speculative reference max": "256",
+        "x86 Constant Reference Analyzer.Speculative reference min": "1024",
+        "x86 Constant Reference Analyzer.Stored Value Pointer analysis": "true",
+        "x86 Constant Reference Analyzer.Trust values read from writable memory": "true"
+      },
+      "Program Information": {
+        "Analyzed": "true",
+        "Compiler": "unknown",
+        "Created With Ghidra Version": "12.0.4",
+        "Date Created": "Wed Nov 25 20:44:27 CET 2026",
+        "ELF File Type": "shared object",
+        "ELF GNU Program Prop[processor opt 0xc0008002]": "01 00 00 00",
+        "ELF Note[GNU BuildId]": "440f979e0aa968b7049b53f3db62c562ca146026",
+        "ELF Note[required kernel ABI]": "Linux 3.2.0",
+        "ELF Original Image Base": "0x0",
+        "ELF Prelinked": "false",
+        "Executable Format": "Executable and Linking Format (ELF)",
+        "Executable Location": "@@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/new/zip-3.0-15+deb13u1",
+        "Executable MD5": "4780e1bfb3d80bf6fd60a458206db7ac",
+        "Executable SHA256": "ecb936fbabf4906d6160d879cba26f170b37dd964308c912fc08037a7e6a3a3a",
+        "FSRL": "file://@@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/new/zip-3.0-15+deb13u1?MD5=4780e1bfb3d80bf6fd60a458206db7ac",
+        "GNU DebugLink": "0f979e0aa968b7049b53f3db62c562ca146026.debug",
+        "Preferred Root Namespace Category": "",
+        "Relocatable": "true",
+        "Required Library [    0]": "libbz2.so.1.0",
+        "Required Library [    1]": "libc.so.6",
+        "Should Ask To Analyze": "false"
+      }
+    }
+  },
+  "matches": {
+    "address_matches": {
+      "EXTERNAL:0000003a": [
+        [
+          "EXTERNAL:0000003a",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000016": [
+        [
+          "EXTERNAL:00000016",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000001c": [
+        [
+          "EXTERNAL:0000001c",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000002f": [
+        [
+          "EXTERNAL:0000002f",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000007": [
+        [
+          "EXTERNAL:00000007",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000030": [
+        [
+          "EXTERNAL:00000030",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000035": [
+        [
+          "EXTERNAL:00000035",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000021": [
+        [
+          "EXTERNAL:00000021",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000059": [
+        [
+          "EXTERNAL:00000059",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ],
+        [
+          "EXTERNAL:00000038",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000032": [
+        [
+          "EXTERNAL:00000032",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000002d": [
+        [
+          "EXTERNAL:0000002d",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000023": [
+        [
+          "EXTERNAL:00000023",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "00124008": [
+        [
+          "001240c8",
+          [
+            "SymbolsHash"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000000f": [
+        [
+          "EXTERNAL:0000000f",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "0010eb60": [
+        [
+          "0010eb60",
+          [
+            "SymbolsHash",
+            "BSIM"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000003": [
+        [
+          "EXTERNAL:00000003",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000047": [
+        [
+          "EXTERNAL:00000047",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000060": [
+        [
+          "EXTERNAL:00000061",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000036": [
+        [
+          "EXTERNAL:00000036",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000000a": [
+        [
+          "EXTERNAL:0000000a",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000022": [
+        [
+          "EXTERNAL:00000022",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "00107000": [
+        [
+          "00107000",
+          [
+            "SymbolsHash"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000001a": [
+        [
+          "EXTERNAL:0000001a",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ],
+        [
+          "EXTERNAL:00000031",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000066": [
+        [
+          "EXTERNAL:00000067",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000009": [
+        [
+          "EXTERNAL:00000009",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000046": [
+        [
+          "EXTERNAL:00000046",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000033": [
+        [
+          "EXTERNAL:00000033",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000002": [
+        [
+          "EXTERNAL:00000002",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000062": [
+        [
+          "EXTERNAL:00000063",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000039": [
+        [
+          "EXTERNAL:00000039",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000058": [
+        [
+          "EXTERNAL:00000058",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000024": [
+        [
+          "EXTERNAL:00000024",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000038": [
+        [
+          "EXTERNAL:00000038",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ],
+        [
+          "EXTERNAL:0000003d",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000056": [
+        [
+          "EXTERNAL:00000056",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000057": [
+        [
+          "EXTERNAL:00000057",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000040": [
+        [
+          "EXTERNAL:00000040",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000037": [
+        [
+          "EXTERNAL:00000037",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000050": [
+        [
+          "EXTERNAL:00000050",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000000d": [
+        [
+          "EXTERNAL:0000000d",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000001e": [
+        [
+          "EXTERNAL:0000001e",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000001d": [
+        [
+          "EXTERNAL:0000001d",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000004b": [
+        [
+          "EXTERNAL:0000004b",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000031": [
+        [
+          "EXTERNAL:00000031",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ],
+        [
+          "EXTERNAL:00000059",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000004": [
+        [
+          "EXTERNAL:00000004",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000005f": [
+        [
+          "EXTERNAL:00000060",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000000e": [
+        [
+          "EXTERNAL:0000000e",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000054": [
+        [
+          "EXTERNAL:00000054",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000048": [
+        [
+          "EXTERNAL:00000048",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000034": [
+        [
+          "EXTERNAL:00000034",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000020": [
+        [
+          "EXTERNAL:00000020",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000029": [
+        [
+          "EXTERNAL:00000029",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000001b": [
+        [
+          "EXTERNAL:0000001b",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000004a": [
+        [
+          "EXTERNAL:0000004a",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000003c": [
+        [
+          "EXTERNAL:0000003c",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000005e": [
+        [
+          "EXTERNAL:0000005e",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000014": [
+        [
+          "EXTERNAL:00000014",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000041": [
+        [
+          "EXTERNAL:00000041",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000019": [
+        [
+          "EXTERNAL:00000019",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000005": [
+        [
+          "EXTERNAL:00000005",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000051": [
+        [
+          "EXTERNAL:00000051",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000028": [
+        [
+          "EXTERNAL:00000028",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000042": [
+        [
+          "EXTERNAL:00000042",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000004f": [
+        [
+          "EXTERNAL:0000004f",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000063": [
+        [
+          "EXTERNAL:00000064",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ],
+        [
+          "EXTERNAL:0000001a",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000025": [
+        [
+          "EXTERNAL:00000025",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000003f": [
+        [
+          "EXTERNAL:0000003f",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000011": [
+        [
+          "EXTERNAL:00000011",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000012": [
+        [
+          "EXTERNAL:00000012",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000002e": [
+        [
+          "EXTERNAL:0000002e",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000052": [
+        [
+          "EXTERNAL:00000052",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000055": [
+        [
+          "EXTERNAL:00000055",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000002a": [
+        [
+          "EXTERNAL:0000002a",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000045": [
+        [
+          "EXTERNAL:00000045",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000008": [
+        [
+          "EXTERNAL:00000008",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000068": [
+        [
+          "EXTERNAL:00000069",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000005a": [
+        [
+          "EXTERNAL:0000005a",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000013": [
+        [
+          "EXTERNAL:00000013",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000003b": [
+        [
+          "EXTERNAL:0000003b",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000000c": [
+        [
+          "EXTERNAL:0000000c",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000018": [
+        [
+          "EXTERNAL:00000018",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000044": [
+        [
+          "EXTERNAL:00000044",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000049": [
+        [
+          "EXTERNAL:00000049",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000000b": [
+        [
+          "EXTERNAL:0000000b",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000002b": [
+        [
+          "EXTERNAL:0000002b",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000004d": [
+        [
+          "EXTERNAL:0000004d",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000005b": [
+        [
+          "EXTERNAL:0000005b",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000064": [
+        [
+          "EXTERNAL:00000065",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000003e": [
+        [
+          "EXTERNAL:0000003e",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000065": [
+        [
+          "EXTERNAL:00000066",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000026": [
+        [
+          "EXTERNAL:00000026",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000004e": [
+        [
+          "EXTERNAL:0000004e",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000002c": [
+        [
+          "EXTERNAL:0000002c",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000010": [
+        [
+          "EXTERNAL:00000010",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000003d": [
+        [
+          "EXTERNAL:0000003d",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ],
+        [
+          "EXTERNAL:00000064",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010d820": [
+        [
+          "0010d820",
+          [
+            "SymbolsHash"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000053": [
+        [
+          "EXTERNAL:00000053",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "0010d740": [
+        [
+          "0010d740",
+          [
+            "SymbolsHash",
+            "BSIM"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000005c": [
+        [
+          "EXTERNAL:0000005c",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000017": [
+        [
+          "EXTERNAL:00000017",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000061": [
+        [
+          "EXTERNAL:00000062",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000043": [
+        [
+          "EXTERNAL:00000043",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "0010d7e0": [
+        [
+          "0010d7e0",
+          [
+            "SymbolsHash",
+            "BSIM"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000001f": [
+        [
+          "EXTERNAL:0000001f",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000004c": [
+        [
+          "EXTERNAL:0000004c",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000015": [
+        [
+          "EXTERNAL:00000015",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000067": [
+        [
+          "EXTERNAL:00000068",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000006": [
+        [
+          "EXTERNAL:00000006",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000005d": [
+        [
+          "EXTERNAL:0000005d",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000027": [
+        [
+          "EXTERNAL:00000027",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000001": [
+        [
+          "EXTERNAL:00000001",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "0011f1d0": [
+        [
+          "0011f290",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "001190b0": [
+        [
+          "00119170",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00110800": [
+        [
+          "001108a0",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011f010": [
+        [
+          "0011f0d0",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00118ac0": [
+        [
+          "00118b80",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00117010": [
+        [
+          "001170d0",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010d7a0": [
+        [
+          "0010d7a0",
+          [
+            "ExactBytesFunctionHasher"
+          ]
+        ]
+      ],
+      "0011f630": [
+        [
+          "0011f6f0",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00107748": [
+        [
+          "00107748",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00107020": [
+        [
+          "00107020",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00119a60": [
+        [
+          "00119b20",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "001169c0": [
+        [
+          "00116a60",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011efa0": [
+        [
+          "0011f060",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011fa60": [
+        [
+          "0011fb20",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010d770": [
+        [
+          "0010d770",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010eb80": [
+        [
+          "0010eb80",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010fda0": [
+        [
+          "0010fe40",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00119ba0": [
+        [
+          "00119c60",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011c330": [
+        [
+          "0011c3f0",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "001204b0": [
+        [
+          "00120570",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00112550": [
+        [
+          "001125f0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00118c70": [
+        [
+          "00118d30",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011cb90": [
+        [
+          "0011cc50",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00120df0": [
+        [
+          "00120eb0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011c4d0": [
+        [
+          "0011c590",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011d850": [
+        [
+          "0011d910",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010f590": [
+        [
+          "0010f640",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011a050": [
+        [
+          "0011a110",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00118a30": [
+        [
+          "00118af0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00120100": [
+        [
+          "001201c0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011c710": [
+        [
+          "0011c7d0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010da60": [
+        [
+          "0010da60",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010f140": [
+        [
+          "0010f140",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00119820": [
+        [
+          "001198e0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00110430": [
+        [
+          "001104d0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00121bb0": [
+        [
+          "00121c70",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00123090": [
+        [
+          "00123150",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011d5a0": [
+        [
+          "0011d660",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00119ec0": [
+        [
+          "00119f80",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00110100": [
+        [
+          "001101a0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010f670": [
+        [
+          "0010f710",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "001106f0": [
+        [
+          "00110790",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00121040": [
+        [
+          "00121100",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00121210": [
+        [
+          "001212d0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "001119d0": [
+        [
+          "00111a70",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00123fd0": [
+        [
+          "00124090",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011a700": [
+        [
+          "0011a7c0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00107691": [
+        [
+          "00107691",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010e790": [
+        [
+          "0010e790",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010f790": [
+        [
+          "0010f830",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010db00": [
+        [
+          "0010db00",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "001189a0": [
+        [
+          "00118a60",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00120240": [
+        [
+          "00120300",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011c8b0": [
+        [
+          "0011c970",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00120090": [
+        [
+          "00120150",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011feb0": [
+        [
+          "0011ff70",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00110060": [
+        [
+          "00110100",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00110770": [
+        [
+          "00110810",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00111b20": [
+        [
+          "00111bc0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010ef20": [
+        [
+          "0010ef20",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00116a40": [
+        [
+          "00116ae0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010e6c0": [
+        [
+          "0010e6c0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00121450": [
+        [
+          "00121510",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00120d40": [
+        [
+          "00120e00",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00123430": [
+        [
+          "001234f0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00119090": [
+        [
+          "00119150",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010e360": [
+        [
+          "0010e360",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00121410": [
+        [
+          "001214d0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00122430": [
+        [
+          "001224f0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00119bc0": [
+        [
+          "00119c80",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "001219f0": [
+        [
+          "00121ab0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00119360": [
+        [
+          "00119420",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00110f10": [
+        [
+          "00110fb0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011b030": [
+        [
+          "0011b0f0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "001201b0": [
+        [
+          "00120270",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "001208f0": [
+        [
+          "001209b0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00110a30": [
+        [
+          "00110ad0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "001205f0": [
+        [
+          "001206b0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00122ce0": [
+        [
+          "00122da0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00121880": [
+        [
+          "00121940",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00119c80": [
+        [
+          "00119d40",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010dfa0": [
+        [
+          "0010dfa0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010fb80": [
+        [
+          "0010fc20",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00122310": [
+        [
+          "001223d0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010fff0": [
+        [
+          "00110090",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00118c50": [
+        [
+          "00118d10",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011d380": [
+        [
+          "0011d440",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00118e20": [
+        [
+          "00118ee0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00114d00": [
+        [
+          "00114da0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "001201d0": [
+        [
+          "00120290",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00110850": [
+        [
+          "001108f0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "001191f0": [
+        [
+          "001192b0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011d530": [
+        [
+          "0011d5f0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "001235e0": [
+        [
+          "001236a0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00121590": [
+        [
+          "00121650",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00112920": [
+        [
+          "001129c0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00122df0": [
+        [
+          "00122eb0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011f080": [
+        [
+          "0011f140",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00122200": [
+        [
+          "001222c0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010e830": [
+        [
+          "0010e830",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00118a20": [
+        [
+          "00118ae0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00117050": [
+        [
+          "00117110",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00120780": [
+        [
+          "00120840",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010e770": [
+        [
+          "0010e770",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010fc20": [
+        [
+          "0010fcc0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00122ac0": [
+        [
+          "00122b80",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011d310": [
+        [
+          "0011d3d0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "001239b0": [
+        [
+          "00123a70",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00120290": [
+        [
+          "00120350",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010f640": [
+        [
+          "0010f6e0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00116d80": [
+        [
+          "00116e40",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00119ce0": [
+        [
+          "00119da0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010f710": [
+        [
+          "0010f7b0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00119ac0": [
+        [
+          "00119b80",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011a5b0": [
+        [
+          "0011a670",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011b190": [
+        [
+          "0011b250",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00121440": [
+        [
+          "00121500",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010f680": [
+        [
+          "0010f720",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010fb00": [
+        [
+          "0010fba0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011b120": [
+        [
+          "0011b1e0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010fcc0": [
+        [
+          "0010fd60",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00123de0": [
+        [
+          "00123ea0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011ba70": [
+        [
+          "0011bb30",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00107760": [
+        [
+          "00107760",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00118f10": [
+        [
+          "00118fd0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00110ae0": [
+        [
+          "00110b80",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00120d90": [
+        [
+          "00120e50",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011fd80": [
+        [
+          "0011fe40",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010f6f0": [
+        [
+          "0010f790",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00120520": [
+        [
+          "001205e0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010d840": [
+        [
+          "0010d840",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011c360": [
+        [
+          "0011c420",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00119640": [
+        [
+          "00119700",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011ef20": [
+        [
+          "0011efe0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010e700": [
+        [
+          "0010e700",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00113770": [
+        [
+          "00113810",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010dd70": [
+        [
+          "0010dd70",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011f230": [
+        [
+          "0011f2f0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010e900": [
+        [
+          "0010e900",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011f650": [
+        [
+          "0011f710",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00107680": [
+        [
+          "00107680",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00120580": [
+        [
+          "00120640",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00122fd0": [
+        [
+          "00123090",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00116fe0": [
+        [
+          "001170a0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "001101a0": [
+        [
+          "00110240",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011caf0": [
+        [
+          "0011cbb0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00121600": [
+        [
+          "001216c0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011d2a0": [
+        [
+          "0011d360",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010f550": [
+        [
+          "0010f600",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00119d90": [
+        [
+          "00119e50",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010fa30": [
+        [
+          "0010fad0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00119010": [
+        [
+          "001190d0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011c9a0": [
+        [
+          "0011ca60",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010f2d0": [
+        [
+          "0010f2d0",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011cac0": [
+        [
+          "0011cb80",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011fc20": [
+        [
+          "0011fce0",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011fac0": [
+        [
+          "0011fb80",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010ed20": [
+        [
+          "0010ed20",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010ee20": [
+        [
+          "0010ee20",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011fa50": [
+        [
+          "0011fb10",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "001219e0": [
+        [
+          "00121aa0",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011d350": [
+        [
+          "0011d410",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010f620": [
+        [
+          "0010f6d0",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "0011cb60": [
+        [
+          "0011cc20",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "0010f6d0": [
+        [
+          "0010f770",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "00118c30": [
+        [
+          "00118cf0",
+          [
+            "BSIM"
+          ]
+        ]
+      ]
+    },
+    "name_matches": {
+      "<EXTERNAL>::clearerr": [
+        [
+          "<EXTERNAL>::clearerr",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::getpid": [
+        [
+          "<EXTERNAL>::getpid",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__ctype_get_mb_cur_max": [
+        [
+          "<EXTERNAL>::__ctype_get_mb_cur_max",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::srand": [
+        [
+          "<EXTERNAL>::srand",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::localtime": [
+        [
+          "<EXTERNAL>::localtime",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::mkstemp64": [
+        [
+          "<EXTERNAL>::mkstemp64",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::signal": [
+        [
+          "<EXTERNAL>::signal",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::stat64": [
+        [
+          "<EXTERNAL>::stat64",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::strcat": [
+        [
+          "<EXTERNAL>::strcat",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ],
+        [
+          "<EXTERNAL>::fopen64",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::BZ2_bzCompressEnd": [
+        [
+          "<EXTERNAL>::BZ2_bzCompressEnd",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::ftello64": [
+        [
+          "<EXTERNAL>::ftello64",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::rewind": [
+        [
+          "<EXTERNAL>::rewind",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "_DT_FINI": [
+        [
+          "_DT_FINI",
+          [
+            "SymbolsHash"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::ferror": [
+        [
+          "<EXTERNAL>::ferror",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "error": [
+        [
+          "error",
+          [
+            "SymbolsHash",
+            "BSIM"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::getenv": [
+        [
+          "<EXTERNAL>::getenv",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::realloc": [
+        [
+          "<EXTERNAL>::realloc",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::getc": [
+        [
+          "<EXTERNAL>::getc",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__memcpy_chk": [
+        [
+          "<EXTERNAL>::__memcpy_chk",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::unlink": [
+        [
+          "<EXTERNAL>::unlink",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::strchr": [
+        [
+          "<EXTERNAL>::strchr",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "_DT_INIT": [
+        [
+          "_DT_INIT",
+          [
+            "SymbolsHash"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::stpcpy": [
+        [
+          "<EXTERNAL>::stpcpy",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ],
+        [
+          "<EXTERNAL>::fgets",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::_ITM_deregisterTMCloneTable": [
+        [
+          "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__errno_location": [
+        [
+          "<EXTERNAL>::__errno_location",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::fseeko64": [
+        [
+          "<EXTERNAL>::fseeko64",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::strcmp": [
+        [
+          "<EXTERNAL>::strcmp",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__strcat_chk": [
+        [
+          "<EXTERNAL>::__strcat_chk",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::rand": [
+        [
+          "<EXTERNAL>::rand",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::strtol": [
+        [
+          "<EXTERNAL>::strtol",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::towupper": [
+        [
+          "<EXTERNAL>::towupper",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::pclose": [
+        [
+          "<EXTERNAL>::pclose",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::fopen64": [
+        [
+          "<EXTERNAL>::fopen64",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ],
+        [
+          "<EXTERNAL>::time",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::perror": [
+        [
+          "<EXTERNAL>::perror",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::rename": [
+        [
+          "<EXTERNAL>::rename",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::BZ2_bzCompress": [
+        [
+          "<EXTERNAL>::BZ2_bzCompress",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::feof": [
+        [
+          "<EXTERNAL>::feof",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::memmove": [
+        [
+          "<EXTERNAL>::memmove",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::strcpy": [
+        [
+          "<EXTERNAL>::strcpy",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__stack_chk_fail": [
+        [
+          "<EXTERNAL>::__stack_chk_fail",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::strlen": [
+        [
+          "<EXTERNAL>::strlen",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__printf_chk": [
+        [
+          "<EXTERNAL>::__printf_chk",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::fgets": [
+        [
+          "<EXTERNAL>::fgets",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ],
+        [
+          "<EXTERNAL>::strcat",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::utime": [
+        [
+          "<EXTERNAL>::utime",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::strerror": [
+        [
+          "<EXTERNAL>::strerror",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::puts": [
+        [
+          "<EXTERNAL>::puts",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::tcsetattr": [
+        [
+          "<EXTERNAL>::tcsetattr",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__strcpy_chk": [
+        [
+          "<EXTERNAL>::__strcpy_chk",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::putc": [
+        [
+          "<EXTERNAL>::putc",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::system": [
+        [
+          "<EXTERNAL>::system",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::BZ2_bzCompressInit": [
+        [
+          "<EXTERNAL>::BZ2_bzCompressInit",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::rmdir": [
+        [
+          "<EXTERNAL>::rmdir",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::setlocale": [
+        [
+          "<EXTERNAL>::setlocale",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::tzset": [
+        [
+          "<EXTERNAL>::tzset",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__strncat_chk": [
+        [
+          "<EXTERNAL>::__strncat_chk",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::mbstowcs": [
+        [
+          "<EXTERNAL>::mbstowcs",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::malloc": [
+        [
+          "<EXTERNAL>::malloc",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::opendir": [
+        [
+          "<EXTERNAL>::opendir",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::free": [
+        [
+          "<EXTERNAL>::free",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::readdir64": [
+        [
+          "<EXTERNAL>::readdir64",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::strncat": [
+        [
+          "<EXTERNAL>::strncat",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::fflush": [
+        [
+          "<EXTERNAL>::fflush",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::open64": [
+        [
+          "<EXTERNAL>::open64",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__ctype_b_loc": [
+        [
+          "<EXTERNAL>::__ctype_b_loc",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ],
+        [
+          "<EXTERNAL>::stpcpy",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::strrchr": [
+        [
+          "<EXTERNAL>::strrchr",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__stpcpy_chk": [
+        [
+          "<EXTERNAL>::__stpcpy_chk",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::isatty": [
+        [
+          "<EXTERNAL>::isatty",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::fread": [
+        [
+          "<EXTERNAL>::fread",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::read": [
+        [
+          "<EXTERNAL>::read",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::wctomb": [
+        [
+          "<EXTERNAL>::wctomb",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::popen": [
+        [
+          "<EXTERNAL>::popen",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::close": [
+        [
+          "<EXTERNAL>::close",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::mktime": [
+        [
+          "<EXTERNAL>::mktime",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__libc_start_main": [
+        [
+          "<EXTERNAL>::__libc_start_main",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__gmon_start__": [
+        [
+          "<EXTERNAL>::__gmon_start__",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::exit": [
+        [
+          "<EXTERNAL>::exit",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::BZ2_bzlibVersion": [
+        [
+          "<EXTERNAL>::BZ2_bzlibVersion",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::memcpy": [
+        [
+          "<EXTERNAL>::memcpy",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::strncmp": [
+        [
+          "<EXTERNAL>::strncmp",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::fclose": [
+        [
+          "<EXTERNAL>::fclose",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::ungetc": [
+        [
+          "<EXTERNAL>::ungetc",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::fdopen": [
+        [
+          "<EXTERNAL>::fdopen",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::strncpy": [
+        [
+          "<EXTERNAL>::strncpy",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::closedir": [
+        [
+          "<EXTERNAL>::closedir",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::setvbuf": [
+        [
+          "<EXTERNAL>::setvbuf",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::fwrite": [
+        [
+          "<EXTERNAL>::fwrite",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__sprintf_chk": [
+        [
+          "<EXTERNAL>::__sprintf_chk",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::fileno": [
+        [
+          "<EXTERNAL>::fileno",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__cxa_finalize": [
+        [
+          "<EXTERNAL>::__cxa_finalize",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::fputs": [
+        [
+          "<EXTERNAL>::fputs",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::chmod": [
+        [
+          "<EXTERNAL>::chmod",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::fputc": [
+        [
+          "<EXTERNAL>::fputc",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::qsort": [
+        [
+          "<EXTERNAL>::qsort",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::time": [
+        [
+          "<EXTERNAL>::time",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ],
+        [
+          "<EXTERNAL>::__ctype_b_loc",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "_INIT_0": [
+        [
+          "_INIT_0",
+          [
+            "SymbolsHash"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::tcgetattr": [
+        [
+          "<EXTERNAL>::tcgetattr",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "entry": [
+        [
+          "entry",
+          [
+            "SymbolsHash",
+            "BSIM"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__fprintf_chk": [
+        [
+          "<EXTERNAL>::__fprintf_chk",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::lstat64": [
+        [
+          "<EXTERNAL>::lstat64",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::strstr": [
+        [
+          "<EXTERNAL>::strstr",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__isoc99_sscanf": [
+        [
+          "<EXTERNAL>::__isoc99_sscanf",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "_FINI_0": [
+        [
+          "_FINI_0",
+          [
+            "SymbolsHash",
+            "BSIM"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::asctime": [
+        [
+          "<EXTERNAL>::asctime",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__wctomb_chk": [
+        [
+          "<EXTERNAL>::__wctomb_chk",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::readlink": [
+        [
+          "<EXTERNAL>::readlink",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::_ITM_registerTMCloneTable": [
+        [
+          "<EXTERNAL>::_ITM_registerTMCloneTable",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::putchar": [
+        [
+          "<EXTERNAL>::putchar",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::fstat64": [
+        [
+          "<EXTERNAL>::fstat64",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::memset": [
+        [
+          "<EXTERNAL>::memset",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__ctype_toupper_loc": [
+        [
+          "<EXTERNAL>::__ctype_toupper_loc",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "FUN_0011f1d0": [
+        [
+          "FUN_0011f290",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_001190b0": [
+        [
+          "FUN_00119170",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00110800": [
+        [
+          "FUN_001108a0",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011f010": [
+        [
+          "FUN_0011f0d0",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00118ac0": [
+        [
+          "FUN_00118b80",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00117010": [
+        [
+          "FUN_001170d0",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010d7a0": [
+        [
+          "FUN_0010d7a0",
+          [
+            "ExactBytesFunctionHasher"
+          ]
+        ]
+      ],
+      "FUN_0011f630": [
+        [
+          "FUN_0011f6f0",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00107748": [
+        [
+          "FUN_00107748",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00107020": [
+        [
+          "FUN_00107020",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00119a60": [
+        [
+          "FUN_00119b20",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_001169c0": [
+        [
+          "FUN_00116a60",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011efa0": [
+        [
+          "FUN_0011f060",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011fa60": [
+        [
+          "FUN_0011fb20",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010d770": [
+        [
+          "FUN_0010d770",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010eb80": [
+        [
+          "FUN_0010eb80",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010fda0": [
+        [
+          "FUN_0010fe40",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00119ba0": [
+        [
+          "FUN_00119c60",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011c330": [
+        [
+          "FUN_0011c3f0",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_001204b0": [
+        [
+          "FUN_00120570",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00112550": [
+        [
+          "FUN_001125f0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00118c70": [
+        [
+          "FUN_00118d30",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011cb90": [
+        [
+          "FUN_0011cc50",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00120df0": [
+        [
+          "FUN_00120eb0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011c4d0": [
+        [
+          "FUN_0011c590",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011d850": [
+        [
+          "FUN_0011d910",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010f590": [
+        [
+          "FUN_0010f640",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011a050": [
+        [
+          "FUN_0011a110",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00118a30": [
+        [
+          "FUN_00118af0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00120100": [
+        [
+          "FUN_001201c0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011c710": [
+        [
+          "FUN_0011c7d0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010da60": [
+        [
+          "FUN_0010da60",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010f140": [
+        [
+          "FUN_0010f140",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00119820": [
+        [
+          "FUN_001198e0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00110430": [
+        [
+          "FUN_001104d0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00121bb0": [
+        [
+          "FUN_00121c70",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00123090": [
+        [
+          "FUN_00123150",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011d5a0": [
+        [
+          "FUN_0011d660",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00119ec0": [
+        [
+          "FUN_00119f80",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00110100": [
+        [
+          "FUN_001101a0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010f670": [
+        [
+          "FUN_0010f710",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_001106f0": [
+        [
+          "FUN_00110790",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00121040": [
+        [
+          "FUN_00121100",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00121210": [
+        [
+          "FUN_001212d0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_001119d0": [
+        [
+          "FUN_00111a70",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00123fd0": [
+        [
+          "FUN_00124090",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011a700": [
+        [
+          "FUN_0011a7c0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00107691": [
+        [
+          "FUN_00107691",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010e790": [
+        [
+          "FUN_0010e790",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010f790": [
+        [
+          "FUN_0010f830",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010db00": [
+        [
+          "FUN_0010db00",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_001189a0": [
+        [
+          "FUN_00118a60",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00120240": [
+        [
+          "FUN_00120300",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011c8b0": [
+        [
+          "FUN_0011c970",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00120090": [
+        [
+          "FUN_00120150",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011feb0": [
+        [
+          "FUN_0011ff70",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00110060": [
+        [
+          "FUN_00110100",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00110770": [
+        [
+          "FUN_00110810",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00111b20": [
+        [
+          "FUN_00111bc0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010ef20": [
+        [
+          "FUN_0010ef20",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00116a40": [
+        [
+          "FUN_00116ae0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010e6c0": [
+        [
+          "FUN_0010e6c0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00121450": [
+        [
+          "FUN_00121510",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00120d40": [
+        [
+          "FUN_00120e00",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00123430": [
+        [
+          "FUN_001234f0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00119090": [
+        [
+          "FUN_00119150",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010e360": [
+        [
+          "FUN_0010e360",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00121410": [
+        [
+          "FUN_001214d0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00122430": [
+        [
+          "FUN_001224f0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00119bc0": [
+        [
+          "FUN_00119c80",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_001219f0": [
+        [
+          "FUN_00121ab0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00119360": [
+        [
+          "FUN_00119420",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00110f10": [
+        [
+          "FUN_00110fb0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011b030": [
+        [
+          "FUN_0011b0f0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_001201b0": [
+        [
+          "FUN_00120270",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_001208f0": [
+        [
+          "FUN_001209b0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00110a30": [
+        [
+          "FUN_00110ad0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_001205f0": [
+        [
+          "FUN_001206b0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00122ce0": [
+        [
+          "FUN_00122da0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00121880": [
+        [
+          "FUN_00121940",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00119c80": [
+        [
+          "FUN_00119d40",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010dfa0": [
+        [
+          "FUN_0010dfa0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010fb80": [
+        [
+          "FUN_0010fc20",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00122310": [
+        [
+          "FUN_001223d0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010fff0": [
+        [
+          "FUN_00110090",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00118c50": [
+        [
+          "FUN_00118d10",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011d380": [
+        [
+          "FUN_0011d440",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00118e20": [
+        [
+          "FUN_00118ee0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00114d00": [
+        [
+          "FUN_00114da0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_001201d0": [
+        [
+          "FUN_00120290",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00110850": [
+        [
+          "FUN_001108f0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_001191f0": [
+        [
+          "FUN_001192b0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011d530": [
+        [
+          "FUN_0011d5f0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_001235e0": [
+        [
+          "FUN_001236a0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00121590": [
+        [
+          "FUN_00121650",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00112920": [
+        [
+          "FUN_001129c0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00122df0": [
+        [
+          "FUN_00122eb0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011f080": [
+        [
+          "FUN_0011f140",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00122200": [
+        [
+          "FUN_001222c0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010e830": [
+        [
+          "FUN_0010e830",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00118a20": [
+        [
+          "FUN_00118ae0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00117050": [
+        [
+          "FUN_00117110",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00120780": [
+        [
+          "FUN_00120840",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010e770": [
+        [
+          "FUN_0010e770",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010fc20": [
+        [
+          "FUN_0010fcc0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00122ac0": [
+        [
+          "FUN_00122b80",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011d310": [
+        [
+          "FUN_0011d3d0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_001239b0": [
+        [
+          "FUN_00123a70",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00120290": [
+        [
+          "FUN_00120350",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010f640": [
+        [
+          "FUN_0010f6e0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00116d80": [
+        [
+          "FUN_00116e40",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00119ce0": [
+        [
+          "FUN_00119da0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010f710": [
+        [
+          "FUN_0010f7b0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00119ac0": [
+        [
+          "FUN_00119b80",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011a5b0": [
+        [
+          "FUN_0011a670",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011b190": [
+        [
+          "FUN_0011b250",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00121440": [
+        [
+          "FUN_00121500",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010f680": [
+        [
+          "FUN_0010f720",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010fb00": [
+        [
+          "FUN_0010fba0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011b120": [
+        [
+          "FUN_0011b1e0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010fcc0": [
+        [
+          "FUN_0010fd60",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00123de0": [
+        [
+          "FUN_00123ea0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011ba70": [
+        [
+          "FUN_0011bb30",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00107760": [
+        [
+          "FUN_00107760",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00118f10": [
+        [
+          "FUN_00118fd0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00110ae0": [
+        [
+          "FUN_00110b80",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00120d90": [
+        [
+          "FUN_00120e50",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011fd80": [
+        [
+          "FUN_0011fe40",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010f6f0": [
+        [
+          "FUN_0010f790",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00120520": [
+        [
+          "FUN_001205e0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010d840": [
+        [
+          "FUN_0010d840",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011c360": [
+        [
+          "FUN_0011c420",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00119640": [
+        [
+          "FUN_00119700",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011ef20": [
+        [
+          "FUN_0011efe0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010e700": [
+        [
+          "FUN_0010e700",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00113770": [
+        [
+          "FUN_00113810",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010dd70": [
+        [
+          "FUN_0010dd70",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011f230": [
+        [
+          "FUN_0011f2f0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010e900": [
+        [
+          "FUN_0010e900",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011f650": [
+        [
+          "FUN_0011f710",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00107680": [
+        [
+          "FUN_00107680",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00120580": [
+        [
+          "FUN_00120640",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00122fd0": [
+        [
+          "FUN_00123090",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00116fe0": [
+        [
+          "FUN_001170a0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_001101a0": [
+        [
+          "FUN_00110240",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011caf0": [
+        [
+          "FUN_0011cbb0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00121600": [
+        [
+          "FUN_001216c0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011d2a0": [
+        [
+          "FUN_0011d360",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010f550": [
+        [
+          "FUN_0010f600",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00119d90": [
+        [
+          "FUN_00119e50",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010fa30": [
+        [
+          "FUN_0010fad0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00119010": [
+        [
+          "FUN_001190d0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011c9a0": [
+        [
+          "FUN_0011ca60",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010f2d0": [
+        [
+          "FUN_0010f2d0",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011cac0": [
+        [
+          "FUN_0011cb80",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011fc20": [
+        [
+          "FUN_0011fce0",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011fac0": [
+        [
+          "FUN_0011fb80",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010ed20": [
+        [
+          "FUN_0010ed20",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010ee20": [
+        [
+          "FUN_0010ee20",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011fa50": [
+        [
+          "FUN_0011fb10",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_001219e0": [
+        [
+          "FUN_00121aa0",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011d350": [
+        [
+          "FUN_0011d410",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010f620": [
+        [
+          "FUN_0010f6d0",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0011cb60": [
+        [
+          "FUN_0011cc20",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_0010f6d0": [
+        [
+          "FUN_0010f770",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00118c30": [
+        [
+          "FUN_00118cf0",
+          [
+            "BSIM"
+          ]
+        ]
+      ]
+    }
+  },
+  "stats": {
+    "added_funcs_len": 1,
+    "deleted_funcs_len": 0,
+    "modified_funcs_len": 3,
+    "added_symbols_len": 0,
+    "deleted_symbols_len": 0,
+    "diff_time": 77.11624717712402,
+    "deleted_strings_len": 0,
+    "added_strings_len": 1,
+    "match_types": {
+      "SymbolsHash": 110,
+      "ExternalsName": 104,
+      "BSIM": 243,
+      "ExactBytesFunctionHasher": 19,
+      "ExactInstructionsFunctionHasher": 134
+    },
+    "items_to_process": 4,
+    "diff_types": {
+      "refcount": 2,
+      "calling": 1,
+      "called": 2,
+      "code": 1,
+      "length": 1
+    },
+    "unmatched_funcs_len": 1,
+    "total_funcs_len": 969,
+    "matched_funcs_len": 968,
+    "matched_funcs_with_code_changes_len": 1,
+    "matched_funcs_with_non_code_changes_len": 2,
+    "matched_funcs_no_changes_len": 965,
+    "match_func_similarity_percent": "99.6901%",
+    "func_match_overall_percent": "99.8968%",
+    "first_matches": {
+      "SymbolsHash": 110,
+      "ExactBytesFunctionHasher": 19,
+      "ExactInstructionsFunctionHasher": 134,
+      "BSIM": 19
+    }
+  },
+  "symbols": {
+    "added": [],
+    "deleted": []
+  },
+  "strings": {
+    "added": [
+      {
+        "name": "s_quote_arg_00125213",
+        "fullname": "s_quote_arg_00125213",
+        "parent": null,
+        "refcount": 1,
+        "reftypes": [
+          "DATA"
+        ],
+        "calling": [
+          "FUN_0010f2d0"
+        ],
+        "address": "00125213",
+        "sym_type": "Label",
+        "sym_source": "DEFAULT",
+        "external": false
+      }
+    ],
+    "deleted": []
+  },
+  "functions": {
+    "added": [
+      {
+        "name": "strdup",
+        "fullname": "<EXTERNAL>::strdup",
+        "parent": "<EXTERNAL>",
+        "refcount": 1,
+        "length": 0,
+        "called": [],
+        "calling": [],
+        "paramcount": 1,
+        "address": "EXTERNAL:0000005f",
+        "sig": "char * strdup(char * __s)",
+        "code": "",
+        "instructions": [],
+        "mnemonics": [],
+        "blocks": [],
+        "sym_type": "Function",
+        "sym_source": "IMPORTED",
+        "external": true
+      }
+    ],
+    "deleted": [],
+    "modified": [
+      {
+        "old": {
+          "name": "FUN_00107020",
+          "fullname": "FUN_00107020",
+          "parent": "Global",
+          "refcount": 102,
+          "length": 12,
+          "called": [],
+          "calling": [],
+          "paramcount": 0,
+          "address": "00107020",
+          "sig": "undefined FUN_00107020(void)",
+          "code": "\nvoid FUN_00107020(void)\n\n{\n  (*(code *)(undefined *)0x0)();\n  return;\n}\n\n",
+          "instructions": 3097340287423730023,
+          "mnemonics": -2466559310545781228,
+          "blocks": -7871304103497895238,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "new": {
+          "name": "FUN_00107020",
+          "fullname": "FUN_00107020",
+          "parent": "Global",
+          "refcount": 103,
+          "length": 12,
+          "called": [],
+          "calling": [],
+          "paramcount": 0,
+          "address": "00107020",
+          "sig": "undefined FUN_00107020(void)",
+          "code": "\nvoid FUN_00107020(void)\n\n{\n  (*(code *)(undefined *)0x0)();\n  return;\n}\n\n",
+          "instructions": 3097340287423730023,
+          "mnemonics": -2466559310545781228,
+          "blocks": -7871304103497895238,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "diff": "",
+        "diff_type": [
+          "refcount"
+        ],
+        "ratio": 1.0,
+        "i_ratio": 1.0,
+        "m_ratio": 1.0,
+        "b_ratio": 1.0,
+        "match_types": [
+          "ExactBytesFunctionHasher",
+          "BSIM"
+        ]
+      },
+      {
+        "old": {
+          "name": "FUN_0010e360",
+          "fullname": "FUN_0010e360",
+          "parent": "Global",
+          "refcount": 205,
+          "length": 862,
+          "called": [
+            "<EXTERNAL>::__errno_location",
+            "<EXTERNAL>::__fprintf_chk",
+            "<EXTERNAL>::exit",
+            "<EXTERNAL>::fclose",
+            "<EXTERNAL>::fflush",
+            "<EXTERNAL>::fputc",
+            "<EXTERNAL>::free",
+            "<EXTERNAL>::fseeko64",
+            "<EXTERNAL>::strerror",
+            "<EXTERNAL>::unlink",
+            "FUN_0010d840",
+            "FUN_00111b20",
+            "FUN_00112550"
+          ],
+          "calling": [
+            "FUN_00107691",
+            "FUN_00107760",
+            "FUN_0010e6c0",
+            "FUN_0010e700",
+            "FUN_0010e770",
+            "FUN_0010e790",
+            "FUN_0010e830",
+            "FUN_0010e900",
+            "FUN_0010ef20",
+            "FUN_0010f2d0",
+            "FUN_0010f590",
+            "FUN_0010fb80",
+            "FUN_0010fc20",
+            "FUN_0010fcc0",
+            "FUN_00110060",
+            "FUN_001101a0",
+            "FUN_00110430",
+            "FUN_00110850",
+            "FUN_00110f10",
+            "FUN_001119d0",
+            "FUN_00111b20",
+            "FUN_00112550",
+            "FUN_00112920",
+            "FUN_00113770",
+            "FUN_00114d00",
+            "FUN_00116d80",
+            "FUN_00117050",
+            "FUN_001189a0",
+            "FUN_00118a30",
+            "FUN_0011a050",
+            "FUN_0011a5b0",
+            "FUN_0011a700",
+            "FUN_0011b030",
+            "FUN_0011b190",
+            "FUN_0011ba70",
+            "FUN_0011c360",
+            "FUN_0011c4d0",
+            "FUN_0011c710",
+            "FUN_0011c8b0",
+            "FUN_0011c9a0",
+            "FUN_0011caf0",
+            "FUN_0011d2a0",
+            "FUN_0011d380",
+            "FUN_0011d5a0",
+            "FUN_0011d850",
+            "FUN_0011f650",
+            "FUN_001208f0",
+            "FUN_00120df0",
+            "FUN_00121210",
+            "FUN_00121590",
+            "error"
+          ],
+          "paramcount": 0,
+          "address": "0010e360",
+          "sig": "noreturn undefined FUN_0010e360(void)",
+          "code": "\nvoid FUN_0010e360(int param_1,long param_2)\n\n{\n  int iVar1;\n  ushort *puVar2;\n  ushort *puVar3;\n  ushort *puVar4;\n  int *piVar5;\n  char *pcVar6;\n  long lVar7;\n  long lVar8;\n  long lVar9;\n  \n  iVar1 = DAT_00135954 + 1;\n  if (DAT_00135954 < 1) {\n    DAT_00135954 = iVar1;\n    if (DAT_00137a20 != 0) {\n      fputc(10,DAT_00137b58);\n      DAT_00137a20 = 0;\n    }\n    if ((DAT_00137bb0 != (FILE *)0x0) && (DAT_00137a1c != 0)) {\n      fputc(10,DAT_00137bb0);\n      DAT_00137a1c = 0;\n    }\n    if (param_2 != 0) {\n      lVar8 = (long)param_1;\n      if (((&DAT_001353b0)[lVar8 * 0x18] & 0x10) != 0) {\n        piVar5 = __errno_location();\n        pcVar6 = strerror(*piVar5);\n        __fprintf_chk(DAT_00137b58,1,\"zip I/O error: %s\",pcVar6);\n      }\n      fflush(DAT_00137b58);\n      __fprintf_chk(DAT_00137b58,1,\"\\nzip error: %s (%s)\\n\",\n                    (&PTR_s_Normal_successful_completion_001353a8)[lVar8 * 3],param_2);\n      if (DAT_00137bb0 != (FILE *)0x0) {\n        if (((&DAT_001353b0)[lVar8 * 0x18] & 0x10) != 0) {\n          piVar5 = __errno_location();\n          pcVar6 = strerror(*piVar5);\n          __fprintf_chk(DAT_00137bb0,1,\"zip I/O error: %s\\n\",pcVar6);\n        }\n        __fprintf_chk(DAT_00137bb0,1,\"\\nzip error: %s (%s)\\n\",\n                      (&PTR_s_Normal_successful_completion_001353a8)[lVar8 * 3],param_2);\n        DAT_00137a1c = 0;\n      }\n    }\n    lVar8 = DAT_00137b08;\n    if (DAT_00137af8 != (char *)0x0) {\n      if (DAT_00137af8 == DAT_00137b18) {\n        __fprintf_chk(DAT_00137b58,1,\"attempting to restore %s to its previous state\\n\");\n        if (DAT_00137bb0 != (FILE *)0x0) {\n          __fprintf_chk(DAT_00137bb0,1,\"attempting to restore %s to its previous state\\n\",\n                        DAT_00137b18);\n        }\n        lVar9 = 0;\n        fseeko64(DAT_00137af0,DAT_00137b08,0);\n        DAT_00137b00 = DAT_00137b08;\n        lVar7 = DAT_00137a10;\n        while (lVar7 != 0) {\n          lVar9 = lVar9 + 1;\n          FUN_00111b20(lVar7);\n          puVar2 = (ushort *)(lVar7 + 0x28);\n          puVar3 = (ushort *)(lVar7 + 0x2c);\n          puVar4 = (ushort *)(lVar7 + 0x2e);\n          lVar7 = *(long *)(lVar7 + 0xb0);\n          DAT_00137b00 = DAT_00137b00 + (int)(*puVar2 + 0x2e + (uint)*puVar3 + (uint)*puVar4);\n        }\n        FUN_00112550(lVar9,DAT_00137b00 - lVar8,lVar8);\n        fclose(DAT_00137af0);\n        DAT_00137af0 = (FILE *)0x0;\n      }\n      else {\n        if (DAT_00137a60 != (FILE *)0x0) {\n          fclose(DAT_00137a60);\n        }\n        if ((DAT_00137a60 != DAT_00137af0) && (DAT_00137af0 != (FILE *)0x0)) {\n          fclose(DAT_00137af0);\n        }\n        unlink(DAT_00137af8);\n        free(DAT_00137af8);\n      }\n    }\n    if (DAT_00137b68 != (void *)0x0) {\n      free(DAT_00137b68);\n      DAT_00137b68 = (void *)0x0;\n    }\n    if (DAT_00137b60 != (void *)0x0) {\n      free(DAT_00137b60);\n      DAT_00137b60 = (void *)0x0;\n    }\n    if (DAT_00137b18 != (char *)0x0) {\n      free(DAT_00137b18);\n      DAT_00137b18 = (char *)0x0;\n    }\n    if (DAT_00137ad0 != (void *)0x0) {\n      free(DAT_00137ad0);\n      DAT_00137ad0 = (void *)0x0;\n    }\n    if (DAT_001379f8 != (void *)0x0) {\n      free(DAT_001379f8);\n      DAT_001379f8 = (void *)0x0;\n    }\n    FUN_0010d840();\n                    /* WARNING: Subroutine does not return */\n    exit(param_1);\n  }\n  DAT_00135954 = iVar1;\n                    /* WARNING: Subroutine does not return */\n  exit(5);\n}\n\n",
+          "instructions": 6474034038396413520,
+          "mnemonics": 4635592774442776308,
+          "blocks": -8616542007538342292,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "new": {
+          "name": "FUN_0010e360",
+          "fullname": "FUN_0010e360",
+          "parent": "Global",
+          "refcount": 206,
+          "length": 862,
+          "called": [
+            "<EXTERNAL>::__errno_location",
+            "<EXTERNAL>::__fprintf_chk",
+            "<EXTERNAL>::exit",
+            "<EXTERNAL>::fclose",
+            "<EXTERNAL>::fflush",
+            "<EXTERNAL>::fputc",
+            "<EXTERNAL>::free",
+            "<EXTERNAL>::fseeko64",
+            "<EXTERNAL>::strerror",
+            "<EXTERNAL>::unlink",
+            "FUN_0010d840",
+            "FUN_00111bc0",
+            "FUN_001125f0"
+          ],
+          "calling": [
+            "FUN_00107691",
+            "FUN_00107760",
+            "FUN_0010e6c0",
+            "FUN_0010e700",
+            "FUN_0010e770",
+            "FUN_0010e790",
+            "FUN_0010e830",
+            "FUN_0010e900",
+            "FUN_0010ef20",
+            "FUN_0010f2d0",
+            "FUN_0010f640",
+            "FUN_0010fc20",
+            "FUN_0010fcc0",
+            "FUN_0010fd60",
+            "FUN_00110100",
+            "FUN_00110240",
+            "FUN_001104d0",
+            "FUN_001108f0",
+            "FUN_00110fb0",
+            "FUN_00111a70",
+            "FUN_00111bc0",
+            "FUN_001125f0",
+            "FUN_001129c0",
+            "FUN_00113810",
+            "FUN_00114da0",
+            "FUN_00116e40",
+            "FUN_00117110",
+            "FUN_00118a60",
+            "FUN_00118af0",
+            "FUN_0011a110",
+            "FUN_0011a670",
+            "FUN_0011a7c0",
+            "FUN_0011b0f0",
+            "FUN_0011b250",
+            "FUN_0011bb30",
+            "FUN_0011c420",
+            "FUN_0011c590",
+            "FUN_0011c7d0",
+            "FUN_0011c970",
+            "FUN_0011ca60",
+            "FUN_0011cbb0",
+            "FUN_0011d360",
+            "FUN_0011d440",
+            "FUN_0011d660",
+            "FUN_0011d910",
+            "FUN_0011f710",
+            "FUN_001209b0",
+            "FUN_00120eb0",
+            "FUN_001212d0",
+            "FUN_00121650",
+            "error"
+          ],
+          "paramcount": 0,
+          "address": "0010e360",
+          "sig": "noreturn undefined FUN_0010e360(void)",
+          "code": "\nvoid FUN_0010e360(int param_1,long param_2)\n\n{\n  int iVar1;\n  ushort *puVar2;\n  ushort *puVar3;\n  ushort *puVar4;\n  int *piVar5;\n  char *pcVar6;\n  long lVar7;\n  long lVar8;\n  long lVar9;\n  \n  iVar1 = DAT_00135954 + 1;\n  if (DAT_00135954 < 1) {\n    DAT_00135954 = iVar1;\n    if (DAT_00137a20 != 0) {\n      fputc(10,DAT_00137b58);\n      DAT_00137a20 = 0;\n    }\n    if ((DAT_00137bb0 != (FILE *)0x0) && (DAT_00137a1c != 0)) {\n      fputc(10,DAT_00137bb0);\n      DAT_00137a1c = 0;\n    }\n    if (param_2 != 0) {\n      lVar8 = (long)param_1;\n      if (((&DAT_001353b0)[lVar8 * 0x18] & 0x10) != 0) {\n        piVar5 = __errno_location();\n        pcVar6 = strerror(*piVar5);\n        __fprintf_chk(DAT_00137b58,1,\"zip I/O error: %s\",pcVar6);\n      }\n      fflush(DAT_00137b58);\n      __fprintf_chk(DAT_00137b58,1,\"\\nzip error: %s (%s)\\n\",\n                    (&PTR_s_Normal_successful_completion_001353a8)[lVar8 * 3],param_2);\n      if (DAT_00137bb0 != (FILE *)0x0) {\n        if (((&DAT_001353b0)[lVar8 * 0x18] & 0x10) != 0) {\n          piVar5 = __errno_location();\n          pcVar6 = strerror(*piVar5);\n          __fprintf_chk(DAT_00137bb0,1,\"zip I/O error: %s\\n\",pcVar6);\n        }\n        __fprintf_chk(DAT_00137bb0,1,\"\\nzip error: %s (%s)\\n\",\n                      (&PTR_s_Normal_successful_completion_001353a8)[lVar8 * 3],param_2);\n        DAT_00137a1c = 0;\n      }\n    }\n    lVar8 = DAT_00137b08;\n    if (DAT_00137af8 != (char *)0x0) {\n      if (DAT_00137af8 == DAT_00137b18) {\n        __fprintf_chk(DAT_00137b58,1,\"attempting to restore %s to its previous state\\n\");\n        if (DAT_00137bb0 != (FILE *)0x0) {\n          __fprintf_chk(DAT_00137bb0,1,\"attempting to restore %s to its previous state\\n\",\n                        DAT_00137b18);\n        }\n        lVar9 = 0;\n        fseeko64(DAT_00137af0,DAT_00137b08,0);\n        DAT_00137b00 = DAT_00137b08;\n        lVar7 = DAT_00137a10;\n        while (lVar7 != 0) {\n          lVar9 = lVar9 + 1;\n          FUN_00111bc0(lVar7);\n          puVar2 = (ushort *)(lVar7 + 0x28);\n          puVar3 = (ushort *)(lVar7 + 0x2c);\n          puVar4 = (ushort *)(lVar7 + 0x2e);\n          lVar7 = *(long *)(lVar7 + 0xb0);\n          DAT_00137b00 = DAT_00137b00 + (int)(*puVar2 + 0x2e + (uint)*puVar3 + (uint)*puVar4);\n        }\n        FUN_001125f0(lVar9,DAT_00137b00 - lVar8,lVar8);\n        fclose(DAT_00137af0);\n        DAT_00137af0 = (FILE *)0x0;\n      }\n      else {\n        if (DAT_00137a60 != (FILE *)0x0) {\n          fclose(DAT_00137a60);\n        }\n        if ((DAT_00137a60 != DAT_00137af0) && (DAT_00137af0 != (FILE *)0x0)) {\n          fclose(DAT_00137af0);\n        }\n        unlink(DAT_00137af8);\n        free(DAT_00137af8);\n      }\n    }\n    if (DAT_00137b68 != (void *)0x0) {\n      free(DAT_00137b68);\n      DAT_00137b68 = (void *)0x0;\n    }\n    if (DAT_00137b60 != (void *)0x0) {\n      free(DAT_00137b60);\n      DAT_00137b60 = (void *)0x0;\n    }\n    if (DAT_00137b18 != (char *)0x0) {\n      free(DAT_00137b18);\n      DAT_00137b18 = (char *)0x0;\n    }\n    if (DAT_00137ad0 != (void *)0x0) {\n      free(DAT_00137ad0);\n      DAT_00137ad0 = (void *)0x0;\n    }\n    if (DAT_001379f8 != (void *)0x0) {\n      free(DAT_001379f8);\n      DAT_001379f8 = (void *)0x0;\n    }\n    FUN_0010d840();\n                    /* WARNING: Subroutine does not return */\n    exit(param_1);\n  }\n  DAT_00135954 = iVar1;\n                    /* WARNING: Subroutine does not return */\n  exit(5);\n}\n\n",
+          "instructions": 6078130523052693837,
+          "mnemonics": 4635592774442776308,
+          "blocks": -8616542007538342292,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "diff": "--- FUN_0010e360\n+++ FUN_0010e360\n@@ -1,111 +1,111 @@\n \n void FUN_0010e360(int param_1,long param_2)\n \n {\n   int iVar1;\n   ushort *puVar2;\n   ushort *puVar3;\n   ushort *puVar4;\n   int *piVar5;\n   char *pcVar6;\n   long lVar7;\n   long lVar8;\n   long lVar9;\n   \n   iVar1 = DAT_0 + 1;\n   if (DAT_0 < 1) {\n     DAT_0 = iVar1;\n     if (DAT_1 != 0) {\n       fputc(10,DAT_2);\n       DAT_1 = 0;\n     }\n     if ((DAT_3 != (FILE *)0x0) && (DAT_00137a1c != 0)) {\n       fputc(10,DAT_3);\n       DAT_4 = 0;\n     }\n     if (param_2 != 0) {\n       lVar8 = (long)param_1;\n       if (((&DAT_5)[lVar8 * 0x18] & 0x10) != 0) {\n         piVar5 = __errno_location();\n         pcVar6 = strerror(*piVar5);\n         __fprintf_chk(DAT_2,1,\"zip I/O error: %s\",pcVar6);\n       }\n       fflush(DAT_2);\n       __fprintf_chk(DAT_2,1,\"\\nzip error: %s (%s)\\n\",\n                     (&PTR_s_Normal_successful_completion_001353a8)[lVar8 * 3],param_2);\n       if (DAT_3 != (FILE *)0x0) {\n         if (((&DAT_5)[lVar8 * 0x18] & 0x10) != 0) {\n           piVar5 = __errno_location();\n           pcVar6 = strerror(*piVar5);\n           __fprintf_chk(DAT_3,1,\"zip I/O error: %s\\n\",pcVar6);\n         }\n         __fprintf_chk(DAT_3,1,\"\\nzip error: %s (%s)\\n\",\n                       (&PTR_s_Normal_successful_completion_001353a8)[lVar8 * 3],param_2);\n         DAT_4 = 0;\n       }\n     }\n     lVar8 = DAT_6;\n     if (DAT_7 != (char *)0x0) {\n       if (DAT_7 == DAT_00137b18) {\n         __fprintf_chk(DAT_2,1,\"attempting to restore %s to its previous state\\n\");\n         if (DAT_3 != (FILE *)0x0) {\n           __fprintf_chk(DAT_3,1,\"attempting to restore %s to its previous state\\n\",\n                         DAT_8);\n         }\n         lVar9 = 0;\n         fseeko64(DAT_9,DAT_00137b08,0);\n         DAT_10 = DAT_00137b08;\n         lVar7 = DAT_11;\n         while (lVar7 != 0) {\n           lVar9 = lVar9 + 1;\n-          FUN_00111b20(lVar7);\n+          FUN_00111bc0(lVar7);\n           puVar2 = (ushort *)(lVar7 + 0x28);\n           puVar3 = (ushort *)(lVar7 + 0x2c);\n           puVar4 = (ushort *)(lVar7 + 0x2e);\n           lVar7 = *(long *)(lVar7 + 0xb0);\n           DAT_10 = DAT_10 + (int)(*puVar2 + 0x2e + (uint)*puVar3 + (uint)*puVar4);\n         }\n-        FUN_00112550(lVar9,DAT_10 - lVar8,lVar8);\n+        FUN_001125f0(lVar9,DAT_10 - lVar8,lVar8);\n         fclose(DAT_9);\n         DAT_9 = (FILE *)0x0;\n       }\n       else {\n         if (DAT_12 != (FILE *)0x0) {\n           fclose(DAT_12);\n         }\n         if ((DAT_12 != DAT_00137af0) && (DAT_00137af0 != (FILE *)0x0)) {\n           fclose(DAT_9);\n         }\n         unlink(DAT_7);\n         free(DAT_7);\n       }\n     }\n     if (DAT_13 != (void *)0x0) {\n       free(DAT_13);\n       DAT_13 = (void *)0x0;\n     }\n     if (DAT_14 != (void *)0x0) {\n       free(DAT_14);\n       DAT_14 = (void *)0x0;\n     }\n     if (DAT_8 != (char *)0x0) {\n       free(DAT_8);\n       DAT_8 = (char *)0x0;\n     }\n     if (DAT_15 != (void *)0x0) {\n       free(DAT_15);\n       DAT_15 = (void *)0x0;\n     }\n     if (DAT_16 != (void *)0x0) {\n       free(DAT_16);\n       DAT_16 = (void *)0x0;\n     }\n     FUN_0010d840();\n                     /* WARNING: Subroutine does not return */\n     exit(param_1);\n   }\n   DAT_0 = iVar1;\n                     /* WARNING: Subroutine does not return */\n   exit(5);\n }\n \n",
+        "diff_type": [
+          "refcount",
+          "calling",
+          "called"
+        ],
+        "ratio": 0.98,
+        "i_ratio": 0.95,
+        "m_ratio": 1.0,
+        "b_ratio": 1.0,
+        "match_types": [
+          "ExactInstructionsFunctionHasher",
+          "BSIM"
+        ]
+      },
+      {
+        "old": {
+          "name": "FUN_0010f2d0",
+          "fullname": "FUN_0010f2d0",
+          "parent": "Global",
+          "refcount": 4,
+          "length": 634,
+          "called": [
+            "<EXTERNAL>::__fprintf_chk",
+            "<EXTERNAL>::fflush",
+            "<EXTERNAL>::free",
+            "<EXTERNAL>::malloc",
+            "<EXTERNAL>::memcpy",
+            "<EXTERNAL>::stpcpy",
+            "<EXTERNAL>::strcpy",
+            "<EXTERNAL>::strlen",
+            "<EXTERNAL>::strstr",
+            "<EXTERNAL>::system",
+            "FUN_0010e360",
+            "FUN_0010f140"
+          ],
+          "calling": [
+            "FUN_00107760"
+          ],
+          "paramcount": 0,
+          "address": "0010f2d0",
+          "sig": "undefined FUN_0010f2d0(void)",
+          "code": "\nint FUN_0010f2d0(char *param_1)\n\n{\n  long lVar1;\n  int iVar2;\n  size_t sVar3;\n  char *pcVar4;\n  size_t sVar5;\n  char *__s;\n  char *pcVar6;\n  char *pcVar7;\n  bool bVar8;\n  int iStack_38;\n  \n  pcVar7 = DAT_00135960;\n  sVar3 = strlen(param_1);\n  if (pcVar7 == (char *)0x0) {\n    __s = malloc(sVar3 + 0x14);\n    if (__s == (char *)0x0) goto LAB_0010f528;\n    bVar8 = DAT_00137c68 == 0;\n    builtin_strncpy(__s,\"unzip -t \",10);\n    if (bVar8) {\n      builtin_strncpy(__s + 9,\"-qq \",5);\n    }\n    iVar2 = FUN_0010f140();\n    if (iVar2 == 0) {\n                    /* WARNING: Subroutine does not return */\n      FUN_0010e360(8,DAT_00137b18);\n    }\n    sVar3 = strlen(__s);\n    pcVar7 = __s + sVar3;\n    pcVar7[0] = '\\'';\n    pcVar7[1] = '\\0';\n    pcVar7 = stpcpy(pcVar7 + 1,param_1);\n    pcVar7[0] = '\\'';\n    pcVar7[1] = '\\0';\n  }\n  else {\n    pcVar4 = strstr(pcVar7,\"{}\");\n    sVar5 = strlen(pcVar7);\n    __s = malloc(sVar3 + 4 + sVar5);\n    if (__s == (char *)0x0) {\nLAB_0010f528:\n                    /* WARNING: Subroutine does not return */\n      FUN_0010e360(4,\"building command string for testing archive\");\n    }\n    if (pcVar4 == (char *)0x0) {\n      memcpy(__s,pcVar7,sVar5);\n      __s[sVar5] = ' ';\n      __s[sVar5 + 1] = '\\'';\n      memcpy(__s + sVar5 + 2,param_1,sVar3);\n      (__s + sVar3 + 2 + sVar5)[0] = '\\'';\n      (__s + sVar3 + 2 + sVar5)[1] = '\\0';\n    }\n    else {\n      memcpy(__s,pcVar7,sVar5 + 1);\n      __s[(int)pcVar4 - (int)pcVar7] = '\\0';\n      sVar5 = strlen(__s);\n      pcVar6 = __s + sVar5;\n      pcVar6[0] = ' ';\n      pcVar6[1] = '\\0';\n      pcVar6[1] = '\\'';\n      memcpy(pcVar6 + 2,param_1,sVar3);\n      lVar1 = sVar3 + (1 - (long)__s);\n      __s[(long)(pcVar6 + lVar1 + 1)] = '\\'';\n      __s[(long)(pcVar6 + lVar1 + 2)] = ' ';\n      strcpy(__s + (long)(pcVar6 + lVar1 + 3),pcVar4 + 2);\n    }\n    free(pcVar7);\n    DAT_00135960 = (char *)0x0;\n  }\n  iVar2 = system(__s);\n  free(__s);\n  if (iVar2 != 0) {\n    __fprintf_chk(DAT_00137b58,1,\"test of %s FAILED\\n\",DAT_00137b18);\n                    /* WARNING: Subroutine does not return */\n    FUN_0010e360(8,\"original files unmodified\");\n  }\n  if (DAT_00135368 != 0) {\n    __fprintf_chk(DAT_00137b58,1,\"test of %s OK\\n\",DAT_00137b18);\n    fflush(DAT_00137b58);\n  }\n  if (DAT_00137bb0 != (FILE *)0x0) {\n    __fprintf_chk(DAT_00137bb0,1,\"test of %s OK\\n\",DAT_00137b18);\n    iVar2 = fflush(DAT_00137bb0);\n    return iVar2;\n  }\n  return iStack_38;\n}\n\n",
+          "instructions": 5228543793959633120,
+          "mnemonics": 964308730738040134,
+          "blocks": -8239458935899320166,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "new": {
+          "name": "FUN_0010f2d0",
+          "fullname": "FUN_0010f2d0",
+          "parent": "Global",
+          "refcount": 4,
+          "length": 805,
+          "called": [
+            "<EXTERNAL>::__fprintf_chk",
+            "<EXTERNAL>::fflush",
+            "<EXTERNAL>::free",
+            "<EXTERNAL>::malloc",
+            "<EXTERNAL>::memcpy",
+            "<EXTERNAL>::strcat",
+            "<EXTERNAL>::strcpy",
+            "<EXTERNAL>::strdup",
+            "<EXTERNAL>::strlen",
+            "<EXTERNAL>::strstr",
+            "<EXTERNAL>::system",
+            "FUN_0010e360",
+            "FUN_0010f140"
+          ],
+          "calling": [
+            "FUN_00107760"
+          ],
+          "paramcount": 0,
+          "address": "0010f2d0",
+          "sig": "undefined FUN_0010f2d0(void)",
+          "code": "\nint FUN_0010f2d0(char *param_1)\n\n{\n  char *pcVar1;\n  int iVar2;\n  int iVar3;\n  size_t sVar4;\n  char *pcVar5;\n  char *__s;\n  char *pcVar6;\n  size_t sVar7;\n  char *__dest;\n  void *pvVar8;\n  long lVar9;\n  char cVar10;\n  bool bVar11;\n  int iStack_38;\n  \n  __s = (char *)0x0;\n  if (param_1 != (char *)0x0) {\n    sVar4 = strlen(param_1);\n    pcVar5 = malloc((long)((int)sVar4 * 5 + 3));\n    if (pcVar5 == (char *)0x0) {\n                    /* WARNING: Subroutine does not return */\n      FUN_0010e360(4,\"quote_arg\");\n    }\n    cVar10 = *param_1;\n    *pcVar5 = '\\\"';\n    if (cVar10 == '\\0') {\n      iVar3 = 1;\n    }\n    else {\n      iVar2 = 1;\n      do {\n        param_1 = param_1 + 1;\n        if (cVar10 == '\\\"') {\nLAB_0010f378:\n          pcVar5[iVar2] = '\\\\';\n          iVar2 = iVar2 + 1;\n        }\n        else if (cVar10 < '#') {\n          if (cVar10 == '!') {\n            builtin_strncpy(pcVar5 + iVar2,\"\\\"\\'!\\'\",4);\n            iVar2 = iVar2 + 4;\n            cVar10 = '\\\"';\n          }\n        }\n        else if (((cVar10 + 0xa4U & 0xfb) == 0) || (cVar10 == '$')) goto LAB_0010f378;\n        iVar3 = iVar2 + 1;\n        pcVar5[iVar2] = cVar10;\n        cVar10 = *param_1;\n        iVar2 = iVar3;\n      } while (cVar10 != '\\0');\n    }\n    (pcVar5 + iVar3)[0] = '\\\"';\n    (pcVar5 + iVar3)[1] = '\\0';\n    __s = strdup(pcVar5);\n    free(pcVar5);\n  }\n  pcVar5 = DAT_00135960;\n  sVar4 = strlen(__s);\n  if (pcVar5 == (char *)0x0) {\n    __dest = malloc(sVar4 + 0x14);\n    if (__dest == (char *)0x0) goto LAB_0010f5cd;\n    bVar11 = DAT_00137c68 == 0;\n    builtin_strncpy(__dest,\"unzip -t \",10);\n    if (bVar11) {\n      builtin_strncpy(__dest + 9,\"-qq \",5);\n    }\n    iVar3 = FUN_0010f140();\n    if (iVar3 == 0) {\n                    /* WARNING: Subroutine does not return */\n      FUN_0010e360(8,DAT_00137b18);\n    }\n    strcat(__dest,__s);\n  }\n  else {\n    pcVar6 = strstr(pcVar5,\"{}\");\n    sVar7 = strlen(pcVar5);\n    __dest = malloc(sVar4 + 4 + sVar7);\n    if (__dest == (char *)0x0) {\nLAB_0010f5cd:\n                    /* WARNING: Subroutine does not return */\n      FUN_0010e360(4,\"building command string for testing archive\");\n    }\n    if (pcVar6 == (char *)0x0) {\n      memcpy(__dest,pcVar5,sVar7);\n      __dest[sVar7] = ' ';\n      memcpy(__dest + sVar7 + 1,__s,sVar4 + 1);\n    }\n    else {\n      memcpy(__dest,pcVar5,sVar7 + 1);\n      __dest[(int)pcVar6 - (int)pcVar5] = '\\0';\n      sVar7 = strlen(__dest);\n      pcVar1 = __dest + sVar7;\n      pcVar1[0] = ' ';\n      pcVar1[1] = '\\0';\n      pvVar8 = memcpy(pcVar1 + 1,__s,sVar4);\n      lVar9 = (long)pvVar8 + (sVar4 - (long)__dest);\n      __dest[lVar9] = ' ';\n      strcpy(__dest + lVar9 + 1,pcVar6 + 2);\n    }\n    free(pcVar5);\n    DAT_00135960 = (char *)0x0;\n  }\n  free(__s);\n  iVar3 = system(__dest);\n  free(__dest);\n  if (iVar3 != 0) {\n    __fprintf_chk(DAT_00137b58,1,\"test of %s FAILED\\n\",DAT_00137b18);\n                    /* WARNING: Subroutine does not return */\n    FUN_0010e360(8,\"original files unmodified\");\n  }\n  if (DAT_00135368 != 0) {\n    __fprintf_chk(DAT_00137b58,1,\"test of %s OK\\n\",DAT_00137b18);\n    fflush(DAT_00137b58);\n  }\n  if (DAT_00137bb0 == (FILE *)0x0) {\n    return iStack_38;\n  }\n  __fprintf_chk(DAT_00137bb0,1,\"test of %s OK\\n\",DAT_00137b18);\n  iVar3 = fflush(DAT_00137bb0);\n  return iVar3;\n}\n\n",
+          "instructions": 698866587796081140,
+          "mnemonics": 9149703494068623151,
+          "blocks": 7919921368532576576,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "diff": "--- FUN_0010f2d0\n+++ FUN_0010f2d0\n@@ -1,91 +1,126 @@\n \n int FUN_0010f2d0(char *param_1)\n \n {\n-  long lVar1;\n+  char *pcVar1;\n   int iVar2;\n-  size_t sVar3;\n-  char *pcVar4;\n-  size_t sVar5;\n+  int iVar3;\n+  size_t sVar4;\n+  char *pcVar5;\n   char *__s;\n   char *pcVar6;\n-  char *pcVar7;\n-  bool bVar8;\n+  size_t sVar7;\n+  char *__dest;\n+  void *pvVar8;\n+  long lVar9;\n+  char cVar10;\n+  bool bVar11;\n   int iStack_38;\n   \n-  pcVar7 = DAT_0;\n-  sVar3 = strlen(param_1);\n-  if (pcVar7 == (char *)0x0) {\n-    __s = malloc(sVar3 + 0x14);\n-    if (__s == (char *)0x0) goto LAB_1;\n-    bVar8 = DAT_2 == 0;\n-    builtin_strncpy(__s,\"unzip -t \",10);\n-    if (bVar8) {\n-      builtin_strncpy(__s + 9,\"-qq \",5);\n+  __s = (char *)0x0;\n+  if (param_1 != (char *)0x0) {\n+    sVar4 = strlen(param_1);\n+    pcVar5 = malloc((long)((int)sVar4 * 5 + 3));\n+    if (pcVar5 == (char *)0x0) {\n+                    /* WARNING: Subroutine does not return */\n+      FUN_0010e360(4,\"quote_arg\");\n     }\n-    iVar2 = FUN_0010f140();\n-    if (iVar2 == 0) {\n+    cVar10 = *param_1;\n+    *pcVar5 = '\\\"';\n+    if (cVar10 == '\\0') {\n+      iVar3 = 1;\n+    }\n+    else {\n+      iVar2 = 1;\n+      do {\n+        param_1 = param_1 + 1;\n+        if (cVar10 == '\\\"') {\n+LAB_0:\n+          pcVar5[iVar2] = '\\\\';\n+          iVar2 = iVar2 + 1;\n+        }\n+        else if (cVar10 < '#') {\n+          if (cVar10 == '!') {\n+            builtin_strncpy(pcVar5 + iVar2,\"\\\"\\'!\\'\",4);\n+            iVar2 = iVar2 + 4;\n+            cVar10 = '\\\"';\n+          }\n+        }\n+        else if (((cVar10 + 0xa4U & 0xfb) == 0) || (cVar10 == '$')) goto LAB_0;\n+        iVar3 = iVar2 + 1;\n+        pcVar5[iVar2] = cVar10;\n+        cVar10 = *param_1;\n+        iVar2 = iVar3;\n+      } while (cVar10 != '\\0');\n+    }\n+    (pcVar5 + iVar3)[0] = '\\\"';\n+    (pcVar5 + iVar3)[1] = '\\0';\n+    __s = strdup(pcVar5);\n+    free(pcVar5);\n+  }\n+  pcVar5 = DAT_1;\n+  sVar4 = strlen(__s);\n+  if (pcVar5 == (char *)0x0) {\n+    __dest = malloc(sVar4 + 0x14);\n+    if (__dest == (char *)0x0) goto LAB_2;\n+    bVar11 = DAT_3 == 0;\n+    builtin_strncpy(__dest,\"unzip -t \",10);\n+    if (bVar11) {\n+      builtin_strncpy(__dest + 9,\"-qq \",5);\n+    }\n+    iVar3 = FUN_0010f140();\n+    if (iVar3 == 0) {\n                     /* WARNING: Subroutine does not return */\n-      FUN_0010e360(8,DAT_3);\n+      FUN_0010e360(8,DAT_4);\n     }\n-    sVar3 = strlen(__s);\n-    pcVar7 = __s + sVar3;\n-    pcVar7[0] = '\\'';\n-    pcVar7[1] = '\\0';\n-    pcVar7 = stpcpy(pcVar7 + 1,param_1);\n-    pcVar7[0] = '\\'';\n-    pcVar7[1] = '\\0';\n+    strcat(__dest,__s);\n   }\n   else {\n-    pcVar4 = strstr(pcVar7,\"{}\");\n-    sVar5 = strlen(pcVar7);\n-    __s = malloc(sVar3 + 4 + sVar5);\n-    if (__s == (char *)0x0) {\n-LAB_1:\n+    pcVar6 = strstr(pcVar5,\"{}\");\n+    sVar7 = strlen(pcVar5);\n+    __dest = malloc(sVar4 + 4 + sVar7);\n+    if (__dest == (char *)0x0) {\n+LAB_2:\n                     /* WARNING: Subroutine does not return */\n       FUN_0010e360(4,\"building command string for testing archive\");\n     }\n-    if (pcVar4 == (char *)0x0) {\n-      memcpy(__s,pcVar7,sVar5);\n-      __s[sVar5] = ' ';\n-      __s[sVar5 + 1] = '\\'';\n-      memcpy(__s + sVar5 + 2,param_1,sVar3);\n-      (__s + sVar3 + 2 + sVar5)[0] = '\\'';\n-      (__s + sVar3 + 2 + sVar5)[1] = '\\0';\n+    if (pcVar6 == (char *)0x0) {\n+      memcpy(__dest,pcVar5,sVar7);\n+      __dest[sVar7] = ' ';\n+      memcpy(__dest + sVar7 + 1,__s,sVar4 + 1);\n     }\n     else {\n-      memcpy(__s,pcVar7,sVar5 + 1);\n-      __s[(int)pcVar4 - (int)pcVar7] = '\\0';\n-      sVar5 = strlen(__s);\n-      pcVar6 = __s + sVar5;\n-      pcVar6[0] = ' ';\n-      pcVar6[1] = '\\0';\n-      pcVar6[1] = '\\'';\n-      memcpy(pcVar6 + 2,param_1,sVar3);\n-      lVar1 = sVar3 + (1 - (long)__s);\n-      __s[(long)(pcVar6 + lVar1 + 1)] = '\\'';\n-      __s[(long)(pcVar6 + lVar1 + 2)] = ' ';\n-      strcpy(__s + (long)(pcVar6 + lVar1 + 3),pcVar4 + 2);\n+      memcpy(__dest,pcVar5,sVar7 + 1);\n+      __dest[(int)pcVar6 - (int)pcVar5] = '\\0';\n+      sVar7 = strlen(__dest);\n+      pcVar1 = __dest + sVar7;\n+      pcVar1[0] = ' ';\n+      pcVar1[1] = '\\0';\n+      pvVar8 = memcpy(pcVar1 + 1,__s,sVar4);\n+      lVar9 = (long)pvVar8 + (sVar4 - (long)__dest);\n+      __dest[lVar9] = ' ';\n+      strcpy(__dest + lVar9 + 1,pcVar6 + 2);\n     }\n-    free(pcVar7);\n-    DAT_0 = (char *)0x0;\n+    free(pcVar5);\n+    DAT_1 = (char *)0x0;\n   }\n-  iVar2 = system(__s);\n   free(__s);\n-  if (iVar2 != 0) {\n-    __fprintf_chk(DAT_4,1,\"test of %s FAILED\\n\",DAT_00137b18);\n+  iVar3 = system(__dest);\n+  free(__dest);\n+  if (iVar3 != 0) {\n+    __fprintf_chk(DAT_5,1,\"test of %s FAILED\\n\",DAT_00137b18);\n                     /* WARNING: Subroutine does not return */\n     FUN_0010e360(8,\"original files unmodified\");\n   }\n-  if (DAT_5 != 0) {\n-    __fprintf_chk(DAT_4,1,\"test of %s OK\\n\",DAT_00137b18);\n-    fflush(DAT_4);\n+  if (DAT_6 != 0) {\n+    __fprintf_chk(DAT_5,1,\"test of %s OK\\n\",DAT_00137b18);\n+    fflush(DAT_5);\n   }\n-  if (DAT_6 != (FILE *)0x0) {\n-    __fprintf_chk(DAT_6,1,\"test of %s OK\\n\",DAT_00137b18);\n-    iVar2 = fflush(DAT_6);\n-    return iVar2;\n+  if (DAT_7 == (FILE *)0x0) {\n+    return iStack_38;\n   }\n-  return iStack_38;\n+  __fprintf_chk(DAT_7,1,\"test of %s OK\\n\",DAT_00137b18);\n+  iVar3 = fflush(DAT_7);\n+  return iVar3;\n }\n \n",
+        "diff_type": [
+          "code",
+          "length",
+          "called"
+        ],
+        "ratio": 0.25,
+        "i_ratio": 0.39,
+        "m_ratio": 0.86,
+        "b_ratio": 0.63,
+        "match_types": [
+          "BSIM"
+        ]
+      }
+    ]
+  },
+  "old_meta": {
+    "Program Name": "zip-3.0-15",
+    "Language ID": "x86:LE:64:default (4.6)",
+    "Compiler ID": "gcc",
+    "Processor": "x86",
+    "Endian": "Little",
+    "Address Size": "64",
+    "Minimum Address": "00100000",
+    "Maximum Address": "_elfSectionHeaders::000007bf",
+    "# of Bytes": "533978",
+    "# of Memory Blocks": "33",
+    "# of Instructions": "25348",
+    "# of Defined Data": "3788",
+    "# of Functions": "483",
+    "# of Symbols": "1448",
+    "# of Data Types": "141",
+    "# of Data Type Categories": "15",
+    "Analyzed": "true",
+    "Created With Ghidra Version": "12.0.4",
+    "Date Created": "Wed Nov 25 20:44:24 CET 2026",
+    "ELF File Type": "shared object",
+    "ELF GNU Program Prop[processor opt 0xc0008002]": "01 00 00 00",
+    "ELF Note[GNU BuildId]": "ac98ded572aac9d60026455f9a0efce72ee59637",
+    "ELF Note[required kernel ABI]": "Linux 3.2.0",
+    "ELF Original Image Base": "0x0",
+    "ELF Prelinked": "false",
+    "Executable Format": "Executable and Linking Format (ELF)",
+    "Executable Location": "@@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/old/zip-3.0-15",
+    "Executable MD5": "6fc04b559a99c1d941cde4c05648ddce",
+    "Executable SHA256": "f01786f08d338918849a29d6acdce5cf4643db3eca51d6f4dedc1c86772298c0",
+    "FSRL": "file://@@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/old/zip-3.0-15?MD5=6fc04b559a99c1d941cde4c05648ddce",
+    "GNU DebugLink": "98ded572aac9d60026455f9a0efce72ee59637.debug",
+    "Preferred Root Namespace Category": "",
+    "Relocatable": "true",
+    "Required Library [    0]": "libbz2.so.1.0",
+    "Required Library [    1]": "libc.so.6",
+    "Should Ask To Analyze": "false"
+  },
+  "new_meta": {
+    "Program Name": "zip-3.0-15+deb13u1",
+    "Language ID": "x86:LE:64:default (4.6)",
+    "Compiler ID": "gcc",
+    "Processor": "x86",
+    "Endian": "Little",
+    "Address Size": "64",
+    "Minimum Address": "00100000",
+    "Maximum Address": "_elfSectionHeaders::000007bf",
+    "# of Bytes": "534291",
+    "# of Memory Blocks": "33",
+    "# of Instructions": "25402",
+    "# of Defined Data": "3794",
+    "# of Functions": "486",
+    "# of Symbols": "1452",
+    "# of Data Types": "141",
+    "# of Data Type Categories": "15",
+    "Analyzed": "true",
+    "Created With Ghidra Version": "12.0.4",
+    "Date Created": "Wed Nov 25 20:44:27 CET 2026",
+    "ELF File Type": "shared object",
+    "ELF GNU Program Prop[processor opt 0xc0008002]": "01 00 00 00",
+    "ELF Note[GNU BuildId]": "440f979e0aa968b7049b53f3db62c562ca146026",
+    "ELF Note[required kernel ABI]": "Linux 3.2.0",
+    "ELF Original Image Base": "0x0",
+    "ELF Prelinked": "false",
+    "Executable Format": "Executable and Linking Format (ELF)",
+    "Executable Location": "@@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/new/zip-3.0-15+deb13u1",
+    "Executable MD5": "4780e1bfb3d80bf6fd60a458206db7ac",
+    "Executable SHA256": "ecb936fbabf4906d6160d879cba26f170b37dd964308c912fc08037a7e6a3a3a",
+    "FSRL": "file://@@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/new/zip-3.0-15+deb13u1?MD5=4780e1bfb3d80bf6fd60a458206db7ac",
+    "GNU DebugLink": "0f979e0aa968b7049b53f3db62c562ca146026.debug",
+    "Preferred Root Namespace Category": "",
+    "Relocatable": "true",
+    "Required Library [    0]": "libbz2.so.1.0",
+    "Required Library [    1]": "libc.so.6",
+    "Should Ask To Analyze": "false"
+  },
+  "md_credits": "\n<sub>Generated with `ghidriff` version: 1.0.0 on 2026-11-25T20:47:35</sub>",
+  "html_credits": "\n<sub>Generated with <code>ghidriff</code> version: 1.0.0 on 2026-11-25T20:47:35</sub>"
+}

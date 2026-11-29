@@ -1,0 +1,116 @@
+2026-11-26 22:02:19,808 ghidriff INFO     Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/logs/StructualGraphDiff.log 20
+2026-11-26 22:02:19,815 ghidriff INFO     Starting Ghidra...
+2026-11-26 22:02:19,823 ghidriff INFO     GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC
+2026-11-26 22:02:19,829 ghidriff INFO     GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC
+2026-11-26 22:02:19,835 ghidriff INFO     Engine Args:
+2026-11-26 22:02:19,841 ghidriff INFO     	old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/old/xmlwf-2.4.8']
+2026-11-26 22:02:19,848 ghidriff INFO     	new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/new/xmlwf-2.4.9']]
+2026-11-26 22:02:19,856 ghidriff INFO     	engine:             StructualGraphDiff
+2026-11-26 22:02:19,862 ghidriff INFO     	output_path:        ghidriffs
+2026-11-26 22:02:19,869 ghidriff INFO     	summary:            False
+2026-11-26 22:02:19,875 ghidriff INFO     	project_location:   ghidra_projects
+2026-11-26 22:02:19,883 ghidriff INFO     	project_name:       ghidriff
+2026-11-26 22:02:19,889 ghidriff INFO     	symbols_path:       symbols
+2026-11-26 22:02:19,895 ghidriff INFO     	gzfs_path:          gzfs
+2026-11-26 22:02:19,901 ghidriff INFO     	base_address:       None
+2026-11-26 22:02:19,906 ghidriff INFO     	program_options:    None
+2026-11-26 22:02:19,912 ghidriff INFO     	threaded:           True
+2026-11-26 22:02:19,918 ghidriff INFO     	force_analysis:     False
+2026-11-26 22:02:19,924 ghidriff INFO     	force_diff:         False
+2026-11-26 22:02:19,930 ghidriff INFO     	no_symbols:         False
+2026-11-26 22:02:19,936 ghidriff INFO     	log_level:          INFO
+2026-11-26 22:02:19,944 ghidriff INFO     	file_log_level:     INFO
+2026-11-26 22:02:19,950 ghidriff INFO     	log_path:           ghidriff.log
+2026-11-26 22:02:19,957 ghidriff INFO     	va:                 False
+2026-11-26 22:02:19,963 ghidriff INFO     	min_func_len:       10
+2026-11-26 22:02:19,970 ghidriff INFO     	use_calling_counts: False
+2026-11-26 22:02:19,976 ghidriff INFO     	gdt:                []
+2026-11-26 22:02:19,983 ghidriff INFO     	bsim:               True
+2026-11-26 22:02:19,990 ghidriff INFO     	bsim_full:          True
+2026-11-26 22:02:19,997 ghidriff INFO     	max_ram_percent:    60.0
+2026-11-26 22:02:20,004 ghidriff INFO     	print_flags:        False
+2026-11-26 22:02:20,009 ghidriff INFO     	jvm_args:           []
+2026-11-26 22:02:20,016 ghidriff INFO     	decompiler_timeout: 60
+2026-11-26 22:02:20,023 ghidriff INFO     	side_by_side:       False
+2026-11-26 22:02:20,029 ghidriff INFO     	max_section_funcs:  200
+2026-11-26 22:02:20,035 ghidriff INFO     	md_title:           None
+2026-11-26 22:02:20,042 ghidriff INFO     Setting Up Ghidra Project...
+2026-11-26 22:02:20,066 ghidriff INFO     Opened project: ghidra
+2026-11-26 22:02:20,073 ghidriff INFO     Project Location: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/ghidra/
+2026-11-26 22:02:20,080 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/old/xmlwf-2.4.8
+2026-11-26 22:02:20,226 ghidriff INFO     Loaded xmlwf-2.4.8 - .ProgramDB
+2026-11-26 22:02:20,233 ghidriff INFO     Image base address: 0x00100000
+2026-11-26 22:02:20,241 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/new/xmlwf-2.4.9
+2026-11-26 22:02:20,393 ghidriff INFO     Loaded xmlwf-2.4.9 - .ProgramDB
+2026-11-26 22:02:20,400 ghidriff INFO     Image base address: 0x00100000
+2026-11-26 22:02:20,406 ghidriff INFO     Project Files:
+2026-11-26 22:02:20,415 ghidriff INFO     ghidra:/xmlwf-2.4.8-560a2b
+2026-11-26 22:02:20,421 ghidriff INFO     ghidra:/xmlwf-2.4.9-09b8fc
+2026-11-26 22:02:20,433 ghidriff INFO     Setting up Symbol Server for symbols...
+2026-11-26 22:02:20,439 ghidriff INFO     path: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/ghidra/symbols level: 0
+2026-11-26 22:02:20,446 ghidriff INFO     Symbol Server Configured path: SymbolServerService:
+	symbolStore: LocalSymbolStore: [ rootDir: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/ghidra/symbols, storageLevel: -1],
+	symbolServers:
+		HttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]
+2026-11-26 22:02:20,452 ghidriff WARNING  PDB not found for xmlwf-2.4.8!
+2026-11-26 22:02:20,462 ghidriff WARNING  PDB not found for xmlwf-2.4.9!
+2026-11-26 22:02:20,471 ghidriff INFO     Program: xmlwf-2.4.8-560a2b imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-26 22:02:20,477 ghidriff INFO     Program: xmlwf-2.4.9-09b8fc imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-26 22:02:20,483 ghidriff INFO     Starting analysis for 2 binaries
+2026-11-26 22:02:20,625 ghidriff INFO     Analyzing: xmlwf-2.4.8 - .ProgramDB
+2026-11-26 22:02:20,749 ghidriff INFO     Analysis already complete.. skipping xmlwf-2.4.8 - .ProgramDB!
+2026-11-26 22:02:20,750 ghidriff INFO     Analyzing: xmlwf-2.4.9 - .ProgramDB
+2026-11-26 22:02:20,763 ghidriff INFO     Analysis already complete.. skipping xmlwf-2.4.9 - .ProgramDB!
+2026-11-26 22:02:20,990 ghidriff INFO     Analysis for ghidra:/xmlwf-2.4.8-560a2b complete
+2026-11-26 22:02:20,996 ghidriff INFO     Analyis % complete: 50.0
+2026-11-26 22:02:21,019 ghidriff INFO     Analysis for ghidra:/xmlwf-2.4.9-09b8fc complete
+2026-11-26 22:02:21,025 ghidriff INFO     Analyis % complete: 100.0
+2026-11-26 22:02:21,032 ghidriff INFO     Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/old/xmlwf-2.4.8 - @@PATCHLENS_ROOT@@/proyectos/demo_05_expat/binaries/new/xmlwf-2.4.9
+2026-11-26 22:02:46,929 ghidriff INFO     Setup 64 decompliers
+2026-11-26 22:02:46,936 ghidriff INFO     Loaded old program: xmlwf-2.4.8
+2026-11-26 22:02:46,942 ghidriff INFO     Loaded new program: xmlwf-2.4.9
+2026-11-26 22:02:47,110 ghidriff INFO     p1 sym count: reported: 2981 analyzed: 291
+2026-11-26 22:02:47,272 ghidriff INFO     p2 sym count: reported: 2981 analyzed: 291
+2026-11-26 22:02:47,280 ghidriff INFO     Found unmatched: 4 matched: 289 symbols
+2026-11-26 22:02:47,286 ghidriff INFO     Calculating initial structural signature for all 
+2026-11-26 22:02:48,721 ghidriff INFO     p1 structural signature time: 0.7292912006378174
+2026-11-26 22:02:48,728 ghidriff INFO     p2 structural signature time: 0.6988952159881592
+2026-11-26 22:02:48,734 ghidriff INFO     non-unique p1: 16
+2026-11-26 22:02:48,741 ghidriff INFO     non-unique p2: 16
+2026-11-26 22:02:48,748 ghidriff INFO     modified_old: 3
+2026-11-26 22:02:48,754 ghidriff INFO     modified_new: 3
+2026-11-26 22:02:48,761 ghidriff INFO     matching_compare_keys: 346
+2026-11-26 22:02:48,768 ghidriff INFO     
+modified_old_modified
+2026-11-26 22:02:48,774 ghidriff INFO     nsattcmp
+2026-11-26 22:02:48,780 ghidriff INFO     processXmlDecl
+2026-11-26 22:02:48,786 ghidriff INFO     internalEntityProcessor
+2026-11-26 22:02:48,793 ghidriff INFO     
+modified_new_modified
+2026-11-26 22:02:48,799 ghidriff INFO     nsattcmp
+2026-11-26 22:02:48,805 ghidriff INFO     processXmlDecl
+2026-11-26 22:02:48,811 ghidriff INFO     internalEntityProcessor
+2026-11-26 22:02:48,818 ghidriff INFO     
+Matching functions...
+2026-11-26 22:02:48,824 ghidriff INFO     FullName + Paramcount nsattcmp nsattcmp
+2026-11-26 22:02:48,830 ghidriff INFO     FullName + Paramcount processXmlDecl processXmlDecl
+2026-11-26 22:02:48,837 ghidriff INFO     FullName + Paramcount internalEntityProcessor internalEntityProcessor
+2026-11-26 22:02:48,843 ghidriff INFO     3
+2026-11-26 22:02:48,849 ghidriff INFO     3
+2026-11-26 22:02:48,856 ghidriff INFO     Generating matches json...
+2026-11-26 22:02:48,862 ghidriff INFO     Deduping symbols and functions...
+2026-11-26 22:02:48,868 ghidriff INFO     Sorting symbols and strings...
+2026-11-26 22:02:48,875 ghidriff INFO     Sorting functions...
+2026-11-26 22:02:48,883 ghidriff INFO     Starting esym lookups for 8 symbols using 32 threads
+2026-11-26 22:02:48,898 ghidriff INFO     Completed 1 at 12%
+2026-11-26 22:02:48,919 ghidriff INFO     Completed 2 at 25%
+2026-11-26 22:02:48,949 ghidriff INFO     Completed 3 at 37%
+2026-11-26 22:02:49,014 ghidriff INFO     Completed 4 at 50%
+2026-11-26 22:02:49,195 ghidriff INFO     Completed 5 at 62%
+2026-11-26 22:02:49,203 ghidriff INFO     Completed 6 at 75%
+2026-11-26 22:02:49,252 ghidriff INFO     Completed 7 at 87%
+2026-11-26 22:02:49,260 ghidriff INFO     Completed 8 at 100%
+2026-11-26 22:02:49,329 ghidriff INFO     Finished diffing old program: xmlwf-2.4.8
+2026-11-26 22:02:49,337 ghidriff INFO     Finished diffing program: xmlwf-2.4.9

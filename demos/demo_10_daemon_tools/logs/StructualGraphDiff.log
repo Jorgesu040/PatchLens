@@ -1,0 +1,1829 @@
+2026-11-27 20:14:56,410 ghidriff INFO     Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/logs/StructualGraphDiff.log 20
+2026-11-27 20:14:56,416 ghidriff INFO     Starting Ghidra...
+2026-11-27 20:15:00 INFO  (LoggingInitialization) Using log config file: jar:file:/home/usuario/PatchLens/ghidra_12.0.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-27 20:15:00 INFO  (LoggingInitialization) Using log file: @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/logs/StructualGraphDiff.log  
+2026-11-27 20:15:00 INFO  (Preferences) Loading user preferences: /home/usuario/.config/ghidra/ghidra_12.0.4_PUBLIC/preferences  
+2026-11-27 20:15:00 INFO  (Preferences) Loading previous preferences: /home/usuario/.config/ghidra/ghidra_12.2_PUBLIC/preferences  
+2026-11-27 20:15:00 INFO  (ClassSearcher) Searching for classes...  
+2026-11-27 20:15:02 INFO  (ClassSearcher) Class search complete (1628 ms)  
+2026-11-27 20:15:02 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-27 20:15:02 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-27 20:15:02 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-11-27 20:15:02 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-27 20:15:02,655 ghidriff INFO     GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC
+2026-11-27 20:15:02,698 ghidriff INFO     GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC
+2026-11-27 20:15:02,707 ghidriff INFO     Engine Args:
+2026-11-27 20:15:02,715 ghidriff INFO     	old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe']
+2026-11-27 20:15:02,721 ghidriff INFO     	new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe']]
+2026-11-27 20:15:02,726 ghidriff INFO     	engine:             StructualGraphDiff
+2026-11-27 20:15:02,731 ghidriff INFO     	output_path:        ghidriffs
+2026-11-27 20:15:02,736 ghidriff INFO     	summary:            False
+2026-11-27 20:15:02,740 ghidriff INFO     	project_location:   ghidra_projects
+2026-11-27 20:15:02,745 ghidriff INFO     	project_name:       ghidriff
+2026-11-27 20:15:02,751 ghidriff INFO     	symbols_path:       symbols
+2026-11-27 20:15:02,756 ghidriff INFO     	gzfs_path:          gzfs
+2026-11-27 20:15:02,762 ghidriff INFO     	base_address:       None
+2026-11-27 20:15:02,767 ghidriff INFO     	program_options:    None
+2026-11-27 20:15:02,774 ghidriff INFO     	threaded:           True
+2026-11-27 20:15:02,781 ghidriff INFO     	force_analysis:     False
+2026-11-27 20:15:02,788 ghidriff INFO     	force_diff:         False
+2026-11-27 20:15:02,795 ghidriff INFO     	no_symbols:         False
+2026-11-27 20:15:02,801 ghidriff INFO     	log_level:          INFO
+2026-11-27 20:15:02,809 ghidriff INFO     	file_log_level:     INFO
+2026-11-27 20:15:02,816 ghidriff INFO     	log_path:           ghidriff.log
+2026-11-27 20:15:02,822 ghidriff INFO     	va:                 False
+2026-11-27 20:15:02,829 ghidriff INFO     	min_func_len:       10
+2026-11-27 20:15:02,836 ghidriff INFO     	use_calling_counts: False
+2026-11-27 20:15:02,842 ghidriff INFO     	gdt:                []
+2026-11-27 20:15:02,848 ghidriff INFO     	bsim:               True
+2026-11-27 20:15:02,854 ghidriff INFO     	bsim_full:          True
+2026-11-27 20:15:02,859 ghidriff INFO     	max_ram_percent:    60.0
+2026-11-27 20:15:02,866 ghidriff INFO     	print_flags:        False
+2026-11-27 20:15:02,872 ghidriff INFO     	jvm_args:           []
+2026-11-27 20:15:02,878 ghidriff INFO     	decompiler_timeout: 90
+2026-11-27 20:15:02,885 ghidriff INFO     	side_by_side:       False
+2026-11-27 20:15:02,891 ghidriff INFO     	max_section_funcs:  200
+2026-11-27 20:15:02,897 ghidriff INFO     	md_title:           None
+2026-11-27 20:15:02,987 ghidriff INFO     Setting Up Ghidra Project...
+2026-11-27 20:15:03 INFO  (DefaultProject) Opening project: @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/ghidra/ghidra  
+2026-11-27 20:15:03,549 ghidriff INFO     Opened project: ghidra
+2026-11-27 20:15:03,562 ghidriff INFO     Project Location: @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/ghidra/
+2026-11-27 20:15:03,781 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe
+2026-11-27 20:15:08,093 ghidriff INFO     Loaded DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe - .ProgramDB
+2026-11-27 20:15:08,104 ghidriff INFO     Image base address: 0x140000000
+2026-11-27 20:15:08,113 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe
+2026-11-27 20:15:08,256 ghidriff INFO     Loaded DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe - .ProgramDB
+2026-11-27 20:15:08,262 ghidriff INFO     Image base address: 0x140000000
+2026-11-27 20:15:08,267 ghidriff INFO     Project Files:
+2026-11-27 20:15:08,276 ghidriff INFO     ghidra:/DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe-524d2d
+2026-11-27 20:15:08,281 ghidriff INFO     ghidra:/DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe-a91ebc
+2026-11-27 20:15:08,404 ghidriff INFO     Setting up Symbol Server for symbols...
+2026-11-27 20:15:08,414 ghidriff INFO     path: @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/ghidra/symbols level: 1
+2026-11-27 20:15:08,488 ghidriff INFO     Symbol Server Configured path: SymbolServerService:
+	symbolStore: LocalSymbolStore: [ rootDir: @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/ghidra/symbols, storageLevel: -1],
+	symbolServers:
+		HttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]
+2026-11-27 20:15:08 DEBUG (SymbolServerService) SymbolServerService: querying @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/ghidra/symbols for DiscSoftBusService.pdb, e8c236cf-ef3f-4c65-8363-4a2045cc93f0, 1, 0, ???  
+2026-11-27 20:15:08 DEBUG (SymbolServerService) SymbolServerService: got 0 results from @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/ghidra/symbols  
+2026-11-27 20:15:08 DEBUG (SymbolServerService) SymbolServerService: querying https://msdl.microsoft.com/download/symbols/ for DiscSoftBusService.pdb, e8c236cf-ef3f-4c65-8363-4a2045cc93f0, 1, 0, ???  
+2026-11-27 20:15:08 DEBUG (HttpSymbolServer) HttpSymbolServer[https://msdl.microsoft.com/download/symbols/]: Checking exist for [index2.txt]: https://msdl.microsoft.com/download/symbols/index2.txt HEAD  
+2026-11-27 20:15:09 DEBUG (HttpSymbolServer) HttpSymbolServer[https://msdl.microsoft.com/download/symbols/]: Response: 404  
+2026-11-27 20:15:09 DEBUG (HttpSymbolServer) HttpSymbolServer[https://msdl.microsoft.com/download/symbols/]: Checking exist for [DiscSoftBusService.pdb/E8C236CFEF3F4C6583634A2045CC93F01/DiscSoftBusService.pdb]: https://msdl.microsoft.com/download/symbols/DiscSoftBusService.pdb/E8C236CFEF3F4C6583634A2045CC93F01/DiscSoftBusService.pdb HEAD  
+2026-11-27 20:15:09 DEBUG (HttpSymbolServer) HttpSymbolServer[https://msdl.microsoft.com/download/symbols/]: Response: 404  
+2026-11-27 20:15:09 DEBUG (HttpSymbolServer) HttpSymbolServer[https://msdl.microsoft.com/download/symbols/]: Checking exist for [DiscSoftBusService.pdb/E8C236CFEF3F4C6583634A2045CC93F01/DiscSoftBusService.pd_]: https://msdl.microsoft.com/download/symbols/DiscSoftBusService.pdb/E8C236CFEF3F4C6583634A2045CC93F01/DiscSoftBusService.pd_ HEAD  
+2026-11-27 20:15:09 DEBUG (HttpSymbolServer) HttpSymbolServer[https://msdl.microsoft.com/download/symbols/]: Response: 404  
+2026-11-27 20:15:09 DEBUG (SymbolServerService) SymbolServerService: got 0 results from https://msdl.microsoft.com/download/symbols/  
+2026-11-27 20:15:09 DEBUG (SymbolServerService) SymbolServerService: querying https://chromium-browser-symsrv.commondatastorage.googleapis.com/ for DiscSoftBusService.pdb, e8c236cf-ef3f-4c65-8363-4a2045cc93f0, 1, 0, ???  
+2026-11-27 20:15:09 DEBUG (HttpSymbolServer) HttpSymbolServer[https://chromium-browser-symsrv.commondatastorage.googleapis.com/]: Checking exist for [index2.txt]: https://chromium-browser-symsrv.commondatastorage.googleapis.com/index2.txt HEAD  
+2026-11-27 20:15:09 DEBUG (HttpSymbolServer) HttpSymbolServer[https://chromium-browser-symsrv.commondatastorage.googleapis.com/]: Response: 404  
+2026-11-27 20:15:09 DEBUG (HttpSymbolServer) HttpSymbolServer[https://chromium-browser-symsrv.commondatastorage.googleapis.com/]: Checking exist for [DiscSoftBusService.pdb/E8C236CFEF3F4C6583634A2045CC93F01/DiscSoftBusService.pdb]: https://chromium-browser-symsrv.commondatastorage.googleapis.com/DiscSoftBusService.pdb/E8C236CFEF3F4C6583634A2045CC93F01/DiscSoftBusService.pdb HEAD  
+2026-11-27 20:15:10 DEBUG (HttpSymbolServer) HttpSymbolServer[https://chromium-browser-symsrv.commondatastorage.googleapis.com/]: Response: 404  
+2026-11-27 20:15:10 DEBUG (HttpSymbolServer) HttpSymbolServer[https://chromium-browser-symsrv.commondatastorage.googleapis.com/]: Checking exist for [DiscSoftBusService.pdb/E8C236CFEF3F4C6583634A2045CC93F01/DiscSoftBusService.pd_]: https://chromium-browser-symsrv.commondatastorage.googleapis.com/DiscSoftBusService.pdb/E8C236CFEF3F4C6583634A2045CC93F01/DiscSoftBusService.pd_ HEAD  
+2026-11-27 20:15:10 DEBUG (HttpSymbolServer) HttpSymbolServer[https://chromium-browser-symsrv.commondatastorage.googleapis.com/]: Response: 404  
+2026-11-27 20:15:10 DEBUG (SymbolServerService) SymbolServerService: got 0 results from https://chromium-browser-symsrv.commondatastorage.googleapis.com/  
+2026-11-27 20:15:10 DEBUG (SymbolServerService) SymbolServerService: querying https://symbols.mozilla.org/ for DiscSoftBusService.pdb, e8c236cf-ef3f-4c65-8363-4a2045cc93f0, 1, 0, ???  
+2026-11-27 20:15:10 DEBUG (HttpSymbolServer) HttpSymbolServer[https://symbols.mozilla.org/]: Checking exist for [index2.txt]: https://symbols.mozilla.org/index2.txt HEAD  
+2026-11-27 20:15:11 DEBUG (HttpSymbolServer) HttpSymbolServer[https://symbols.mozilla.org/]: Response: 404  
+2026-11-27 20:15:11 DEBUG (HttpSymbolServer) HttpSymbolServer[https://symbols.mozilla.org/]: Checking exist for [DiscSoftBusService.pdb/E8C236CFEF3F4C6583634A2045CC93F01/DiscSoftBusService.pdb]: https://symbols.mozilla.org/DiscSoftBusService.pdb/E8C236CFEF3F4C6583634A2045CC93F01/DiscSoftBusService.pdb HEAD  
+2026-11-27 20:15:11 DEBUG (HttpSymbolServer) HttpSymbolServer[https://symbols.mozilla.org/]: Response: 404  
+2026-11-27 20:15:11 DEBUG (HttpSymbolServer) HttpSymbolServer[https://symbols.mozilla.org/]: Checking exist for [DiscSoftBusService.pdb/E8C236CFEF3F4C6583634A2045CC93F01/DiscSoftBusService.pd_]: https://symbols.mozilla.org/DiscSoftBusService.pdb/E8C236CFEF3F4C6583634A2045CC93F01/DiscSoftBusService.pd_ HEAD  
+2026-11-27 20:15:11 DEBUG (HttpSymbolServer) HttpSymbolServer[https://symbols.mozilla.org/]: Response: 404  
+2026-11-27 20:15:11 DEBUG (SymbolServerService) SymbolServerService: got 0 results from https://symbols.mozilla.org/  
+2026-11-27 20:15:11 DEBUG (SymbolServerService) SymbolServerService: found 0 matches  
+2026-11-27 20:15:11,351 ghidriff WARNING  PDB not found for DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe!
+2026-11-27 20:15:11,402 ghidriff WARNING  PDB not found for DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe!
+2026-11-27 20:15:11,426 ghidriff INFO     Program: DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe-a91ebc imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-27 20:15:11,431 ghidriff INFO     Program: DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe-524d2d imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-27 20:15:11,437 ghidriff INFO     Starting analysis for 2 binaries
+2026-11-27 20:15:11,563 ghidriff INFO     Analyzing: DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe - .ProgramDB
+2026-11-27 20:15:11,627 ghidriff INFO     Analyzing: DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe - .ProgramDB
+2026-11-27 20:15:11,636 ghidriff INFO     Analysis already complete.. skipping DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe - .ProgramDB!
+2026-11-27 20:15:11,642 ghidriff INFO     Analysis already complete.. skipping DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe - .ProgramDB!
+2026-11-27 20:15:18,444 ghidriff INFO     Analysis for ghidra:/DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe-a91ebc complete
+2026-11-27 20:15:18,452 ghidriff INFO     Analyis % complete: 50.0
+2026-11-27 20:15:18,459 ghidriff INFO     Analysis for ghidra:/DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe-524d2d complete
+2026-11-27 20:15:18,465 ghidriff INFO     Analyis % complete: 100.0
+2026-11-27 20:15:18,471 ghidriff INFO     Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe - @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe
+2026-11-27 20:15:44,720 ghidriff INFO     Setup 64 decompliers
+2026-11-27 20:15:44,727 ghidriff INFO     Loaded old program: DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe
+2026-11-27 20:15:44,733 ghidriff INFO     Loaded new program: DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe
+2026-11-27 20:15:49,419 ghidriff INFO     p1 sym count: reported: 99912 analyzed: 2157
+2026-11-27 20:15:54,195 ghidriff INFO     p2 sym count: reported: 100012 analyzed: 2173
+2026-11-27 20:15:54,204 ghidriff INFO     Found unmatched: 62 matched: 2134 symbols
+2026-11-27 20:15:54,221 ghidriff INFO     Calculating initial structural signature for all 
+2026-11-27 20:16:44,988 ghidriff INFO     p1 structural signature time: 25.78839635848999
+2026-11-27 20:16:44,995 ghidriff INFO     p2 structural signature time: 24.971388816833496
+2026-11-27 20:16:45,019 ghidriff INFO     non-unique p1: 1133
+2026-11-27 20:16:45,029 ghidriff INFO     non-unique p2: 1133
+2026-11-27 20:16:45,060 ghidriff INFO     modified_old: 340
+2026-11-27 20:16:45,069 ghidriff INFO     modified_new: 315
+2026-11-27 20:16:45,075 ghidriff INFO     matching_compare_keys: 6369
+2026-11-27 20:16:45,347 ghidriff INFO     
+modified_old_modified
+2026-11-27 20:16:45,354 ghidriff INFO     FUN_140003430
+2026-11-27 20:16:45,360 ghidriff INFO     FUN_1400045b0
+2026-11-27 20:16:45,366 ghidriff INFO     FUN_1400047e0
+2026-11-27 20:16:45,371 ghidriff INFO     FUN_140004f50
+2026-11-27 20:16:45,377 ghidriff INFO     FUN_140006e40
+2026-11-27 20:16:45,383 ghidriff INFO     FUN_1400074e0
+2026-11-27 20:16:45,388 ghidriff INFO     FUN_140021d80
+2026-11-27 20:16:45,394 ghidriff INFO     FUN_140025a60
+2026-11-27 20:16:45,408 ghidriff INFO     FUN_140026bb0
+2026-11-27 20:16:45,418 ghidriff INFO     FUN_140031b60
+2026-11-27 20:16:45,423 ghidriff INFO     FUN_1400326e0
+2026-11-27 20:16:45,431 ghidriff INFO     FUN_14003a1f0
+2026-11-27 20:16:45,439 ghidriff INFO     FUN_1400634b0
+2026-11-27 20:16:45,446 ghidriff INFO     FUN_140072d70
+2026-11-27 20:16:45,452 ghidriff INFO     FUN_14007bc50
+2026-11-27 20:16:45,459 ghidriff INFO     FUN_14008bb10
+2026-11-27 20:16:45,467 ghidriff INFO     thunk_FUN_14045c255
+2026-11-27 20:16:45,472 ghidriff INFO     thunk_FUN_14045f1a5
+2026-11-27 20:16:45,480 ghidriff INFO     thunk_FUN_14046f6c0
+2026-11-27 20:16:45,486 ghidriff INFO     thunk_FUN_1404701bc
+2026-11-27 20:16:45,492 ghidriff INFO     thunk_FUN_1404720c7
+2026-11-27 20:16:45,498 ghidriff INFO     FUN_1401ecaf0
+2026-11-27 20:16:45,504 ghidriff INFO     FUN_1401ed310
+2026-11-27 20:16:45,509 ghidriff INFO     FUN_1401edcb0
+2026-11-27 20:16:45,515 ghidriff INFO     FUN_1401efa40
+2026-11-27 20:16:45,523 ghidriff INFO     FUN_1401f093c
+2026-11-27 20:16:45,529 ghidriff INFO     FUN_1401f5f70
+2026-11-27 20:16:45,534 ghidriff INFO     FUN_140205850
+2026-11-27 20:16:45,540 ghidriff INFO     FUN_1402059a0
+2026-11-27 20:16:45,545 ghidriff INFO     FUN_140205b20
+2026-11-27 20:16:45,551 ghidriff INFO     FUN_14020cd80
+2026-11-27 20:16:45,558 ghidriff INFO     FUN_140214610
+2026-11-27 20:16:45,564 ghidriff INFO     FUN_1402293b0
+2026-11-27 20:16:45,570 ghidriff INFO     FUN_1402295ec
+2026-11-27 20:16:45,576 ghidriff INFO     FUN_14022acb8
+2026-11-27 20:16:45,582 ghidriff INFO     FUN_14023003c
+2026-11-27 20:16:45,587 ghidriff INFO     FUN_1402361d8
+2026-11-27 20:16:45,594 ghidriff INFO     FUN_140236ea8
+2026-11-27 20:16:45,601 ghidriff INFO     FUN_140238e80
+2026-11-27 20:16:45,606 ghidriff INFO     FUN_140242c20
+2026-11-27 20:16:45,613 ghidriff INFO     FUN_14025ba50
+2026-11-27 20:16:45,619 ghidriff INFO     FUN_140260ba0
+2026-11-27 20:16:45,625 ghidriff INFO     FUN_140264910
+2026-11-27 20:16:45,632 ghidriff INFO     FUN_140265fd0
+2026-11-27 20:16:45,639 ghidriff INFO     FUN_140270f00
+2026-11-27 20:16:45,644 ghidriff INFO     FUN_140296cc0
+2026-11-27 20:16:45,650 ghidriff INFO     FUN_14029af00
+2026-11-27 20:16:45,657 ghidriff INFO     FUN_14029b0d0
+2026-11-27 20:16:45,663 ghidriff INFO     FUN_14029d5c0
+2026-11-27 20:16:45,669 ghidriff INFO     FUN_14029db30
+2026-11-27 20:16:45,675 ghidriff INFO     FUN_1402a01b0
+2026-11-27 20:16:45,681 ghidriff INFO     FUN_1402a4230
+2026-11-27 20:16:45,687 ghidriff INFO     FUN_1402a4750
+2026-11-27 20:16:45,694 ghidriff INFO     FUN_1402a5160
+2026-11-27 20:16:45,700 ghidriff INFO     FUN_1402a5910
+2026-11-27 20:16:45,705 ghidriff INFO     FUN_1402a81d0
+2026-11-27 20:16:45,711 ghidriff INFO     FUN_1402aaca0
+2026-11-27 20:16:45,717 ghidriff INFO     FUN_1402aeb40
+2026-11-27 20:16:45,722 ghidriff INFO     FUN_1402d4d10
+2026-11-27 20:16:45,727 ghidriff INFO     FUN_1402d5190
+2026-11-27 20:16:45,733 ghidriff INFO     FUN_1402d5ba0
+2026-11-27 20:16:45,738 ghidriff INFO     FUN_1402dec10
+2026-11-27 20:16:45,744 ghidriff INFO     FUN_1403078e0
+2026-11-27 20:16:45,749 ghidriff INFO     FUN_140309430
+2026-11-27 20:16:45,755 ghidriff INFO     FUN_14030dfa0
+2026-11-27 20:16:45,760 ghidriff INFO     FUN_14036ce80
+2026-11-27 20:16:45,766 ghidriff INFO     FUN_14036fc10
+2026-11-27 20:16:45,771 ghidriff INFO     FUN_140459dae
+2026-11-27 20:16:45,777 ghidriff INFO     FUN_14045ab20
+2026-11-27 20:16:45,782 ghidriff INFO     FUN_14045ad61
+2026-11-27 20:16:45,788 ghidriff INFO     FUN_14045ae42
+2026-11-27 20:16:45,793 ghidriff INFO     FUN_14045af9f
+2026-11-27 20:16:45,799 ghidriff INFO     FUN_14045b0d9
+2026-11-27 20:16:45,805 ghidriff INFO     FUN_14045b5cc
+2026-11-27 20:16:45,810 ghidriff INFO     FUN_14045b749
+2026-11-27 20:16:45,816 ghidriff INFO     FUN_14045c10a
+2026-11-27 20:16:45,822 ghidriff INFO     FUN_14045d384
+2026-11-27 20:16:45,828 ghidriff INFO     FUN_14045d9ad
+2026-11-27 20:16:45,833 ghidriff INFO     FUN_14045e927
+2026-11-27 20:16:45,839 ghidriff INFO     FUN_14045ec80
+2026-11-27 20:16:45,844 ghidriff INFO     FUN_14045f17a
+2026-11-27 20:16:45,851 ghidriff INFO     FUN_14045f3c7
+2026-11-27 20:16:45,857 ghidriff INFO     FUN_14045f870
+2026-11-27 20:16:45,863 ghidriff INFO     FUN_14045fad6
+2026-11-27 20:16:45,869 ghidriff INFO     FUN_140460274
+2026-11-27 20:16:45,874 ghidriff INFO     FUN_1404602eb
+2026-11-27 20:16:45,880 ghidriff INFO     FUN_140460363
+2026-11-27 20:16:45,886 ghidriff INFO     FUN_140460449
+2026-11-27 20:16:45,892 ghidriff INFO     FUN_1404604b5
+2026-11-27 20:16:45,898 ghidriff INFO     FUN_140460576
+2026-11-27 20:16:45,903 ghidriff INFO     FUN_140460b04
+2026-11-27 20:16:45,908 ghidriff INFO     FUN_140460be1
+2026-11-27 20:16:45,914 ghidriff INFO     FUN_140460db6
+2026-11-27 20:16:45,919 ghidriff INFO     FUN_140461cb6
+2026-11-27 20:16:45,925 ghidriff INFO     FUN_140462568
+2026-11-27 20:16:45,931 ghidriff INFO     FUN_140462e0b
+2026-11-27 20:16:45,937 ghidriff INFO     FUN_1404636e6
+2026-11-27 20:16:45,942 ghidriff INFO     FUN_140463d87
+2026-11-27 20:16:45,948 ghidriff INFO     FUN_140463fc7
+2026-11-27 20:16:45,953 ghidriff INFO     FUN_14046458b
+2026-11-27 20:16:45,960 ghidriff INFO     FUN_140464e46
+2026-11-27 20:16:45,966 ghidriff INFO     FUN_1404668b3
+2026-11-27 20:16:45,971 ghidriff INFO     FUN_140466f85
+2026-11-27 20:16:45,977 ghidriff INFO     FUN_140467d71
+2026-11-27 20:16:45,982 ghidriff INFO     FUN_140467e69
+2026-11-27 20:16:45,988 ghidriff INFO     FUN_140468226
+2026-11-27 20:16:45,994 ghidriff INFO     FUN_1404684f0
+2026-11-27 20:16:46,000 ghidriff INFO     FUN_1404688be
+2026-11-27 20:16:46,005 ghidriff INFO     FUN_14046897b
+2026-11-27 20:16:46,011 ghidriff INFO     FUN_140468b7c
+2026-11-27 20:16:46,017 ghidriff INFO     FUN_140468bc3
+2026-11-27 20:16:46,024 ghidriff INFO     FUN_140468d9e
+2026-11-27 20:16:46,030 ghidriff INFO     FUN_140469324
+2026-11-27 20:16:46,036 ghidriff INFO     FUN_140469467
+2026-11-27 20:16:46,043 ghidriff INFO     FUN_14046967f
+2026-11-27 20:16:46,049 ghidriff INFO     FUN_14046ae3d
+2026-11-27 20:16:46,056 ghidriff INFO     FUN_14046b79a
+2026-11-27 20:16:46,062 ghidriff INFO     FUN_14046d39e
+2026-11-27 20:16:46,069 ghidriff INFO     FUN_14046ea4f
+2026-11-27 20:16:46,076 ghidriff INFO     FUN_14046ff53
+2026-11-27 20:16:46,082 ghidriff INFO     FUN_140471fb0
+2026-11-27 20:16:46,088 ghidriff INFO     FUN_14045b85e
+2026-11-27 20:16:46,094 ghidriff INFO     FUN_14045bd2b
+2026-11-27 20:16:46,100 ghidriff INFO     FUN_14046dde0
+2026-11-27 20:16:46,106 ghidriff INFO     FUN_14045b127
+2026-11-27 20:16:46,112 ghidriff INFO     FUN_14046d402
+2026-11-27 20:16:46,118 ghidriff INFO     FUN_14046b3fc
+2026-11-27 20:16:46,124 ghidriff INFO     FUN_14046b9d0
+2026-11-27 20:16:46,129 ghidriff INFO     FUN_14046ab44
+2026-11-27 20:16:46,135 ghidriff INFO     FUN_14046af88
+2026-11-27 20:16:46,141 ghidriff INFO     FUN_14046a3ab
+2026-11-27 20:16:46,146 ghidriff INFO     FUN_140459dd0
+2026-11-27 20:16:46,152 ghidriff INFO     FUN_14045a1d8
+2026-11-27 20:16:46,157 ghidriff INFO     FUN_1404696aa
+2026-11-27 20:16:46,163 ghidriff INFO     FUN_140469c84
+2026-11-27 20:16:46,169 ghidriff INFO     FUN_140463782
+2026-11-27 20:16:46,175 ghidriff INFO     FUN_1404701bc
+2026-11-27 20:16:46,182 ghidriff INFO     FUN_14046f6c0
+2026-11-27 20:16:46,188 ghidriff INFO     FUN_14046074f
+2026-11-27 20:16:46,194 ghidriff INFO     FUN_140466910
+2026-11-27 20:16:46,200 ghidriff INFO     FUN_14046eb7b
+2026-11-27 20:16:46,206 ghidriff INFO     FUN_140467041
+2026-11-27 20:16:46,211 ghidriff INFO     FUN_140460dd2
+2026-11-27 20:16:46,217 ghidriff INFO     FUN_140460ec1
+2026-11-27 20:16:46,223 ghidriff INFO     FUN_140461124
+2026-11-27 20:16:46,229 ghidriff INFO     FUN_14045ec99
+2026-11-27 20:16:46,235 ghidriff INFO     FUN_14045f1a5
+2026-11-27 20:16:46,241 ghidriff INFO     FUN_14046038c
+2026-11-27 20:16:46,247 ghidriff INFO     FUN_14045f3e2
+2026-11-27 20:16:46,255 ghidriff INFO     FUN_140464639
+2026-11-27 20:16:46,263 ghidriff INFO     FUN_140468e5f
+2026-11-27 20:16:46,271 ghidriff INFO     FUN_14045cee9
+2026-11-27 20:16:46,277 ghidriff INFO     FUN_140463fe6
+2026-11-27 20:16:46,283 ghidriff INFO     FUN_14045d3d4
+2026-11-27 20:16:46,288 ghidriff INFO     FUN_140463ed0
+2026-11-27 20:16:46,294 ghidriff INFO     FUN_14021aab4
+2026-11-27 20:16:46,299 ghidriff INFO     FUN_140459ed9
+2026-11-27 20:16:46,304 ghidriff INFO     FUN_140459f2c
+2026-11-27 20:16:46,310 ghidriff INFO     FUN_14045a38c
+2026-11-27 20:16:46,315 ghidriff INFO     FUN_14045a4c2
+2026-11-27 20:16:46,321 ghidriff INFO     FUN_14045aa56
+2026-11-27 20:16:46,328 ghidriff INFO     FUN_14045a874
+2026-11-27 20:16:46,333 ghidriff INFO     FUN_14045b176
+2026-11-27 20:16:46,339 ghidriff INFO     FUN_14045b9f3
+2026-11-27 20:16:46,345 ghidriff INFO     FUN_14045bc68
+2026-11-27 20:16:46,351 ghidriff INFO     FUN_14045be00
+2026-11-27 20:16:46,357 ghidriff INFO     FUN_14045cea0
+2026-11-27 20:16:46,362 ghidriff INFO     FUN_14045c9c2
+2026-11-27 20:16:46,368 ghidriff INFO     FUN_14045cd11
+2026-11-27 20:16:46,374 ghidriff INFO     FUN_14045c742
+2026-11-27 20:16:46,380 ghidriff INFO     FUN_14045cae6
+2026-11-27 20:16:46,385 ghidriff INFO     FUN_14045d090
+2026-11-27 20:16:46,391 ghidriff INFO     FUN_14045d162
+2026-11-27 20:16:46,396 ghidriff INFO     FUN_14045d908
+2026-11-27 20:16:46,402 ghidriff INFO     FUN_14045ee7a
+2026-11-27 20:16:46,409 ghidriff INFO     FUN_14045f250
+2026-11-27 20:16:46,417 ghidriff INFO     FUN_14045f420
+2026-11-27 20:16:46,424 ghidriff INFO     FUN_1404603fa
+2026-11-27 20:16:46,429 ghidriff INFO     FUN_14046054d
+2026-11-27 20:16:46,435 ghidriff INFO     FUN_1404609c6
+2026-11-27 20:16:46,440 ghidriff INFO     FUN_140460a4d
+2026-11-27 20:16:46,445 ghidriff INFO     FUN_140460e46
+2026-11-27 20:16:46,452 ghidriff INFO     FUN_14046145d
+2026-11-27 20:16:46,460 ghidriff INFO     FUN_1404619fc
+2026-11-27 20:16:46,467 ghidriff INFO     FUN_1404614b0
+2026-11-27 20:16:46,473 ghidriff INFO     FUN_1404615f8
+2026-11-27 20:16:46,483 ghidriff INFO     FUN_140461a85
+2026-11-27 20:16:46,497 ghidriff INFO     FUN_140461988
+2026-11-27 20:16:46,504 ghidriff INFO     FUN_140461478
+2026-11-27 20:16:46,511 ghidriff INFO     FUN_140461730
+2026-11-27 20:16:46,520 ghidriff INFO     FUN_140461785
+2026-11-27 20:16:46,526 ghidriff INFO     FUN_140463c94
+2026-11-27 20:16:46,533 ghidriff INFO     FUN_1404637fc
+2026-11-27 20:16:46,539 ghidriff INFO     FUN_140463735
+2026-11-27 20:16:46,547 ghidriff INFO     FUN_140463f4e
+2026-11-27 20:16:46,555 ghidriff INFO     FUN_1404641d8
+2026-11-27 20:16:46,562 ghidriff INFO     FUN_14046497b
+2026-11-27 20:16:46,568 ghidriff INFO     FUN_140464da4
+2026-11-27 20:16:46,574 ghidriff INFO     FUN_140464de6
+2026-11-27 20:16:46,581 ghidriff INFO     FUN_1404647e1
+2026-11-27 20:16:46,587 ghidriff INFO     FUN_140466c7c
+2026-11-27 20:16:46,592 ghidriff INFO     FUN_140466de4
+2026-11-27 20:16:46,598 ghidriff INFO     FUN_14046706a
+2026-11-27 20:16:46,604 ghidriff INFO     FUN_1404677ef
+2026-11-27 20:16:46,611 ghidriff INFO     FUN_14046720b
+2026-11-27 20:16:46,616 ghidriff INFO     FUN_140467868
+2026-11-27 20:16:46,623 ghidriff INFO     FUN_140467c80
+2026-11-27 20:16:46,628 ghidriff INFO     FUN_1404679ad
+2026-11-27 20:16:46,634 ghidriff INFO     FUN_140467773
+2026-11-27 20:16:46,640 ghidriff INFO     FUN_140468599
+2026-11-27 20:16:46,646 ghidriff INFO     FUN_140468899
+2026-11-27 20:16:46,653 ghidriff INFO     FUN_140468f06
+2026-11-27 20:16:46,659 ghidriff INFO     FUN_1404692fb
+2026-11-27 20:16:46,665 ghidriff INFO     FUN_140469a72
+2026-11-27 20:16:46,671 ghidriff INFO     FUN_140469f54
+2026-11-27 20:16:46,676 ghidriff INFO     FUN_14046a727
+2026-11-27 20:16:46,682 ghidriff INFO     FUN_14046ad3e
+2026-11-27 20:16:46,688 ghidriff INFO     FUN_14046ace7
+2026-11-27 20:16:46,694 ghidriff INFO     FUN_14046b1db
+2026-11-27 20:16:46,700 ghidriff INFO     FUN_14046b77c
+2026-11-27 20:16:46,705 ghidriff INFO     FUN_14046b53f
+2026-11-27 20:16:46,711 ghidriff INFO     FUN_14046c6e1
+2026-11-27 20:16:46,716 ghidriff INFO     FUN_14046c97f
+2026-11-27 20:16:46,725 ghidriff INFO     FUN_14046c3f7
+2026-11-27 20:16:46,732 ghidriff INFO     FUN_14046ca02
+2026-11-27 20:16:46,739 ghidriff INFO     FUN_14046c05d
+2026-11-27 20:16:46,744 ghidriff INFO     FUN_14046d219
+2026-11-27 20:16:46,750 ghidriff INFO     FUN_14046cee0
+2026-11-27 20:16:46,757 ghidriff INFO     FUN_14046cb62
+2026-11-27 20:16:46,762 ghidriff INFO     FUN_14046ceb0
+2026-11-27 20:16:46,768 ghidriff INFO     FUN_14046c15a
+2026-11-27 20:16:46,774 ghidriff INFO     FUN_14046bf69
+2026-11-27 20:16:46,780 ghidriff INFO     FUN_14046bd44
+2026-11-27 20:16:46,786 ghidriff INFO     FUN_14046be79
+2026-11-27 20:16:46,791 ghidriff INFO     FUN_14046bdee
+2026-11-27 20:16:46,797 ghidriff INFO     FUN_14046be3b
+2026-11-27 20:16:46,803 ghidriff INFO     FUN_14046c383
+2026-11-27 20:16:46,810 ghidriff INFO     FUN_14046d7e2
+2026-11-27 20:16:46,817 ghidriff INFO     FUN_14046d828
+2026-11-27 20:16:46,825 ghidriff INFO     FUN_14046e071
+2026-11-27 20:16:46,832 ghidriff INFO     FUN_14046de9b
+2026-11-27 20:16:46,838 ghidriff INFO     FUN_14046e4a2
+2026-11-27 20:16:46,844 ghidriff INFO     FUN_14046e8d3
+2026-11-27 20:16:46,849 ghidriff INFO     FUN_14046ee72
+2026-11-27 20:16:46,855 ghidriff INFO     FUN_14046f02d
+2026-11-27 20:16:46,860 ghidriff INFO     FUN_14046f364
+2026-11-27 20:16:46,866 ghidriff INFO     FUN_1404710b3
+2026-11-27 20:16:46,873 ghidriff INFO     FUN_140471658
+2026-11-27 20:16:46,879 ghidriff INFO     FUN_140470c58
+2026-11-27 20:16:46,885 ghidriff INFO     FUN_140470b55
+2026-11-27 20:16:46,892 ghidriff INFO     FUN_140471176
+2026-11-27 20:16:46,898 ghidriff INFO     FUN_140471125
+2026-11-27 20:16:46,905 ghidriff INFO     FUN_140471bba
+2026-11-27 20:16:46,911 ghidriff INFO     FUN_140471482
+2026-11-27 20:16:46,917 ghidriff INFO     FUN_140470d27
+2026-11-27 20:16:46,923 ghidriff INFO     FUN_140470bcd
+2026-11-27 20:16:46,929 ghidriff INFO     FUN_140470272
+2026-11-27 20:16:46,935 ghidriff INFO     FUN_14047060b
+2026-11-27 20:16:46,941 ghidriff INFO     FUN_1404719e8
+2026-11-27 20:16:46,947 ghidriff INFO     FUN_140471b8c
+2026-11-27 20:16:46,953 ghidriff INFO     FUN_140472d5b
+2026-11-27 20:16:46,958 ghidriff INFO     FUN_140472a3a
+2026-11-27 20:16:46,964 ghidriff INFO     FUN_1404720fd
+2026-11-27 20:16:46,970 ghidriff INFO     FUN_140472161
+2026-11-27 20:16:46,975 ghidriff INFO     FUN_140472b9f
+2026-11-27 20:16:46,981 ghidriff INFO     FUN_140472923
+2026-11-27 20:16:46,987 ghidriff INFO     FUN_140459f7e
+2026-11-27 20:16:46,993 ghidriff INFO     FUN_14045b3d5
+2026-11-27 20:16:47,000 ghidriff INFO     FUN_14045b577
+2026-11-27 20:16:47,006 ghidriff INFO     FUN_14045beb7
+2026-11-27 20:16:47,011 ghidriff INFO     FUN_14045c005
+2026-11-27 20:16:47,017 ghidriff INFO     FUN_14045cbc9
+2026-11-27 20:16:47,023 ghidriff INFO     FUN_14045d982
+2026-11-27 20:16:47,029 ghidriff INFO     FUN_140461c4e
+2026-11-27 20:16:47,037 ghidriff INFO     FUN_140460fb0
+2026-11-27 20:16:47,047 ghidriff INFO     FUN_1404610ab
+2026-11-27 20:16:47,055 ghidriff INFO     FUN_140461b91
+2026-11-27 20:16:47,063 ghidriff INFO     FUN_140461075
+2026-11-27 20:16:47,068 ghidriff INFO     FUN_140461025
+2026-11-27 20:16:47,075 ghidriff INFO     FUN_140463d16
+2026-11-27 20:16:47,081 ghidriff INFO     FUN_140463ad8
+2026-11-27 20:16:47,087 ghidriff INFO     FUN_140464355
+2026-11-27 20:16:47,092 ghidriff INFO     FUN_140464b4c
+2026-11-27 20:16:47,099 ghidriff INFO     FUN_1404685c3
+2026-11-27 20:16:47,105 ghidriff INFO     FUN_1404685f9
+2026-11-27 20:16:47,111 ghidriff INFO     FUN_140468563
+2026-11-27 20:16:47,118 ghidriff INFO     FUN_140468580
+2026-11-27 20:16:47,124 ghidriff INFO     FUN_140469097
+2026-11-27 20:16:47,130 ghidriff INFO     FUN_140469bd4
+2026-11-27 20:16:47,138 ghidriff INFO     FUN_140469c63
+2026-11-27 20:16:47,144 ghidriff INFO     FUN_14046aa99
+2026-11-27 20:16:47,150 ghidriff INFO     FUN_14046bd8e
+2026-11-27 20:16:47,157 ghidriff INFO     FUN_14046cc14
+2026-11-27 20:16:47,163 ghidriff INFO     FUN_14046b961
+2026-11-27 20:16:47,169 ghidriff INFO     FUN_14046b936
+2026-11-27 20:16:47,177 ghidriff INFO     FUN_14046b822
+2026-11-27 20:16:47,185 ghidriff INFO     FUN_14046b7f1
+2026-11-27 20:16:47,191 ghidriff INFO     FUN_14046b84b
+2026-11-27 20:16:47,197 ghidriff INFO     FUN_14046b88c
+2026-11-27 20:16:47,203 ghidriff INFO     FUN_14046d4d6
+2026-11-27 20:16:47,208 ghidriff INFO     FUN_14046dc3c
+2026-11-27 20:16:47,213 ghidriff INFO     FUN_14046e426
+2026-11-27 20:16:47,219 ghidriff INFO     FUN_14046e37f
+2026-11-27 20:16:47,225 ghidriff INFO     FUN_14046e4d0
+2026-11-27 20:16:47,231 ghidriff INFO     FUN_14046e413
+2026-11-27 20:16:47,237 ghidriff INFO     FUN_14046e0e0
+2026-11-27 20:16:47,243 ghidriff INFO     FUN_14046ef4b
+2026-11-27 20:16:47,249 ghidriff INFO     FUN_14046f2d8
+2026-11-27 20:16:47,255 ghidriff INFO     FUN_14046f598
+2026-11-27 20:16:47,261 ghidriff INFO     FUN_14046f063
+2026-11-27 20:16:47,267 ghidriff INFO     FUN_14046f0e6
+2026-11-27 20:16:47,274 ghidriff INFO     FUN_14046f3b0
+2026-11-27 20:16:47,282 ghidriff INFO     FUN_14046eef2
+2026-11-27 20:16:47,288 ghidriff INFO     FUN_14046ebdb
+2026-11-27 20:16:47,294 ghidriff INFO     FUN_14046eb14
+2026-11-27 20:16:47,300 ghidriff INFO     FUN_14046f930
+2026-11-27 20:16:47,307 ghidriff INFO     FUN_14046f8bc
+2026-11-27 20:16:47,314 ghidriff INFO     FUN_14046fb0f
+2026-11-27 20:16:47,321 ghidriff INFO     FUN_1404701fd
+2026-11-27 20:16:47,326 ghidriff INFO     FUN_1404715b4
+2026-11-27 20:16:47,333 ghidriff INFO     FUN_140470f97
+2026-11-27 20:16:47,338 ghidriff INFO     FUN_14047018d
+2026-11-27 20:16:47,344 ghidriff INFO     FUN_1404729a5
+2026-11-27 20:16:47,349 ghidriff INFO     FUN_14045c1b1
+2026-11-27 20:16:47,355 ghidriff INFO     FUN_14045c2be
+2026-11-27 20:16:47,363 ghidriff INFO     FUN_14045c4ec
+2026-11-27 20:16:47,369 ghidriff INFO     FUN_14045c14b
+2026-11-27 20:16:47,376 ghidriff INFO     FUN_140468e1f
+2026-11-27 20:16:47,384 ghidriff INFO     FUN_14046ba78
+2026-11-27 20:16:47,391 ghidriff INFO     FUN_14046d543
+2026-11-27 20:16:47,397 ghidriff INFO     FUN_14046d3d8
+2026-11-27 20:16:47,404 ghidriff INFO     FUN_14046dd73
+2026-11-27 20:16:47,411 ghidriff INFO     FUN_14046dd5d
+2026-11-27 20:16:47,418 ghidriff INFO     FUN_14046ddb1
+2026-11-27 20:16:47,424 ghidriff INFO     FUN_14046ec1c
+2026-11-27 20:16:47,429 ghidriff INFO     FUN_14046f60d
+2026-11-27 20:16:47,436 ghidriff INFO     FUN_14046fca3
+2026-11-27 20:16:47,442 ghidriff INFO     FUN_14046f87b
+2026-11-27 20:16:47,447 ghidriff INFO     FUN_14046f7bd
+2026-11-27 20:16:47,454 ghidriff INFO     FUN_14046f735
+2026-11-27 20:16:47,460 ghidriff INFO     FUN_140459e27
+2026-11-27 20:16:47,465 ghidriff INFO     FUN_14046bac0
+2026-11-27 20:16:47,471 ghidriff INFO     FUN_14046b905
+2026-11-27 20:16:47,477 ghidriff INFO     FUN_14046de32
+2026-11-27 20:16:47,485 ghidriff INFO     FUN_140298570
+2026-11-27 20:16:47,494 ghidriff INFO     
+modified_new_modified
+2026-11-27 20:16:47,500 ghidriff INFO     FUN_140003430
+2026-11-27 20:16:47,506 ghidriff INFO     FUN_1400045c0
+2026-11-27 20:16:47,512 ghidriff INFO     FUN_140004810
+2026-11-27 20:16:47,518 ghidriff INFO     FUN_140004f90
+2026-11-27 20:16:47,523 ghidriff INFO     FUN_140006ea0
+2026-11-27 20:16:47,529 ghidriff INFO     FUN_140007540
+2026-11-27 20:16:47,536 ghidriff INFO     FUN_140021de0
+2026-11-27 20:16:47,542 ghidriff INFO     FUN_140025ad0
+2026-11-27 20:16:47,551 ghidriff INFO     FUN_140026c30
+2026-11-27 20:16:47,557 ghidriff INFO     FUN_140031be0
+2026-11-27 20:16:47,562 ghidriff INFO     FUN_140032760
+2026-11-27 20:16:47,568 ghidriff INFO     FUN_140063540
+2026-11-27 20:16:47,575 ghidriff INFO     FUN_140072e10
+2026-11-27 20:16:47,582 ghidriff INFO     FUN_14007bce0
+2026-11-27 20:16:47,589 ghidriff INFO     FUN_14008bb90
+2026-11-27 20:16:47,595 ghidriff INFO     thunk_FUN_14045fab9
+2026-11-27 20:16:47,601 ghidriff INFO     thunk_FUN_14046602a
+2026-11-27 20:16:47,607 ghidriff INFO     thunk_FUN_140473f85
+2026-11-27 20:16:47,614 ghidriff INFO     FUN_1401ecb70
+2026-11-27 20:16:47,621 ghidriff INFO     FUN_1401ed390
+2026-11-27 20:16:47,631 ghidriff INFO     FUN_1401edd30
+2026-11-27 20:16:47,644 ghidriff INFO     FUN_1401efad0
+2026-11-27 20:16:47,650 ghidriff INFO     FUN_1401f09cc
+2026-11-27 20:16:47,656 ghidriff INFO     FUN_1401f6000
+2026-11-27 20:16:47,661 ghidriff INFO     FUN_1402058f0
+2026-11-27 20:16:47,668 ghidriff INFO     FUN_140205a50
+2026-11-27 20:16:47,673 ghidriff INFO     FUN_140205be0
+2026-11-27 20:16:47,680 ghidriff INFO     FUN_14020ce60
+2026-11-27 20:16:47,686 ghidriff INFO     FUN_1402146e0
+2026-11-27 20:16:47,693 ghidriff INFO     FUN_140229470
+2026-11-27 20:16:47,700 ghidriff INFO     FUN_1402296ac
+2026-11-27 20:16:47,711 ghidriff INFO     FUN_14022ad74
+2026-11-27 20:16:47,718 ghidriff INFO     FUN_140230118
+2026-11-27 20:16:47,726 ghidriff INFO     FUN_1402362b8
+2026-11-27 20:16:47,731 ghidriff INFO     FUN_140236f84
+2026-11-27 20:16:47,737 ghidriff INFO     FUN_140238f90
+2026-11-27 20:16:47,744 ghidriff INFO     FUN_140242d00
+2026-11-27 20:16:47,750 ghidriff INFO     FUN_1402499e0
+2026-11-27 20:16:47,755 ghidriff INFO     FUN_14025bae0
+2026-11-27 20:16:47,760 ghidriff INFO     FUN_140260c20
+2026-11-27 20:16:47,766 ghidriff INFO     FUN_140263250
+2026-11-27 20:16:47,772 ghidriff INFO     FUN_140264940
+2026-11-27 20:16:47,779 ghidriff INFO     FUN_140265fe0
+2026-11-27 20:16:47,785 ghidriff INFO     FUN_140270f00
+2026-11-27 20:16:47,791 ghidriff INFO     FUN_1402900d0
+2026-11-27 20:16:47,796 ghidriff INFO     FUN_140290170
+2026-11-27 20:16:47,803 ghidriff INFO     FUN_140290740
+2026-11-27 20:16:47,809 ghidriff INFO     FUN_1402979b0
+2026-11-27 20:16:47,814 ghidriff INFO     FUN_14029bc00
+2026-11-27 20:16:47,820 ghidriff INFO     FUN_14029bdd0
+2026-11-27 20:16:47,826 ghidriff INFO     FUN_14029e2c0
+2026-11-27 20:16:47,832 ghidriff INFO     FUN_14029e820
+2026-11-27 20:16:47,838 ghidriff INFO     FUN_1402a0e90
+2026-11-27 20:16:47,844 ghidriff INFO     FUN_1402a4f00
+2026-11-27 20:16:47,850 ghidriff INFO     FUN_1402a5430
+2026-11-27 20:16:47,855 ghidriff INFO     FUN_1402a5e30
+2026-11-27 20:16:47,861 ghidriff INFO     FUN_1402a65d0
+2026-11-27 20:16:47,868 ghidriff INFO     FUN_1402a8e80
+2026-11-27 20:16:47,873 ghidriff INFO     FUN_1402ab950
+2026-11-27 20:16:47,879 ghidriff INFO     FUN_1402af7b0
+2026-11-27 20:16:47,885 ghidriff INFO     FUN_1402d59d0
+2026-11-27 20:16:47,890 ghidriff INFO     FUN_1402d5e40
+2026-11-27 20:16:47,896 ghidriff INFO     FUN_1402d6850
+2026-11-27 20:16:47,903 ghidriff INFO     FUN_1402df8c0
+2026-11-27 20:16:47,909 ghidriff INFO     FUN_140308590
+2026-11-27 20:16:47,916 ghidriff INFO     FUN_14030a0d0
+2026-11-27 20:16:47,923 ghidriff INFO     FUN_14030ec40
+2026-11-27 20:16:47,929 ghidriff INFO     FUN_14036ee80
+2026-11-27 20:16:47,936 ghidriff INFO     FUN_140371c10
+2026-11-27 20:16:47,943 ghidriff INFO     FUN_14045bdb0
+2026-11-27 20:16:47,948 ghidriff INFO     FUN_14045cb47
+2026-11-27 20:16:47,955 ghidriff INFO     FUN_14045cd6e
+2026-11-27 20:16:47,964 ghidriff INFO     FUN_14045ce58
+2026-11-27 20:16:47,970 ghidriff INFO     FUN_14045cfc0
+2026-11-27 20:16:47,975 ghidriff INFO     FUN_14045d106
+2026-11-27 20:16:47,984 ghidriff INFO     FUN_14045d5e7
+2026-11-27 20:16:47,993 ghidriff INFO     FUN_14045d777
+2026-11-27 20:16:47,999 ghidriff INFO     FUN_14045d81a
+2026-11-27 20:16:48,005 ghidriff INFO     FUN_14045e179
+2026-11-27 20:16:48,010 ghidriff INFO     FUN_14045ee97
+2026-11-27 20:16:48,016 ghidriff INFO     FUN_14045f9bc
+2026-11-27 20:16:48,023 ghidriff INFO     FUN_140460c92
+2026-11-27 20:16:48,028 ghidriff INFO     FUN_1404611ac
+2026-11-27 20:16:48,034 ghidriff INFO     FUN_140461417
+2026-11-27 20:16:48,041 ghidriff INFO     FUN_1404618a6
+2026-11-27 20:16:48,047 ghidriff INFO     FUN_140461aef
+2026-11-27 20:16:48,052 ghidriff INFO     FUN_140462206
+2026-11-27 20:16:48,060 ghidriff INFO     FUN_140462284
+2026-11-27 20:16:48,069 ghidriff INFO     FUN_1404622e8
+2026-11-27 20:16:48,077 ghidriff INFO     FUN_1404623c1
+2026-11-27 20:16:48,083 ghidriff INFO     FUN_140462436
+2026-11-27 20:16:48,089 ghidriff INFO     FUN_140462519
+2026-11-27 20:16:48,095 ghidriff INFO     FUN_140462ae9
+2026-11-27 20:16:48,101 ghidriff INFO     FUN_140462bc7
+2026-11-27 20:16:48,108 ghidriff INFO     FUN_140462dd6
+2026-11-27 20:16:48,114 ghidriff INFO     FUN_140462ebb
+2026-11-27 20:16:48,120 ghidriff INFO     FUN_140462fd4
+2026-11-27 20:16:48,126 ghidriff INFO     FUN_140463cbc
+2026-11-27 20:16:48,132 ghidriff INFO     FUN_1404656ce
+2026-11-27 20:16:48,139 ghidriff INFO     FUN_140465efc
+2026-11-27 20:16:48,145 ghidriff INFO     FUN_140466003
+2026-11-27 20:16:48,150 ghidriff INFO     FUN_1404665d1
+2026-11-27 20:16:48,157 ghidriff INFO     FUN_140466e3a
+2026-11-27 20:16:48,164 ghidriff INFO     FUN_140468919
+2026-11-27 20:16:48,171 ghidriff INFO     FUN_140468fec
+2026-11-27 20:16:48,177 ghidriff INFO     FUN_140469d9b
+2026-11-27 20:16:48,183 ghidriff INFO     FUN_14046a2aa
+2026-11-27 20:16:48,188 ghidriff INFO     FUN_14046a551
+2026-11-27 20:16:48,195 ghidriff INFO     FUN_14046a8df
+2026-11-27 20:16:48,201 ghidriff INFO     FUN_14046a9a8
+2026-11-27 20:16:48,207 ghidriff INFO     FUN_14046abcc
+2026-11-27 20:16:48,213 ghidriff INFO     FUN_14046ac15
+2026-11-27 20:16:48,222 ghidriff INFO     FUN_14046b3b7
+2026-11-27 20:16:48,229 ghidriff INFO     FUN_14046b4d7
+2026-11-27 20:16:48,238 ghidriff INFO     FUN_14046bd1e
+2026-11-27 20:16:48,245 ghidriff INFO     FUN_14046c43f
+2026-11-27 20:16:48,251 ghidriff INFO     FUN_14046cf47
+2026-11-27 20:16:48,258 ghidriff INFO     FUN_14046d459
+2026-11-27 20:16:48,266 ghidriff INFO     FUN_140470ba8
+2026-11-27 20:16:48,274 ghidriff INFO     FUN_140471727
+2026-11-27 20:16:48,280 ghidriff INFO     FUN_140473ef6
+2026-11-27 20:16:48,286 ghidriff INFO     DelayLoad_GetAdaptersInfo
+2026-11-27 20:16:48,293 ghidriff INFO     FUN_14045d87d
+2026-11-27 20:16:48,302 ghidriff INFO     FUN_14045dd56
+2026-11-27 20:16:48,310 ghidriff INFO     FUN_14045ce70
+2026-11-27 20:16:48,318 ghidriff INFO     FUN_14045d11e
+2026-11-27 20:16:48,326 ghidriff INFO     FUN_14046f492
+2026-11-27 20:16:48,332 ghidriff INFO     FUN_140469eb6
+2026-11-27 20:16:48,339 ghidriff INFO     FUN_14045cd8c
+2026-11-27 20:16:48,347 ghidriff INFO     FUN_14045c1e9
+2026-11-27 20:16:48,355 ghidriff INFO     FUN_14046dabd
+2026-11-27 20:16:48,362 ghidriff INFO     FUN_14046cc3e
+2026-11-27 20:16:48,368 ghidriff INFO     FUN_14045cb56
+2026-11-27 20:16:48,374 ghidriff INFO     FUN_14046cf56
+2026-11-27 20:16:48,380 ghidriff INFO     FUN_14045bdbf
+2026-11-27 20:16:48,386 ghidriff INFO     FUN_14046bd2c
+2026-11-27 20:16:48,393 ghidriff INFO     FUN_140465dd0
+2026-11-27 20:16:48,399 ghidriff INFO     FUN_14046b4fc
+2026-11-27 20:16:48,405 ghidriff INFO     FUN_140464ef0
+2026-11-27 20:16:48,412 ghidriff INFO     FUN_14046574b
+2026-11-27 20:16:48,418 ghidriff INFO     FUN_140472212
+2026-11-27 20:16:48,424 ghidriff INFO     FUN_140471817
+2026-11-27 20:16:48,430 ghidriff INFO     FUN_1404645e5
+2026-11-27 20:16:48,436 ghidriff INFO     FUN_140463ce4
+2026-11-27 20:16:48,442 ghidriff INFO     FUN_14046255f
+2026-11-27 20:16:48,447 ghidriff INFO     FUN_140468927
+2026-11-27 20:16:48,455 ghidriff INFO     FUN_1404690b9
+2026-11-27 20:16:48,462 ghidriff INFO     FUN_140463064
+2026-11-27 20:16:48,468 ghidriff INFO     FUN_1404618e6
+2026-11-27 20:16:48,476 ghidriff INFO     FUN_140461bb4
+2026-11-27 20:16:48,481 ghidriff INFO     FUN_140466e50
+2026-11-27 20:16:48,491 ghidriff INFO     FUN_140460942
+2026-11-27 20:16:48,497 ghidriff INFO     FUN_14045fab9
+2026-11-27 20:16:48,503 ghidriff INFO     FUN_1404665df
+2026-11-27 20:16:48,509 ghidriff INFO     FUN_14046ac24
+2026-11-27 20:16:48,514 ghidriff INFO     FUN_14046ae72
+2026-11-27 20:16:48,520 ghidriff INFO     FUN_140473f85
+2026-11-27 20:16:48,528 ghidriff INFO     FUN_14045eef7
+2026-11-27 20:16:48,533 ghidriff INFO     FUN_14046602a
+2026-11-27 20:16:48,540 ghidriff INFO     FUN_14045f40d
+2026-11-27 20:16:48,548 ghidriff INFO     FUN_14046fe6a
+2026-11-27 20:16:48,556 ghidriff INFO     FUN_14046a586
+2026-11-27 20:16:48,563 ghidriff INFO     FUN_14046a9cb
+2026-11-27 20:16:48,569 ghidriff INFO     FUN_14021ab74
+2026-11-27 20:16:48,575 ghidriff INFO     FUN_14045c707
+2026-11-27 20:16:48,580 ghidriff INFO     FUN_14045c75b
+2026-11-27 20:16:48,586 ghidriff INFO     FUN_14045ca44
+2026-11-27 20:16:48,592 ghidriff INFO     FUN_14045ccd8
+2026-11-27 20:16:48,597 ghidriff INFO     FUN_14045ce17
+2026-11-27 20:16:48,604 ghidriff INFO     FUN_14045cf97
+2026-11-27 20:16:48,610 ghidriff INFO     FUN_14045d3ed
+2026-11-27 20:16:48,615 ghidriff INFO     FUN_14045db39
+2026-11-27 20:16:48,621 ghidriff INFO     FUN_14045db6a
+2026-11-27 20:16:48,629 ghidriff INFO     FUN_14045de72
+2026-11-27 20:16:48,636 ghidriff INFO     FUN_14045df85
+2026-11-27 20:16:48,643 ghidriff INFO     FUN_14045f1d4
+2026-11-27 20:16:48,650 ghidriff INFO     FUN_14045f588
+2026-11-27 20:16:48,657 ghidriff INFO     FUN_14045f5d4
+2026-11-27 20:16:48,667 ghidriff INFO     FUN_14045f698
+2026-11-27 20:16:48,677 ghidriff INFO     FUN_14045f443
+2026-11-27 20:16:48,686 ghidriff INFO     FUN_14045f77e
+2026-11-27 20:16:48,692 ghidriff INFO     FUN_14045f391
+2026-11-27 20:16:48,698 ghidriff INFO     FUN_14045ff01
+2026-11-27 20:16:48,704 ghidriff INFO     FUN_14046085f
+2026-11-27 20:16:48,711 ghidriff INFO     FUN_14045fd96
+2026-11-27 20:16:48,717 ghidriff INFO     FUN_14045fbe3
+2026-11-27 20:16:48,725 ghidriff INFO     FUN_14045fe28
+2026-11-27 20:16:48,731 ghidriff INFO     FUN_14045fc8a
+2026-11-27 20:16:48,736 ghidriff INFO     FUN_140460a0c
+2026-11-27 20:16:48,742 ghidriff INFO     FUN_140460c44
+2026-11-27 20:16:48,748 ghidriff INFO     FUN_140460d78
+2026-11-27 20:16:48,757 ghidriff INFO     FUN_14046102a
+2026-11-27 20:16:48,767 ghidriff INFO     FUN_140460d05
+2026-11-27 20:16:48,776 ghidriff INFO     FUN_140461a61
+2026-11-27 20:16:48,781 ghidriff INFO     FUN_140461d11
+2026-11-27 20:16:48,787 ghidriff INFO     FUN_140461c1a
+2026-11-27 20:16:48,794 ghidriff INFO     FUN_140461b15
+2026-11-27 20:16:48,801 ghidriff INFO     FUN_140461b4f
+2026-11-27 20:16:48,806 ghidriff INFO     FUN_1404627df
+2026-11-27 20:16:48,814 ghidriff INFO     FUN_140462a68
+2026-11-27 20:16:48,822 ghidriff INFO     FUN_1404625f4
+2026-11-27 20:16:48,832 ghidriff INFO     FUN_140463ac4
+2026-11-27 20:16:48,840 ghidriff INFO     FUN_140463c85
+2026-11-27 20:16:48,850 ghidriff INFO     FUN_1404634f5
+2026-11-27 20:16:48,856 ghidriff INFO     FUN_14046397a
+2026-11-27 20:16:48,862 ghidriff INFO     FUN_1404642b1
+2026-11-27 20:16:48,868 ghidriff INFO     FUN_14046461a
+2026-11-27 20:16:48,875 ghidriff INFO     FUN_140464dc5
+2026-11-27 20:16:48,880 ghidriff INFO     FUN_14046522d
+2026-11-27 20:16:48,886 ghidriff INFO     FUN_140465165
+2026-11-27 20:16:48,891 ghidriff INFO     FUN_140464f62
+2026-11-27 20:16:48,897 ghidriff INFO     FUN_140464e7c
+2026-11-27 20:16:48,903 ghidriff INFO     FUN_140465d6a
+2026-11-27 20:16:48,910 ghidriff INFO     FUN_1404658b8
+2026-11-27 20:16:48,918 ghidriff INFO     FUN_140465eed
+2026-11-27 20:16:48,926 ghidriff INFO     FUN_1404662bf
+2026-11-27 20:16:48,933 ghidriff INFO     FUN_1404660f7
+2026-11-27 20:16:48,941 ghidriff INFO     FUN_140466d8d
+2026-11-27 20:16:48,948 ghidriff INFO     FUN_14046795a
+2026-11-27 20:16:48,955 ghidriff INFO     FUN_140468a76
+2026-11-27 20:16:48,963 ghidriff INFO     FUN_1404691ec
+2026-11-27 20:16:48,969 ghidriff INFO     FUN_140469806
+2026-11-27 20:16:48,976 ghidriff INFO     FUN_140469123
+2026-11-27 20:16:48,986 ghidriff INFO     FUN_140469cda
+2026-11-27 20:16:48,997 ghidriff INFO     FUN_14046935f
+2026-11-27 20:16:49,005 ghidriff INFO     FUN_140469a05
+2026-11-27 20:16:49,011 ghidriff INFO     FUN_140469ae3
+2026-11-27 20:16:49,017 ghidriff INFO     FUN_14046a20b
+2026-11-27 20:16:49,022 ghidriff INFO     FUN_14046a5cc
+2026-11-27 20:16:49,029 ghidriff INFO     FUN_14046aabc
+2026-11-27 20:16:49,036 ghidriff INFO     FUN_14046b041
+2026-11-27 20:16:49,043 ghidriff INFO     FUN_14046b2c2
+2026-11-27 20:16:49,049 ghidriff INFO     FUN_14046b698
+2026-11-27 20:16:49,055 ghidriff INFO     FUN_14046b5e9
+2026-11-27 20:16:49,064 ghidriff INFO     FUN_14046b751
+2026-11-27 20:16:49,074 ghidriff INFO     FUN_14046be93
+2026-11-27 20:16:49,083 ghidriff INFO     FUN_14046cd32
+2026-11-27 20:16:49,092 ghidriff INFO     FUN_14046cff6
+2026-11-27 20:16:49,101 ghidriff INFO     FUN_14046de88
+2026-11-27 20:16:49,109 ghidriff INFO     FUN_14046e0ee
+2026-11-27 20:16:49,115 ghidriff INFO     FUN_14046f1f0
+2026-11-27 20:16:49,121 ghidriff INFO     FUN_14046ea07
+2026-11-27 20:16:49,127 ghidriff INFO     FUN_14046f14d
+2026-11-27 20:16:49,135 ghidriff INFO     FUN_14046ef54
+2026-11-27 20:16:49,140 ghidriff INFO     FUN_14046f23b
+2026-11-27 20:16:49,146 ghidriff INFO     FUN_14046f062
+2026-11-27 20:16:49,151 ghidriff INFO     FUN_14046efb7
+2026-11-27 20:16:49,157 ghidriff INFO     FUN_14046e744
+2026-11-27 20:16:49,165 ghidriff INFO     FUN_14046f398
+2026-11-27 20:16:49,174 ghidriff INFO     FUN_14046fa90
+2026-11-27 20:16:49,182 ghidriff INFO     FUN_14046fd1e
+2026-11-27 20:16:49,189 ghidriff INFO     FUN_140470957
+2026-11-27 20:16:49,196 ghidriff INFO     FUN_14047050b
+2026-11-27 20:16:49,206 ghidriff INFO     FUN_14046ff68
+2026-11-27 20:16:49,214 ghidriff INFO     FUN_140471bfd
+2026-11-27 20:16:49,222 ghidriff INFO     FUN_140471f6e
+2026-11-27 20:16:49,230 ghidriff INFO     FUN_1404719c4
+2026-11-27 20:16:49,240 ghidriff INFO     FUN_140471a32
+2026-11-27 20:16:49,246 ghidriff INFO     FUN_14047230b
+2026-11-27 20:16:49,252 ghidriff INFO     FUN_140473090
+2026-11-27 20:16:49,258 ghidriff INFO     FUN_14047263d
+2026-11-27 20:16:49,264 ghidriff INFO     FUN_140473d1d
+2026-11-27 20:16:49,273 ghidriff INFO     FUN_1404723ab
+2026-11-27 20:16:49,280 ghidriff INFO     FUN_1404737ac
+2026-11-27 20:16:49,288 ghidriff INFO     FUN_140472fc4
+2026-11-27 20:16:49,295 ghidriff INFO     FUN_140472c2f
+2026-11-27 20:16:49,302 ghidriff INFO     FUN_1404739bb
+2026-11-27 20:16:49,312 ghidriff INFO     FUN_14047271a
+2026-11-27 20:16:49,321 ghidriff INFO     FUN_140473514
+2026-11-27 20:16:49,328 ghidriff INFO     FUN_14047201f
+2026-11-27 20:16:49,334 ghidriff INFO     FUN_1404720e7
+2026-11-27 20:16:49,341 ghidriff INFO     FUN_14047216d
+2026-11-27 20:16:49,348 ghidriff INFO     FUN_140472146
+2026-11-27 20:16:49,356 ghidriff INFO     FUN_1404721bd
+2026-11-27 20:16:49,364 ghidriff INFO     FUN_140474ce0
+2026-11-27 20:16:49,373 ghidriff INFO     FUN_140474a24
+2026-11-27 20:16:49,380 ghidriff INFO     FUN_140474861
+2026-11-27 20:16:49,388 ghidriff INFO     FUN_140474e35
+2026-11-27 20:16:49,396 ghidriff INFO     FUN_1404746c4
+2026-11-27 20:16:49,402 ghidriff INFO     FUN_14045be65
+2026-11-27 20:16:49,408 ghidriff INFO     FUN_14045cfae
+2026-11-27 20:16:49,415 ghidriff INFO     FUN_14045d46c
+2026-11-27 20:16:49,420 ghidriff INFO     FUN_14045f9d9
+2026-11-27 20:16:49,426 ghidriff INFO     FUN_140460c04
+2026-11-27 20:16:49,433 ghidriff INFO     FUN_140462719
+2026-11-27 20:16:49,441 ghidriff INFO     FUN_1404628ef
+2026-11-27 20:16:49,447 ghidriff INFO     FUN_1404626e9
+2026-11-27 20:16:49,454 ghidriff INFO     FUN_140463be0
+2026-11-27 20:16:49,460 ghidriff INFO     FUN_14046355c
+2026-11-27 20:16:49,465 ghidriff INFO     FUN_140463c97
+2026-11-27 20:16:49,473 ghidriff INFO     FUN_140465d13
+2026-11-27 20:16:49,479 ghidriff INFO     FUN_140465a8d
+2026-11-27 20:16:49,485 ghidriff INFO     FUN_14046587f
+2026-11-27 20:16:49,492 ghidriff INFO     FUN_1404657ec
+2026-11-27 20:16:49,498 ghidriff INFO     FUN_14046636f
+2026-11-27 20:16:49,504 ghidriff INFO     FUN_140466444
+2026-11-27 20:16:49,513 ghidriff INFO     FUN_14046656e
+2026-11-27 20:16:49,520 ghidriff INFO     FUN_140467a9d
+2026-11-27 20:16:49,527 ghidriff INFO     FUN_140467a26
+2026-11-27 20:16:49,533 ghidriff INFO     FUN_140468521
+2026-11-27 20:16:49,540 ghidriff INFO     FUN_140468395
+2026-11-27 20:16:49,547 ghidriff INFO     FUN_140468e07
+2026-11-27 20:16:49,555 ghidriff INFO     FUN_140468b41
+2026-11-27 20:16:49,563 ghidriff INFO     FUN_14046a76b
+2026-11-27 20:16:49,573 ghidriff INFO     FUN_14046b112
+2026-11-27 20:16:49,583 ghidriff INFO     FUN_14046c003
+2026-11-27 20:16:49,593 ghidriff INFO     FUN_14046bfba
+2026-11-27 20:16:49,601 ghidriff INFO     FUN_14046e97d
+2026-11-27 20:16:49,610 ghidriff INFO     FUN_14046ebb4
+2026-11-27 20:16:49,619 ghidriff INFO     FUN_14046ddeb
+2026-11-27 20:16:49,626 ghidriff INFO     FUN_14046d990
+2026-11-27 20:16:49,632 ghidriff INFO     FUN_14046fc9f
+2026-11-27 20:16:49,639 ghidriff INFO     FUN_140470984
+2026-11-27 20:16:49,645 ghidriff INFO     FUN_14047323a
+2026-11-27 20:16:49,651 ghidriff INFO     FUN_140473424
+2026-11-27 20:16:49,658 ghidriff INFO     FUN_140473b86
+2026-11-27 20:16:49,665 ghidriff INFO     FUN_1404727ab
+2026-11-27 20:16:49,672 ghidriff INFO     FUN_140472a9c
+2026-11-27 20:16:49,677 ghidriff INFO     FUN_140474bd3
+2026-11-27 20:16:49,683 ghidriff INFO     FUN_140474b78
+2026-11-27 20:16:49,689 ghidriff INFO     FUN_1404748bb
+2026-11-27 20:16:49,696 ghidriff INFO     FUN_14045befc
+2026-11-27 20:16:49,702 ghidriff INFO     FUN_14045cf19
+2026-11-27 20:16:49,708 ghidriff INFO     FUN_140465817
+2026-11-27 20:16:49,715 ghidriff INFO     FUN_140463147
+2026-11-27 20:16:49,721 ghidriff INFO     FUN_140463375
+2026-11-27 20:16:49,727 ghidriff INFO     FUN_140299270
+2026-11-27 20:16:49,735 ghidriff INFO     
+Matching functions...
+2026-11-27 20:16:49,743 ghidriff INFO     FullName + Paramcount FUN_140003430 FUN_140003430
+2026-11-27 20:16:49,751 ghidriff INFO     FullName + Paramcount FUN_140270f00 FUN_140270f00
+2026-11-27 20:16:50,373 ghidriff INFO     Deleted func found: FUN_1400045b0
+2026-11-27 20:16:50,381 ghidriff INFO     Deleted func found: (149, 3, 557, 0, '18b4b8da21fb114da3a4ce4db531edb1766bcece584c0df4248a2cb0a1bb84b3')
+2026-11-27 20:16:50,407 ghidriff INFO     Deleted func found: FUN_1400047e0
+2026-11-27 20:16:50,413 ghidriff INFO     Deleted func found: (468, 5, 1891, 0, '84ce0ef5ab7b1c1ac87b8eb96a04eb2d696fecb4cefd0cedf34aa7eb8117e4c8')
+2026-11-27 20:16:50,448 ghidriff INFO     Deleted func found: FUN_140004f50
+2026-11-27 20:16:50,455 ghidriff INFO     Deleted func found: (1276, 4, 4387, 0, '9caff637fa13a138f3385df96b8d9a494b3702374c8dbf14eadb4be66632bee6')
+2026-11-27 20:16:50,484 ghidriff INFO     Deleted func found: FUN_140006e40
+2026-11-27 20:16:50,492 ghidriff INFO     Deleted func found: (459, 7, 1692, 0, 'e673de158a83022e078fe81d671bfa3b16f806205ad49b6cef955a8604837f96')
+2026-11-27 20:16:50,516 ghidriff INFO     Deleted func found: FUN_1400074e0
+2026-11-27 20:16:50,522 ghidriff INFO     Deleted func found: (633, 5, 2414, 0, 'f10a4393f053eb609cdb06ec87472d2f78bd928c50a4d0b9fce021b34d805001')
+2026-11-27 20:16:50,578 ghidriff INFO     Deleted func found: FUN_140021d80
+2026-11-27 20:16:50,584 ghidriff INFO     Deleted func found: (3153, 2, 13121, 0, 'b3c951df85ddf3bf68a98d1e13cc1cfaa5aa6f07528fcb7df868aa2ccf2c7e42')
+2026-11-27 20:16:50,608 ghidriff INFO     Deleted func found: FUN_140025a60
+2026-11-27 20:16:50,615 ghidriff INFO     Deleted func found: (795, 2, 3187, 0, '2ebaeb7c1058cfe408ea3b92b23e9c76a2f0a11fb14b56f206c16affa96edbc8')
+2026-11-27 20:16:50,625 ghidriff INFO     MnemonicOrdered:Hash match FUN_140026bb0 FUN_140026c30
+2026-11-27 20:16:50,651 ghidriff INFO     Deleted func found: FUN_140031b60
+2026-11-27 20:16:50,657 ghidriff INFO     Deleted func found: (365, 7, 1302, 0, 'fe3eacd40c09d9c6b840a1946a48d546f617d66310b7d4f20546e8ceb48e6a72')
+2026-11-27 20:16:50,683 ghidriff INFO     Deleted func found: FUN_1400326e0
+2026-11-27 20:16:50,690 ghidriff INFO     Deleted func found: (286, 13, 1165, 0, 'b0ce927ab8a8508c94f23846d1d15197d85cd92952e618a6088a00eb41fb80bb')
+2026-11-27 20:16:50,718 ghidriff INFO     Deleted func found: FUN_14003a1f0
+2026-11-27 20:16:50,725 ghidriff INFO     Deleted func found: (454, 5, 1605, 0, 'e18b4997cc2cfa9df33b9d719055ecc03acc739cb8da1c28f95e699225e636c8')
+2026-11-27 20:16:50,757 ghidriff INFO     Deleted func found: FUN_1400634b0
+2026-11-27 20:16:50,764 ghidriff INFO     Deleted func found: (1632, 2, 8830, 0, '34c4415b317563b0da5607af1ec38fb1e29f4df11b1c204d168a02704cf77f15')
+2026-11-27 20:16:50,785 ghidriff INFO     Deleted func found: FUN_140072d70
+2026-11-27 20:16:50,792 ghidriff INFO     Deleted func found: (48, 5, 181, 0, '5455e42dbec05668f9b702ca4d8c43f75bd095d366ac5a107e0b7a52bbc57ae0')
+2026-11-27 20:16:50,814 ghidriff INFO     Deleted func found: FUN_14007bc50
+2026-11-27 20:16:50,820 ghidriff INFO     Deleted func found: (321, 3, 1213, 0, 'f9b7a64b12c827a6054351633c615fc168729839e9316e5cc8459aa1ed4f4b68')
+2026-11-27 20:16:50,844 ghidriff INFO     Deleted func found: FUN_14008bb10
+2026-11-27 20:16:50,850 ghidriff INFO     Deleted func found: (448, 2, 1776, 0, 'e12e63fe93192f39061421c6d9c492c64662a7a79c710f9408f07ea54933fb0a')
+2026-11-27 20:16:50,856 ghidriff INFO     MnemonicOrdered:Hash match thunk_FUN_14045c255 thunk_FUN_14045fab9
+2026-11-27 20:16:50,863 ghidriff INFO     MnemonicOrdered:Hash match thunk_FUN_14045f1a5 thunk_FUN_14046602a
+2026-11-27 20:16:50,870 ghidriff INFO     MnemonicOrdered:Hash match thunk_FUN_14046f6c0 thunk_FUN_140473f85
+2026-11-27 20:16:50,889 ghidriff INFO     Deleted func found: thunk_FUN_1404701bc
+2026-11-27 20:16:50,895 ghidriff INFO     Deleted func found: (0, 4, 175, 0, '')
+2026-11-27 20:16:50,915 ghidriff INFO     Deleted func found: thunk_FUN_1404720c7
+2026-11-27 20:16:50,921 ghidriff INFO     Deleted func found: (0, 2, 186, 0, '')
+2026-11-27 20:16:50,944 ghidriff INFO     Deleted func found: FUN_1401ecaf0
+2026-11-27 20:16:50,950 ghidriff INFO     Deleted func found: (472, 2, 2074, 0, '05f216d679327a3dde471ddbba5ea24abbeb0bda5aee7c74ca123fe035298795')
+2026-11-27 20:16:50,983 ghidriff INFO     Deleted func found: FUN_1401ed310
+2026-11-27 20:16:50,989 ghidriff INFO     Deleted func found: (550, 2, 2449, 0, '584fd916454db61442336553d35ad6b0132e8fc3e083baf8fcee14f72d42a7d6')
+2026-11-27 20:16:51,017 ghidriff INFO     Deleted func found: FUN_1401edcb0
+2026-11-27 20:16:51,024 ghidriff INFO     Deleted func found: (760, 2, 3489, 0, '29deaf13d16b6811d74a1cab5dba633c7f3e718a7a306ae325d2cfb264cf1de0')
+2026-11-27 20:16:51,061 ghidriff INFO     Deleted func found: FUN_1401efa40
+2026-11-27 20:16:51,067 ghidriff INFO     Deleted func found: (820, 8, 3834, 0, '7618bfd0e27f6c7aadc3ac1b65cf756b2779b4be25dd7ddf0b60af58e67c2f80')
+2026-11-27 20:16:51,096 ghidriff INFO     Deleted func found: FUN_1401f093c
+2026-11-27 20:16:51,102 ghidriff INFO     Deleted func found: (816, 6, 3768, 0, 'ab374157fa86e18f070995ce0d8e67638af8c2e2de6a33ceb94af69af5430276')
+2026-11-27 20:16:51,129 ghidriff INFO     Deleted func found: FUN_1401f5f70
+2026-11-27 20:16:51,140 ghidriff INFO     Deleted func found: (52, 3, 183, 0, 'f61ae5cc4078bc2036a2504c0379819f268ce6eff475e305c5c1410dfc8e17b7')
+2026-11-27 20:16:51,161 ghidriff INFO     Deleted func found: FUN_140205850
+2026-11-27 20:16:51,167 ghidriff INFO     Deleted func found: (90, 1, 329, 0, '6f620ca3c12f883b6e24e2ee83040348839faaba78b1806b95cc19adee1039b2')
+2026-11-27 20:16:51,189 ghidriff INFO     Deleted func found: FUN_1402059a0
+2026-11-27 20:16:51,196 ghidriff INFO     Deleted func found: (103, 1, 372, 0, 'd0834c7985f98a28d2794d1038ebebc6dcac6396c53ef295e0a70f686d5f5038')
+2026-11-27 20:16:51,218 ghidriff INFO     Deleted func found: FUN_140205b20
+2026-11-27 20:16:51,225 ghidriff INFO     Deleted func found: (106, 1, 397, 0, 'cf237c03cee3dfd8945bec9f10445fec87b30ad2236a7264a5a4ff7c13847cf4')
+2026-11-27 20:16:51,246 ghidriff INFO     Deleted func found: FUN_14020cd80
+2026-11-27 20:16:51,252 ghidriff INFO     Deleted func found: (224, 2, 956, 0, 'f197de89680006cbef8497c13dbcf4a86fb8872d8f2ed3c878740d4218a06f82')
+2026-11-27 20:16:51,279 ghidriff INFO     Deleted func found: FUN_140214610
+2026-11-27 20:16:51,286 ghidriff INFO     Deleted func found: (297, 2, 1279, 0, '5216b2105ee91d5152ed8b7db21f4ad538c4a4e905fbe4737bed3d24ca0815ea')
+2026-11-27 20:16:51,295 ghidriff INFO     MnemonicOrdered:Hash match FUN_1402293b0 FUN_140229470
+2026-11-27 20:16:51,307 ghidriff INFO     MnemonicOrdered:Hash match FUN_1402295ec FUN_1402296ac
+2026-11-27 20:16:51,328 ghidriff INFO     Deleted func found: FUN_14022acb8
+2026-11-27 20:16:51,335 ghidriff INFO     Deleted func found: (51, 3, 218, 0, '63add64276a70a76dfe021f1d70c65eb3d224377c4a3dce448e291b99dd6d197')
+2026-11-27 20:16:51,357 ghidriff INFO     Deleted func found: FUN_14023003c
+2026-11-27 20:16:51,363 ghidriff INFO     Deleted func found: (237, 2, 899, 0, '8aa29ce0f416d51048909c9ea0a1ac4a006c9a7ca0d5dbe0a24a96ddf2ac9f96')
+2026-11-27 20:16:51,384 ghidriff INFO     Deleted func found: FUN_1402361d8
+2026-11-27 20:16:51,390 ghidriff INFO     Deleted func found: (106, 3, 363, 0, '756f14e8cc3c68bda2551dc81a3a4fc0ee8289fc3c42b50c1e76cda601de6d70')
+2026-11-27 20:16:51,410 ghidriff INFO     Deleted func found: FUN_140236ea8
+2026-11-27 20:16:51,416 ghidriff INFO     Deleted func found: (171, 2, 553, 0, '13cf3024b4a936118cb6f4bacc7327e5715917e3fd3551bf6674d76aa922a462')
+2026-11-27 20:16:51,439 ghidriff INFO     Deleted func found: FUN_140238e80
+2026-11-27 20:16:51,445 ghidriff INFO     Deleted func found: (306, 2, 1135, 0, 'e33743d0e256f24fdeb65c65be1df5269e77ff4a93910cff7382189e79e25da7')
+2026-11-27 20:16:51,475 ghidriff INFO     Deleted func found: FUN_140242c20
+2026-11-27 20:16:51,481 ghidriff INFO     Deleted func found: (1228, 2, 6010, 0, 'c72b4c05a531179d8caa65181196307e76b9734b5fa4e7cdf4791b6d955b3209')
+2026-11-27 20:16:51,504 ghidriff INFO     Deleted func found: FUN_14025ba50
+2026-11-27 20:16:51,510 ghidriff INFO     Deleted func found: (89, 4, 431, 0, '5131998b3b780549b16c39022d06af973b91028ccc7fae47a66453982e9678a1')
+2026-11-27 20:16:51,534 ghidriff INFO     Deleted func found: FUN_140260ba0
+2026-11-27 20:16:51,540 ghidriff INFO     Deleted func found: (533, 2, 2003, 0, '94dcf52bea0ad90ce800badf63580e1b8114a6b2e384796e4c46d64479beccda')
+2026-11-27 20:16:51,559 ghidriff INFO     Deleted func found: FUN_140264910
+2026-11-27 20:16:51,564 ghidriff INFO     Deleted func found: (106, 3, 404, 0, 'e3fafbef742943ce004d7faa389612846f2c3d033eeed03f9713e6b566a5bc8e')
+2026-11-27 20:16:51,601 ghidriff INFO     Deleted func found: FUN_140265fd0
+2026-11-27 20:16:51,607 ghidriff INFO     Deleted func found: (2211, 4, 7415, 0, '54e52d95e6d28ab057599a9f42c3ca81e7b9f90ca939dbcd4b565a94942317dd')
+2026-11-27 20:16:51,628 ghidriff INFO     Deleted func found: FUN_140296cc0
+2026-11-27 20:16:51,636 ghidriff INFO     Deleted func found: (148, 2, 574, 0, '88d3d948294bc694e2005e5ec71c4722e0dc072e99f85814b0602e072d2a8afb')
+2026-11-27 20:16:51,656 ghidriff INFO     Deleted func found: FUN_14029af00
+2026-11-27 20:16:51,662 ghidriff INFO     Deleted func found: (117, 2, 447, 0, '44e219c501ca686a9fcceeae0cbf5b5bf55cd15cd7476b3a8a6935fa77cbb470')
+2026-11-27 20:16:51,685 ghidriff INFO     Deleted func found: FUN_14029b0d0
+2026-11-27 20:16:51,693 ghidriff INFO     Deleted func found: (591, 3, 2335, 0, 'dc32e5a68e61f1fa9646cc935f161826bf9aa4afdea1d831901a18f4ac121d5b')
+2026-11-27 20:16:51,718 ghidriff INFO     Deleted func found: FUN_14029d5c0
+2026-11-27 20:16:51,728 ghidriff INFO     Deleted func found: (179, 2, 702, 0, '3fd24b1ff329561fa2f6a75cee508521d2f613e361a36ea8b280d674f52e700e')
+2026-11-27 20:16:51,753 ghidriff INFO     Deleted func found: FUN_14029db30
+2026-11-27 20:16:51,760 ghidriff INFO     Deleted func found: (323, 2, 1277, 0, 'da10e5cc1200ddf1f7512ccf6ad62ce93b76c2cee2610a8e7f49962c9a9dbf1d')
+2026-11-27 20:16:51,786 ghidriff INFO     Deleted func found: FUN_1402a01b0
+2026-11-27 20:16:51,793 ghidriff INFO     Deleted func found: (382, 2, 1566, 0, 'de284a1d594430f3d191d3bad719118bfd9b4f5ac1bdcf1a144767f427ea62f8')
+2026-11-27 20:16:51,813 ghidriff INFO     Deleted func found: FUN_1402a4230
+2026-11-27 20:16:51,819 ghidriff INFO     Deleted func found: (155, 2, 564, 0, '3162eaeea0439a6f671bc6fb43da59af6472f3c8a85f5018caeab51e10adac64')
+2026-11-27 20:16:51,843 ghidriff INFO     Deleted func found: FUN_1402a4750
+2026-11-27 20:16:51,849 ghidriff INFO     Deleted func found: (483, 2, 1997, 0, 'e0d9fee4853d9e53c38a3ae0bb8296ce35e03a82e15d38fe7de6825bc71c29cb')
+2026-11-27 20:16:51,872 ghidriff INFO     Deleted func found: FUN_1402a5160
+2026-11-27 20:16:51,879 ghidriff INFO     Deleted func found: (473, 2, 1957, 0, '03bed97a76d3a59030408f776876e34adb496cd8559cb40a63e6f63ac20eaa79')
+2026-11-27 20:16:51,903 ghidriff INFO     Deleted func found: FUN_1402a5910
+2026-11-27 20:16:51,909 ghidriff INFO     Deleted func found: (466, 2, 1925, 0, '0ffe080622bf513465a160c45bdc752ce5a2404b0df4066ea9c71f01ae83724e')
+2026-11-27 20:16:51,938 ghidriff INFO     Deleted func found: FUN_1402a81d0
+2026-11-27 20:16:51,944 ghidriff INFO     Deleted func found: (862, 2, 3840, 0, '374aa5a82b9e1a3ddec30d6e476cc15b75352f901784518c7ca24c77a0eb3e8d')
+2026-11-27 20:16:51,966 ghidriff INFO     Deleted func found: FUN_1402aaca0
+2026-11-27 20:16:51,974 ghidriff INFO     Deleted func found: (294, 8, 1002, 0, 'f73a133e8ff1c723c4c20b3c75e7822b71a026cd0a5170212b5d1355904c798b')
+2026-11-27 20:16:51,993 ghidriff INFO     Deleted func found: FUN_1402aeb40
+2026-11-27 20:16:51,999 ghidriff INFO     Deleted func found: (74, 5, 421, 0, '2674aca0608081fe212860150e246facc24b8e158e4921cace3f3b575c533fcb')
+2026-11-27 20:16:52,024 ghidriff INFO     Deleted func found: FUN_1402d4d10
+2026-11-27 20:16:52,032 ghidriff INFO     Deleted func found: (63, 16, 215, 0, '2c545b027238c275fa69477d1ed3e982dcfeb1549cabb6944286e70ab0c9427d')
+2026-11-27 20:16:52,053 ghidriff INFO     Deleted func found: FUN_1402d5190
+2026-11-27 20:16:52,059 ghidriff INFO     Deleted func found: (72, 2, 274, 0, '7dda00b84c5756230d4ae1cb8be002d9f55f6407a2a74aabe3b1be51ec462660')
+2026-11-27 20:16:52,094 ghidriff INFO     Deleted func found: FUN_1402d5ba0
+2026-11-27 20:16:52,100 ghidriff INFO     Deleted func found: (746, 3, 3084, 0, '53cd3df7b360b498c292c5907296b4f9ea3580d712fb8ae4ca56825a31c84895')
+2026-11-27 20:16:52,123 ghidriff INFO     Deleted func found: FUN_1402dec10
+2026-11-27 20:16:52,129 ghidriff INFO     Deleted func found: (335, 3, 1513, 0, '8aa9c23f0108b56ec20217d871d0c951031f30f69b4237b0118ebcaab7ebd2e4')
+2026-11-27 20:16:52,153 ghidriff INFO     Deleted func found: FUN_1403078e0
+2026-11-27 20:16:52,159 ghidriff INFO     Deleted func found: (237, 2, 1217, 0, '697f80e0bbfed15f5692c3b287f86cc7486b2bc066ca8b03f2805677930feab4')
+2026-11-27 20:16:52,188 ghidriff INFO     Deleted func found: FUN_140309430
+2026-11-27 20:16:52,196 ghidriff INFO     Deleted func found: (209, 2, 953, 0, 'b8b3bd6a93fe730bea2760c2554b37a1d88ec3adc847c629a8272ba10ea757c0')
+2026-11-27 20:16:52,220 ghidriff INFO     Deleted func found: FUN_14030dfa0
+2026-11-27 20:16:52,228 ghidriff INFO     Deleted func found: (156, 5, 530, 0, '7e5a54621ddbaabbe39896b0db0ea4f3407527faf60a15ac3868a52b68591bd4')
+2026-11-27 20:16:52,251 ghidriff INFO     Deleted func found: FUN_14036ce80
+2026-11-27 20:16:52,259 ghidriff INFO     Deleted func found: (93, 2, 284, 0, '38b1c3488eb579d5060f495c49c40e16926340db006bcf0cbb5736947f6f1b3e')
+2026-11-27 20:16:52,289 ghidriff INFO     Deleted func found: FUN_14036fc10
+2026-11-27 20:16:52,297 ghidriff INFO     Deleted func found: (370, 2, 1228, 0, 'a6ac9b0eef64bdf3062cb7760a125855afe010812778f0db6310880a524d710f')
+2026-11-27 20:16:52,315 ghidriff INFO     Deleted func found: FUN_140459dae
+2026-11-27 20:16:52,321 ghidriff INFO     Deleted func found: (6, 1, 26, 0, '6f8785f8a745aa20e3ec01c2753e0a968a23fc467f274482379dc2e54a721b96')
+2026-11-27 20:16:52,341 ghidriff INFO     Deleted func found: FUN_14045ab20
+2026-11-27 20:16:52,347 ghidriff INFO     Deleted func found: (145, 3, 575, 0, '2485fd80e7dba64b71a4106dd31ad212628cc5d82e7589b9eb7c44ea427e461d')
+2026-11-27 20:16:52,367 ghidriff INFO     Deleted func found: FUN_14045ad61
+2026-11-27 20:16:52,374 ghidriff INFO     Deleted func found: (56, 3, 223, 0, '3dbcfda60e145ff842f46fd2066101314902de9c935f262d2e616d43c5102e83')
+2026-11-27 20:16:52,394 ghidriff INFO     Deleted func found: FUN_14045ae42
+2026-11-27 20:16:52,400 ghidriff INFO     Deleted func found: (78, 3, 347, 0, 'bf1b0a6ed54a5b14e9bb0c300a562e951a5d821ec229addb1cc490e68c5ecf27')
+2026-11-27 20:16:52,420 ghidriff INFO     Deleted func found: FUN_14045af9f
+2026-11-27 20:16:52,426 ghidriff INFO     Deleted func found: (75, 3, 314, 0, '6860e6a8aa7cd6a299ca0e7f27dce38e7799e1442281779dcb39d3b0ba903535')
+2026-11-27 20:16:52,445 ghidriff INFO     Deleted func found: FUN_14045b0d9
+2026-11-27 20:16:52,456 ghidriff INFO     Deleted func found: (17, 1, 78, 0, 'a22fa74a298a40e990dad1d48d4b07b236e4bbd57a493c1ab49e11948fcf30d9')
+2026-11-27 20:16:52,481 ghidriff INFO     Deleted func found: FUN_14045b5cc
+2026-11-27 20:16:52,488 ghidriff INFO     Deleted func found: (90, 3, 377, 0, 'd38475dea48300f820135ee96c6bc29e673da6fba280901a564119bedf4fc352')
+2026-11-27 20:16:52,511 ghidriff INFO     Deleted func found: FUN_14045b749
+2026-11-27 20:16:52,517 ghidriff INFO     Deleted func found: (42, 3, 177, 0, '7fe6d330f809aa08b5777b5dbba28e69752ac46675985aa04e8a3dc419f6bd70')
+2026-11-27 20:16:52,537 ghidriff INFO     Deleted func found: FUN_14045c10a
+2026-11-27 20:16:52,545 ghidriff INFO     Deleted func found: (4, 1, 17, 0, '5e96f9aa880c9a6e97a46b55551bc67de86b2990260986a94af1cd4efadb6bb9')
+2026-11-27 20:16:52,565 ghidriff INFO     Deleted func found: FUN_14045d384
+2026-11-27 20:16:52,572 ghidriff INFO     Deleted func found: (15, 1, 80, 0, 'e1a33a668dc053dea8e8fd6905774efadd73fa949dbd4ae0d56cac4475061095')
+2026-11-27 20:16:52,600 ghidriff INFO     Deleted func found: FUN_14045d9ad
+2026-11-27 20:16:52,606 ghidriff INFO     Deleted func found: (857, 4, 3899, 0, '14389214baceacd0d408988c85132edf0dac99026d71847be299093a138defdd')
+2026-11-27 20:16:52,628 ghidriff INFO     Deleted func found: FUN_14045e927
+2026-11-27 20:16:52,634 ghidriff INFO     Deleted func found: (195, 5, 857, 0, 'a5325409e09b87075523416f5eb63883263278e5034012bbb1064f335f1f9555')
+2026-11-27 20:16:52,655 ghidriff INFO     Deleted func found: FUN_14045ec80
+2026-11-27 20:16:52,662 ghidriff INFO     Deleted func found: (5, 1, 25, 0, 'df46444e3c58b36c03ef7123b35c8a7322e2d9932f2e774db9b2d9f5944c37dc')
+2026-11-27 20:16:52,681 ghidriff INFO     Deleted func found: FUN_14045f17a
+2026-11-27 20:16:52,687 ghidriff INFO     Deleted func found: (9, 1, 31, 0, '810e826b5850f3ea3cdb80498b29872955f2e08cd01f17ec959f26f2baa8f3b6')
+2026-11-27 20:16:52,707 ghidriff INFO     Deleted func found: FUN_14045f3c7
+2026-11-27 20:16:52,714 ghidriff INFO     Deleted func found: (5, 1, 27, 0, '4c4bffa23dd38821373af1bda98047bf070f1346bd97cc1884c04281df1a5c9b')
+2026-11-27 20:16:52,735 ghidriff INFO     Deleted func found: FUN_14045f870
+2026-11-27 20:16:52,742 ghidriff INFO     Deleted func found: (142, 4, 614, 0, '9da57b46f1be3e13ec6a894fba4e92ab63b1dfc59dc74815f7f3fd348ba9590a')
+2026-11-27 20:16:52,767 ghidriff INFO     Deleted func found: FUN_14045fad6
+2026-11-27 20:16:52,774 ghidriff INFO     Deleted func found: (439, 7, 1942, 0, 'd8d05f8d4ab9113df7ff9fafd6fc16c7f1defacf02e7d178d7739c9fca68f8fc')
+2026-11-27 20:16:52,794 ghidriff INFO     Deleted func found: FUN_140460274
+2026-11-27 20:16:52,801 ghidriff INFO     Deleted func found: (30, 3, 119, 0, '194ed22da074140cd5c010d186f9e1aa2d50ea1fa051cf02849a9de88fc37274')
+2026-11-27 20:16:52,821 ghidriff INFO     Deleted func found: FUN_1404602eb
+2026-11-27 20:16:52,828 ghidriff INFO     Deleted func found: (29, 3, 120, 0, 'ae85f8b4632c8d9faf962d9aa985fe305d130070861a5f31db95b06bee410599')
+2026-11-27 20:16:52,849 ghidriff INFO     Deleted func found: FUN_140460363
+2026-11-27 20:16:52,855 ghidriff INFO     Deleted func found: (11, 1, 41, 0, '8890630c56b134b80769cbd18a7bc049b4d8435eaa44ec739ee21a5105e2ef4a')
+2026-11-27 20:16:52,877 ghidriff INFO     Deleted func found: FUN_140460449
+2026-11-27 20:16:52,885 ghidriff INFO     Deleted func found: (29, 3, 108, 0, 'c0dfe03b10665bb45722f1d70c3470c3832261df40adfbf678ed76086ae81db8')
+2026-11-27 20:16:52,908 ghidriff INFO     Deleted func found: FUN_1404604b5
+2026-11-27 20:16:52,914 ghidriff INFO     Deleted func found: (13, 1, 49, 0, 'bd93eb327d5332b356b325900b3de8dc45042bbced33a6a3cfc499a806a4ba2e')
+2026-11-27 20:16:52,936 ghidriff INFO     Deleted func found: FUN_140460576
+2026-11-27 20:16:52,944 ghidriff INFO     Deleted func found: (90, 1, 345, 0, '5e0d14379fc10fa44025e205c49456fcd6b54023c74d60d76417b8031ac2fb25')
+2026-11-27 20:16:52,969 ghidriff INFO     Deleted func found: FUN_140460b04
+2026-11-27 20:16:52,976 ghidriff INFO     Deleted func found: (51, 3, 221, 0, '967e9bed7177f8869b3880398a5c07e18661ae40c8da6ebaac7ed8c01fe8c130')
+2026-11-27 20:16:52,997 ghidriff INFO     Deleted func found: FUN_140460be1
+2026-11-27 20:16:53,004 ghidriff INFO     Deleted func found: (117, 3, 469, 0, '220fdcaa61d0b54708bb118e9fbf70191cdf64e92a9e3f30329d70b6c7711a58')
+2026-11-27 20:16:53,025 ghidriff INFO     Deleted func found: FUN_140460db6
+2026-11-27 20:16:53,034 ghidriff INFO     Deleted func found: (7, 1, 28, 0, 'a42e5a45ceb4bd9a40ca1f23efca941dc1ced2c25e05c288010e47add42f91ae')
+2026-11-27 20:16:53,066 ghidriff INFO     Deleted func found: FUN_140461cb6
+2026-11-27 20:16:53,073 ghidriff INFO     Deleted func found: (459, 4, 2193, 0, 'f3b5932f6fb6172a44c0af6b2b8f03e91f53e78d41abd74f194ae742acbec0d9')
+2026-11-27 20:16:53,101 ghidriff INFO     Deleted func found: FUN_140462568
+2026-11-27 20:16:53,113 ghidriff INFO     Deleted func found: (489, 4, 2200, 0, '6b830c808764a147eef00045284581e32b5e05b6da371ace8cc4f209fc338247')
+2026-11-27 20:16:53,150 ghidriff INFO     Deleted func found: FUN_140462e0b
+2026-11-27 20:16:53,158 ghidriff INFO     Deleted func found: (584, 5, 2251, 0, 'ad041f910b54ab2b9a4810b092e7a62232999d60ecbcd3a9a7804fe418811530')
+2026-11-27 20:16:53,177 ghidriff INFO     Deleted func found: FUN_1404636e6
+2026-11-27 20:16:53,187 ghidriff INFO     Deleted func found: (20, 1, 76, 0, '4a832e3a32555b73d370aa445aba6219b1c0888e2953460d2ae6230580a29b7b')
+2026-11-27 20:16:53,214 ghidriff INFO     Deleted func found: FUN_140463d87
+2026-11-27 20:16:53,224 ghidriff INFO     Deleted func found: (79, 3, 312, 0, 'd21fca94d54a4aff0079ceee7f0f2ba867f1db32149ba20d83d49d7012921e26')
+2026-11-27 20:16:53,257 ghidriff INFO     Deleted func found: FUN_140463fc7
+2026-11-27 20:16:53,267 ghidriff INFO     Deleted func found: (7, 1, 31, 0, '4a2f5559842edb41b7e8800ad65d96b09146bc2d3def11df0494e6a3a8a051a8')
+2026-11-27 20:16:53,288 ghidriff INFO     Deleted func found: FUN_14046458b
+2026-11-27 20:16:53,294 ghidriff INFO     Deleted func found: (21, 1, 84, 0, 'b4e673cb24bf46b994b08ebd2a518400b4053d0027085bae45537c532ec29a44')
+2026-11-27 20:16:53,328 ghidriff INFO     Deleted func found: FUN_140464e46
+2026-11-27 20:16:53,335 ghidriff INFO     Deleted func found: (1386, 4, 6718, 0, 'e1ce9022ee908516bc6c42642bae1df5729f83df0c24467e17bc7896c38dffee')
+2026-11-27 20:16:53,355 ghidriff INFO     Deleted func found: FUN_1404668b3
+2026-11-27 20:16:53,361 ghidriff INFO     Deleted func found: (19, 1, 86, 0, '8524829030f1a05ee60c33152e94750cb91b5147c6c79b1c7dfae3497ef7e809')
+2026-11-27 20:16:53,382 ghidriff INFO     Deleted func found: FUN_140466f85
+2026-11-27 20:16:53,389 ghidriff INFO     Deleted func found: (9, 1, 38, 0, '73ed68e8bd323787bc245d74eb27680db87792917f3d6ebc469ad7b69491f664')
+2026-11-27 20:16:53,413 ghidriff INFO     Deleted func found: FUN_140467d71
+2026-11-27 20:16:53,419 ghidriff INFO     Deleted func found: (60, 6, 248, 0, 'ef77d4410ba381b8ad97afd75e73787542434719f3bae03c529b403927864b7b')
+2026-11-27 20:16:53,446 ghidriff INFO     Deleted func found: FUN_140467e69
+2026-11-27 20:16:53,458 ghidriff INFO     Deleted func found: (227, 3, 957, 0, '714cc167171993139a27b92b21d32742b85fd376c816188c81102bdb5eff4dc8')
+2026-11-27 20:16:53,481 ghidriff INFO     Deleted func found: FUN_140468226
+2026-11-27 20:16:53,489 ghidriff INFO     Deleted func found: (158, 3, 700, 0, '890eca834300bc91bc32accd8d08f1a4e25348820a4fb56caa0add609b990e59')
+2026-11-27 20:16:53,511 ghidriff INFO     Deleted func found: FUN_1404684f0
+2026-11-27 20:16:53,517 ghidriff INFO     Deleted func found: (15, 1, 74, 0, 'e8b04ac491e4a279e892b26de09b49c9a236338d63b78212bd6c15e0c757db78')
+2026-11-27 20:16:53,545 ghidriff INFO     Deleted func found: FUN_1404688be
+2026-11-27 20:16:53,553 ghidriff INFO     Deleted func found: (48, 3, 189, 0, 'e38db3402d7c9d4db7f1314ddebef9de5a2d1576cdb0481ab9e9f761e21c7fae')
+2026-11-27 20:16:53,584 ghidriff INFO     Deleted func found: FUN_14046897b
+2026-11-27 20:16:53,595 ghidriff INFO     Deleted func found: (114, 3, 508, 0, 'a7e529d9bf63608fd5709d70f0d3fd61f82316d2d77097a4035527e2e33514d9')
+2026-11-27 20:16:53,619 ghidriff INFO     Deleted func found: FUN_140468b7c
+2026-11-27 20:16:53,625 ghidriff INFO     Deleted func found: (17, 7, 71, 0, '1421b5971ff919bcc7eeefe3806f1817ac16eb04d10ca9c449d67c831b8612d0')
+2026-11-27 20:16:53,654 ghidriff INFO     Deleted func found: FUN_140468bc3
+2026-11-27 20:16:53,662 ghidriff INFO     Deleted func found: (117, 4, 475, 0, '61a5c5d2a1f2f78befe52b0daff0a6721b113688b59cff989343d208d6c32712')
+2026-11-27 20:16:53,692 ghidriff INFO     Deleted func found: FUN_140468d9e
+2026-11-27 20:16:53,699 ghidriff INFO     Deleted func found: (8, 1, 32, 0, 'a2df8b577f1ae180971ecee5fcd732b91231c858fa58505117451552b5e41049')
+2026-11-27 20:16:53,721 ghidriff INFO     Deleted func found: FUN_140469324
+2026-11-27 20:16:53,728 ghidriff INFO     Deleted func found: (84, 3, 323, 0, 'b201a90002914d94f1af24abad11a807373c697b4c3173b70016ea21f537043d')
+2026-11-27 20:16:53,764 ghidriff INFO     Deleted func found: FUN_140469467
+2026-11-27 20:16:53,775 ghidriff INFO     Deleted func found: (137, 4, 536, 0, '13b51fe5481b931272cf972c20b1e0e7f0c0d93a78201aa1e28e783e2d7b1a6a')
+2026-11-27 20:16:53,801 ghidriff INFO     Deleted func found: FUN_14046967f
+2026-11-27 20:16:53,809 ghidriff INFO     Deleted func found: (7, 1, 39, 0, 'ee3fb442f0642667246670683e3c2211d3b9a240548f0c54c8fed9dee5070d21')
+2026-11-27 20:16:53,831 ghidriff INFO     Deleted func found: FUN_14046ae3d
+2026-11-27 20:16:53,838 ghidriff INFO     Deleted func found: (78, 1, 331, 0, 'b94fdd16610a57e0caa33ea17c6e4399000078bfab7a41a5af3b238d6a29d01f')
+2026-11-27 20:16:53,866 ghidriff INFO     Deleted func found: FUN_14046b79a
+2026-11-27 20:16:53,874 ghidriff INFO     Deleted func found: (17, 1, 83, 0, '9eb15e02db90f04c40bc913f32ba62e8236316f3be4bf99af24577ed768836dd')
+2026-11-27 20:16:53,893 ghidriff INFO     Deleted func found: FUN_14046d39e
+2026-11-27 20:16:53,901 ghidriff INFO     Deleted func found: (17, 1, 56, 0, 'ad096808ad871266407fed302cdf6f669923f7744844569659d97b8234544d90')
+2026-11-27 20:16:53,921 ghidriff INFO     Deleted func found: FUN_14046ea4f
+2026-11-27 20:16:53,932 ghidriff INFO     Deleted func found: (59, 1, 253, 0, '28bd6c688a1d01532fea9e01309d966a681c8aeaf7f86bda48fc083cfdb87445')
+2026-11-27 20:16:53,955 ghidriff INFO     Deleted func found: FUN_14046ff53
+2026-11-27 20:16:53,966 ghidriff INFO     Deleted func found: (71, 1, 258, 0, '15ad42adb5ccd860c2f6dd1e91cd6732b41d16930024ffe1d3df939b79b68ef6')
+2026-11-27 20:16:53,989 ghidriff INFO     Deleted func found: FUN_140471fb0
+2026-11-27 20:16:53,997 ghidriff INFO     Deleted func found: (18, 1, 77, 0, '83582cc34324bd707d2a8354b4f53bbe67401c3c7f509c34c0fbcf6c38c2e36f')
+2026-11-27 20:16:54,022 ghidriff INFO     Deleted func found: FUN_14045b85e
+2026-11-27 20:16:54,029 ghidriff INFO     Deleted func found: (92, 2, 405, 0, '2b1cb4d89882ea3aaee06a0e8091becb7425559d924f0d1c8fc902d28f67d04c')
+2026-11-27 20:16:54,054 ghidriff INFO     Deleted func found: FUN_14045bd2b
+2026-11-27 20:16:54,062 ghidriff INFO     Deleted func found: (25, 3, 121, 0, '694896af0b431565ed5850268cf044c55c4ce97eb886de05c5f60a7e9b5a3244')
+2026-11-27 20:16:54,081 ghidriff INFO     Deleted func found: FUN_14046dde0
+2026-11-27 20:16:54,088 ghidriff INFO     Deleted func found: (13, 2, 63, 0, '504c45d9e523118036aaa8d2908da57029370b5c2b1b05c7a6d4666e05e82e8f')
+2026-11-27 20:16:54,121 ghidriff INFO     Deleted func found: FUN_14045b127
+2026-11-27 20:16:54,132 ghidriff INFO     Deleted func found: (16, 2, 68, 0, '027ec6343531cd2aabc5c7b1895d603af1852b85a0fdbb1438b7ea4604872b94')
+2026-11-27 20:16:54,154 ghidriff INFO     Deleted func found: FUN_14046d402
+2026-11-27 20:16:54,161 ghidriff INFO     Deleted func found: (45, 2, 190, 0, 'c911d72871a754346a30852e1abdd1cbf27fbd980a8641d6ad4f88fc3077b345')
+2026-11-27 20:16:54,184 ghidriff INFO     Deleted func found: FUN_14046b3fc
+2026-11-27 20:16:54,190 ghidriff INFO     Deleted func found: (79, 5, 323, 0, '6e1c4f36bf56587b91f5b975b3152d06116fc91b00bd5c0694a66520686fd32c')
+2026-11-27 20:16:54,212 ghidriff INFO     Deleted func found: FUN_14046b9d0
+2026-11-27 20:16:54,219 ghidriff INFO     Deleted func found: (14, 2, 67, 0, 'e9ed8e59274cc356969df5cfbc5db529b4eab2d1cd50837be4c0d02aecf13c46')
+2026-11-27 20:16:54,246 ghidriff INFO     Deleted func found: FUN_14046ab44
+2026-11-27 20:16:54,253 ghidriff INFO     Deleted func found: (101, 2, 405, 0, 'a25e232d7df965bcf8c68174af5158475b70d1a0a3671c3bfac2dbc403bb5a2b')
+2026-11-27 20:16:54,284 ghidriff INFO     Deleted func found: FUN_14046af88
+2026-11-27 20:16:54,293 ghidriff INFO     Deleted func found: (151, 4, 595, 0, '5b21a8eb507d0cd27a09f636059c4a0282ec4a464845eb2ab8e23292add03154')
+2026-11-27 20:16:54,318 ghidriff INFO     Deleted func found: FUN_14046a3ab
+2026-11-27 20:16:54,324 ghidriff INFO     Deleted func found: (202, 3, 892, 0, 'bec34a0fa4463a73f8f8ef30ed5ffd1154438e19753ddd2135b9e45f0358c157')
+2026-11-27 20:16:54,346 ghidriff INFO     Deleted func found: FUN_140459dd0
+2026-11-27 20:16:54,352 ghidriff INFO     Deleted func found: (15, 2, 58, 0, '1567b4d69af0eb18c6c9fd60e140f381f2df22cd2ee21a5a36c39bb7f6cd8b6b')
+2026-11-27 20:16:54,378 ghidriff INFO     Deleted func found: FUN_14045a1d8
+2026-11-27 20:16:54,385 ghidriff INFO     Deleted func found: (99, 2, 436, 0, '5edd0c5b558c5f1492258996bbeceed29af6af326f8e34819fdb83105a22150a')
+2026-11-27 20:16:54,409 ghidriff INFO     Deleted func found: FUN_1404696aa
+2026-11-27 20:16:54,416 ghidriff INFO     Deleted func found: (227, 3, 961, 0, '8ab45f707ed82f6d26a7af899e18a5d2745c2f3746f51357c696ee734e6ec028')
+2026-11-27 20:16:54,438 ghidriff INFO     Deleted func found: FUN_140469c84
+2026-11-27 20:16:54,446 ghidriff INFO     Deleted func found: (158, 2, 713, 0, '82b73972ea83ca2f73308cb664596a13ce40817246458fbb5c88d2ea062ee7f5')
+2026-11-27 20:16:54,468 ghidriff INFO     Deleted func found: FUN_140463782
+2026-11-27 20:16:54,475 ghidriff INFO     Deleted func found: (27, 2, 115, 0, '3e7de0f7b060c38d9464f4b84b3b6938586db5b1c5e3425d48774a74219f23a4')
+2026-11-27 20:16:54,498 ghidriff INFO     Deleted func found: FUN_1404701bc
+2026-11-27 20:16:54,506 ghidriff INFO     Deleted func found: (11, 7, 42, 0, '1f4508feb1b08be6a1e0e505a9fbd2e3dbbfc9f78809f1c1218e463a40982194')
+2026-11-27 20:16:54,527 ghidriff INFO     Deleted func found: FUN_14046f6c0
+2026-11-27 20:16:54,534 ghidriff INFO     Deleted func found: (25, 5, 112, 0, '59e3864f95a215beef2ec60403efedb42c3c50fd44dde5ca21b2e5f6099da995')
+2026-11-27 20:16:54,562 ghidriff INFO     Deleted func found: FUN_14046074f
+2026-11-27 20:16:54,569 ghidriff INFO     Deleted func found: (83, 8, 345, 0, '6ffae92eb8633e78825561edd534c8c0c8e140797b0eb6a93d09f4848abc6c6d')
+2026-11-27 20:16:54,681 ghidriff INFO     Deleted func found: FUN_140466910
+2026-11-27 20:16:54,688 ghidriff INFO     Deleted func found: (194, 2, 876, 0, '8cb68367def411e0a5a4989436d11fb2ce6c46ece2de85b291035dcd4969c100')
+2026-11-27 20:16:54,712 ghidriff INFO     Deleted func found: FUN_14046eb7b
+2026-11-27 20:16:54,718 ghidriff INFO     Deleted func found: (10, 2, 44, 0, '8a3acdf5ccad891be7b71bc50ed876a88bcf5d1eefde459fe9983366c878e1d5')
+2026-11-27 20:16:54,736 ghidriff INFO     Deleted func found: FUN_140467041
+2026-11-27 20:16:54,743 ghidriff INFO     Deleted func found: (10, 2, 41, 0, '1cc434e28c03d7fc9a2f6a3ad816d26af1b6684a0deafd8add2322f46f687256')
+2026-11-27 20:16:54,761 ghidriff INFO     Deleted func found: FUN_140460dd2
+2026-11-27 20:16:54,769 ghidriff INFO     Deleted func found: (29, 2, 116, 0, '6f14182cdb5d644af0f554c1315d4a3e24707bf6d429ac313c51c6d69094b09b')
+2026-11-27 20:16:54,790 ghidriff INFO     Deleted func found: FUN_140460ec1
+2026-11-27 20:16:54,797 ghidriff INFO     Deleted func found: (16, 2, 63, 0, '51914b3df8f2d6abc0e7519c6371726376c238b208c0dc3a798288129be544aa')
+2026-11-27 20:16:54,817 ghidriff INFO     Deleted func found: FUN_140461124
+2026-11-27 20:16:54,824 ghidriff INFO     Deleted func found: (185, 6, 825, 0, 'b553e3470bd4820fdb47af706f4a1f00da659ffd453e9539c85954ee54136892')
+2026-11-27 20:16:54,846 ghidriff INFO     Deleted func found: FUN_14045ec99
+2026-11-27 20:16:54,852 ghidriff INFO     Deleted func found: (118, 3, 481, 0, 'd9acd71da264eda36fb5084f9c1b78829f69d93469aad71e908fb982c75a7f81')
+2026-11-27 20:16:54,872 ghidriff INFO     Deleted func found: FUN_14045f1a5
+2026-11-27 20:16:54,879 ghidriff INFO     Deleted func found: (40, 2, 171, 0, '6e725ac3bc7f7a66fa1a232d5ecc089b0eb26e2997217ddabc76cbf448f2d14f')
+2026-11-27 20:16:54,900 ghidriff INFO     Deleted func found: FUN_14046038c
+2026-11-27 20:16:54,906 ghidriff INFO     Deleted func found: (25, 3, 110, 0, 'dc0e99e83831c1a5a8a17562e53feffbf8badb2208d5b40051484ce06f6c5c86')
+2026-11-27 20:16:54,927 ghidriff INFO     Deleted func found: FUN_14045f3e2
+2026-11-27 20:16:54,935 ghidriff INFO     Deleted func found: (15, 2, 62, 0, '17b028baa19ce804c083827c1d0dae3f75c2cbf992ca4483d42bb18e0a3fafc4')
+2026-11-27 20:16:54,963 ghidriff INFO     Deleted func found: FUN_140464639
+2026-11-27 20:16:54,972 ghidriff INFO     Deleted func found: (102, 3, 421, 0, '315323f6cde15ad27e5708fdd753b2cb6d3b06f31990db9ad968db856bf451a8')
+2026-11-27 20:16:54,996 ghidriff INFO     Deleted func found: FUN_140468e5f
+2026-11-27 20:16:55,004 ghidriff INFO     Deleted func found: (29, 3, 127, 0, '080bc6f6269c0cbe3f528765af870d1c7284f43a03dc3f000444cfde0ebc4eb6')
+2026-11-27 20:16:55,025 ghidriff INFO     Deleted func found: FUN_14045cee9
+2026-11-27 20:16:55,031 ghidriff INFO     Deleted func found: (97, 3, 423, 0, '2a75ac3eb084993921be98c9a7678b763aef5d4bb518c3095bf0e3e264e76c8c')
+2026-11-27 20:16:55,055 ghidriff INFO     Deleted func found: FUN_140463fe6
+2026-11-27 20:16:55,062 ghidriff INFO     Deleted func found: (105, 2, 491, 0, '6cef571a256c67862ef67bb34b739a8125c72d894391377bd38348f21852720a')
+2026-11-27 20:16:55,083 ghidriff INFO     Deleted func found: FUN_14045d3d4
+2026-11-27 20:16:55,090 ghidriff INFO     Deleted func found: (315, 3, 1325, 0, '2c9d66526846bda50392a3dbb80a22e982ba21bbbc853f92084e0e6fadd8ce54')
+2026-11-27 20:16:55,112 ghidriff INFO     Deleted func found: FUN_140463ed0
+2026-11-27 20:16:55,118 ghidriff INFO     Deleted func found: (29, 3, 126, 0, '5758b976f52779eac6d19f06ff2ddb82f322d144594ba514ec5d244ef9cbaf1f')
+2026-11-27 20:16:55,137 ghidriff INFO     Deleted func found: FUN_14021aab4
+2026-11-27 20:16:55,143 ghidriff INFO     Deleted func found: (25, 2, 82, 0, 'f42b1a568ec5e157711045d5f02bd8f5f3612b313314d4d540e46f87a0e38d7a')
+2026-11-27 20:16:55,164 ghidriff INFO     Deleted func found: FUN_140459ed9
+2026-11-27 20:16:55,171 ghidriff INFO     Deleted func found: (21, 1, 83, 0, '692295aae66b205d60eb7070d19181386d7ee67ca98a5d7202d26dd013a382b6')
+2026-11-27 20:16:55,190 ghidriff INFO     Deleted func found: FUN_140459f2c
+2026-11-27 20:16:55,196 ghidriff INFO     Deleted func found: (18, 1, 82, 0, '4d44b815b0d181bc01909e4eca1e46390223a27a59d62a5f634c746ba613c7d8')
+2026-11-27 20:16:55,216 ghidriff INFO     Deleted func found: FUN_14045a38c
+2026-11-27 20:16:55,222 ghidriff INFO     Deleted func found: (72, 1, 310, 0, 'a2cf44977d6e20f287a34ffe448a896c4936adbba88897187f5c24782522bbb3')
+2026-11-27 20:16:55,244 ghidriff INFO     Deleted func found: FUN_14045a4c2
+2026-11-27 20:16:55,250 ghidriff INFO     Deleted func found: (209, 1, 907, 0, '659b50a5ad119da2a0ab1e958acd88b85561fc0dcebb80e5e437ac497616b79a')
+2026-11-27 20:16:55,273 ghidriff INFO     Deleted func found: FUN_14045aa56
+2026-11-27 20:16:55,280 ghidriff INFO     Deleted func found: (44, 1, 202, 0, '61a8911ae462a54e324ccbb93f3b2b5cb6a9eeb68556e6e9964ccb99cb5243a4')
+2026-11-27 20:16:55,303 ghidriff INFO     Deleted func found: FUN_14045a874
+2026-11-27 20:16:55,310 ghidriff INFO     Deleted func found: (99, 1, 482, 0, 'eea2c7f64528034ce51bbc0e7f5e3422ba7f609a397369f370a003415a2864c9')
+2026-11-27 20:16:55,332 ghidriff INFO     Deleted func found: FUN_14045b176
+2026-11-27 20:16:55,340 ghidriff INFO     Deleted func found: (138, 1, 607, 0, 'e1e343d79c6a5f1b6737c3f3762716caea735d8724b32c106f9eb185f36b1328')
+2026-11-27 20:16:55,362 ghidriff INFO     Deleted func found: FUN_14045b9f3
+2026-11-27 20:16:55,368 ghidriff INFO     Deleted func found: (149, 1, 629, 0, '19b704c7884e66280212e4bb798c7d2ac2de772ce70534ae1d79841290bf9de8')
+2026-11-27 20:16:55,392 ghidriff INFO     Deleted func found: FUN_14045bc68
+2026-11-27 20:16:55,399 ghidriff INFO     Deleted func found: (31, 1, 147, 0, '3b483bf44ca6ac1f1b5e1477e0672b8a29c2b3c8c9c6f28f7fb714ffa2d93a0e')
+2026-11-27 20:16:55,420 ghidriff INFO     Deleted func found: FUN_14045be00
+2026-11-27 20:16:55,428 ghidriff INFO     Deleted func found: (39, 1, 183, 0, 'c1646f6884f26dd53886c03789a0173b226b4cd51bf7cc930effdcb001e3bc79')
+2026-11-27 20:16:55,448 ghidriff INFO     Deleted func found: FUN_14045cea0
+2026-11-27 20:16:55,454 ghidriff INFO     Deleted func found: (4, 1, 19, 0, '181d54060a38b0e36ba788ce3db6f3f7ad6c1d8996508f313e588162014407d4')
+2026-11-27 20:16:55,475 ghidriff INFO     Deleted func found: FUN_14045c9c2
+2026-11-27 20:16:55,482 ghidriff INFO     Deleted func found: (62, 1, 292, 0, '763a621b3e1f6a28bc7653aa83a342316a4774b08bd31cc0910b85a3d962538d')
+2026-11-27 20:16:55,502 ghidriff INFO     Deleted func found: FUN_14045cd11
+2026-11-27 20:16:55,509 ghidriff INFO     Deleted func found: (90, 1, 399, 0, '081018b5b4236c236a1044277b5f746ecc1ad5f73ea09fabbab8a13b28a2f70c')
+2026-11-27 20:16:55,532 ghidriff INFO     Deleted func found: FUN_14045c742
+2026-11-27 20:16:55,539 ghidriff INFO     Deleted func found: (134, 1, 640, 0, '2fccbc6f2d74207d2432ffb0a786fda088ca17214c9f1d3f7664d77f0cd83137')
+2026-11-27 20:16:55,557 ghidriff INFO     Deleted func found: FUN_14045cae6
+2026-11-27 20:16:55,563 ghidriff INFO     Deleted func found: (39, 1, 186, 0, '5eb9e6d00e397cccbf189387fd403331327921dcfa3db9f86969ab4b1f1e3505')
+2026-11-27 20:16:55,585 ghidriff INFO     Deleted func found: FUN_14045d090
+2026-11-27 20:16:55,591 ghidriff INFO     Deleted func found: (41, 1, 210, 0, '4472a66f5dd6c3d9289f9a3949870858d1f1054dfcbab08b3832491a1ee48203')
+2026-11-27 20:16:55,613 ghidriff INFO     Deleted func found: FUN_14045d162
+2026-11-27 20:16:55,619 ghidriff INFO     Deleted func found: (119, 1, 546, 0, '2a57e8e6e0e4064d73ec950e5a72db9c3c99efecf4166bc4a237b8f1c21e25df')
+2026-11-27 20:16:55,639 ghidriff INFO     Deleted func found: FUN_14045d908
+2026-11-27 20:16:55,646 ghidriff INFO     Deleted func found: (25, 1, 122, 0, 'cf00f0ca9a308d50ff4e29a0145a63477c0e4d6c518cd00c7fb5a5e7fb8c8d59')
+2026-11-27 20:16:55,671 ghidriff INFO     Deleted func found: FUN_14045ee7a
+2026-11-27 20:16:55,678 ghidriff INFO     Deleted func found: (182, 1, 768, 0, 'b253b42cc5fe07da61da71acd192e7d4096a80a3211ee8d48820050615316caf')
+2026-11-27 20:16:55,703 ghidriff INFO     Deleted func found: FUN_14045f250
+2026-11-27 20:16:55,711 ghidriff INFO     Deleted func found: (80, 1, 337, 0, '9591c9a0c97408bd462c28d7cd9016224cea5612a855d8169aacd44ceb63e118')
+2026-11-27 20:16:55,734 ghidriff INFO     Deleted func found: FUN_14045f420
+2026-11-27 20:16:55,742 ghidriff INFO     Deleted func found: (254, 1, 1104, 0, '0a8bd599f9fbfc9de8f6d55c34d1ecdd3164fed18e24f34313b1851161c55460')
+2026-11-27 20:16:55,778 ghidriff INFO     Deleted func found: FUN_1404603fa
+2026-11-27 20:16:55,785 ghidriff INFO     Deleted func found: (19, 1, 79, 0, 'efa5a94ee8c384ad2714aa582710a623aa1f6c84c109a3d0d656d37d31716071')
+2026-11-27 20:16:55,804 ghidriff INFO     Deleted func found: FUN_14046054d
+2026-11-27 20:16:55,810 ghidriff INFO     Deleted func found: (10, 1, 41, 0, '82ad9172cf7d2335e47851a2f722f767f9f9326afc5af871129a6cb8a8f3298c')
+2026-11-27 20:16:55,828 ghidriff INFO     Deleted func found: FUN_1404609c6
+2026-11-27 20:16:55,834 ghidriff INFO     Deleted func found: (33, 3, 135, 0, '207b03f32f1a7e6620ff5c8b4302d1e135c30e8afec403ceb6691e89d9f554d2')
+2026-11-27 20:16:55,852 ghidriff INFO     Deleted func found: FUN_140460a4d
+2026-11-27 20:16:55,859 ghidriff INFO     Deleted func found: (45, 1, 183, 0, '26065a8b65c68f95c0f83b6d771874b8ed7f68c07a5596d60a17c35f73722ebd')
+2026-11-27 20:16:55,877 ghidriff INFO     Deleted func found: FUN_140460e46
+2026-11-27 20:16:55,884 ghidriff INFO     Deleted func found: (24, 1, 101, 0, '564ec176d2777dd0b48be1bac22f5615107493e5cc1eca993df7e37d15869286')
+2026-11-27 20:16:55,903 ghidriff INFO     Deleted func found: FUN_14046145d
+2026-11-27 20:16:55,910 ghidriff INFO     Deleted func found: (6, 1, 27, 0, '1308d34c9231adcb491af7c544180890be76213199e141532043d8dee2db304a')
+2026-11-27 20:16:55,930 ghidriff INFO     Deleted func found: FUN_1404619fc
+2026-11-27 20:16:55,936 ghidriff INFO     Deleted func found: (14, 1, 65, 0, 'cb2b0a6cee92d2d2918cddf4e54191cd59f55c3ab076c40fb649006a35166e8a')
+2026-11-27 20:16:55,955 ghidriff INFO     Deleted func found: FUN_1404614b0
+2026-11-27 20:16:55,962 ghidriff INFO     Deleted func found: (73, 1, 328, 0, '2b9a5dd9b4d43ccd02d4ba28c366d036020ae9f70660d300ff132e76099eea46')
+2026-11-27 20:16:55,981 ghidriff INFO     Deleted func found: FUN_1404615f8
+2026-11-27 20:16:55,987 ghidriff INFO     Deleted func found: (49, 1, 226, 0, '13ecce975ce570c934dc88a75beb074740ce3a17ea1a7c17ce359b3f8cae3098')
+2026-11-27 20:16:56,007 ghidriff INFO     Deleted func found: FUN_140461a85
+2026-11-27 20:16:56,014 ghidriff INFO     Deleted func found: (31, 1, 142, 0, '3fa28ee80ee0e9fc2858d727890678026897b4e1cb9a31342b2bbb9113d17579')
+2026-11-27 20:16:56,035 ghidriff INFO     Deleted func found: FUN_140461988
+2026-11-27 20:16:56,042 ghidriff INFO     Deleted func found: (38, 1, 188, 0, '0f276908d5d1bf9fafa42c3a434e207e60169715c402f1f0d0f02683ea4d7ef2')
+2026-11-27 20:16:56,061 ghidriff INFO     Deleted func found: FUN_140461478
+2026-11-27 20:16:56,067 ghidriff INFO     Deleted func found: (10, 1, 56, 0, '319aa8c70ca0f331f7d8459fc3003f22037e6c779408d1455d31077e9bf09db7')
+2026-11-27 20:16:56,087 ghidriff INFO     Deleted func found: FUN_140461730
+2026-11-27 20:16:56,093 ghidriff INFO     Deleted func found: (19, 1, 85, 0, '6b8f183233a68f0cac496e39d5e4d2989fcf93f2e68b3dff8fe8c18c476f9cf3')
+2026-11-27 20:16:56,115 ghidriff INFO     Deleted func found: FUN_140461785
+2026-11-27 20:16:56,122 ghidriff INFO     Deleted func found: (51, 1, 225, 0, '1e2d870ff077d28fb643f83a6a3713d112d892ce3c03f437b2e21415fe3686cd')
+2026-11-27 20:16:56,142 ghidriff INFO     Deleted func found: FUN_140463c94
+2026-11-27 20:16:56,148 ghidriff INFO     Deleted func found: (27, 1, 130, 0, 'b8879b247ec19b65cafb4a0a0770be287388d57e2605dc284d6a52dad061f248')
+2026-11-27 20:16:56,170 ghidriff INFO     Deleted func found: FUN_1404637fc
+2026-11-27 20:16:56,177 ghidriff INFO     Deleted func found: (174, 1, 732, 0, 'dd4361200614bb4ab73b6b5aa55a017d5450ce25bdda68974a9fcc0fa237a919')
+2026-11-27 20:16:56,197 ghidriff INFO     Deleted func found: FUN_140463735
+2026-11-27 20:16:56,203 ghidriff INFO     Deleted func found: (17, 1, 77, 0, 'fb542d6229873b7e78d893b5e05fb9f403b8da36f83320db6bc1409a89214f88')
+2026-11-27 20:16:56,226 ghidriff INFO     Deleted func found: FUN_140463f4e
+2026-11-27 20:16:56,232 ghidriff INFO     Deleted func found: (28, 1, 121, 0, '9fd8353a26d327c57b333d1c7b5b32a1a8b9dc7de3de7d238dd0e08502a0c9ec')
+2026-11-27 20:16:56,257 ghidriff INFO     Deleted func found: FUN_1404641d8
+2026-11-27 20:16:56,264 ghidriff INFO     Deleted func found: (84, 1, 381, 0, 'b0625173557ab419765ddd51a118f62cc54013c54d993e9db1131841e1687af8')
+2026-11-27 20:16:56,283 ghidriff INFO     Deleted func found: FUN_14046497b
+2026-11-27 20:16:56,289 ghidriff INFO     Deleted func found: (102, 1, 465, 0, '23351db0bee182d3bebfdb157727fd1ec6a0eae4e92538110cd0f4ac995eb027')
+2026-11-27 20:16:56,308 ghidriff INFO     Deleted func found: FUN_140464da4
+2026-11-27 20:16:56,315 ghidriff INFO     Deleted func found: (17, 1, 66, 0, 'f2fa523aa71355720bc864bd6f823ea2dd820bc4b1b2fea6f258c1d155d8fd7e')
+2026-11-27 20:16:56,335 ghidriff INFO     Deleted func found: FUN_140464de6
+2026-11-27 20:16:56,342 ghidriff INFO     Deleted func found: (24, 1, 96, 0, 'a66ba8642244658e4b000ae39215d717d0ed9cfcde139c7fe5170530d4d45368')
+2026-11-27 20:16:56,362 ghidriff INFO     Deleted func found: FUN_1404647e1
+2026-11-27 20:16:56,369 ghidriff INFO     Deleted func found: (92, 1, 410, 0, '3d2507327222ecb8fd1496079f6238544bb42a80900e1e09fe51dbbcaa4198c2')
+2026-11-27 20:16:56,389 ghidriff INFO     Deleted func found: FUN_140466c7c
+2026-11-27 20:16:56,395 ghidriff INFO     Deleted func found: (85, 1, 360, 0, '8d955b04a30ba372455d8d2c5ed8428458cdee76f69e0396c8ace132daf0e9ed')
+2026-11-27 20:16:56,416 ghidriff INFO     Deleted func found: FUN_140466de4
+2026-11-27 20:16:56,423 ghidriff INFO     Deleted func found: (91, 2, 417, 0, '19d0453efa1fafbec49dcadb6e9bc5fd36773e1f77cec83a8177511324ecefdc')
+2026-11-27 20:16:56,442 ghidriff INFO     Deleted func found: FUN_14046706a
+2026-11-27 20:16:56,449 ghidriff INFO     Deleted func found: (94, 1, 417, 0, '1e82461e83d70a3aa7a317fa1c6df4eff16bad967c1cdff30b3945d090548388')
+2026-11-27 20:16:56,469 ghidriff INFO     Deleted func found: FUN_1404677ef
+2026-11-27 20:16:56,477 ghidriff INFO     Deleted func found: (25, 1, 121, 0, 'f0353e858b5ef05e58872c4c4d099fafc3f09d43e5ff9a2924335c5ad58c65fe')
+2026-11-27 20:16:56,500 ghidriff INFO     Deleted func found: FUN_14046720b
+2026-11-27 20:16:56,507 ghidriff INFO     Deleted func found: (308, 1, 1384, 0, '0617864fc41f23fac75b92930560871ab278ab65085df4596b6586bb409dbf1e')
+2026-11-27 20:16:56,529 ghidriff INFO     Deleted func found: FUN_140467868
+2026-11-27 20:16:56,536 ghidriff INFO     Deleted func found: (67, 1, 325, 0, '76b11ffe0f4aa65b8e6e255f3cf7a6f5ecc1d2ec6a1226913867c5db468c1be4')
+2026-11-27 20:16:56,558 ghidriff INFO     Deleted func found: FUN_140467c80
+2026-11-27 20:16:56,565 ghidriff INFO     Deleted func found: (57, 1, 241, 0, '9d64576e64157d9de000d4e58a056a22ce64d993fba0730bd9e340d52e0cd65b')
+2026-11-27 20:16:56,584 ghidriff INFO     Deleted func found: FUN_1404679ad
+2026-11-27 20:16:56,590 ghidriff INFO     Deleted func found: (161, 1, 723, 0, '7a3cef04844fe33464cf478b9c23eb34491f20bb0e0c62d99939133c0365a554')
+2026-11-27 20:16:56,612 ghidriff INFO     Deleted func found: FUN_140467773
+2026-11-27 20:16:56,619 ghidriff INFO     Deleted func found: (26, 1, 124, 0, 'bb4d010c5afcb3cc7ce0937cf9164d82eb1650f2d9e0576262ed37f95f62729c')
+2026-11-27 20:16:56,639 ghidriff INFO     Deleted func found: FUN_140468599
+2026-11-27 20:16:56,647 ghidriff INFO     Deleted func found: (7, 1, 42, 0, '24cac5f031ed8a49b264588b00aef9930558ee79991c911a4f7c5f12da4106d5')
+2026-11-27 20:16:56,668 ghidriff INFO     Deleted func found: FUN_140468899
+2026-11-27 20:16:56,674 ghidriff INFO     Deleted func found: (10, 1, 37, 0, '3d51ad3129d71d6216c2cf2bb1749d59ec0326813a81350e4c059a16221d3e39')
+2026-11-27 20:16:56,697 ghidriff INFO     Deleted func found: FUN_140468f06
+2026-11-27 20:16:56,705 ghidriff INFO     Deleted func found: (92, 1, 401, 0, 'b33c1007d8d693e46f3112400429813c82ccb059a0832d21f906b0d02f86a196')
+2026-11-27 20:16:56,728 ghidriff INFO     Deleted func found: FUN_1404692fb
+2026-11-27 20:16:56,735 ghidriff INFO     Deleted func found: (10, 1, 41, 0, 'f69ab5fa8e6a9dfc6b933660812b5cebd9f671377563dd4b68ce13c40c06469e')
+2026-11-27 20:16:56,755 ghidriff INFO     Deleted func found: FUN_140469a72
+2026-11-27 20:16:56,761 ghidriff INFO     Deleted func found: (10, 1, 43, 0, 'fd9acdd13d0bfa6ed6b0f0d0646b3dea86f0ec3d026890adbbdb0a7814e6004a')
+2026-11-27 20:16:56,786 ghidriff INFO     Deleted func found: FUN_140469f54
+2026-11-27 20:16:56,792 ghidriff INFO     Deleted func found: (242, 1, 1093, 0, 'c8bf52215cc335f170b020317f959bfb18e11cdbdb2772595a63c851c5332edc')
+2026-11-27 20:16:56,813 ghidriff INFO     Deleted func found: FUN_14046a727
+2026-11-27 20:16:56,821 ghidriff INFO     Deleted func found: (12, 1, 56, 0, 'e2e025dbd0e629d7f4891e48307ff42531faf3d1d9af015744e90d5bb64f302b')
+2026-11-27 20:16:56,842 ghidriff INFO     Deleted func found: FUN_14046ad3e
+2026-11-27 20:16:56,849 ghidriff INFO     Deleted func found: (67, 1, 255, 0, '042a1046740f2eae488c63e6943106e27219b34bce099f180a318d9bfe3d98ec')
+2026-11-27 20:16:56,880 ghidriff INFO     Deleted func found: FUN_14046ace7
+2026-11-27 20:16:56,891 ghidriff INFO     Deleted func found: (9, 1, 38, 0, '1c221eb24f791aa2e0a819500dc81b6b52fbc351e6ddffde1290a96530348fc4')
+2026-11-27 20:16:56,911 ghidriff INFO     Deleted func found: FUN_14046b1db
+2026-11-27 20:16:56,918 ghidriff INFO     Deleted func found: (81, 1, 342, 0, '1864f63a9c2f8412f9fcdd5ec42d8c9e5a2ee58a3f289ea19c85d9400a850b6d')
+2026-11-27 20:16:56,939 ghidriff INFO     Deleted func found: FUN_14046b77c
+2026-11-27 20:16:56,945 ghidriff INFO     Deleted func found: (9, 1, 30, 0, '55b77f4da6417bf642438fa17e884f6b1930ab54f36f9416841c3975e3904c5d')
+2026-11-27 20:16:56,967 ghidriff INFO     Deleted func found: FUN_14046b53f
+2026-11-27 20:16:56,974 ghidriff INFO     Deleted func found: (131, 1, 573, 0, 'd06662d12999d60d1190a24bf6c008702b5022b21fa442d1f9576941ce282964')
+2026-11-27 20:16:56,995 ghidriff INFO     Deleted func found: FUN_14046c6e1
+2026-11-27 20:16:57,002 ghidriff INFO     Deleted func found: (66, 1, 307, 0, '94ffb776bb6088d311cb42a3503674a5e714bcc0e3bb4bc5f9ed319b52c77b32')
+2026-11-27 20:16:57,025 ghidriff INFO     Deleted func found: FUN_14046c97f
+2026-11-27 20:16:57,032 ghidriff INFO     Deleted func found: (27, 1, 131, 0, '77579ef4a496f18ce99d55097b5c48c1b26ae9e89a6ace1d9922fcf578ce0ee6')
+2026-11-27 20:16:57,054 ghidriff INFO     Deleted func found: FUN_14046c3f7
+2026-11-27 20:16:57,061 ghidriff INFO     Deleted func found: (160, 1, 791, 0, '5781131dcebf53560aaa25fbff0260900d4f80f29d10ca6026b5f93635c67ea2')
+2026-11-27 20:16:57,081 ghidriff INFO     Deleted func found: FUN_14046ca02
+2026-11-27 20:16:57,088 ghidriff INFO     Deleted func found: (70, 1, 352, 0, '5f465588635e1752191a953728b1ed733ad99e2d3164630ad260a9900bad4cfa')
+2026-11-27 20:16:57,112 ghidriff INFO     Deleted func found: FUN_14046c05d
+2026-11-27 20:16:57,120 ghidriff INFO     Deleted func found: (48, 1, 253, 0, 'e659ad793ded0be6bd51dbaeb9aa707ef88ab832e362ba4fd7faf5c932f78581')
+2026-11-27 20:16:57,142 ghidriff INFO     Deleted func found: FUN_14046d219
+2026-11-27 20:16:57,150 ghidriff INFO     Deleted func found: (58, 1, 271, 0, '894a5d583e983ee867e7bcff8e9440d8e39d0b997eae0bf8440f269380d6803f')
+2026-11-27 20:16:57,171 ghidriff INFO     Deleted func found: FUN_14046cee0
+2026-11-27 20:16:57,177 ghidriff INFO     Deleted func found: (10, 1, 44, 0, 'cf0eb62d60aea1eb7b2f574926e48eb6ca17838a9b4774c91c3833ab125f4596')
+2026-11-27 20:16:57,196 ghidriff INFO     Deleted func found: FUN_14046cb62
+2026-11-27 20:16:57,202 ghidriff INFO     Deleted func found: (28, 1, 113, 0, 'e257040cfe5352070b43a068cf8566f6c2f6773b90d81538ce296f536d3d24b1')
+2026-11-27 20:16:57,223 ghidriff INFO     Deleted func found: FUN_14046ceb0
+2026-11-27 20:16:57,230 ghidriff INFO     Deleted func found: (12, 1, 48, 0, 'c4303927530fd4285b5ffbe222a11f3a47d340a420b9210c134840ac04b661ed')
+2026-11-27 20:16:57,255 ghidriff INFO     Deleted func found: FUN_14046c15a
+2026-11-27 20:16:57,262 ghidriff INFO     Deleted func found: (100, 1, 457, 0, '9b1207560f80824a73b361b08eb34f6d4d2e8a25f488661624d16aa3b63d3c57')
+2026-11-27 20:16:57,285 ghidriff INFO     Deleted func found: FUN_14046bf69
+2026-11-27 20:16:57,293 ghidriff INFO     Deleted func found: (46, 1, 220, 0, '07fd6a3c6b6706f3f49a6a056548533ddca2254a06763b3d223388a22229dec3')
+2026-11-27 20:16:57,319 ghidriff INFO     Deleted func found: FUN_14046bd44
+2026-11-27 20:16:57,327 ghidriff INFO     Deleted func found: (18, 1, 74, 0, '9d49bbadd6dd6803ce8da4b96e442580f9d4ea015fc9b8f1ef609f6236dd2a27')
+2026-11-27 20:16:57,347 ghidriff INFO     Deleted func found: FUN_14046be79
+2026-11-27 20:16:57,353 ghidriff INFO     Deleted func found: (55, 1, 240, 0, '02e30068ac5363b00aaf454d70896ffefb78d9ffaa21f5a8c913ba0b07dfb12d')
+2026-11-27 20:16:57,373 ghidriff INFO     Deleted func found: FUN_14046bdee
+2026-11-27 20:16:57,379 ghidriff INFO     Deleted func found: (33, 1, 173, 0, '882e2b786fe993fc84b99c0324f1fbf43d672c7424a9d986fbee435a31e074da')
+2026-11-27 20:16:57,401 ghidriff INFO     Deleted func found: FUN_14046be3b
+2026-11-27 20:16:57,408 ghidriff INFO     Deleted func found: (9, 1, 62, 0, 'ec4b31924026caa55f1c918d51c34c036d8d985ebbf482ffc28e46793e8afb21')
+2026-11-27 20:16:57,427 ghidriff INFO     Deleted func found: FUN_14046c383
+2026-11-27 20:16:57,436 ghidriff INFO     Deleted func found: (15, 1, 60, 0, '564acb7c9bd3f8cb863a2526b983ba752bef6e8702b15418c195f665a27f8579')
+2026-11-27 20:16:57,456 ghidriff INFO     Deleted func found: FUN_14046d7e2
+2026-11-27 20:16:57,463 ghidriff INFO     Deleted func found: (14, 1, 70, 0, 'f937e853a5ec3bc2f2188bde0f1c19bc10660251326c78c2cd6396755796eeb8')
+2026-11-27 20:16:57,484 ghidriff INFO     Deleted func found: FUN_14046d828
+2026-11-27 20:16:57,491 ghidriff INFO     Deleted func found: (170, 1, 760, 0, '5559a2aae440e96165200692dc78db1da3a62205c3964828648b6daf592f004e')
+2026-11-27 20:16:57,511 ghidriff INFO     Deleted func found: FUN_14046e071
+2026-11-27 20:16:57,517 ghidriff INFO     Deleted func found: (22, 1, 111, 0, '088fe3b640a6d3919eae4839f354f0951f99771c5ef797c2d1d20cd8fee3b225')
+2026-11-27 20:16:57,539 ghidriff INFO     Deleted func found: FUN_14046de9b
+2026-11-27 20:16:57,546 ghidriff INFO     Deleted func found: (102, 1, 470, 0, '1a61a752c095c51c3f351736f13e370a0a787d5db7b423b4ab8f3a742bf73bab')
+2026-11-27 20:16:57,569 ghidriff INFO     Deleted func found: FUN_14046e4a2
+2026-11-27 20:16:57,575 ghidriff INFO     Deleted func found: (223, 1, 1054, 0, 'dc808f4716253434eb69a4581d2d4c3baad971de32ed2e6ae71f4ce3d2509817')
+2026-11-27 20:16:57,596 ghidriff INFO     Deleted func found: FUN_14046e8d3
+2026-11-27 20:16:57,604 ghidriff INFO     Deleted func found: (82, 1, 380, 0, 'd9189b51eac2a566afb86c3783d4fe4f5bb65d12a8f193f86221b011ad166255')
+2026-11-27 20:16:57,623 ghidriff INFO     Deleted func found: FUN_14046ee72
+2026-11-27 20:16:57,631 ghidriff INFO     Deleted func found: (18, 1, 98, 0, '219f02e31aef99a801fed30fad4e544023a501ba80fd67249de781819a5b4dbf')
+2026-11-27 20:16:57,652 ghidriff INFO     Deleted func found: FUN_14046f02d
+2026-11-27 20:16:57,659 ghidriff INFO     Deleted func found: (12, 1, 54, 0, 'd0108a74e624c62c20d5e95473bdfa655e11c74a219fd209fb9ff01b19ac40cb')
+2026-11-27 20:16:57,679 ghidriff INFO     Deleted func found: FUN_14046f364
+2026-11-27 20:16:57,686 ghidriff INFO     Deleted func found: (19, 1, 76, 0, 'b53db6895798a53a4f76b9ba1bb3fc277e57caf3a0ab8098b9dea15c6904cc0f')
+2026-11-27 20:16:57,708 ghidriff INFO     Deleted func found: FUN_1404710b3
+2026-11-27 20:16:57,716 ghidriff INFO     Deleted func found: (19, 1, 93, 0, 'e35aef737f0d4339798ffc4629656463aae816ef70b94245d719366f7566e46a')
+2026-11-27 20:16:57,737 ghidriff INFO     Deleted func found: FUN_140471658
+2026-11-27 20:16:57,744 ghidriff INFO     Deleted func found: (26, 1, 137, 0, 'cc656d8d8809342247081660498e93b27264c03e6e9fa68256f35d10de594f11')
+2026-11-27 20:16:57,763 ghidriff INFO     Deleted func found: FUN_140470c58
+2026-11-27 20:16:57,772 ghidriff INFO     Deleted func found: (44, 1, 207, 0, '3f0f2be968c4f1c219b704ccae825adcfa605b4405194c685eb81c6ed13f475b')
+2026-11-27 20:16:57,793 ghidriff INFO     Deleted func found: FUN_140470b55
+2026-11-27 20:16:57,800 ghidriff INFO     Deleted func found: (25, 1, 120, 0, 'c8893529f630286f037396ad42ed4882af1996e31a2bf44a6da5f4e90dde2b9d')
+2026-11-27 20:16:57,821 ghidriff INFO     Deleted func found: FUN_140471176
+2026-11-27 20:16:57,827 ghidriff INFO     Deleted func found: (20, 1, 106, 0, '08b4bd3cb932c62d4ff8b42fe922aafc327558a543421ceda3aba3b5544629d2')
+2026-11-27 20:16:57,850 ghidriff INFO     Deleted func found: FUN_140471125
+2026-11-27 20:16:57,857 ghidriff INFO     Deleted func found: (170, 1, 755, 0, '35e1f9c6662df295a3f07beab45e6bad314bfd6e9a6f609458748429a6f35cec')
+2026-11-27 20:16:57,878 ghidriff INFO     Deleted func found: FUN_140471bba
+2026-11-27 20:16:57,885 ghidriff INFO     Deleted func found: (46, 1, 227, 0, '8d7d33424d61c1634d028bff23cd390c689f26e5273de419d13986185565e755')
+2026-11-27 20:16:57,905 ghidriff INFO     Deleted func found: FUN_140471482
+2026-11-27 20:16:57,912 ghidriff INFO     Deleted func found: (24, 1, 114, 0, '1a9885409e7452fbf15c2422a510d5ab7cbbf0938ea9d47f8be527dc2656eb81')
+2026-11-27 20:16:57,936 ghidriff INFO     Deleted func found: FUN_140470d27
+2026-11-27 20:16:57,944 ghidriff INFO     Deleted func found: (201, 1, 889, 0, '6167fef1302ed5a3b415926d936c85f31e9002185ca4eb1e792a09c061662e3c')
+2026-11-27 20:16:57,964 ghidriff INFO     Deleted func found: FUN_140470bcd
+2026-11-27 20:16:57,971 ghidriff INFO     Deleted func found: (30, 1, 139, 0, 'c74bea79421ee07e2a3ca724e24838f0992fdc3199b9d6ed083e76711dccd23b')
+2026-11-27 20:16:57,998 ghidriff INFO     Deleted func found: FUN_140470272
+2026-11-27 20:16:58,004 ghidriff INFO     Deleted func found: (425, 1, 2064, 0, '503da7ad9ba9f79d62913b63bcd9cc658ddb6e30c8dbd00f3704a9c8e236298c')
+2026-11-27 20:16:58,026 ghidriff INFO     Deleted func found: FUN_14047060b
+2026-11-27 20:16:58,034 ghidriff INFO     Deleted func found: (21, 1, 112, 0, 'e2561de35ea3c296ffb0fc8a6bb58fe5705697f21deb3358ce76800fd751fd26')
+2026-11-27 20:16:58,055 ghidriff INFO     Deleted func found: FUN_1404719e8
+2026-11-27 20:16:58,062 ghidriff INFO     Deleted func found: (4, 1, 26, 0, '55cafaae549a176d9acab9eba0496d5733104c8b0e9c1b88bfb88bdb58c0a8b1')
+2026-11-27 20:16:58,091 ghidriff INFO     Deleted func found: FUN_140471b8c
+2026-11-27 20:16:58,097 ghidriff INFO     Deleted func found: (12, 1, 61, 0, '2547d08abc0a086ff5c6c0291c9ab1753493c795666ab308d0d235784548cf7e')
+2026-11-27 20:16:58,119 ghidriff INFO     Deleted func found: FUN_140472d5b
+2026-11-27 20:16:58,127 ghidriff INFO     Deleted func found: (134, 1, 567, 0, 'df3edaad0a494535e815fc9dbd70239ef4f91a4e454eb754f8749a671fca96fe')
+2026-11-27 20:16:58,150 ghidriff INFO     Deleted func found: FUN_140472a3a
+2026-11-27 20:16:58,157 ghidriff INFO     Deleted func found: (89, 1, 357, 0, '91b63d7b4a037f5ed6aa5da06145db2de709f5ac7ead64ad1bd463f7b48f4af4')
+2026-11-27 20:16:58,182 ghidriff INFO     Deleted func found: FUN_1404720fd
+2026-11-27 20:16:58,188 ghidriff INFO     Deleted func found: (24, 1, 100, 0, 'a4902e0588a380f3fc59c7649859f4bf7e90a042f9d063abf6fbbb4b2703caa6')
+2026-11-27 20:16:58,210 ghidriff INFO     Deleted func found: FUN_140472161
+2026-11-27 20:16:58,219 ghidriff INFO     Deleted func found: (378, 1, 2001, 0, '39d9ec876693e75106bfb364c4022f8323a8005d0fb7d4bbb8f5a97a6efe0349')
+2026-11-27 20:16:58,239 ghidriff INFO     Deleted func found: FUN_140472b9f
+2026-11-27 20:16:58,248 ghidriff INFO     Deleted func found: (101, 1, 444, 0, '1c66e8720fb135dd04c8557d2537a476b430e03c2ccfe55d5b2bc7b1c5e14314')
+2026-11-27 20:16:58,268 ghidriff INFO     Deleted func found: FUN_140472923
+2026-11-27 20:16:58,275 ghidriff INFO     Deleted func found: (20, 1, 105, 0, '7d7644a31dd96c6521c3248d93171e7d362d38ee03babb19abc76fbb24f8b063')
+2026-11-27 20:16:58,295 ghidriff INFO     Deleted func found: FUN_140459f7e
+2026-11-27 20:16:58,304 ghidriff INFO     Deleted func found: (97, 1, 460, 0, 'c04872021589056fa9f01c604e62a77c71544571ad6597597edb1fd573bfcd20')
+2026-11-27 20:16:58,325 ghidriff INFO     Deleted func found: FUN_14045b3d5
+2026-11-27 20:16:58,333 ghidriff INFO     Deleted func found: (91, 1, 418, 0, 'd1f3cd6c44927a420730c277f0cfe1e48f30a71aaa366a751eca4ed7af69c193')
+2026-11-27 20:16:58,354 ghidriff INFO     Deleted func found: FUN_14045b577
+2026-11-27 20:16:58,363 ghidriff INFO     Deleted func found: (18, 1, 85, 0, '4261864bfd9bcb9d6f8caa54cb286214fa2af1cca32a0e26536217761da0e241')
+2026-11-27 20:16:58,385 ghidriff INFO     Deleted func found: FUN_14045beb7
+2026-11-27 20:16:58,392 ghidriff INFO     Deleted func found: (44, 1, 210, 0, '330135a145a434fe1d41ce94231774d349e586edf47d183614fee8b8b51c308f')
+2026-11-27 20:16:58,413 ghidriff INFO     Deleted func found: FUN_14045c005
+2026-11-27 20:16:58,421 ghidriff INFO     Deleted func found: (61, 1, 261, 0, 'df4fb190ccdd7434463f09aa77f1d1440e250f01894dcefa42d50bd18165916e')
+2026-11-27 20:16:58,442 ghidriff INFO     Deleted func found: FUN_14045cbc9
+2026-11-27 20:16:58,449 ghidriff INFO     Deleted func found: (75, 1, 328, 0, 'c6b5a4e24ce10ee5b2835c21e82c00b31e07bc978b4b345a84aac3d965bc536a')
+2026-11-27 20:16:58,482 ghidriff INFO     Deleted func found: FUN_14045d982
+2026-11-27 20:16:58,490 ghidriff INFO     Deleted func found: (11, 1, 43, 0, '1e9023c7944d7de0f1f9152501c32974eb12e6f93c61df001805371a60625158')
+2026-11-27 20:16:58,511 ghidriff INFO     Deleted func found: FUN_140461c4e
+2026-11-27 20:16:58,518 ghidriff INFO     Deleted func found: (25, 2, 104, 0, 'b0e6ade6436584335cf0880cc42f193b6868c760a99c3631e7d39a95f7435677')
+2026-11-27 20:16:58,540 ghidriff INFO     Deleted func found: FUN_140460fb0
+2026-11-27 20:16:58,548 ghidriff INFO     Deleted func found: (16, 1, 73, 0, '211a3a63adc93d14843744491e310636ab92b8f1236cfc121b67aba987ef8ade')
+2026-11-27 20:16:58,568 ghidriff INFO     Deleted func found: FUN_1404610ab
+2026-11-27 20:16:58,575 ghidriff INFO     Deleted func found: (19, 1, 89, 0, '6898a81509b7570176e41cffb344626526b851a2e62c4901fade8c6db70b4e78')
+2026-11-27 20:16:58,595 ghidriff INFO     Deleted func found: FUN_140461b91
+2026-11-27 20:16:58,602 ghidriff INFO     Deleted func found: (12, 4, 58, 0, '2bd64fb3ba31a497de80d2da523f75910ce36f687eac90b5a2dc93fe22207c95')
+2026-11-27 20:16:58,621 ghidriff INFO     Deleted func found: FUN_140461075
+2026-11-27 20:16:58,630 ghidriff INFO     Deleted func found: (10, 1, 44, 0, 'f27dfc79311929f29e906a34f67067f97d1bed0f75d005f1526702bad58d151a')
+2026-11-27 20:16:58,649 ghidriff INFO     Deleted func found: FUN_140461025
+2026-11-27 20:16:58,657 ghidriff INFO     Deleted func found: (12, 1, 49, 0, 'c2fd1986dc2114fb2c8a296575b6c97523fa5485a9c4a81431b0e809c3337bca')
+2026-11-27 20:16:58,676 ghidriff INFO     Deleted func found: FUN_140463d16
+2026-11-27 20:16:58,683 ghidriff INFO     Deleted func found: (28, 1, 113, 0, 'a3ce0801a212f60fa811ac913eb8ec84ed52c44c9e209faf04bba6edc3484c4b')
+2026-11-27 20:16:58,705 ghidriff INFO     Deleted func found: FUN_140463ad8
+2026-11-27 20:16:58,711 ghidriff INFO     Deleted func found: (94, 1, 444, 0, '6a47c6aedbf274fc952f3a94e45443e35267f979f149a0243d9c58b480ae0e71')
+2026-11-27 20:16:58,732 ghidriff INFO     Deleted func found: FUN_140464355
+2026-11-27 20:16:58,739 ghidriff INFO     Deleted func found: (125, 1, 566, 0, 'e3166917364fcd95e67d0114a145b08ff7ac0a22f34a704ec06448ff72768ec7')
+2026-11-27 20:16:58,758 ghidriff INFO     Deleted func found: FUN_140464b4c
+2026-11-27 20:16:58,766 ghidriff INFO     Deleted func found: (12, 1, 55, 0, '39a984241a544f9ec5e414d9b47455e091f53eb55ca8fd56c0914fa3fa0dea89')
+2026-11-27 20:16:58,787 ghidriff INFO     Deleted func found: FUN_1404685c3
+2026-11-27 20:16:58,794 ghidriff INFO     Deleted func found: (14, 1, 54, 0, 'a82126235ede94aba87fb9017b57ca528f89c9cbd141c3dec7fd14b40268c75b')
+2026-11-27 20:16:58,817 ghidriff INFO     Deleted func found: FUN_1404685f9
+2026-11-27 20:16:58,824 ghidriff INFO     Deleted func found: (146, 1, 624, 0, 'e7e1063a5515d6edebe87e3fc94f6b5454a516b5aafb8ea058ec943d84a53d34')
+2026-11-27 20:16:58,844 ghidriff INFO     Deleted func found: FUN_140468563
+2026-11-27 20:16:58,851 ghidriff INFO     Deleted func found: (4, 1, 14, 0, '073742149b42a55c28ff71f8b2d4d63e6e780813cf33b2e98f05a4f6c9df3c51')
+2026-11-27 20:16:58,872 ghidriff INFO     Deleted func found: FUN_140468580
+2026-11-27 20:16:58,879 ghidriff INFO     Deleted func found: (3, 1, 14, 0, '24c0050b2b378cd28201b4c51137600ad4e01bdf402aa08ed543337058199386')
+2026-11-27 20:16:58,900 ghidriff INFO     Deleted func found: FUN_140469097
+2026-11-27 20:16:58,907 ghidriff INFO     Deleted func found: (142, 1, 612, 0, '57c95db6ec97bfafd7a5fd8b20657884b6874a6a33af54d0e696d77b3ddc6884')
+2026-11-27 20:16:58,927 ghidriff INFO     Deleted func found: FUN_140469bd4
+2026-11-27 20:16:58,934 ghidriff INFO     Deleted func found: (34, 1, 143, 0, '93262937b88479851009354ef536093fb6e0578a0f508acbdd476f5df1c69344')
+2026-11-27 20:16:58,956 ghidriff INFO     Deleted func found: FUN_140469c63
+2026-11-27 20:16:58,965 ghidriff INFO     Deleted func found: (3, 4, 13, 0, '6d24642aadc0cc8d03a27672545ea0cc453dbc43ae8ca556e280e6b009ada660')
+2026-11-27 20:16:58,989 ghidriff INFO     Deleted func found: FUN_14046aa99
+2026-11-27 20:16:58,996 ghidriff INFO     Deleted func found: (25, 2, 121, 0, '679420dc3b11a1bf820d819a62b9ce73e9a7af338655f3c986e0f63f561145ee')
+2026-11-27 20:16:59,018 ghidriff INFO     Deleted func found: FUN_14046bd8e
+2026-11-27 20:16:59,027 ghidriff INFO     Deleted func found: (19, 1, 96, 0, '69633f5356bae248141df03f6ed63de25c1ca1a1831bb12ff57a1e7a34dec09e')
+2026-11-27 20:16:59,056 ghidriff INFO     Deleted func found: FUN_14046cc14
+2026-11-27 20:16:59,064 ghidriff INFO     Deleted func found: (317, 1, 1567, 0, '332afa0bb75a00284f519ca83745138e9da5e7cc149edf31cd3a103ddc9d708e')
+2026-11-27 20:16:59,085 ghidriff INFO     Deleted func found: FUN_14046b961
+2026-11-27 20:16:59,091 ghidriff INFO     Deleted func found: (11, 1, 61, 0, 'e84e8a30c7a6e4ee37130bc72da0ce8923f8987fa68d53f9cd478fb11cb6b669')
+2026-11-27 20:16:59,113 ghidriff INFO     Deleted func found: FUN_14046b936
+2026-11-27 20:16:59,120 ghidriff INFO     Deleted func found: (7, 1, 38, 0, '947cc7f4e75fa40d0e88352674a656ec7be8a0b0e8388303e885fe1c1e50408d')
+2026-11-27 20:16:59,141 ghidriff INFO     Deleted func found: FUN_14046b822
+2026-11-27 20:16:59,149 ghidriff INFO     Deleted func found: (68, 1, 398, 0, 'd44b6f357fe02ceced5238ea238c171d43ad8d1e4d14dd4edcf229b32eac4b2d')
+2026-11-27 20:16:59,175 ghidriff INFO     Deleted func found: FUN_14046b7f1
+2026-11-27 20:16:59,185 ghidriff INFO     Deleted func found: (9, 1, 44, 0, '0d2bc9dc3da94ea2c66c5831faed0256c460c467d4cd36ce37ae8255f63230df')
+2026-11-27 20:16:59,217 ghidriff INFO     Deleted func found: FUN_14046b84b
+2026-11-27 20:16:59,224 ghidriff INFO     Deleted func found: (8, 1, 43, 0, 'aa2a66af2160f7c999856fa89a9c32ac72f97897bbed51082f85e721f31c28ba')
+2026-11-27 20:16:59,244 ghidriff INFO     Deleted func found: FUN_14046b88c
+2026-11-27 20:16:59,250 ghidriff INFO     Deleted func found: (12, 1, 37, 0, '45cfdb69e9e1e67777c45965bb764f5df2c18a7e30022053b8327f80af100f88')
+2026-11-27 20:16:59,270 ghidriff INFO     Deleted func found: FUN_14046d4d6
+2026-11-27 20:16:59,278 ghidriff INFO     Deleted func found: (22, 1, 109, 0, '92ff03b96340b8ef052b446106f099853fe43e6afdf6cce77ab71373a05789f5')
+2026-11-27 20:16:59,305 ghidriff INFO     Deleted func found: FUN_14046dc3c
+2026-11-27 20:16:59,311 ghidriff INFO     Deleted func found: (27, 1, 127, 0, '5d31f2cae3483080b6cbf84bc6cd147218864ea47a7282af9728dd6140ea0e15')
+2026-11-27 20:16:59,332 ghidriff INFO     Deleted func found: FUN_14046e426
+2026-11-27 20:16:59,338 ghidriff INFO     Deleted func found: (28, 1, 124, 0, 'f1955f5067656df57f979931c82ee49679ad56ff84023b06f94df6e26c949c49')
+2026-11-27 20:16:59,364 ghidriff INFO     Deleted func found: FUN_14046e37f
+2026-11-27 20:16:59,371 ghidriff INFO     Deleted func found: (31, 1, 131, 0, '891b93a8e555a20557df230bb2a015f424ad7cb99f1c1f149e72b6d32c50e4bd')
+2026-11-27 20:16:59,390 ghidriff INFO     Deleted func found: FUN_14046e4d0
+2026-11-27 20:16:59,397 ghidriff INFO     Deleted func found: (4, 1, 19, 0, '55cafaae549a176d9acab9eba0496d5733104c8b0e9c1b88bfb88bdb58c0a8b1')
+2026-11-27 20:16:59,421 ghidriff INFO     Deleted func found: FUN_14046e413
+2026-11-27 20:16:59,429 ghidriff INFO     Deleted func found: (3, 1, 19, 0, '3ce409eb242c44bb2ede1c63ee96698592b3cb633b7814e99057a1941c3353b4')
+2026-11-27 20:16:59,450 ghidriff INFO     Deleted func found: FUN_14046e0e0
+2026-11-27 20:16:59,457 ghidriff INFO     Deleted func found: (144, 1, 695, 0, '657eb7fcb8adfe63d1ccc62d87c11628d16e3f02a091f3a053fd959997a828af')
+2026-11-27 20:16:59,479 ghidriff INFO     Deleted func found: FUN_14046ef4b
+2026-11-27 20:16:59,488 ghidriff INFO     Deleted func found: (40, 1, 188, 0, '524a9b0b67c6da521af7ad798a6010f3e709169f6bf0822214f4500ae48de726')
+2026-11-27 20:16:59,515 ghidriff INFO     Deleted func found: FUN_14046f2d8
+2026-11-27 20:16:59,523 ghidriff INFO     Deleted func found: (89, 1, 368, 0, '72b09af57c4d556fb020749d5b87083ddcf7d548268e4d377cf1df8823c10c0e')
+2026-11-27 20:16:59,545 ghidriff INFO     Deleted func found: FUN_14046f598
+2026-11-27 20:16:59,551 ghidriff INFO     Deleted func found: (26, 1, 117, 0, '87d1147f3f849aaf22f40ef08f0acd53f43607a5f0b2a69d36079999ae361b9a')
+2026-11-27 20:16:59,573 ghidriff INFO     Deleted func found: FUN_14046f063
+2026-11-27 20:16:59,581 ghidriff INFO     Deleted func found: (28, 1, 131, 0, '51b3dd9520e51f9eb746c4685c40fa79ca85e4d678d8ffe4e9f7248bdde710db')
+2026-11-27 20:16:59,610 ghidriff INFO     Deleted func found: FUN_14046f0e6
+2026-11-27 20:16:59,620 ghidriff INFO     Deleted func found: (101, 1, 444, 0, 'b438f59e80a5600daa89766d583dcd1287d9549ef6fb6ea00d98c0639d75b152')
+2026-11-27 20:16:59,643 ghidriff INFO     Deleted func found: FUN_14046f3b0
+2026-11-27 20:16:59,651 ghidriff INFO     Deleted func found: (30, 1, 139, 0, '80416f468d01b0489d262c32e44e6db4b9da7d2aba32217d16dcf68eafd407d8')
+2026-11-27 20:16:59,670 ghidriff INFO     Deleted func found: FUN_14046eef2
+2026-11-27 20:16:59,677 ghidriff INFO     Deleted func found: (19, 2, 89, 0, 'b10d9ff7acc71271eed99b53e2c1aa02ff55dd05cbe1f828181f6d3eaacec9e5')
+2026-11-27 20:16:59,704 ghidriff INFO     Deleted func found: FUN_14046ebdb
+2026-11-27 20:16:59,710 ghidriff INFO     Deleted func found: (8, 1, 35, 0, '6f8bfa8bec1e994a9ec8b68c61b5e2635f4e918869cb3f47d7d5f38965fb6a0e')
+2026-11-27 20:16:59,731 ghidriff INFO     Deleted func found: FUN_14046eb14
+2026-11-27 20:16:59,738 ghidriff INFO     Deleted func found: (4, 1, 14, 0, '77859f7532e7d4e239656750ee48bbdc5fcbf3619828ff238fe7d6d513879e58')
+2026-11-27 20:16:59,761 ghidriff INFO     Deleted func found: FUN_14046f930
+2026-11-27 20:16:59,767 ghidriff INFO     Deleted func found: (98, 1, 479, 0, 'b752df4779d33d770d6d999d1d4e39b0a52ac4c2c0343df497124939c258b7cd')
+2026-11-27 20:16:59,789 ghidriff INFO     Deleted func found: FUN_14046f8bc
+2026-11-27 20:16:59,796 ghidriff INFO     Deleted func found: (22, 1, 116, 0, 'cd2752a2b7f0d1caf6dea91168060b054dad420e48a1f68c09b743ebb1b9c100')
+2026-11-27 20:16:59,818 ghidriff INFO     Deleted func found: FUN_14046fb0f
+2026-11-27 20:16:59,825 ghidriff INFO     Deleted func found: (75, 1, 404, 0, 'a984b7e539c14d27c5c8422ee0256b6995a1ee023dafda73c63908025d3b7ef5')
+2026-11-27 20:16:59,845 ghidriff INFO     Deleted func found: FUN_1404701fd
+2026-11-27 20:16:59,851 ghidriff INFO     Deleted func found: (23, 1, 117, 0, '380c700c09ab867f52b8aff0e290dd1c14342bbc8e7e70dbf124790ecb1a5ad4')
+2026-11-27 20:16:59,878 ghidriff INFO     Deleted func found: FUN_1404715b4
+2026-11-27 20:16:59,888 ghidriff INFO     Deleted func found: (22, 1, 116, 0, '876e00b0619dda95a9f0242fb1d5bae60653ce9ac3c640f0c231acaa78124672')
+2026-11-27 20:16:59,914 ghidriff INFO     Deleted func found: FUN_140470f97
+2026-11-27 20:16:59,920 ghidriff INFO     Deleted func found: (72, 1, 305, 0, '6eb83c884fe7c1a0f7c693bee28ddab6b01e1f8d57241738634625e03d42b61d')
+2026-11-27 20:16:59,940 ghidriff INFO     Deleted func found: FUN_14047018d
+2026-11-27 20:16:59,947 ghidriff INFO     Deleted func found: (13, 1, 47, 0, '651d1032372852cecd99c2a053f73ed9d83c12372b624c46563474894e08bde2')
+2026-11-27 20:16:59,967 ghidriff INFO     Deleted func found: FUN_1404729a5
+2026-11-27 20:16:59,974 ghidriff INFO     Deleted func found: (30, 1, 149, 0, '497bf578aa1612f50b6984eca37b5527fc4653b0619012a55511f89b27d5db1e')
+2026-11-27 20:16:59,995 ghidriff INFO     Deleted func found: FUN_14045c1b1
+2026-11-27 20:17:00,002 ghidriff INFO     Deleted func found: (9, 1, 45, 0, '611eb099db7277949daa295b4fc1e840982b0612d14e5c409ac553a44878615d')
+2026-11-27 20:17:00,025 ghidriff INFO     Deleted func found: FUN_14045c2be
+2026-11-27 20:17:00,033 ghidriff INFO     Deleted func found: (133, 1, 558, 0, 'b1af4ab1effde5d587e55d3bc0ee151e583c0672e272923193c54d8f7aec902c')
+2026-11-27 20:17:00,054 ghidriff INFO     Deleted func found: FUN_14045c4ec
+2026-11-27 20:17:00,061 ghidriff INFO     Deleted func found: (135, 1, 598, 0, '8c57f5841b8905fa926d0622e1d4a920a1a16384d3d6006cb272e9473d6f5b8e')
+2026-11-27 20:17:00,080 ghidriff INFO     Deleted func found: FUN_14045c14b
+2026-11-27 20:17:00,087 ghidriff INFO     Deleted func found: (10, 1, 46, 0, '586c2ae07c1626d0b87e985a7e9f871509c260e6cca71fb46d8eb95169e65068')
+2026-11-27 20:17:00,108 ghidriff INFO     Deleted func found: FUN_140468e1f
+2026-11-27 20:17:00,115 ghidriff INFO     Deleted func found: (16, 1, 64, 0, '960ba7a6ab756d0c335d3f7b9a5c7536b7736258ae58fff117743e9fae7c52c7')
+2026-11-27 20:17:00,135 ghidriff INFO     Deleted func found: FUN_14046ba78
+2026-11-27 20:17:00,142 ghidriff INFO     Deleted func found: (17, 1, 72, 0, 'aabc97533c4828d8558d0a91e5c1f83e3bb638f213542f3a3a492700653f64fd')
+2026-11-27 20:17:00,168 ghidriff INFO     Deleted func found: FUN_14046d543
+2026-11-27 20:17:00,176 ghidriff INFO     Deleted func found: (174, 1, 852, 0, '3703bb70ac44af0cc6062f5b7a0b1e0cf8bcabfa37a8ebb078d50e0957b941c9')
+2026-11-27 20:17:00,198 ghidriff INFO     Deleted func found: FUN_14046d3d8
+2026-11-27 20:17:00,205 ghidriff INFO     Deleted func found: (4, 1, 16, 0, 'e999590d4be9bec1b2f2500da7e8486132f070f82f6f095c9fd752ad6aeb809e')
+2026-11-27 20:17:00,226 ghidriff INFO     Deleted func found: FUN_14046dd73
+2026-11-27 20:17:00,233 ghidriff INFO     Deleted func found: (10, 1, 59, 0, 'ce2c34af67d11bbef6a322ba8a6c0c43207e1d33f6a77036f4e23a4f54386435')
+2026-11-27 20:17:00,256 ghidriff INFO     Deleted func found: FUN_14046dd5d
+2026-11-27 20:17:00,263 ghidriff INFO     Deleted func found: (4, 1, 16, 0, '1121ab5004f8aec08527f5c7d58e34bd9f8a5a1c0f8e19a54d1ebd540c906319')
+2026-11-27 20:17:00,294 ghidriff INFO     Deleted func found: FUN_14046ddb1
+2026-11-27 20:17:00,300 ghidriff INFO     Deleted func found: (12, 1, 47, 0, 'f347dc3b068582e49caa4b617aee92b5fa905d8dc3ab968affa076477ab033eb')
+2026-11-27 20:17:00,321 ghidriff INFO     Deleted func found: FUN_14046ec1c
+2026-11-27 20:17:00,329 ghidriff INFO     Deleted func found: (128, 1, 605, 0, '0c6c3a8c4c1ca6fb32ceba1e22ebf374bf7a70848c8e4b8af9c4d35d1f164bb5')
+2026-11-27 20:17:00,350 ghidriff INFO     Deleted func found: FUN_14046f60d
+2026-11-27 20:17:00,356 ghidriff INFO     Deleted func found: (12, 1, 52, 0, 'a604cb81f88e857c4cafb35948dac06b93a9254762bf132c0623d878e01be0dc')
+2026-11-27 20:17:00,378 ghidriff INFO     Deleted func found: FUN_14046fca3
+2026-11-27 20:17:00,386 ghidriff INFO     Deleted func found: (135, 1, 657, 0, 'ca37a39b8a58b067911e644aaeb77e26460114249d801ba60982904f723e2993')
+2026-11-27 20:17:00,407 ghidriff INFO     Deleted func found: FUN_14046f87b
+2026-11-27 20:17:00,414 ghidriff INFO     Deleted func found: (11, 1, 60, 0, 'a8b2f7f0afc29f88a83775e2d5dd01d83e929745f99889b2bb6b0d0010a9af13')
+2026-11-27 20:17:00,433 ghidriff INFO     Deleted func found: FUN_14046f7bd
+2026-11-27 20:17:00,440 ghidriff INFO     Deleted func found: (34, 1, 169, 0, '26184b76388a0e9887d816557bff272e79233c65f092c5757689de9c649b264c')
+2026-11-27 20:17:00,465 ghidriff INFO     Deleted func found: FUN_14046f735
+2026-11-27 20:17:00,472 ghidriff INFO     Deleted func found: (25, 1, 129, 0, '5a8adb722cb9188dfb5784e1cec1ffc82af5aca575478024e3868fdb30317c48')
+2026-11-27 20:17:00,493 ghidriff INFO     Deleted func found: FUN_140459e27
+2026-11-27 20:17:00,500 ghidriff INFO     Deleted func found: (40, 1, 178, 0, '00b9565afc2ea989b99e9ce18633fa39f1035d7fa21f0a2ce9990e1a2acecc6c')
+2026-11-27 20:17:00,520 ghidriff INFO     Deleted func found: FUN_14046bac0
+2026-11-27 20:17:00,528 ghidriff INFO     Deleted func found: (62, 1, 295, 0, '6c069c37ad0907cacc42a2398836414506309520fbf9c6a14e3365b23483b1cd')
+2026-11-27 20:17:00,546 ghidriff INFO     Deleted func found: FUN_14046b905
+2026-11-27 20:17:00,553 ghidriff INFO     Deleted func found: (9, 1, 42, 0, 'c49ec3bd5ec50616e5ca238e7e349b574ade7709f462bca76eaa3fba4769cade')
+2026-11-27 20:17:00,573 ghidriff INFO     Deleted func found: FUN_14046de32
+2026-11-27 20:17:00,580 ghidriff INFO     Deleted func found: (22, 1, 80, 0, 'b2e19e9730a86a268b867576d9ae843a68db0b81394e9e51fc6f98ed49436fa6')
+2026-11-27 20:17:00,600 ghidriff INFO     Deleted func found: FUN_140298570
+2026-11-27 20:17:00,606 ghidriff INFO     Deleted func found: (28, 2, 117, 0, '796e423876c503590999390a4b36bbecea823e48ac631c23cfc147802dc43ff6')
+2026-11-27 20:17:00,817 ghidriff INFO     Added func found: FUN_1400045c0
+2026-11-27 20:17:00,832 ghidriff INFO     Added func found: FUN_140004810
+2026-11-27 20:17:00,849 ghidriff INFO     Added func found: FUN_140004f90
+2026-11-27 20:17:00,865 ghidriff INFO     Added func found: FUN_140006ea0
+2026-11-27 20:17:00,881 ghidriff INFO     Added func found: FUN_140007540
+2026-11-27 20:17:00,901 ghidriff INFO     Added func found: FUN_140021de0
+2026-11-27 20:17:00,917 ghidriff INFO     Added func found: FUN_140025ad0
+2026-11-27 20:17:00,934 ghidriff INFO     Added func found: FUN_140031be0
+2026-11-27 20:17:00,949 ghidriff INFO     Added func found: FUN_140032760
+2026-11-27 20:17:00,964 ghidriff INFO     Added func found: FUN_140063540
+2026-11-27 20:17:00,980 ghidriff INFO     Added func found: FUN_140072e10
+2026-11-27 20:17:00,995 ghidriff INFO     Added func found: FUN_14007bce0
+2026-11-27 20:17:01,012 ghidriff INFO     Added func found: FUN_14008bb90
+2026-11-27 20:17:01,026 ghidriff INFO     Added func found: FUN_1401ecb70
+2026-11-27 20:17:01,042 ghidriff INFO     Added func found: FUN_1401ed390
+2026-11-27 20:17:01,057 ghidriff INFO     Added func found: FUN_1401edd30
+2026-11-27 20:17:01,073 ghidriff INFO     Added func found: FUN_1401efad0
+2026-11-27 20:17:01,088 ghidriff INFO     Added func found: FUN_1401f09cc
+2026-11-27 20:17:01,104 ghidriff INFO     Added func found: FUN_1401f6000
+2026-11-27 20:17:01,120 ghidriff INFO     Added func found: FUN_1402058f0
+2026-11-27 20:17:01,136 ghidriff INFO     Added func found: FUN_140205a50
+2026-11-27 20:17:01,151 ghidriff INFO     Added func found: FUN_140205be0
+2026-11-27 20:17:01,167 ghidriff INFO     Added func found: FUN_14020ce60
+2026-11-27 20:17:01,184 ghidriff INFO     Added func found: FUN_1402146e0
+2026-11-27 20:17:01,200 ghidriff INFO     Added func found: FUN_14022ad74
+2026-11-27 20:17:01,220 ghidriff INFO     Added func found: FUN_140230118
+2026-11-27 20:17:01,238 ghidriff INFO     Added func found: FUN_1402362b8
+2026-11-27 20:17:01,257 ghidriff INFO     Added func found: FUN_140236f84
+2026-11-27 20:17:01,276 ghidriff INFO     Added func found: FUN_140238f90
+2026-11-27 20:17:01,293 ghidriff INFO     Added func found: FUN_140242d00
+2026-11-27 20:17:01,310 ghidriff INFO     Added func found: FUN_1402499e0
+2026-11-27 20:17:01,328 ghidriff INFO     Added func found: FUN_14025bae0
+2026-11-27 20:17:01,349 ghidriff INFO     Added func found: FUN_140260c20
+2026-11-27 20:17:01,367 ghidriff INFO     Added func found: FUN_140263250
+2026-11-27 20:17:01,382 ghidriff INFO     Added func found: FUN_140264940
+2026-11-27 20:17:01,399 ghidriff INFO     Added func found: FUN_140265fe0
+2026-11-27 20:17:01,416 ghidriff INFO     Added func found: FUN_1402900d0
+2026-11-27 20:17:01,432 ghidriff INFO     Added func found: FUN_140290170
+2026-11-27 20:17:01,450 ghidriff INFO     Added func found: FUN_140290740
+2026-11-27 20:17:01,467 ghidriff INFO     Added func found: FUN_1402979b0
+2026-11-27 20:17:01,482 ghidriff INFO     Added func found: FUN_14029bc00
+2026-11-27 20:17:01,499 ghidriff INFO     Added func found: FUN_14029bdd0
+2026-11-27 20:17:01,515 ghidriff INFO     Added func found: FUN_14029e2c0
+2026-11-27 20:17:01,522 ghidriff INFO     direct getsymbol match FUN_14029e820 FUN_14029e820
+2026-11-27 20:17:01,538 ghidriff INFO     Added func found: FUN_1402a0e90
+2026-11-27 20:17:01,553 ghidriff INFO     Added func found: FUN_1402a4f00
+2026-11-27 20:17:01,571 ghidriff INFO     Added func found: FUN_1402a5430
+2026-11-27 20:17:01,590 ghidriff INFO     Added func found: FUN_1402a5e30
+2026-11-27 20:17:01,606 ghidriff INFO     Added func found: FUN_1402a65d0
+2026-11-27 20:17:01,624 ghidriff INFO     Added func found: FUN_1402a8e80
+2026-11-27 20:17:01,638 ghidriff INFO     Added func found: FUN_1402ab950
+2026-11-27 20:17:01,654 ghidriff INFO     Added func found: FUN_1402af7b0
+2026-11-27 20:17:01,671 ghidriff INFO     Added func found: FUN_1402d59d0
+2026-11-27 20:17:01,686 ghidriff INFO     Added func found: FUN_1402d5e40
+2026-11-27 20:17:01,703 ghidriff INFO     Added func found: FUN_1402d6850
+2026-11-27 20:17:01,720 ghidriff INFO     Added func found: FUN_1402df8c0
+2026-11-27 20:17:01,737 ghidriff INFO     Added func found: FUN_140308590
+2026-11-27 20:17:01,754 ghidriff INFO     Added func found: FUN_14030a0d0
+2026-11-27 20:17:01,762 ghidriff INFO     direct getsymbol match FUN_14030ec40 FUN_14030ec40
+2026-11-27 20:17:01,777 ghidriff INFO     Added func found: FUN_14036ee80
+2026-11-27 20:17:01,793 ghidriff INFO     Added func found: FUN_140371c10
+2026-11-27 20:17:01,808 ghidriff INFO     Added func found: FUN_14045bdb0
+2026-11-27 20:17:01,824 ghidriff INFO     Added func found: FUN_14045cb47
+2026-11-27 20:17:01,839 ghidriff INFO     Added func found: FUN_14045cd6e
+2026-11-27 20:17:01,855 ghidriff INFO     Added func found: FUN_14045ce58
+2026-11-27 20:17:01,870 ghidriff INFO     Added func found: FUN_14045cfc0
+2026-11-27 20:17:01,885 ghidriff INFO     Added func found: FUN_14045d106
+2026-11-27 20:17:01,901 ghidriff INFO     Added func found: FUN_14045d5e7
+2026-11-27 20:17:01,916 ghidriff INFO     Added func found: FUN_14045d777
+2026-11-27 20:17:01,933 ghidriff INFO     Added func found: FUN_14045d81a
+2026-11-27 20:17:01,950 ghidriff INFO     Added func found: FUN_14045e179
+2026-11-27 20:17:01,965 ghidriff INFO     Added func found: FUN_14045ee97
+2026-11-27 20:17:01,979 ghidriff INFO     Added func found: FUN_14045f9bc
+2026-11-27 20:17:01,993 ghidriff INFO     Added func found: FUN_140460c92
+2026-11-27 20:17:02,009 ghidriff INFO     Added func found: FUN_1404611ac
+2026-11-27 20:17:02,025 ghidriff INFO     Added func found: FUN_140461417
+2026-11-27 20:17:02,049 ghidriff INFO     Added func found: FUN_1404618a6
+2026-11-27 20:17:02,071 ghidriff INFO     Added func found: FUN_140461aef
+2026-11-27 20:17:02,096 ghidriff INFO     Added func found: FUN_140462206
+2026-11-27 20:17:02,114 ghidriff INFO     Added func found: FUN_140462284
+2026-11-27 20:17:02,130 ghidriff INFO     Added func found: FUN_1404622e8
+2026-11-27 20:17:02,147 ghidriff INFO     Added func found: FUN_1404623c1
+2026-11-27 20:17:02,170 ghidriff INFO     Added func found: FUN_140462436
+2026-11-27 20:17:02,189 ghidriff INFO     Added func found: FUN_140462519
+2026-11-27 20:17:02,204 ghidriff INFO     Added func found: FUN_140462ae9
+2026-11-27 20:17:02,220 ghidriff INFO     Added func found: FUN_140462bc7
+2026-11-27 20:17:02,235 ghidriff INFO     Added func found: FUN_140462dd6
+2026-11-27 20:17:02,251 ghidriff INFO     Added func found: FUN_140462ebb
+2026-11-27 20:17:02,267 ghidriff INFO     Added func found: FUN_140462fd4
+2026-11-27 20:17:02,283 ghidriff INFO     Added func found: FUN_140463cbc
+2026-11-27 20:17:02,298 ghidriff INFO     Added func found: FUN_1404656ce
+2026-11-27 20:17:02,313 ghidriff INFO     Added func found: FUN_140465efc
+2026-11-27 20:17:02,329 ghidriff INFO     Added func found: FUN_140466003
+2026-11-27 20:17:02,344 ghidriff INFO     Added func found: FUN_1404665d1
+2026-11-27 20:17:02,361 ghidriff INFO     Added func found: FUN_140466e3a
+2026-11-27 20:17:02,376 ghidriff INFO     Added func found: FUN_140468919
+2026-11-27 20:17:02,392 ghidriff INFO     Added func found: FUN_140468fec
+2026-11-27 20:17:02,408 ghidriff INFO     Added func found: FUN_140469d9b
+2026-11-27 20:17:02,425 ghidriff INFO     Added func found: FUN_14046a2aa
+2026-11-27 20:17:02,440 ghidriff INFO     Added func found: FUN_14046a551
+2026-11-27 20:17:02,455 ghidriff INFO     Added func found: FUN_14046a8df
+2026-11-27 20:17:02,471 ghidriff INFO     Added func found: FUN_14046a9a8
+2026-11-27 20:17:02,487 ghidriff INFO     Added func found: FUN_14046abcc
+2026-11-27 20:17:02,502 ghidriff INFO     Added func found: FUN_14046ac15
+2026-11-27 20:17:02,517 ghidriff INFO     Added func found: FUN_14046b3b7
+2026-11-27 20:17:02,531 ghidriff INFO     Added func found: FUN_14046b4d7
+2026-11-27 20:17:02,545 ghidriff INFO     Added func found: FUN_14046bd1e
+2026-11-27 20:17:02,561 ghidriff INFO     Added func found: FUN_14046c43f
+2026-11-27 20:17:02,576 ghidriff INFO     Added func found: FUN_14046cf47
+2026-11-27 20:17:02,593 ghidriff INFO     Added func found: FUN_14046d459
+2026-11-27 20:17:02,609 ghidriff INFO     Added func found: FUN_140470ba8
+2026-11-27 20:17:02,625 ghidriff INFO     Added func found: FUN_140471727
+2026-11-27 20:17:02,642 ghidriff INFO     Added func found: FUN_140473ef6
+2026-11-27 20:17:02,658 ghidriff INFO     Added func found: DelayLoad_GetAdaptersInfo
+2026-11-27 20:17:02,674 ghidriff INFO     Added func found: FUN_14045d87d
+2026-11-27 20:17:02,689 ghidriff INFO     Added func found: FUN_14045dd56
+2026-11-27 20:17:02,705 ghidriff INFO     Added func found: FUN_14045ce70
+2026-11-27 20:17:02,721 ghidriff INFO     Added func found: FUN_14045d11e
+2026-11-27 20:17:02,737 ghidriff INFO     Added func found: FUN_14046f492
+2026-11-27 20:17:02,753 ghidriff INFO     Added func found: FUN_140469eb6
+2026-11-27 20:17:02,770 ghidriff INFO     Added func found: FUN_14045cd8c
+2026-11-27 20:17:02,785 ghidriff INFO     Added func found: FUN_14045c1e9
+2026-11-27 20:17:02,801 ghidriff INFO     Added func found: FUN_14046dabd
+2026-11-27 20:17:02,816 ghidriff INFO     Added func found: FUN_14046cc3e
+2026-11-27 20:17:02,832 ghidriff INFO     Added func found: FUN_14045cb56
+2026-11-27 20:17:02,848 ghidriff INFO     Added func found: FUN_14046cf56
+2026-11-27 20:17:02,863 ghidriff INFO     Added func found: FUN_14045bdbf
+2026-11-27 20:17:02,879 ghidriff INFO     Added func found: FUN_14046bd2c
+2026-11-27 20:17:02,894 ghidriff INFO     Added func found: FUN_140465dd0
+2026-11-27 20:17:02,909 ghidriff INFO     Added func found: FUN_14046b4fc
+2026-11-27 20:17:02,925 ghidriff INFO     Added func found: FUN_140464ef0
+2026-11-27 20:17:02,950 ghidriff INFO     Added func found: FUN_14046574b
+2026-11-27 20:17:02,965 ghidriff INFO     Added func found: FUN_140472212
+2026-11-27 20:17:02,981 ghidriff INFO     Added func found: FUN_140471817
+2026-11-27 20:17:02,996 ghidriff INFO     Added func found: FUN_1404645e5
+2026-11-27 20:17:03,011 ghidriff INFO     Added func found: FUN_140463ce4
+2026-11-27 20:17:03,029 ghidriff INFO     Added func found: FUN_14046255f
+2026-11-27 20:17:03,046 ghidriff INFO     Added func found: FUN_140468927
+2026-11-27 20:17:03,062 ghidriff INFO     Added func found: FUN_1404690b9
+2026-11-27 20:17:03,078 ghidriff INFO     Added func found: FUN_140463064
+2026-11-27 20:17:03,094 ghidriff INFO     Added func found: FUN_1404618e6
+2026-11-27 20:17:03,118 ghidriff INFO     Added func found: FUN_140461bb4
+2026-11-27 20:17:03,138 ghidriff INFO     Added func found: FUN_140466e50
+2026-11-27 20:17:03,153 ghidriff INFO     Added func found: FUN_140460942
+2026-11-27 20:17:03,174 ghidriff INFO     Added func found: FUN_14045fab9
+2026-11-27 20:17:03,192 ghidriff INFO     Added func found: FUN_1404665df
+2026-11-27 20:17:03,207 ghidriff INFO     Added func found: FUN_14046ac24
+2026-11-27 20:17:03,222 ghidriff INFO     Added func found: FUN_14046ae72
+2026-11-27 20:17:03,238 ghidriff INFO     Added func found: FUN_140473f85
+2026-11-27 20:17:03,254 ghidriff INFO     Added func found: FUN_14045eef7
+2026-11-27 20:17:03,274 ghidriff INFO     Added func found: FUN_14046602a
+2026-11-27 20:17:03,289 ghidriff INFO     Added func found: FUN_14045f40d
+2026-11-27 20:17:03,311 ghidriff INFO     Added func found: FUN_14046fe6a
+2026-11-27 20:17:03,332 ghidriff INFO     Added func found: FUN_14046a586
+2026-11-27 20:17:03,350 ghidriff INFO     Added func found: FUN_14046a9cb
+2026-11-27 20:17:03,366 ghidriff INFO     Added func found: FUN_14021ab74
+2026-11-27 20:17:03,403 ghidriff INFO     Added func found: FUN_14045c707
+2026-11-27 20:17:03,425 ghidriff INFO     Added func found: FUN_14045c75b
+2026-11-27 20:17:03,444 ghidriff INFO     Added func found: FUN_14045ca44
+2026-11-27 20:17:03,462 ghidriff INFO     Added func found: FUN_14045ccd8
+2026-11-27 20:17:03,478 ghidriff INFO     Added func found: FUN_14045ce17
+2026-11-27 20:17:03,494 ghidriff INFO     Added func found: FUN_14045cf97
+2026-11-27 20:17:03,508 ghidriff INFO     Added func found: FUN_14045d3ed
+2026-11-27 20:17:03,530 ghidriff INFO     Added func found: FUN_14045db39
+2026-11-27 20:17:03,547 ghidriff INFO     Added func found: FUN_14045db6a
+2026-11-27 20:17:03,565 ghidriff INFO     Added func found: FUN_14045de72
+2026-11-27 20:17:03,583 ghidriff INFO     Added func found: FUN_14045df85
+2026-11-27 20:17:03,601 ghidriff INFO     Added func found: FUN_14045f1d4
+2026-11-27 20:17:03,617 ghidriff INFO     Added func found: FUN_14045f588
+2026-11-27 20:17:03,632 ghidriff INFO     Added func found: FUN_14045f5d4
+2026-11-27 20:17:03,648 ghidriff INFO     Added func found: FUN_14045f698
+2026-11-27 20:17:03,663 ghidriff INFO     Added func found: FUN_14045f443
+2026-11-27 20:17:03,679 ghidriff INFO     Added func found: FUN_14045f77e
+2026-11-27 20:17:03,693 ghidriff INFO     Added func found: FUN_14045f391
+2026-11-27 20:17:03,710 ghidriff INFO     Added func found: FUN_14045ff01
+2026-11-27 20:17:03,725 ghidriff INFO     Added func found: FUN_14046085f
+2026-11-27 20:17:03,745 ghidriff INFO     Added func found: FUN_14045fd96
+2026-11-27 20:17:03,762 ghidriff INFO     Added func found: FUN_14045fbe3
+2026-11-27 20:17:03,778 ghidriff INFO     Added func found: FUN_14045fe28
+2026-11-27 20:17:03,794 ghidriff INFO     Added func found: FUN_14045fc8a
+2026-11-27 20:17:03,809 ghidriff INFO     Added func found: FUN_140460a0c
+2026-11-27 20:17:03,825 ghidriff INFO     Added func found: FUN_140460c44
+2026-11-27 20:17:03,843 ghidriff INFO     Added func found: FUN_140460d78
+2026-11-27 20:17:03,857 ghidriff INFO     Added func found: FUN_14046102a
+2026-11-27 20:17:03,872 ghidriff INFO     Added func found: FUN_140460d05
+2026-11-27 20:17:03,892 ghidriff INFO     Added func found: FUN_140461a61
+2026-11-27 20:17:03,907 ghidriff INFO     Added func found: FUN_140461d11
+2026-11-27 20:17:03,924 ghidriff INFO     Added func found: FUN_140461c1a
+2026-11-27 20:17:03,939 ghidriff INFO     Added func found: FUN_140461b15
+2026-11-27 20:17:03,954 ghidriff INFO     Added func found: FUN_140461b4f
+2026-11-27 20:17:03,973 ghidriff INFO     Added func found: FUN_1404627df
+2026-11-27 20:17:03,992 ghidriff INFO     Added func found: FUN_140462a68
+2026-11-27 20:17:04,010 ghidriff INFO     Added func found: FUN_1404625f4
+2026-11-27 20:17:04,029 ghidriff INFO     Added func found: FUN_140463ac4
+2026-11-27 20:17:04,045 ghidriff INFO     Added func found: FUN_140463c85
+2026-11-27 20:17:04,060 ghidriff INFO     Added func found: FUN_1404634f5
+2026-11-27 20:17:04,077 ghidriff INFO     Added func found: FUN_14046397a
+2026-11-27 20:17:04,093 ghidriff INFO     Added func found: FUN_1404642b1
+2026-11-27 20:17:04,112 ghidriff INFO     Added func found: FUN_14046461a
+2026-11-27 20:17:04,131 ghidriff INFO     Added func found: FUN_140464dc5
+2026-11-27 20:17:04,151 ghidriff INFO     Added func found: FUN_14046522d
+2026-11-27 20:17:04,168 ghidriff INFO     Added func found: FUN_140465165
+2026-11-27 20:17:04,188 ghidriff INFO     Added func found: FUN_140464f62
+2026-11-27 20:17:04,204 ghidriff INFO     Added func found: FUN_140464e7c
+2026-11-27 20:17:04,223 ghidriff INFO     Added func found: FUN_140465d6a
+2026-11-27 20:17:04,242 ghidriff INFO     Added func found: FUN_1404658b8
+2026-11-27 20:17:04,258 ghidriff INFO     Added func found: FUN_140465eed
+2026-11-27 20:17:04,276 ghidriff INFO     Added func found: FUN_1404662bf
+2026-11-27 20:17:04,292 ghidriff INFO     Added func found: FUN_1404660f7
+2026-11-27 20:17:04,312 ghidriff INFO     Added func found: FUN_140466d8d
+2026-11-27 20:17:04,330 ghidriff INFO     Added func found: FUN_14046795a
+2026-11-27 20:17:04,350 ghidriff INFO     Added func found: FUN_140468a76
+2026-11-27 20:17:04,367 ghidriff INFO     Added func found: FUN_1404691ec
+2026-11-27 20:17:04,386 ghidriff INFO     Added func found: FUN_140469806
+2026-11-27 20:17:04,403 ghidriff INFO     Added func found: FUN_140469123
+2026-11-27 20:17:04,419 ghidriff INFO     Added func found: FUN_140469cda
+2026-11-27 20:17:04,434 ghidriff INFO     Added func found: FUN_14046935f
+2026-11-27 20:17:04,450 ghidriff INFO     Added func found: FUN_140469a05
+2026-11-27 20:17:04,470 ghidriff INFO     Added func found: FUN_140469ae3
+2026-11-27 20:17:04,488 ghidriff INFO     Added func found: FUN_14046a20b
+2026-11-27 20:17:04,504 ghidriff INFO     Added func found: FUN_14046a5cc
+2026-11-27 20:17:04,522 ghidriff INFO     Added func found: FUN_14046aabc
+2026-11-27 20:17:04,539 ghidriff INFO     Added func found: FUN_14046b041
+2026-11-27 20:17:04,554 ghidriff INFO     Added func found: FUN_14046b2c2
+2026-11-27 20:17:04,569 ghidriff INFO     Added func found: FUN_14046b698
+2026-11-27 20:17:04,586 ghidriff INFO     Added func found: FUN_14046b5e9
+2026-11-27 20:17:04,603 ghidriff INFO     Added func found: FUN_14046b751
+2026-11-27 20:17:04,625 ghidriff INFO     Added func found: FUN_14046be93
+2026-11-27 20:17:04,641 ghidriff INFO     Added func found: FUN_14046cd32
+2026-11-27 20:17:04,657 ghidriff INFO     Added func found: FUN_14046cff6
+2026-11-27 20:17:04,672 ghidriff INFO     Added func found: FUN_14046de88
+2026-11-27 20:17:04,689 ghidriff INFO     Added func found: FUN_14046e0ee
+2026-11-27 20:17:04,704 ghidriff INFO     Added func found: FUN_14046f1f0
+2026-11-27 20:17:04,719 ghidriff INFO     Added func found: FUN_14046ea07
+2026-11-27 20:17:04,734 ghidriff INFO     Added func found: FUN_14046f14d
+2026-11-27 20:17:04,751 ghidriff INFO     Added func found: FUN_14046ef54
+2026-11-27 20:17:04,767 ghidriff INFO     Added func found: FUN_14046f23b
+2026-11-27 20:17:04,781 ghidriff INFO     Added func found: FUN_14046f062
+2026-11-27 20:17:04,797 ghidriff INFO     Added func found: FUN_14046efb7
+2026-11-27 20:17:04,812 ghidriff INFO     Added func found: FUN_14046e744
+2026-11-27 20:17:04,828 ghidriff INFO     Added func found: FUN_14046f398
+2026-11-27 20:17:04,843 ghidriff INFO     Added func found: FUN_14046fa90
+2026-11-27 20:17:04,860 ghidriff INFO     Added func found: FUN_14046fd1e
+2026-11-27 20:17:04,875 ghidriff INFO     Added func found: FUN_140470957
+2026-11-27 20:17:04,896 ghidriff INFO     Added func found: FUN_14047050b
+2026-11-27 20:17:04,903 ghidriff INFO     direct getsymbol match FUN_14046ff68 FUN_14046ff68
+2026-11-27 20:17:04,925 ghidriff INFO     Added func found: FUN_140471bfd
+2026-11-27 20:17:04,944 ghidriff INFO     Added func found: FUN_140471f6e
+2026-11-27 20:17:04,962 ghidriff INFO     Added func found: FUN_1404719c4
+2026-11-27 20:17:04,980 ghidriff INFO     Added func found: FUN_140471a32
+2026-11-27 20:17:04,998 ghidriff INFO     Added func found: FUN_14047230b
+2026-11-27 20:17:05,013 ghidriff INFO     Added func found: FUN_140473090
+2026-11-27 20:17:05,029 ghidriff INFO     Added func found: FUN_14047263d
+2026-11-27 20:17:05,046 ghidriff INFO     Added func found: FUN_140473d1d
+2026-11-27 20:17:05,062 ghidriff INFO     Added func found: FUN_1404723ab
+2026-11-27 20:17:05,079 ghidriff INFO     Added func found: FUN_1404737ac
+2026-11-27 20:17:05,097 ghidriff INFO     Added func found: FUN_140472fc4
+2026-11-27 20:17:05,113 ghidriff INFO     Added func found: FUN_140472c2f
+2026-11-27 20:17:05,129 ghidriff INFO     Added func found: FUN_1404739bb
+2026-11-27 20:17:05,145 ghidriff INFO     Added func found: FUN_14047271a
+2026-11-27 20:17:05,162 ghidriff INFO     Added func found: FUN_140473514
+2026-11-27 20:17:05,179 ghidriff INFO     Added func found: FUN_14047201f
+2026-11-27 20:17:05,195 ghidriff INFO     Added func found: FUN_1404720e7
+2026-11-27 20:17:05,212 ghidriff INFO     Added func found: FUN_14047216d
+2026-11-27 20:17:05,228 ghidriff INFO     Added func found: FUN_140472146
+2026-11-27 20:17:05,243 ghidriff INFO     Added func found: FUN_1404721bd
+2026-11-27 20:17:05,260 ghidriff INFO     Added func found: FUN_140474ce0
+2026-11-27 20:17:05,276 ghidriff INFO     Added func found: FUN_140474a24
+2026-11-27 20:17:05,293 ghidriff INFO     Added func found: FUN_140474861
+2026-11-27 20:17:05,309 ghidriff INFO     Added func found: FUN_140474e35
+2026-11-27 20:17:05,327 ghidriff INFO     Added func found: FUN_1404746c4
+2026-11-27 20:17:05,346 ghidriff INFO     Added func found: FUN_14045be65
+2026-11-27 20:17:05,363 ghidriff INFO     Added func found: FUN_14045cfae
+2026-11-27 20:17:05,385 ghidriff INFO     Added func found: FUN_14045d46c
+2026-11-27 20:17:05,401 ghidriff INFO     Added func found: FUN_14045f9d9
+2026-11-27 20:17:05,416 ghidriff INFO     Added func found: FUN_140460c04
+2026-11-27 20:17:05,433 ghidriff INFO     Added func found: FUN_140462719
+2026-11-27 20:17:05,449 ghidriff INFO     Added func found: FUN_1404628ef
+2026-11-27 20:17:05,466 ghidriff INFO     Added func found: FUN_1404626e9
+2026-11-27 20:17:05,483 ghidriff INFO     Added func found: FUN_140463be0
+2026-11-27 20:17:05,506 ghidriff INFO     Added func found: FUN_14046355c
+2026-11-27 20:17:05,525 ghidriff INFO     Added func found: FUN_140463c97
+2026-11-27 20:17:05,545 ghidriff INFO     Added func found: FUN_140465d13
+2026-11-27 20:17:05,565 ghidriff INFO     Added func found: FUN_140465a8d
+2026-11-27 20:17:05,583 ghidriff INFO     Added func found: FUN_14046587f
+2026-11-27 20:17:05,598 ghidriff INFO     Added func found: FUN_1404657ec
+2026-11-27 20:17:05,619 ghidriff INFO     Added func found: FUN_14046636f
+2026-11-27 20:17:05,634 ghidriff INFO     Added func found: FUN_140466444
+2026-11-27 20:17:05,650 ghidriff INFO     Added func found: FUN_14046656e
+2026-11-27 20:17:05,666 ghidriff INFO     Added func found: FUN_140467a9d
+2026-11-27 20:17:05,683 ghidriff INFO     Added func found: FUN_140467a26
+2026-11-27 20:17:05,703 ghidriff INFO     Added func found: FUN_140468521
+2026-11-27 20:17:05,718 ghidriff INFO     Added func found: FUN_140468395
+2026-11-27 20:17:05,735 ghidriff INFO     Added func found: FUN_140468e07
+2026-11-27 20:17:05,752 ghidriff INFO     Added func found: FUN_140468b41
+2026-11-27 20:17:05,768 ghidriff INFO     Added func found: FUN_14046a76b
+2026-11-27 20:17:05,784 ghidriff INFO     Added func found: FUN_14046b112
+2026-11-27 20:17:05,801 ghidriff INFO     Added func found: FUN_14046c003
+2026-11-27 20:17:05,816 ghidriff INFO     Added func found: FUN_14046bfba
+2026-11-27 20:17:05,832 ghidriff INFO     Added func found: FUN_14046e97d
+2026-11-27 20:17:05,851 ghidriff INFO     Added func found: FUN_14046ebb4
+2026-11-27 20:17:05,869 ghidriff INFO     Added func found: FUN_14046ddeb
+2026-11-27 20:17:05,890 ghidriff INFO     Added func found: FUN_14046d990
+2026-11-27 20:17:05,909 ghidriff INFO     Added func found: FUN_14046fc9f
+2026-11-27 20:17:05,930 ghidriff INFO     Added func found: FUN_140470984
+2026-11-27 20:17:05,950 ghidriff INFO     Added func found: FUN_14047323a
+2026-11-27 20:17:05,965 ghidriff INFO     Added func found: FUN_140473424
+2026-11-27 20:17:05,981 ghidriff INFO     Added func found: FUN_140473b86
+2026-11-27 20:17:05,998 ghidriff INFO     Added func found: FUN_1404727ab
+2026-11-27 20:17:06,016 ghidriff INFO     Added func found: FUN_140472a9c
+2026-11-27 20:17:06,033 ghidriff INFO     Added func found: FUN_140474bd3
+2026-11-27 20:17:06,050 ghidriff INFO     Added func found: FUN_140474b78
+2026-11-27 20:17:06,071 ghidriff INFO     Added func found: FUN_1404748bb
+2026-11-27 20:17:06,089 ghidriff INFO     Added func found: FUN_14045befc
+2026-11-27 20:17:06,104 ghidriff INFO     Added func found: FUN_14045cf19
+2026-11-27 20:17:06,119 ghidriff INFO     Added func found: FUN_140465817
+2026-11-27 20:17:06,135 ghidriff INFO     Added func found: FUN_140463147
+2026-11-27 20:17:06,151 ghidriff INFO     Added func found: FUN_140463375
+2026-11-27 20:17:06,167 ghidriff INFO     Added func found: FUN_140299270
+2026-11-27 20:17:06,173 ghidriff INFO     345
+2026-11-27 20:17:06,180 ghidriff INFO     327
+2026-11-27 20:17:06,205 ghidriff INFO     Generating matches json...
+2026-11-27 20:17:06,212 ghidriff INFO     Deduping symbols and functions...
+2026-11-27 20:17:06,394 ghidriff INFO     Sorting symbols and strings...
+2026-11-27 20:17:06,408 ghidriff INFO     Sorting functions...
+2026-11-27 20:17:06,417 ghidriff INFO     Starting esym lookups for 1337 symbols using 32 threads
+2026-11-27 20:17:15,227 ghidriff INFO     Completed 67 at 5%
+2026-11-27 20:17:19,278 ghidriff INFO     Completed 134 at 10%
+2026-11-27 20:17:22,942 ghidriff INFO     Completed 201 at 15%
+2026-11-27 20:17:25,574 ghidriff INFO     Completed 268 at 20%
+2026-11-27 20:17:28,176 ghidriff INFO     Completed 335 at 25%
+2026-11-27 20:17:37,370 ghidriff INFO     Completed 402 at 30%
+2026-11-27 20:17:40,583 ghidriff INFO     Completed 469 at 35%
+2026-11-27 20:17:44,207 ghidriff INFO     Completed 536 at 40%
+2026-11-27 20:17:47,091 ghidriff INFO     Completed 603 at 45%
+2026-11-27 20:17:48,584 ghidriff INFO     Completed 670 at 50%
+2026-11-27 20:17:48,663 ghidriff INFO     Completed 737 at 55%
+2026-11-27 20:17:48,769 ghidriff INFO     Completed 804 at 60%
+2026-11-27 20:17:48,912 ghidriff INFO     Completed 871 at 65%
+2026-11-27 20:17:48,994 ghidriff INFO     Completed 938 at 70%
+2026-11-27 20:17:49,045 ghidriff INFO     Completed 1005 at 75%
+2026-11-27 20:17:49,085 ghidriff INFO     Completed 1072 at 80%
+2026-11-27 20:17:49,141 ghidriff INFO     Completed 1139 at 85%
+2026-11-27 20:17:49,174 ghidriff INFO     Completed 1206 at 90%
+2026-11-27 20:17:49,217 ghidriff INFO     Completed 1273 at 95%
+2026-11-27 20:17:58,806 ghidriff INFO     Finished diffing old program: DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe
+2026-11-27 20:17:58,815 ghidriff INFO     Finished diffing program: DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe

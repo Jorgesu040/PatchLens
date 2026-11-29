@@ -1,0 +1,1816 @@
+{
+  "program_options": {
+    "vaultsync-1.0": {
+      "Decompiler": {
+        "Prototype Evaluation": "__stdcall"
+      },
+      "Specification Extensions": {
+        "FormatVersion": "0",
+        "VersionCounter": "0"
+      },
+      "Analyzers": {
+        "ASCII Strings": "true",
+        "ASCII Strings.Create Strings Containing Existing Strings": "true",
+        "ASCII Strings.Create Strings Containing References": "true",
+        "ASCII Strings.Force Model Reload": "false",
+        "ASCII Strings.Minimum String Length": "LEN_5",
+        "ASCII Strings.Model File": "StringModel.sng",
+        "ASCII Strings.Require Null Termination for String": "true",
+        "ASCII Strings.Search Only in Accessible Memory Blocks": "true",
+        "ASCII Strings.String Start Alignment": "ALIGN_1",
+        "ASCII Strings.String end alignment": "4",
+        "Aggressive Instruction Finder": "false",
+        "Aggressive Instruction Finder.Create Analysis Bookmarks": "true",
+        "Apply Data Archives": "true",
+        "Apply Data Archives.Archive Chooser": "[Auto-Detect]",
+        "Apply Data Archives.Create Analysis Bookmarks": "true",
+        "Apply Data Archives.GDT User File Archive Path": null,
+        "Apply Data Archives.User Project Archive Path": null,
+        "Call Convention ID": "true",
+        "Call Convention ID.Analysis Decompiler Timeout (sec)": "60",
+        "Call-Fixup Installer": "true",
+        "Condense Filler Bytes": "false",
+        "Condense Filler Bytes.Filler Value": "Auto",
+        "Condense Filler Bytes.Minimum number of sequential bytes": "1",
+        "Create Address Tables": "true",
+        "Create Address Tables.Allow Offcut References": "false",
+        "Create Address Tables.Auto Label Table": "false",
+        "Create Address Tables.Create Analysis Bookmarks": "true",
+        "Create Address Tables.Maxmimum Pointer Distance": "16777215",
+        "Create Address Tables.Minimum Pointer Address": "4132",
+        "Create Address Tables.Minimum Table Size": "2",
+        "Create Address Tables.Pointer Alignment": "1",
+        "Create Address Tables.Relocation Table Guide": "true",
+        "Create Address Tables.Table Alignment": "4",
+        "DWARF": "true",
+        "DWARF.Add Inlined Functions Comments": "false",
+        "DWARF.Add Lexical Block Comments": "false",
+        "DWARF.Copy External Debug File Symbols": "true",
+        "DWARF.Create Enums from Macros": "IGNORE_COMMAND_LINE",
+        "DWARF.Create Function Signatures": "true",
+        "DWARF.Debug Strings Charset": "",
+        "DWARF.Default Calling Convention": "",
+        "DWARF.Ignore Parameter Storage Info": "false",
+        "DWARF.Import Data Types": "true",
+        "DWARF.Import Functions": "true",
+        "DWARF.Import Local Variable Info": "true",
+        "DWARF.Import Source Line Info": "true",
+        "DWARF.Maximum Source Map Entry Length": "2000",
+        "DWARF.Output DWARF DIE Info": "false",
+        "DWARF.Output Source Info": "false",
+        "DWARF.Output Storage Info": "false",
+        "DWARF.Try To Pack Structs": "true",
+        "Data Reference": "true",
+        "Data Reference.Address Table Alignment": "1",
+        "Data Reference.Address Table Minimum Size": "2",
+        "Data Reference.Align End of Strings": "false",
+        "Data Reference.Ascii String References": "true",
+        "Data Reference.Create Address Tables": "false",
+        "Data Reference.Minimum String Length": "5",
+        "Data Reference.References to Pointers": "true",
+        "Data Reference.Relocation Table Guide": "true",
+        "Data Reference.Respect Execute Flag": "true",
+        "Data Reference.Subroutine References": "true",
+        "Data Reference.Switch Table References": "false",
+        "Data Reference.Unicode String References": "true",
+        "Decompiler Parameter ID": "false",
+        "Decompiler Parameter ID.Analysis Clear Level": "ANALYSIS",
+        "Decompiler Parameter ID.Analysis Decompiler Timeout (sec)": "60",
+        "Decompiler Parameter ID.Commit Data Types": "true",
+        "Decompiler Parameter ID.Commit Void Return Values": "false",
+        "Decompiler Parameter ID.Prototype Evaluation": "__stdcall",
+        "Decompiler Switch Analysis": "true",
+        "Decompiler Switch Analysis.Analysis Decompiler Timeout (sec)": "60",
+        "Demangler GNU": "true",
+        "Demangler GNU.Apply Function Calling Conventions": "true",
+        "Demangler GNU.Apply Function Signatures": "true",
+        "Demangler GNU.Demangle Only Known Mangled Symbols": "false",
+        "Demangler GNU.Demangler Format": "AUTO",
+        "Demangler GNU.Timeout (seconds)": "3",
+        "Demangler GNU.Use Deprecated Demangler": "false",
+        "Demangler GNU.Use Standard Text Replacements": "true",
+        "Disassemble Entry Points": "true",
+        "Disassemble Entry Points.Respect Execute Flag": "true",
+        "ELF Scalar Operand References": "true",
+        "ELF Scalar Operand References.Relocation Table Guide": "true",
+        "Embedded Media": "true",
+        "Embedded Media.Create Analysis Bookmarks": "true",
+        "External Entry References": "true",
+        "External Symbol Resolver": "true",
+        "Function ID": "true",
+        "Function ID.Always Apply FID Labels": "false",
+        "Function ID.Create Analysis Bookmarks": "true",
+        "Function ID.Instruction Count Threshold": "14.6",
+        "Function ID.Multiple Match Threshold": "30.0",
+        "Function Start Pre Search": "true",
+        "Function Start Pre Search.Bookmark Functions": "false",
+        "Function Start Pre Search.Search Data Blocks": "false",
+        "Function Start Search": "true",
+        "Function Start Search After Code": "true",
+        "Function Start Search After Code.Bookmark Functions": "false",
+        "Function Start Search After Code.Search Data Blocks": "false",
+        "Function Start Search After Data": "true",
+        "Function Start Search After Data.Bookmark Functions": "false",
+        "Function Start Search After Data.Search Data Blocks": "false",
+        "Function Start Search.Bookmark Functions": "false",
+        "Function Start Search.Search Data Blocks": "false",
+        "GCC Exception Handlers": "true",
+        "GCC Exception Handlers.Create Try Catch Comments": "true",
+        "Non-Returning Functions - Discovered": "true",
+        "Non-Returning Functions - Discovered.Create Analysis Bookmarks": "true",
+        "Non-Returning Functions - Discovered.Function Non-return Threshold": "3",
+        "Non-Returning Functions - Discovered.Repair Flow Damage": "true",
+        "Non-Returning Functions - Known": "true",
+        "Non-Returning Functions - Known.Create Analysis Bookmarks": "true",
+        "Reference": "true",
+        "Reference.Address Table Alignment": "1",
+        "Reference.Address Table Minimum Size": "2",
+        "Reference.Align End of Strings": "false",
+        "Reference.Ascii String References": "true",
+        "Reference.Create Address Tables": "false",
+        "Reference.Minimum String Length": "5",
+        "Reference.References to Pointers": "true",
+        "Reference.Relocation Table Guide": "true",
+        "Reference.Respect Execute Flag": "true",
+        "Reference.Subroutine References": "true",
+        "Reference.Switch Table References": "false",
+        "Reference.Unicode String References": "true",
+        "Shared Return Calls": "true",
+        "Shared Return Calls.Allow Conditional Jumps": "false",
+        "Shared Return Calls.Assume Contiguous Functions Only": "true",
+        "Stack": "true",
+        "Stack.Create Local Variables": "true",
+        "Stack.Create Param Variables": "false",
+        "Stack.Max Threads": "2",
+        "Subroutine References": "true",
+        "Subroutine References.Create Thunks Early": "true",
+        "Variadic Function Signature Override": "false",
+        "Variadic Function Signature Override.Create Analysis Bookmarks": "false",
+        "x86 Constant Reference Analyzer": "true",
+        "x86 Constant Reference Analyzer.Create Data from pointer": "false",
+        "x86 Constant Reference Analyzer.Function parameter/return Pointer analysis": "true",
+        "x86 Constant Reference Analyzer.Max Threads": "2",
+        "x86 Constant Reference Analyzer.Min absolute reference": "4",
+        "x86 Constant Reference Analyzer.Require pointer param data type": "false",
+        "x86 Constant Reference Analyzer.Speculative reference max": "256",
+        "x86 Constant Reference Analyzer.Speculative reference min": "1024",
+        "x86 Constant Reference Analyzer.Stored Value Pointer analysis": "true",
+        "x86 Constant Reference Analyzer.Trust values read from writable memory": "true"
+      },
+      "Program Information": {
+        "Analyzed": "true",
+        "Compiler": "unknown",
+        "Created With Ghidra Version": "12.0.4",
+        "Date Created": "Fri Nov 27 00:23:38 CET 2026",
+        "ELF File Type": "shared object",
+        "ELF GNU Program Prop[processor opt 0xc0000002]": "03 00 00 00",
+        "ELF GNU Program Prop[processor opt 0xc0008002]": "01 00 00 00",
+        "ELF Note[GNU BuildId]": "b7c73ac408d190a20d27302734474e43b032e0ce",
+        "ELF Note[required kernel ABI]": "Linux 3.2.0",
+        "ELF Original Image Base": "0x0",
+        "ELF Prelinked": "false",
+        "Executable Format": "Executable and Linking Format (ELF)",
+        "Executable Location": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/old/vaultsync-1.0",
+        "Executable MD5": "fe03897bc6290cd40e46a5c4dbfa8318",
+        "Executable SHA256": "5d0669bc6f52fe179dee874fb21e8e720299001430c3c499168e4435151e84bf",
+        "FSRL": "file://@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/old/vaultsync-1.0?MD5=fe03897bc6290cd40e46a5c4dbfa8318",
+        "Preferred Root Namespace Category": "",
+        "Relocatable": "true",
+        "Required Library [    0]": "libc.so.6",
+        "Should Ask To Analyze": "false"
+      }
+    },
+    "vaultsync-1.1": {
+      "Decompiler": {
+        "Prototype Evaluation": "__stdcall"
+      },
+      "Specification Extensions": {
+        "FormatVersion": "0",
+        "VersionCounter": "0"
+      },
+      "Analyzers": {
+        "ASCII Strings": "true",
+        "ASCII Strings.Create Strings Containing Existing Strings": "true",
+        "ASCII Strings.Create Strings Containing References": "true",
+        "ASCII Strings.Force Model Reload": "false",
+        "ASCII Strings.Minimum String Length": "LEN_5",
+        "ASCII Strings.Model File": "StringModel.sng",
+        "ASCII Strings.Require Null Termination for String": "true",
+        "ASCII Strings.Search Only in Accessible Memory Blocks": "true",
+        "ASCII Strings.String Start Alignment": "ALIGN_1",
+        "ASCII Strings.String end alignment": "4",
+        "Aggressive Instruction Finder": "false",
+        "Aggressive Instruction Finder.Create Analysis Bookmarks": "true",
+        "Apply Data Archives": "true",
+        "Apply Data Archives.Archive Chooser": "[Auto-Detect]",
+        "Apply Data Archives.Create Analysis Bookmarks": "true",
+        "Apply Data Archives.GDT User File Archive Path": null,
+        "Apply Data Archives.User Project Archive Path": null,
+        "Call Convention ID": "true",
+        "Call Convention ID.Analysis Decompiler Timeout (sec)": "60",
+        "Call-Fixup Installer": "true",
+        "Condense Filler Bytes": "false",
+        "Condense Filler Bytes.Filler Value": "Auto",
+        "Condense Filler Bytes.Minimum number of sequential bytes": "1",
+        "Create Address Tables": "true",
+        "Create Address Tables.Allow Offcut References": "false",
+        "Create Address Tables.Auto Label Table": "false",
+        "Create Address Tables.Create Analysis Bookmarks": "true",
+        "Create Address Tables.Maxmimum Pointer Distance": "16777215",
+        "Create Address Tables.Minimum Pointer Address": "4132",
+        "Create Address Tables.Minimum Table Size": "2",
+        "Create Address Tables.Pointer Alignment": "1",
+        "Create Address Tables.Relocation Table Guide": "true",
+        "Create Address Tables.Table Alignment": "4",
+        "DWARF": "true",
+        "DWARF.Add Inlined Functions Comments": "false",
+        "DWARF.Add Lexical Block Comments": "false",
+        "DWARF.Copy External Debug File Symbols": "true",
+        "DWARF.Create Enums from Macros": "IGNORE_COMMAND_LINE",
+        "DWARF.Create Function Signatures": "true",
+        "DWARF.Debug Strings Charset": "",
+        "DWARF.Default Calling Convention": "",
+        "DWARF.Ignore Parameter Storage Info": "false",
+        "DWARF.Import Data Types": "true",
+        "DWARF.Import Functions": "true",
+        "DWARF.Import Local Variable Info": "true",
+        "DWARF.Import Source Line Info": "true",
+        "DWARF.Maximum Source Map Entry Length": "2000",
+        "DWARF.Output DWARF DIE Info": "false",
+        "DWARF.Output Source Info": "false",
+        "DWARF.Output Storage Info": "false",
+        "DWARF.Try To Pack Structs": "true",
+        "Data Reference": "true",
+        "Data Reference.Address Table Alignment": "1",
+        "Data Reference.Address Table Minimum Size": "2",
+        "Data Reference.Align End of Strings": "false",
+        "Data Reference.Ascii String References": "true",
+        "Data Reference.Create Address Tables": "false",
+        "Data Reference.Minimum String Length": "5",
+        "Data Reference.References to Pointers": "true",
+        "Data Reference.Relocation Table Guide": "true",
+        "Data Reference.Respect Execute Flag": "true",
+        "Data Reference.Subroutine References": "true",
+        "Data Reference.Switch Table References": "false",
+        "Data Reference.Unicode String References": "true",
+        "Decompiler Parameter ID": "false",
+        "Decompiler Parameter ID.Analysis Clear Level": "ANALYSIS",
+        "Decompiler Parameter ID.Analysis Decompiler Timeout (sec)": "60",
+        "Decompiler Parameter ID.Commit Data Types": "true",
+        "Decompiler Parameter ID.Commit Void Return Values": "false",
+        "Decompiler Parameter ID.Prototype Evaluation": "__stdcall",
+        "Decompiler Switch Analysis": "true",
+        "Decompiler Switch Analysis.Analysis Decompiler Timeout (sec)": "60",
+        "Demangler GNU": "true",
+        "Demangler GNU.Apply Function Calling Conventions": "true",
+        "Demangler GNU.Apply Function Signatures": "true",
+        "Demangler GNU.Demangle Only Known Mangled Symbols": "false",
+        "Demangler GNU.Demangler Format": "AUTO",
+        "Demangler GNU.Timeout (seconds)": "3",
+        "Demangler GNU.Use Deprecated Demangler": "false",
+        "Demangler GNU.Use Standard Text Replacements": "true",
+        "Disassemble Entry Points": "true",
+        "Disassemble Entry Points.Respect Execute Flag": "true",
+        "ELF Scalar Operand References": "true",
+        "ELF Scalar Operand References.Relocation Table Guide": "true",
+        "Embedded Media": "true",
+        "Embedded Media.Create Analysis Bookmarks": "true",
+        "External Entry References": "true",
+        "External Symbol Resolver": "true",
+        "Function ID": "true",
+        "Function ID.Always Apply FID Labels": "false",
+        "Function ID.Create Analysis Bookmarks": "true",
+        "Function ID.Instruction Count Threshold": "14.6",
+        "Function ID.Multiple Match Threshold": "30.0",
+        "Function Start Pre Search": "true",
+        "Function Start Pre Search.Bookmark Functions": "false",
+        "Function Start Pre Search.Search Data Blocks": "false",
+        "Function Start Search": "true",
+        "Function Start Search After Code": "true",
+        "Function Start Search After Code.Bookmark Functions": "false",
+        "Function Start Search After Code.Search Data Blocks": "false",
+        "Function Start Search After Data": "true",
+        "Function Start Search After Data.Bookmark Functions": "false",
+        "Function Start Search After Data.Search Data Blocks": "false",
+        "Function Start Search.Bookmark Functions": "false",
+        "Function Start Search.Search Data Blocks": "false",
+        "GCC Exception Handlers": "true",
+        "GCC Exception Handlers.Create Try Catch Comments": "true",
+        "Non-Returning Functions - Discovered": "true",
+        "Non-Returning Functions - Discovered.Create Analysis Bookmarks": "true",
+        "Non-Returning Functions - Discovered.Function Non-return Threshold": "3",
+        "Non-Returning Functions - Discovered.Repair Flow Damage": "true",
+        "Non-Returning Functions - Known": "true",
+        "Non-Returning Functions - Known.Create Analysis Bookmarks": "true",
+        "Reference": "true",
+        "Reference.Address Table Alignment": "1",
+        "Reference.Address Table Minimum Size": "2",
+        "Reference.Align End of Strings": "false",
+        "Reference.Ascii String References": "true",
+        "Reference.Create Address Tables": "false",
+        "Reference.Minimum String Length": "5",
+        "Reference.References to Pointers": "true",
+        "Reference.Relocation Table Guide": "true",
+        "Reference.Respect Execute Flag": "true",
+        "Reference.Subroutine References": "true",
+        "Reference.Switch Table References": "false",
+        "Reference.Unicode String References": "true",
+        "Shared Return Calls": "true",
+        "Shared Return Calls.Allow Conditional Jumps": "false",
+        "Shared Return Calls.Assume Contiguous Functions Only": "true",
+        "Stack": "true",
+        "Stack.Create Local Variables": "true",
+        "Stack.Create Param Variables": "false",
+        "Stack.Max Threads": "2",
+        "Subroutine References": "true",
+        "Subroutine References.Create Thunks Early": "true",
+        "Variadic Function Signature Override": "false",
+        "Variadic Function Signature Override.Create Analysis Bookmarks": "false",
+        "x86 Constant Reference Analyzer": "true",
+        "x86 Constant Reference Analyzer.Create Data from pointer": "false",
+        "x86 Constant Reference Analyzer.Function parameter/return Pointer analysis": "true",
+        "x86 Constant Reference Analyzer.Max Threads": "2",
+        "x86 Constant Reference Analyzer.Min absolute reference": "4",
+        "x86 Constant Reference Analyzer.Require pointer param data type": "false",
+        "x86 Constant Reference Analyzer.Speculative reference max": "256",
+        "x86 Constant Reference Analyzer.Speculative reference min": "1024",
+        "x86 Constant Reference Analyzer.Stored Value Pointer analysis": "true",
+        "x86 Constant Reference Analyzer.Trust values read from writable memory": "true"
+      },
+      "Program Information": {
+        "Analyzed": "true",
+        "Compiler": "unknown",
+        "Created With Ghidra Version": "12.0.4",
+        "Date Created": "Fri Nov 27 00:23:40 CET 2026",
+        "ELF File Type": "shared object",
+        "ELF GNU Program Prop[processor opt 0xc0000002]": "03 00 00 00",
+        "ELF GNU Program Prop[processor opt 0xc0008002]": "01 00 00 00",
+        "ELF Note[GNU BuildId]": "b1fb34af3a6c7f71968c1e4def5d256746191c38",
+        "ELF Note[required kernel ABI]": "Linux 3.2.0",
+        "ELF Original Image Base": "0x0",
+        "ELF Prelinked": "false",
+        "Executable Format": "Executable and Linking Format (ELF)",
+        "Executable Location": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/new/vaultsync-1.1",
+        "Executable MD5": "c40f2b48bfa5c00e525352ce4014c885",
+        "Executable SHA256": "7c68f835d7b28a8d966b0b0764b4b7e8b1f74f9a73ab090fd40dde39340b1ab8",
+        "FSRL": "file://@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/new/vaultsync-1.1?MD5=c40f2b48bfa5c00e525352ce4014c885",
+        "Preferred Root Namespace Category": "",
+        "Relocatable": "true",
+        "Required Library [    0]": "libc.so.6",
+        "Should Ask To Analyze": "false"
+      }
+    }
+  },
+  "matches": {
+    "address_matches": {
+      "EXTERNAL:0000000b": [
+        [
+          "EXTERNAL:0000000c",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000000f": [
+        [
+          "EXTERNAL:00000010",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000009": [
+        [
+          "EXTERNAL:0000000a",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "001013a0": [
+        [
+          "001013f0",
+          [
+            "SymbolsHash",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00101000": [
+        [
+          "00101000",
+          [
+            "SymbolsHash"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000010": [
+        [
+          "EXTERNAL:00000011",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000004": [
+        [
+          "EXTERNAL:00000005",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ],
+        [
+          "EXTERNAL:0000000e",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000001": [
+        [
+          "EXTERNAL:00000002",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "00101778": [
+        [
+          "00101968",
+          [
+            "SymbolsHash"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000000d": [
+        [
+          "EXTERNAL:0000000e",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ],
+        [
+          "EXTERNAL:00000006",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000000a": [
+        [
+          "EXTERNAL:0000000b",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "00101300": [
+        [
+          "00101350",
+          [
+            "SymbolsHash",
+            "BSIM"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000000e": [
+        [
+          "EXTERNAL:0000000f",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000007": [
+        [
+          "EXTERNAL:00000008",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000003": [
+        [
+          "EXTERNAL:00000004",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000008": [
+        [
+          "EXTERNAL:00000009",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:0000000c": [
+        [
+          "EXTERNAL:0000000d",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000002": [
+        [
+          "EXTERNAL:00000003",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000006": [
+        [
+          "EXTERNAL:00000007",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000012": [
+        [
+          "EXTERNAL:00000013",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "001013e0": [
+        [
+          "00101430",
+          [
+            "SymbolsHash"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000011": [
+        [
+          "EXTERNAL:00000012",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "EXTERNAL:00000005": [
+        [
+          "EXTERNAL:00000006",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "001013f0": [
+        [
+          "00101440",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "001014a0": [
+        [
+          "001014c0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00101360": [
+        [
+          "001013b0",
+          [
+            "ExactInstructionsFunctionHasher"
+          ]
+        ]
+      ],
+      "00101020": [
+        [
+          "00101020",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00101330": [
+        [
+          "00101380",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "00101440": [
+        [
+          "00101470",
+          [
+            "StructuralGraphExactHash",
+            "BSIM"
+          ]
+        ]
+      ],
+      "001015b0": [
+        [
+          "00101790",
+          [
+            "StructuralGraphExactHash",
+            "BSIM"
+          ]
+        ]
+      ],
+      "001014c0": [
+        [
+          "00101650",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "001011e0": [
+        [
+          "00101200",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "00101420": [
+        [
+          "00101580",
+          [
+            "SigCallingCalledHasher"
+          ]
+        ],
+        [
+          "001015d0",
+          [
+            "Implied Match"
+          ]
+        ]
+      ]
+    },
+    "name_matches": {
+      "<EXTERNAL>::fopen": [
+        [
+          "<EXTERNAL>::fopen",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__cxa_finalize": [
+        [
+          "<EXTERNAL>::__cxa_finalize",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::memcpy": [
+        [
+          "<EXTERNAL>::memcpy",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "_FINI_0": [
+        [
+          "_FINI_0",
+          [
+            "SymbolsHash",
+            "BSIM"
+          ]
+        ]
+      ],
+      "_DT_INIT": [
+        [
+          "_DT_INIT",
+          [
+            "SymbolsHash"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::_ITM_deregisterTMCloneTable": [
+        [
+          "<EXTERNAL>::_ITM_deregisterTMCloneTable",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::strlen": [
+        [
+          "<EXTERNAL>::strlen",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ],
+        [
+          "<EXTERNAL>::fwrite",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__libc_start_main": [
+        [
+          "<EXTERNAL>::__libc_start_main",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "_DT_FINI": [
+        [
+          "_DT_FINI",
+          [
+            "SymbolsHash"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::fwrite": [
+        [
+          "<EXTERNAL>::fwrite",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ],
+        [
+          "<EXTERNAL>::__stack_chk_fail",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__printf_chk": [
+        [
+          "<EXTERNAL>::__printf_chk",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "entry": [
+        [
+          "entry",
+          [
+            "SymbolsHash",
+            "BSIM"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__fprintf_chk": [
+        [
+          "<EXTERNAL>::__fprintf_chk",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::fgets": [
+        [
+          "<EXTERNAL>::fgets",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::fclose": [
+        [
+          "<EXTERNAL>::fclose",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::strcmp": [
+        [
+          "<EXTERNAL>::strcmp",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::strtoul": [
+        [
+          "<EXTERNAL>::strtoul",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::puts": [
+        [
+          "<EXTERNAL>::puts",
+          [
+            "SymbolsHash",
+            "BSIM",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::strchr": [
+        [
+          "<EXTERNAL>::strchr",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__gmon_start__": [
+        [
+          "<EXTERNAL>::__gmon_start__",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "_INIT_0": [
+        [
+          "_INIT_0",
+          [
+            "SymbolsHash"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::_ITM_registerTMCloneTable": [
+        [
+          "<EXTERNAL>::_ITM_registerTMCloneTable",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "<EXTERNAL>::__stack_chk_fail": [
+        [
+          "<EXTERNAL>::__stack_chk_fail",
+          [
+            "SymbolsHash",
+            "ExternalsName"
+          ]
+        ]
+      ],
+      "FUN_001013f0": [
+        [
+          "FUN_00101440",
+          [
+            "ExactBytesFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_001014a0": [
+        [
+          "FUN_001014c0",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00101360": [
+        [
+          "FUN_001013b0",
+          [
+            "ExactInstructionsFunctionHasher"
+          ]
+        ]
+      ],
+      "FUN_00101020": [
+        [
+          "FUN_00101020",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00101330": [
+        [
+          "FUN_00101380",
+          [
+            "ExactInstructionsFunctionHasher",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00101440": [
+        [
+          "FUN_00101470",
+          [
+            "StructuralGraphExactHash",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_001015b0": [
+        [
+          "FUN_00101790",
+          [
+            "StructuralGraphExactHash",
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_001014c0": [
+        [
+          "FUN_00101650",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_001011e0": [
+        [
+          "FUN_00101200",
+          [
+            "BSIM"
+          ]
+        ]
+      ],
+      "FUN_00101420": [
+        [
+          "FUN_00101580",
+          [
+            "SigCallingCalledHasher"
+          ]
+        ],
+        [
+          "FUN_001015d0",
+          [
+            "Implied Match"
+          ]
+        ]
+      ]
+    }
+  },
+  "stats": {
+    "added_funcs_len": 2,
+    "deleted_funcs_len": 0,
+    "modified_funcs_len": 8,
+    "added_symbols_len": 0,
+    "deleted_symbols_len": 0,
+    "diff_time": 34.59308648109436,
+    "deleted_strings_len": 1,
+    "added_strings_len": 5,
+    "match_types": {
+      "SymbolsHash": 23,
+      "ExternalsName": 18,
+      "BSIM": 17,
+      "ExactBytesFunctionHasher": 1,
+      "ExactInstructionsFunctionHasher": 4,
+      "StructuralGraphExactHash": 2,
+      "SigCallingCalledHasher": 1,
+      "Implied Match": 1
+    },
+    "items_to_process": 10,
+    "diff_types": {
+      "name": 7,
+      "fullname": 7,
+      "refcount": 2,
+      "sig": 7,
+      "address": 7,
+      "calling": 6,
+      "called": 7,
+      "length": 6,
+      "code": 5
+    },
+    "unmatched_funcs_len": 2,
+    "total_funcs_len": 135,
+    "matched_funcs_len": 133,
+    "matched_funcs_with_code_changes_len": 5,
+    "matched_funcs_with_non_code_changes_len": 3,
+    "matched_funcs_no_changes_len": 125,
+    "match_func_similarity_percent": "93.9850%",
+    "func_match_overall_percent": "98.5185%",
+    "first_matches": {
+      "SymbolsHash": 23,
+      "ExactBytesFunctionHasher": 1,
+      "ExactInstructionsFunctionHasher": 4,
+      "StructuralGraphExactHash": 2,
+      "BSIM": 4,
+      "SigCallingCalledHasher": 1,
+      "Implied Match": 1
+    }
+  },
+  "symbols": {
+    "added": [],
+    "deleted": []
+  },
+  "strings": {
+    "added": [
+      {
+        "name": "s_%s=%s#%08x_00102008",
+        "fullname": "s_%s=%s#%08x_00102008",
+        "parent": null,
+        "refcount": 1,
+        "reftypes": [
+          "DATA"
+        ],
+        "calling": [
+          "FUN_001014e0"
+        ],
+        "address": "00102008",
+        "sym_type": "Label",
+        "sym_source": "DEFAULT",
+        "external": false
+      },
+      {
+        "name": "s_force_00102024",
+        "fullname": "s_force_00102024",
+        "parent": null,
+        "refcount": 1,
+        "reftypes": [
+          "DATA"
+        ],
+        "calling": [
+          "FUN_001015d0"
+        ],
+        "address": "00102024",
+        "sym_type": "Label",
+        "sym_source": "DEFAULT",
+        "external": false
+      },
+      {
+        "name": "s_--strict_0010208f",
+        "fullname": "s_--strict_0010208f",
+        "parent": null,
+        "refcount": 1,
+        "reftypes": [
+          "DATA"
+        ],
+        "calling": [
+          "FUN_00101200"
+        ],
+        "address": "0010208f",
+        "sym_type": "Label",
+        "sym_source": "DEFAULT",
+        "external": false
+      },
+      {
+        "name": "s_VSYNC_DIAG_MODE_00102014",
+        "fullname": "s_VSYNC_DIAG_MODE_00102014",
+        "parent": null,
+        "refcount": 1,
+        "reftypes": [
+          "DATA"
+        ],
+        "calling": [
+          "FUN_001015d0"
+        ],
+        "address": "00102014",
+        "sym_type": "Label",
+        "sym_source": "DEFAULT",
+        "external": false
+      },
+      {
+        "name": "s_usage:_[--version]_[--strict]_[-_001020a0",
+        "fullname": "s_usage:_[--version]_[--strict]_[-_001020a0",
+        "parent": null,
+        "refcount": 1,
+        "reftypes": [
+          "DATA"
+        ],
+        "calling": [
+          "FUN_00101200"
+        ],
+        "address": "001020a0",
+        "sym_type": "Label",
+        "sym_source": "DEFAULT",
+        "external": false
+      }
+    ],
+    "deleted": [
+      {
+        "name": "s_usage:_[--version]_[--seed_HEX]_<_00102078",
+        "fullname": "s_usage:_[--version]_[--seed_HEX]_<_00102078",
+        "parent": null,
+        "refcount": 1,
+        "reftypes": [
+          "DATA"
+        ],
+        "calling": [
+          "FUN_001011e0"
+        ],
+        "address": "00102078",
+        "sym_type": "Label",
+        "sym_source": "DEFAULT",
+        "external": false
+      }
+    ]
+  },
+  "functions": {
+    "added": [
+      {
+        "name": "FUN_001014e0",
+        "fullname": "FUN_001014e0",
+        "parent": "Global",
+        "refcount": 3,
+        "length": 157,
+        "called": [
+          "<EXTERNAL>::__fprintf_chk",
+          "<EXTERNAL>::__stack_chk_fail",
+          "<EXTERNAL>::fclose",
+          "<EXTERNAL>::fopen"
+        ],
+        "calling": [
+          "FUN_00101580"
+        ],
+        "paramcount": 0,
+        "address": "001014e0",
+        "sig": "undefined FUN_001014e0(void)",
+        "code": "\nvoid FUN_001014e0(long param_1)\n\n{\n  long lVar1;\n  FILE *__stream;\n  long in_FS_OFFSET;\n  byte local_48 [17];\n  undefined1 local_37;\n  long local_20;\n  \n  local_20 = *(long *)(in_FS_OFFSET + 0x28);\n  lVar1 = 0;\n  do {\n    local_48[lVar1] = (&DAT_001020e0)[lVar1] ^ 0x5a;\n    lVar1 = lVar1 + 1;\n  } while (lVar1 != 0x11);\n  local_37 = 0;\n  __stream = fopen((char *)local_48,\"a\");\n  if (__stream != (FILE *)0x0) {\n    __fprintf_chk(__stream,2,\"%s=%s#%08x\\n\",param_1,param_1 + 0x40,*(undefined4 *)(param_1 + 0xc0));\n    fclose(__stream);\n  }\n  if (local_20 == *(long *)(in_FS_OFFSET + 0x28)) {\n    return;\n  }\n                    /* WARNING: Subroutine does not return */\n  __stack_chk_fail();\n}\n\n",
+        "instructions": -8794876697334387136,
+        "mnemonics": 3785333665505530624,
+        "blocks": -6768047506974876497,
+        "sym_type": "Function",
+        "sym_source": "DEFAULT",
+        "external": false
+      },
+      {
+        "name": "getenv",
+        "fullname": "<EXTERNAL>::getenv",
+        "parent": "<EXTERNAL>",
+        "refcount": 1,
+        "length": 0,
+        "called": [],
+        "calling": [],
+        "paramcount": 1,
+        "address": "EXTERNAL:00000001",
+        "sig": "char * getenv(char * __name)",
+        "code": "",
+        "instructions": [],
+        "mnemonics": [],
+        "blocks": [],
+        "sym_type": "Function",
+        "sym_source": "IMPORTED",
+        "external": true
+      }
+    ],
+    "deleted": [],
+    "modified": [
+      {
+        "old": {
+          "name": "FUN_001014a0",
+          "fullname": "FUN_001014a0",
+          "parent": "Global",
+          "refcount": 3,
+          "length": 27,
+          "called": [
+            "FUN_00101440"
+          ],
+          "calling": [],
+          "paramcount": 0,
+          "address": "001014a0",
+          "sig": "undefined FUN_001014a0(void)",
+          "code": "\nbool FUN_001014a0(long param_1)\n\n{\n  int iVar1;\n  \n  iVar1 = FUN_00101440();\n  return *(int *)(param_1 + 0xc0) == iVar1;\n}\n\n",
+          "instructions": 5235814842990668648,
+          "mnemonics": 6984455725247980918,
+          "blocks": 5550446749602013209,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "new": {
+          "name": "FUN_001014c0",
+          "fullname": "FUN_001014c0",
+          "parent": "Global",
+          "refcount": 4,
+          "length": 27,
+          "called": [
+            "FUN_00101470"
+          ],
+          "calling": [
+            "FUN_00101580"
+          ],
+          "paramcount": 0,
+          "address": "001014c0",
+          "sig": "undefined FUN_001014c0(void)",
+          "code": "\nbool FUN_001014c0(long param_1)\n\n{\n  int iVar1;\n  \n  iVar1 = FUN_00101470();\n  return *(int *)(param_1 + 0xc0) == iVar1;\n}\n\n",
+          "instructions": 1182450158095992491,
+          "mnemonics": 6984455725247980918,
+          "blocks": 5550446749602013209,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "diff": "--- FUN_001014a0\n+++ FUN_001014c0\n@@ -1,10 +1,10 @@\n \n-bool FUN_001014a0(long param_1)\n+bool FUN_001014c0(long param_1)\n \n {\n   int iVar1;\n   \n-  iVar1 = FUN_00101440();\n+  iVar1 = FUN_00101470();\n   return *(int *)(param_1 + 0xc0) == iVar1;\n }\n \n",
+        "diff_type": [
+          "name",
+          "fullname",
+          "refcount",
+          "sig",
+          "address",
+          "calling",
+          "called"
+        ],
+        "ratio": 0.86,
+        "i_ratio": 0.89,
+        "m_ratio": 1.0,
+        "b_ratio": 1.0,
+        "match_types": [
+          "ExactInstructionsFunctionHasher",
+          "BSIM"
+        ]
+      },
+      {
+        "old": {
+          "name": "FUN_00101020",
+          "fullname": "FUN_00101020",
+          "parent": "Global",
+          "refcount": 16,
+          "length": 12,
+          "called": [],
+          "calling": [],
+          "paramcount": 0,
+          "address": "00101020",
+          "sig": "undefined FUN_00101020(void)",
+          "code": "\nvoid FUN_00101020(void)\n\n{\n  (*(code *)(undefined *)0x0)();\n  return;\n}\n\n",
+          "instructions": 9006732753033245484,
+          "mnemonics": 7037758939128772657,
+          "blocks": -4429648207664781339,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "new": {
+          "name": "FUN_00101020",
+          "fullname": "FUN_00101020",
+          "parent": "Global",
+          "refcount": 17,
+          "length": 12,
+          "called": [],
+          "calling": [],
+          "paramcount": 0,
+          "address": "00101020",
+          "sig": "undefined FUN_00101020(void)",
+          "code": "\nvoid FUN_00101020(void)\n\n{\n  (*(code *)(undefined *)0x0)();\n  return;\n}\n\n",
+          "instructions": -1507168542814171678,
+          "mnemonics": 7037758939128772657,
+          "blocks": -4429648207664781339,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "diff": "",
+        "diff_type": [
+          "refcount"
+        ],
+        "ratio": 1.0,
+        "i_ratio": 0.0,
+        "m_ratio": 1.0,
+        "b_ratio": 1.0,
+        "match_types": [
+          "ExactInstructionsFunctionHasher",
+          "BSIM"
+        ]
+      },
+      {
+        "old": {
+          "name": "FUN_00101440",
+          "fullname": "FUN_00101440",
+          "parent": "Global",
+          "refcount": 3,
+          "length": 81,
+          "called": [
+            "<EXTERNAL>::strlen",
+            "FUN_001013f0"
+          ],
+          "calling": [
+            "FUN_001014a0"
+          ],
+          "paramcount": 0,
+          "address": "00101440",
+          "sig": "undefined FUN_00101440(void)",
+          "code": "\nvoid FUN_00101440(char *param_1,undefined4 param_2)\n\n{\n  undefined4 uVar1;\n  size_t sVar2;\n  \n  sVar2 = strlen(param_1);\n  uVar1 = FUN_001013f0(param_1,sVar2,param_2);\n  uVar1 = FUN_001013f0(&DAT_00102004,1,uVar1);\n  sVar2 = strlen(param_1 + 0x40);\n  FUN_001013f0(param_1 + 0x40,sVar2,uVar1);\n  return;\n}\n\n",
+          "instructions": 4071236754034762181,
+          "mnemonics": 3107256035446880757,
+          "blocks": 6493074724754491511,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "new": {
+          "name": "FUN_00101470",
+          "fullname": "FUN_00101470",
+          "parent": "Global",
+          "refcount": 3,
+          "length": 78,
+          "called": [
+            "<EXTERNAL>::strlen",
+            "FUN_00101440"
+          ],
+          "calling": [
+            "FUN_001014c0"
+          ],
+          "paramcount": 0,
+          "address": "00101470",
+          "sig": "undefined FUN_00101470(void)",
+          "code": "\nvoid FUN_00101470(char *param_1,undefined4 param_2)\n\n{\n  undefined4 uVar1;\n  size_t sVar2;\n  \n  sVar2 = strlen(param_1);\n  uVar1 = FUN_00101440(param_1,sVar2,param_2);\n  uVar1 = FUN_00101440(&DAT_00102004,1,uVar1);\n  sVar2 = strlen(param_1 + 0x40);\n  FUN_00101440(param_1 + 0x40,sVar2,uVar1);\n  return;\n}\n\n",
+          "instructions": 1703722843168962640,
+          "mnemonics": 3107256035446880757,
+          "blocks": 6493074724754491511,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "diff": "--- FUN_00101440\n+++ FUN_00101470\n@@ -1,15 +1,15 @@\n \n-void FUN_00101440(char *param_1,undefined4 param_2)\n+void FUN_00101470(char *param_1,undefined4 param_2)\n \n {\n   undefined4 uVar1;\n   size_t sVar2;\n   \n   sVar2 = strlen(param_1);\n-  uVar1 = FUN_001013f0(param_1,sVar2,param_2);\n-  uVar1 = FUN_001013f0(&DAT_0,1,uVar1);\n+  uVar1 = FUN_00101440(param_1,sVar2,param_2);\n+  uVar1 = FUN_00101440(&DAT_0,1,uVar1);\n   sVar2 = strlen(param_1 + 0x40);\n-  FUN_001013f0(param_1 + 0x40,sVar2,uVar1);\n+  FUN_00101440(param_1 + 0x40,sVar2,uVar1);\n   return;\n }\n \n",
+        "diff_type": [
+          "name",
+          "fullname",
+          "length",
+          "sig",
+          "address",
+          "calling",
+          "called"
+        ],
+        "ratio": 0.75,
+        "i_ratio": 0.8,
+        "m_ratio": 1.0,
+        "b_ratio": 1.0,
+        "match_types": [
+          "StructuralGraphExactHash",
+          "BSIM"
+        ]
+      },
+      {
+        "old": {
+          "name": "FUN_001015b0",
+          "fullname": "FUN_001015b0",
+          "parent": "Global",
+          "refcount": 3,
+          "length": 448,
+          "called": [
+            "<EXTERNAL>::__fprintf_chk",
+            "<EXTERNAL>::__printf_chk",
+            "<EXTERNAL>::__stack_chk_fail",
+            "<EXTERNAL>::fclose",
+            "<EXTERNAL>::fgets",
+            "<EXTERNAL>::fopen",
+            "<EXTERNAL>::fwrite",
+            "<EXTERNAL>::strlen",
+            "FUN_00101420",
+            "FUN_001014c0"
+          ],
+          "calling": [
+            "FUN_001011e0"
+          ],
+          "paramcount": 0,
+          "address": "001015b0",
+          "sig": "undefined FUN_001015b0(void)",
+          "code": "\nundefined1 FUN_001015b0(char *param_1,undefined4 param_2)\n\n{\n  char *__s;\n  int iVar1;\n  FILE *__stream;\n  char *pcVar2;\n  size_t sVar3;\n  int iVar4;\n  int iVar5;\n  long in_FS_OFFSET;\n  undefined1 uVar6;\n  undefined1 local_218 [64];\n  undefined1 local_1d8 [143];\n  char acStack_149 [265];\n  long local_40;\n  \n  local_40 = *(long *)(in_FS_OFFSET + 0x28);\n  __stream = fopen(param_1,\"r\");\n  if (__stream == (FILE *)0x0) {\n    __fprintf_chk(stderr,2,\"error: cannot open %s\\n\",param_1);\n    uVar6 = 2;\n  }\n  else {\n    iVar5 = 0;\n    iVar4 = 0;\n    FUN_00101420();\n    __s = acStack_149 + 1;\nLAB_00101618:\n    pcVar2 = fgets(__s,0x100,__stream);\n    if (pcVar2 != (char *)0x0) {\n      sVar3 = strlen(__s);\n      while (sVar3 != 0) {\n        sVar3 = sVar3 - 1;\n        if ((__s[sVar3] != '\\n') && (__s[sVar3] != '\\r')) {\n          if (acStack_149[1] != ';') {\n            iVar1 = FUN_001014c0(__s,local_218);\n            if (iVar1 != 0) {\n              fwrite(\"malformed line\\n\",1,0xf,stderr);\n              fclose(__stream);\n              uVar6 = 3;\n              goto LAB_001016fc;\n            }\n            iVar4 = iVar4 + 1;\n            iVar1 = (*DAT_00104030)(local_218,param_2);\n            if (iVar1 == 0) {\n              __printf_chk(2,\"FAIL %s\\n\",local_218);\n            }\n            else {\n              iVar5 = iVar5 + 1;\n              __printf_chk(2,\"OK %s=%s\\n\",local_218,local_1d8);\n            }\n          }\n          break;\n        }\n        __s[sVar3] = '\\0';\n      }\n      goto LAB_00101618;\n    }\n    fclose(__stream);\n    __printf_chk(2,\"SUMMARY valid=%d total=%d\\n\",iVar5,iVar4);\n    uVar6 = iVar4 != iVar5;\n  }\nLAB_001016fc:\n  if (local_40 == *(long *)(in_FS_OFFSET + 0x28)) {\n    return uVar6;\n  }\n                    /* WARNING: Subroutine does not return */\n  __stack_chk_fail();\n}\n\n",
+          "instructions": 8826787110006855559,
+          "mnemonics": 1915346166638360711,
+          "blocks": -8707704828629655170,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "new": {
+          "name": "FUN_00101790",
+          "fullname": "FUN_00101790",
+          "parent": "Global",
+          "refcount": 3,
+          "length": 456,
+          "called": [
+            "<EXTERNAL>::__fprintf_chk",
+            "<EXTERNAL>::__printf_chk",
+            "<EXTERNAL>::__stack_chk_fail",
+            "<EXTERNAL>::fclose",
+            "<EXTERNAL>::fgets",
+            "<EXTERNAL>::fopen",
+            "<EXTERNAL>::fwrite",
+            "<EXTERNAL>::strlen",
+            "FUN_001015d0",
+            "FUN_00101650"
+          ],
+          "calling": [
+            "FUN_00101200"
+          ],
+          "paramcount": 0,
+          "address": "00101790",
+          "sig": "undefined FUN_00101790(void)",
+          "code": "\nundefined1 FUN_00101790(char *param_1,undefined4 param_2,undefined4 param_3)\n\n{\n  char *__s;\n  int iVar1;\n  FILE *__stream;\n  char *pcVar2;\n  size_t sVar3;\n  int iVar4;\n  int iVar5;\n  long in_FS_OFFSET;\n  undefined1 uVar6;\n  undefined1 local_218 [64];\n  undefined1 local_1d8 [143];\n  char acStack_149 [265];\n  long local_40;\n  \n  local_40 = *(long *)(in_FS_OFFSET + 0x28);\n  __stream = fopen(param_1,\"r\");\n  if (__stream == (FILE *)0x0) {\n    __fprintf_chk(stderr,2,\"error: cannot open %s\\n\",param_1);\n    uVar6 = 2;\n  }\n  else {\n    iVar5 = 0;\n    iVar4 = 0;\n    FUN_001015d0(param_3);\n    __s = acStack_149 + 1;\nLAB_00101800:\n    pcVar2 = fgets(__s,0x100,__stream);\n    if (pcVar2 != (char *)0x0) {\n      sVar3 = strlen(__s);\n      while (sVar3 != 0) {\n        sVar3 = sVar3 - 1;\n        if ((__s[sVar3] != '\\n') && (__s[sVar3] != '\\r')) {\n          if (acStack_149[1] != ';') {\n            iVar1 = FUN_00101650(__s,local_218);\n            if (iVar1 != 0) {\n              fwrite(\"malformed line\\n\",1,0xf,stderr);\n              fclose(__stream);\n              uVar6 = 3;\n              goto LAB_001018ec;\n            }\n            iVar4 = iVar4 + 1;\n            iVar1 = (*DAT_00104038)(local_218,param_2);\n            if (iVar1 == 0) {\n              __printf_chk(2,\"FAIL %s\\n\",local_218);\n            }\n            else {\n              iVar5 = iVar5 + 1;\n              __printf_chk(2,\"OK %s=%s\\n\",local_218,local_1d8);\n            }\n          }\n          break;\n        }\n        __s[sVar3] = '\\0';\n      }\n      goto LAB_00101800;\n    }\n    fclose(__stream);\n    __printf_chk(2,\"SUMMARY valid=%d total=%d\\n\",iVar5,iVar4);\n    uVar6 = iVar4 != iVar5;\n  }\nLAB_001018ec:\n  if (local_40 == *(long *)(in_FS_OFFSET + 0x28)) {\n    return uVar6;\n  }\n                    /* WARNING: Subroutine does not return */\n  __stack_chk_fail();\n}\n\n",
+          "instructions": -4460209295965418309,
+          "mnemonics": -4107597963176105160,
+          "blocks": -937163120844711387,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "diff": "--- FUN_001015b0\n+++ FUN_00101790\n@@ -1,72 +1,72 @@\n \n-undefined1 FUN_001015b0(char *param_1,undefined4 param_2)\n+undefined1 FUN_00101790(char *param_1,undefined4 param_2,undefined4 param_3)\n \n {\n   char *__s;\n   int iVar1;\n   FILE *__stream;\n   char *pcVar2;\n   size_t sVar3;\n   int iVar4;\n   int iVar5;\n   long in_FS_OFFSET;\n   undefined1 uVar6;\n   undefined1 local_218 [64];\n   undefined1 local_1d8 [143];\n   char acStack_149 [265];\n   long local_40;\n   \n   local_40 = *(long *)(in_FS_OFFSET + 0x28);\n   __stream = fopen(param_1,\"r\");\n   if (__stream == (FILE *)0x0) {\n     __fprintf_chk(stderr,2,\"error: cannot open %s\\n\",param_1);\n     uVar6 = 2;\n   }\n   else {\n     iVar5 = 0;\n     iVar4 = 0;\n-    FUN_00101420();\n+    FUN_001015d0(param_3);\n     __s = acStack_149 + 1;\n LAB_0:\n     pcVar2 = fgets(__s,0x100,__stream);\n     if (pcVar2 != (char *)0x0) {\n       sVar3 = strlen(__s);\n       while (sVar3 != 0) {\n         sVar3 = sVar3 - 1;\n         if ((__s[sVar3] != '\\n') && (__s[sVar3] != '\\r')) {\n           if (acStack_149[1] != ';') {\n-            iVar1 = FUN_001014c0(__s,local_218);\n+            iVar1 = FUN_00101650(__s,local_218);\n             if (iVar1 != 0) {\n               fwrite(\"malformed line\\n\",1,0xf,stderr);\n               fclose(__stream);\n               uVar6 = 3;\n               goto LAB_1;\n             }\n             iVar4 = iVar4 + 1;\n             iVar1 = (*DAT_2)(local_218,param_2);\n             if (iVar1 == 0) {\n               __printf_chk(2,\"FAIL %s\\n\",local_218);\n             }\n             else {\n               iVar5 = iVar5 + 1;\n               __printf_chk(2,\"OK %s=%s\\n\",local_218,local_1d8);\n             }\n           }\n           break;\n         }\n         __s[sVar3] = '\\0';\n       }\n       goto LAB_0;\n     }\n     fclose(__stream);\n     __printf_chk(2,\"SUMMARY valid=%d total=%d\\n\",iVar5,iVar4);\n     uVar6 = iVar4 != iVar5;\n   }\n LAB_1:\n   if (local_40 == *(long *)(in_FS_OFFSET + 0x28)) {\n     return uVar6;\n   }\n                     /* WARNING: Subroutine does not return */\n   __stack_chk_fail();\n }\n \n",
+        "diff_type": [
+          "code",
+          "name",
+          "fullname",
+          "length",
+          "sig",
+          "address",
+          "calling",
+          "called"
+        ],
+        "ratio": 0.97,
+        "i_ratio": 0.65,
+        "m_ratio": 0.99,
+        "b_ratio": 0.99,
+        "match_types": [
+          "StructuralGraphExactHash",
+          "BSIM"
+        ]
+      },
+      {
+        "old": {
+          "name": "FUN_001014c0",
+          "fullname": "FUN_001014c0",
+          "parent": "Global",
+          "refcount": 3,
+          "length": 228,
+          "called": [
+            "<EXTERNAL>::memcpy",
+            "<EXTERNAL>::strchr",
+            "<EXTERNAL>::strtoul"
+          ],
+          "calling": [
+            "FUN_001015b0"
+          ],
+          "paramcount": 0,
+          "address": "001014c0",
+          "sig": "undefined FUN_001014c0(void)",
+          "code": "\nundefined8 FUN_001014c0(char *param_1,undefined8 *param_2)\n\n{\n  char *__s;\n  char *pcVar1;\n  char *pcVar2;\n  ulong uVar3;\n  undefined8 *puVar4;\n  size_t __n;\n  \n  *param_2 = 0;\n  *(undefined8 *)((long)param_2 + 0xbc) = 0;\n  puVar4 = (undefined8 *)((ulong)(param_2 + 1) & 0xfffffffffffffff8);\n  for (uVar3 = (ulong)(((int)param_2 -\n                       (int)(undefined8 *)((ulong)(param_2 + 1) & 0xfffffffffffffff8)) + 0xc4U >> 3)\n      ; uVar3 != 0; uVar3 = uVar3 - 1) {\n    *puVar4 = 0;\n    puVar4 = puVar4 + 1;\n  }\n  pcVar1 = strchr(param_1,0x3d);\n  if (pcVar1 != (char *)0x0) {\n    __s = pcVar1 + 1;\n    pcVar2 = strchr(__s,0x23);\n    if (pcVar2 != (char *)0x0) {\n      __n = (long)pcVar1 - (long)param_1;\n      uVar3 = (long)pcVar2 - (long)__s;\n      if ((__n - 1 < 0x3f) && (uVar3 < 0x80)) {\n        memcpy(param_2,param_1,__n);\n        *(undefined1 *)((long)param_2 + __n) = 0;\n        memcpy(param_2 + 8,__s,uVar3);\n        *(undefined1 *)((long)param_2 + uVar3 + 0x40) = 0;\n        uVar3 = strtoul(pcVar2 + 1,(char **)0x0,0x10);\n        *(int *)(param_2 + 0x18) = (int)uVar3;\n        return 0;\n      }\n    }\n  }\n  return 0xffffffff;\n}\n\n",
+          "instructions": 1848697025241776901,
+          "mnemonics": 4741103029129277360,
+          "blocks": -2285072564782804590,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "new": {
+          "name": "FUN_00101650",
+          "fullname": "FUN_00101650",
+          "parent": "Global",
+          "refcount": 3,
+          "length": 305,
+          "called": [
+            "<EXTERNAL>::__stack_chk_fail",
+            "<EXTERNAL>::memcpy",
+            "<EXTERNAL>::strchr",
+            "<EXTERNAL>::strtoul"
+          ],
+          "calling": [
+            "FUN_00101790"
+          ],
+          "paramcount": 0,
+          "address": "00101650",
+          "sig": "undefined FUN_00101650(void)",
+          "code": "\nundefined8 FUN_00101650(char *param_1,undefined8 *param_2)\n\n{\n  char *__s;\n  char *pcVar1;\n  char *pcVar2;\n  undefined8 uVar3;\n  ulong uVar4;\n  undefined8 *puVar5;\n  size_t __n;\n  size_t __n_00;\n  long in_FS_OFFSET;\n  char *local_48;\n  long local_40;\n  \n  local_40 = *(long *)(in_FS_OFFSET + 0x28);\n  *param_2 = 0;\n  *(undefined8 *)((long)param_2 + 0xbc) = 0;\n  puVar5 = (undefined8 *)((ulong)(param_2 + 1) & 0xfffffffffffffff8);\n  for (uVar4 = (ulong)(((int)param_2 -\n                       (int)(undefined8 *)((ulong)(param_2 + 1) & 0xfffffffffffffff8)) + 0xc4U >> 3)\n      ; uVar4 != 0; uVar4 = uVar4 - 1) {\n    *puVar5 = 0;\n    puVar5 = puVar5 + 1;\n  }\n  pcVar1 = strchr(param_1,0x3d);\n  if (pcVar1 != (char *)0x0) {\n    __s = pcVar1 + 1;\n    pcVar2 = strchr(__s,0x23);\n    if (pcVar2 != (char *)0x0) {\n      __n = (long)pcVar1 - (long)param_1;\n      __n_00 = (long)pcVar2 - (long)__s;\n      if ((__n - 1 < 0x3f) && (__n_00 - 1 < 0x7f)) {\n        memcpy(param_2,param_1,__n);\n        *(undefined1 *)((long)param_2 + __n) = 0;\n        memcpy(param_2 + 8,__s,__n_00);\n        *(undefined1 *)((long)param_2 + __n_00 + 0x40) = 0;\n        local_48 = (char *)0x0;\n        uVar4 = strtoul(pcVar2 + 1,&local_48,0x10);\n        if ((pcVar2 + 1 != local_48) && (*local_48 == '\\0')) {\n          *(int *)(param_2 + 0x18) = (int)uVar4;\n          uVar3 = 0;\n          goto LAB_00101756;\n        }\n      }\n    }\n  }\n  uVar3 = 0xffffffff;\nLAB_00101756:\n  if (local_40 == *(long *)(in_FS_OFFSET + 0x28)) {\n    return uVar3;\n  }\n                    /* WARNING: Subroutine does not return */\n  __stack_chk_fail();\n}\n\n",
+          "instructions": -163927708257380205,
+          "mnemonics": 3910167226529671325,
+          "blocks": -7520126046723043498,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "diff": "--- FUN_001014c0\n+++ FUN_00101650\n@@ -1,41 +1,57 @@\n \n-undefined8 FUN_001014c0(char *param_1,undefined8 *param_2)\n+undefined8 FUN_00101650(char *param_1,undefined8 *param_2)\n \n {\n   char *__s;\n   char *pcVar1;\n   char *pcVar2;\n-  ulong uVar3;\n-  undefined8 *puVar4;\n+  undefined8 uVar3;\n+  ulong uVar4;\n+  undefined8 *puVar5;\n   size_t __n;\n+  size_t __n_00;\n+  long in_FS_OFFSET;\n+  char *local_48;\n+  long local_40;\n   \n+  local_40 = *(long *)(in_FS_OFFSET + 0x28);\n   *param_2 = 0;\n   *(undefined8 *)((long)param_2 + 0xbc) = 0;\n-  puVar4 = (undefined8 *)((ulong)(param_2 + 1) & 0xfffffffffffffff8);\n-  for (uVar3 = (ulong)(((int)param_2 -\n+  puVar5 = (undefined8 *)((ulong)(param_2 + 1) & 0xfffffffffffffff8);\n+  for (uVar4 = (ulong)(((int)param_2 -\n                        (int)(undefined8 *)((ulong)(param_2 + 1) & 0xfffffffffffffff8)) + 0xc4U >> 3)\n-      ; uVar3 != 0; uVar3 = uVar3 - 1) {\n-    *puVar4 = 0;\n-    puVar4 = puVar4 + 1;\n+      ; uVar4 != 0; uVar4 = uVar4 - 1) {\n+    *puVar5 = 0;\n+    puVar5 = puVar5 + 1;\n   }\n   pcVar1 = strchr(param_1,0x3d);\n   if (pcVar1 != (char *)0x0) {\n     __s = pcVar1 + 1;\n     pcVar2 = strchr(__s,0x23);\n     if (pcVar2 != (char *)0x0) {\n       __n = (long)pcVar1 - (long)param_1;\n-      uVar3 = (long)pcVar2 - (long)__s;\n-      if ((__n - 1 < 0x3f) && (uVar3 < 0x80)) {\n+      __n_00 = (long)pcVar2 - (long)__s;\n+      if ((__n - 1 < 0x3f) && (__n_00 - 1 < 0x7f)) {\n         memcpy(param_2,param_1,__n);\n         *(undefined1 *)((long)param_2 + __n) = 0;\n-        memcpy(param_2 + 8,__s,uVar3);\n-        *(undefined1 *)((long)param_2 + uVar3 + 0x40) = 0;\n-        uVar3 = strtoul(pcVar2 + 1,(char **)0x0,0x10);\n-        *(int *)(param_2 + 0x18) = (int)uVar3;\n-        return 0;\n+        memcpy(param_2 + 8,__s,__n_00);\n+        *(undefined1 *)((long)param_2 + __n_00 + 0x40) = 0;\n+        local_48 = (char *)0x0;\n+        uVar4 = strtoul(pcVar2 + 1,&local_48,0x10);\n+        if ((pcVar2 + 1 != local_48) && (*local_48 == '\\0')) {\n+          *(int *)(param_2 + 0x18) = (int)uVar4;\n+          uVar3 = 0;\n+          goto LAB_0;\n+        }\n       }\n     }\n   }\n-  return 0xffffffff;\n+  uVar3 = 0xffffffff;\n+LAB_0:\n+  if (local_40 == *(long *)(in_FS_OFFSET + 0x28)) {\n+    return uVar3;\n+  }\n+                    /* WARNING: Subroutine does not return */\n+  __stack_chk_fail();\n }\n \n",
+        "diff_type": [
+          "code",
+          "name",
+          "fullname",
+          "length",
+          "sig",
+          "address",
+          "calling",
+          "called"
+        ],
+        "ratio": 0.5,
+        "i_ratio": 0.67,
+        "m_ratio": 0.9,
+        "b_ratio": 0.88,
+        "match_types": [
+          "BSIM"
+        ]
+      },
+      {
+        "old": {
+          "name": "FUN_001011e0",
+          "fullname": "FUN_001011e0",
+          "parent": "Global",
+          "refcount": 4,
+          "length": 266,
+          "called": [
+            "<EXTERNAL>::fwrite",
+            "<EXTERNAL>::puts",
+            "<EXTERNAL>::strcmp",
+            "<EXTERNAL>::strtoul",
+            "FUN_001015b0"
+          ],
+          "calling": [],
+          "paramcount": 0,
+          "address": "001011e0",
+          "sig": "undefined FUN_001011e0(void)",
+          "code": "\nulong FUN_001011e0(int param_1,long param_2)\n\n{\n  int iVar1;\n  long lVar2;\n  ulong uVar3;\n  uint uVar4;\n  char *__s1;\n  int iVar5;\n  char *local_48;\n  undefined4 local_3c;\n  \n  if (1 < param_1) {\n    local_48 = (char *)0x0;\n    iVar5 = 1;\n    local_3c = 0x10203040;\n    do {\n      lVar2 = (long)iVar5;\n      __s1 = *(char **)(param_2 + lVar2 * 8);\n      iVar1 = strcmp(__s1,\"--version\");\n      if (iVar1 == 0) {\n        puts(\"1.0\");\n        uVar4 = 0;\n        goto LAB_001012c1;\n      }\n      iVar1 = strcmp(__s1,\"--seed\");\n      if (iVar1 == 0) {\n        iVar5 = iVar5 + 1;\n        if (param_1 <= iVar5) break;\n        uVar3 = strtoul(*(char **)(param_2 + 8 + lVar2 * 8),(char **)0x0,0x10);\n        local_3c = (undefined4)uVar3;\n        __s1 = local_48;\n      }\n      local_48 = __s1;\n      iVar5 = iVar5 + 1;\n      __s1 = local_48;\n    } while (iVar5 < param_1);\n    if (__s1 != (char *)0x0) {\n      uVar3 = FUN_001015b0(__s1,local_3c);\n      return uVar3;\n    }\n  }\n  fwrite(\"usage: [--version] [--seed HEX] <file>\\n\",1,0x27,stderr);\n  uVar4 = 2;\nLAB_001012c1:\n  return (ulong)uVar4;\n}\n\n",
+          "instructions": -4029211269402639135,
+          "mnemonics": 893682467450176188,
+          "blocks": -5476723461679545195,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "new": {
+          "name": "FUN_00101200",
+          "fullname": "FUN_00101200",
+          "parent": "Global",
+          "refcount": 4,
+          "length": 320,
+          "called": [
+            "<EXTERNAL>::fwrite",
+            "<EXTERNAL>::puts",
+            "<EXTERNAL>::strcmp",
+            "<EXTERNAL>::strtoul",
+            "FUN_00101790"
+          ],
+          "calling": [],
+          "paramcount": 0,
+          "address": "00101200",
+          "sig": "undefined FUN_00101200(void)",
+          "code": "\nulong FUN_00101200(int param_1,long param_2)\n\n{\n  int iVar1;\n  long lVar2;\n  ulong uVar3;\n  uint uVar4;\n  int iVar5;\n  char *__s1;\n  char *local_48;\n  undefined4 local_40;\n  undefined4 local_3c;\n  \n  if (1 < param_1) {\n    local_48 = (char *)0x0;\n    iVar5 = 1;\n    local_40 = 0;\n    local_3c = 0x10203040;\n    do {\n      lVar2 = (long)iVar5;\n      __s1 = *(char **)(param_2 + lVar2 * 8);\n      iVar1 = strcmp(__s1,\"--version\");\n      if (iVar1 == 0) {\n        puts(\"1.1\");\n        uVar4 = 0;\n        goto LAB_0010131b;\n      }\n      iVar1 = strcmp(__s1,\"--strict\");\n      if (iVar1 == 0) {\n        local_40 = 1;\n        __s1 = local_48;\n      }\n      else {\n        iVar1 = strcmp(__s1,\"--seed\");\n        if (iVar1 == 0) {\n          iVar5 = iVar5 + 1;\n          if (param_1 <= iVar5) break;\n          uVar3 = strtoul(*(char **)(param_2 + 8 + lVar2 * 8),(char **)0x0,0x10);\n          local_3c = (undefined4)uVar3;\n          __s1 = local_48;\n        }\n      }\n      local_48 = __s1;\n      iVar5 = iVar5 + 1;\n      __s1 = local_48;\n    } while (iVar5 < param_1);\n    if (__s1 != (char *)0x0) {\n      uVar3 = FUN_00101790(__s1,local_3c,local_40);\n      return uVar3;\n    }\n  }\n  fwrite(\"usage: [--version] [--strict] [--seed HEX] <file>\\n\",1,0x32,stderr);\n  uVar4 = 2;\nLAB_0010131b:\n  return (ulong)uVar4;\n}\n\n",
+          "instructions": 5149436548403419102,
+          "mnemonics": -4938839530490248831,
+          "blocks": 2200290818704083063,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "diff": "--- FUN_001011e0\n+++ FUN_00101200\n@@ -1,49 +1,58 @@\n \n-ulong FUN_001011e0(int param_1,long param_2)\n+ulong FUN_00101200(int param_1,long param_2)\n \n {\n   int iVar1;\n   long lVar2;\n   ulong uVar3;\n   uint uVar4;\n+  int iVar5;\n   char *__s1;\n-  int iVar5;\n   char *local_48;\n+  undefined4 local_40;\n   undefined4 local_3c;\n   \n   if (1 < param_1) {\n     local_48 = (char *)0x0;\n     iVar5 = 1;\n+    local_40 = 0;\n     local_3c = 0x10203040;\n     do {\n       lVar2 = (long)iVar5;\n       __s1 = *(char **)(param_2 + lVar2 * 8);\n       iVar1 = strcmp(__s1,\"--version\");\n       if (iVar1 == 0) {\n-        puts(\"1.0\");\n+        puts(\"1.1\");\n         uVar4 = 0;\n         goto LAB_0;\n       }\n-      iVar1 = strcmp(__s1,\"--seed\");\n+      iVar1 = strcmp(__s1,\"--strict\");\n       if (iVar1 == 0) {\n-        iVar5 = iVar5 + 1;\n-        if (param_1 <= iVar5) break;\n-        uVar3 = strtoul(*(char **)(param_2 + 8 + lVar2 * 8),(char **)0x0,0x10);\n-        local_3c = (undefined4)uVar3;\n+        local_40 = 1;\n         __s1 = local_48;\n+      }\n+      else {\n+        iVar1 = strcmp(__s1,\"--seed\");\n+        if (iVar1 == 0) {\n+          iVar5 = iVar5 + 1;\n+          if (param_1 <= iVar5) break;\n+          uVar3 = strtoul(*(char **)(param_2 + 8 + lVar2 * 8),(char **)0x0,0x10);\n+          local_3c = (undefined4)uVar3;\n+          __s1 = local_48;\n+        }\n       }\n       local_48 = __s1;\n       iVar5 = iVar5 + 1;\n       __s1 = local_48;\n     } while (iVar5 < param_1);\n     if (__s1 != (char *)0x0) {\n-      uVar3 = FUN_001015b0(__s1,local_3c);\n+      uVar3 = FUN_00101790(__s1,local_3c,local_40);\n       return uVar3;\n     }\n   }\n-  fwrite(\"usage: [--version] [--seed HEX] <file>\\n\",1,0x27,stderr);\n+  fwrite(\"usage: [--version] [--strict] [--seed HEX] <file>\\n\",1,0x32,stderr);\n   uVar4 = 2;\n LAB_0:\n   return (ulong)uVar4;\n }\n \n",
+        "diff_type": [
+          "code",
+          "name",
+          "fullname",
+          "length",
+          "sig",
+          "address",
+          "called"
+        ],
+        "ratio": 0.73,
+        "i_ratio": 0.47,
+        "m_ratio": 0.94,
+        "b_ratio": 0.94,
+        "match_types": [
+          "BSIM"
+        ]
+      },
+      {
+        "old": {
+          "name": "FUN_00101420",
+          "fullname": "FUN_00101420",
+          "parent": "Global",
+          "refcount": 3,
+          "length": 26,
+          "called": [],
+          "calling": [
+            "FUN_001015b0"
+          ],
+          "paramcount": 0,
+          "address": "00101420",
+          "sig": "undefined FUN_00101420(void)",
+          "code": "\nvoid FUN_00101420(void)\n\n{\n  if (DAT_00104030 != (code *)0x0) {\n    return;\n  }\n  DAT_00104030 = FUN_001014a0;\n  return;\n}\n\n",
+          "instructions": 4763476906759283881,
+          "mnemonics": 6999908897428287535,
+          "blocks": 61586755362809626,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "new": {
+          "name": "FUN_00101580",
+          "fullname": "FUN_00101580",
+          "parent": "Global",
+          "refcount": 3,
+          "length": 64,
+          "called": [
+            "FUN_001014c0",
+            "FUN_001014e0"
+          ],
+          "calling": [],
+          "paramcount": 0,
+          "address": "00101580",
+          "sig": "undefined FUN_00101580(void)",
+          "code": "\nundefined8 FUN_00101580(long param_1,undefined4 param_2)\n\n{\n  undefined8 uVar1;\n  \n  FUN_001014e0();\n  if (*(uint *)(param_1 + 0xc0) >> 0x10 != 0x5aa5) {\n    uVar1 = FUN_001014c0(param_1,param_2);\n    return uVar1;\n  }\n  return 1;\n}\n\n",
+          "instructions": -7036874714392999108,
+          "mnemonics": -2864143943109053863,
+          "blocks": -5859134845005593247,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "diff": "--- FUN_00101420\n+++ FUN_00101580\n@@ -1,11 +1,14 @@\n \n-void FUN_00101420(void)\n+undefined8 FUN_00101580(long param_1,undefined4 param_2)\n \n {\n-  if (DAT_0 != (code *)0x0) {\n-    return;\n+  undefined8 uVar1;\n+  \n+  FUN_001014e0();\n+  if (*(uint *)(param_1 + 0xc0) >> 0x10 != 0x5aa5) {\n+    uVar1 = FUN_001014c0(param_1,param_2);\n+    return uVar1;\n   }\n-  DAT_0 = FUN_001014a0;\n-  return;\n+  return 1;\n }\n \n",
+        "diff_type": [
+          "code",
+          "name",
+          "fullname",
+          "length",
+          "sig",
+          "address",
+          "calling",
+          "called"
+        ],
+        "ratio": 0.42,
+        "i_ratio": 0.07,
+        "m_ratio": 0.43,
+        "b_ratio": 0.21,
+        "match_types": [
+          "SigCallingCalledHasher"
+        ]
+      },
+      {
+        "old": {
+          "name": "FUN_00101420",
+          "fullname": "FUN_00101420",
+          "parent": "Global",
+          "refcount": 3,
+          "length": 26,
+          "called": [],
+          "calling": [
+            "FUN_001015b0"
+          ],
+          "paramcount": 0,
+          "address": "00101420",
+          "sig": "undefined FUN_00101420(void)",
+          "code": "\nvoid FUN_00101420(void)\n\n{\n  if (DAT_00104030 != (code *)0x0) {\n    return;\n  }\n  DAT_00104030 = FUN_001014a0;\n  return;\n}\n\n",
+          "instructions": 4763476906759283881,
+          "mnemonics": 6999908897428287535,
+          "blocks": 61586755362809626,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "new": {
+          "name": "FUN_001015d0",
+          "fullname": "FUN_001015d0",
+          "parent": "Global",
+          "refcount": 3,
+          "length": 114,
+          "called": [
+            "<EXTERNAL>::getenv",
+            "<EXTERNAL>::strcmp"
+          ],
+          "calling": [
+            "FUN_00101790"
+          ],
+          "paramcount": 0,
+          "address": "001015d0",
+          "sig": "undefined FUN_001015d0(void)",
+          "code": "\n/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */\n\nvoid FUN_001015d0(uint param_1)\n\n{\n  int iVar1;\n  char *__s1;\n  \n  _DAT_00104030 = _DAT_00104030 + 1;\n  if (DAT_00104038 == (code *)0x0) {\n    DAT_00104038 = FUN_001014c0;\n  }\n  __s1 = getenv(\"VSYNC_DIAG_MODE\");\n  if ((param_1 & 1) == 0) {\n    if (__s1 != (char *)0x0) {\n      if (*__s1 != '1') {\n        return;\n      }\n      DAT_00104038 = FUN_00101580;\n      return;\n    }\n    if ((param_1 & 1) == 0) {\n      return;\n    }\n  }\n  if ((__s1 != (char *)0x0) && (iVar1 = strcmp(__s1,\"force\"), iVar1 == 0)) {\n    DAT_00104038 = FUN_00101580;\n    return;\n  }\n  return;\n}\n\n",
+          "instructions": 8652438385772957579,
+          "mnemonics": -8772359696971199859,
+          "blocks": 1775153581515815724,
+          "sym_type": "Function",
+          "sym_source": "DEFAULT",
+          "external": false
+        },
+        "diff": "--- FUN_00101420\n+++ FUN_001015d0\n@@ -1,11 +1,33 @@\n \n-void FUN_00101420(void)\n+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */\n+\n+void FUN_001015d0(uint param_1)\n \n {\n-  if (DAT_0 != (code *)0x0) {\n+  int iVar1;\n+  char *__s1;\n+  \n+  _DAT_0 = _DAT_0 + 1;\n+  if (DAT_1 == (code *)0x0) {\n+    DAT_1 = FUN_001014c0;\n+  }\n+  __s1 = getenv(\"VSYNC_DIAG_MODE\");\n+  if ((param_1 & 1) == 0) {\n+    if (__s1 != (char *)0x0) {\n+      if (*__s1 != '1') {\n+        return;\n+      }\n+      DAT_1 = FUN_00101580;\n+      return;\n+    }\n+    if ((param_1 & 1) == 0) {\n+      return;\n+    }\n+  }\n+  if ((__s1 != (char *)0x0) && (iVar1 = strcmp(__s1,\"force\"), iVar1 == 0)) {\n+    DAT_1 = FUN_00101580;\n     return;\n   }\n-  DAT_0 = FUN_001014a0;\n   return;\n }\n \n",
+        "diff_type": [
+          "code",
+          "name",
+          "fullname",
+          "length",
+          "sig",
+          "address",
+          "calling",
+          "called"
+        ],
+        "ratio": 0.33,
+        "i_ratio": 0.1,
+        "m_ratio": 0.31,
+        "b_ratio": 0.26,
+        "match_types": [
+          "Implied Match"
+        ]
+      }
+    ]
+  },
+  "old_meta": {
+    "Program Name": "vaultsync-1.0",
+    "Language ID": "x86:LE:64:default (4.6)",
+    "Compiler ID": "gcc",
+    "Processor": "x86",
+    "Endian": "Little",
+    "Address Size": "64",
+    "Minimum Address": "00100000",
+    "Maximum Address": "_elfSectionHeaders::000006ff",
+    "# of Bytes": "8002",
+    "# of Memory Blocks": "30",
+    "# of Instructions": "454",
+    "# of Defined Data": "212",
+    "# of Functions": "65",
+    "# of Symbols": "123",
+    "# of Data Types": "70",
+    "# of Data Type Categories": "6",
+    "Analyzed": "true",
+    "Created With Ghidra Version": "12.0.4",
+    "Date Created": "Fri Nov 27 00:23:38 CET 2026",
+    "ELF File Type": "shared object",
+    "ELF GNU Program Prop[processor opt 0xc0000002]": "03 00 00 00",
+    "ELF GNU Program Prop[processor opt 0xc0008002]": "01 00 00 00",
+    "ELF Note[GNU BuildId]": "b7c73ac408d190a20d27302734474e43b032e0ce",
+    "ELF Note[required kernel ABI]": "Linux 3.2.0",
+    "ELF Original Image Base": "0x0",
+    "ELF Prelinked": "false",
+    "Executable Format": "Executable and Linking Format (ELF)",
+    "Executable Location": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/old/vaultsync-1.0",
+    "Executable MD5": "fe03897bc6290cd40e46a5c4dbfa8318",
+    "Executable SHA256": "5d0669bc6f52fe179dee874fb21e8e720299001430c3c499168e4435151e84bf",
+    "FSRL": "file://@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/old/vaultsync-1.0?MD5=fe03897bc6290cd40e46a5c4dbfa8318",
+    "Preferred Root Namespace Category": "",
+    "Relocatable": "true",
+    "Required Library [    0]": "libc.so.6",
+    "Should Ask To Analyze": "false"
+  },
+  "new_meta": {
+    "Program Name": "vaultsync-1.1",
+    "Language ID": "x86:LE:64:default (4.6)",
+    "Compiler ID": "gcc",
+    "Processor": "x86",
+    "Endian": "Little",
+    "Address Size": "64",
+    "Minimum Address": "00100000",
+    "Maximum Address": "_elfSectionHeaders::000006ff",
+    "# of Bytes": "8788",
+    "# of Memory Blocks": "30",
+    "# of Instructions": "576",
+    "# of Defined Data": "237",
+    "# of Functions": "70",
+    "# of Symbols": "137",
+    "# of Data Types": "73",
+    "# of Data Type Categories": "6",
+    "Analyzed": "true",
+    "Created With Ghidra Version": "12.0.4",
+    "Date Created": "Fri Nov 27 00:23:40 CET 2026",
+    "ELF File Type": "shared object",
+    "ELF GNU Program Prop[processor opt 0xc0000002]": "03 00 00 00",
+    "ELF GNU Program Prop[processor opt 0xc0008002]": "01 00 00 00",
+    "ELF Note[GNU BuildId]": "b1fb34af3a6c7f71968c1e4def5d256746191c38",
+    "ELF Note[required kernel ABI]": "Linux 3.2.0",
+    "ELF Original Image Base": "0x0",
+    "ELF Prelinked": "false",
+    "Executable Format": "Executable and Linking Format (ELF)",
+    "Executable Location": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/new/vaultsync-1.1",
+    "Executable MD5": "c40f2b48bfa5c00e525352ce4014c885",
+    "Executable SHA256": "7c68f835d7b28a8d966b0b0764b4b7e8b1f74f9a73ab090fd40dde39340b1ab8",
+    "FSRL": "file://@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/new/vaultsync-1.1?MD5=c40f2b48bfa5c00e525352ce4014c885",
+    "Preferred Root Namespace Category": "",
+    "Relocatable": "true",
+    "Required Library [    0]": "libc.so.6",
+    "Should Ask To Analyze": "false"
+  },
+  "md_credits": "\n<sub>Generated with `ghidriff` version: 1.0.0 on 2026-11-27T00:24:21</sub>",
+  "html_credits": "\n<sub>Generated with <code>ghidriff</code> version: 1.0.0 on 2026-11-27T00:24:21</sub>"
+}

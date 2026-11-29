@@ -1,0 +1,5 @@
+/bin/sh: 1: cannot create /usr/bin/unzip: Permission denied
+/bin/sh: 1: cannot create /usr/local/bin/unzip: Permission denied
+sh: 1: unzip: not found
+sh: 1: unzip: not found
+free(): double free detected in tcache 2

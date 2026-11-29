@@ -1,0 +1,142 @@
+2026-11-26 21:55:29,708 ghidriff INFO     Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/demo_04_vsftpd/logs/StructualGraphDiff.log 20
+2026-11-26 21:55:29,715 ghidriff INFO     Starting Ghidra...
+2026-11-26 21:55:29,721 ghidriff INFO     GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC
+2026-11-26 21:55:29,728 ghidriff INFO     GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC
+2026-11-26 21:55:29,735 ghidriff INFO     Engine Args:
+2026-11-26 21:55:29,742 ghidriff INFO     	old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_04_vsftpd/binaries/old/vsftpd-2.3.2']
+2026-11-26 21:55:29,748 ghidriff INFO     	new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_04_vsftpd/binaries/new/vsftpd-2.3.4']]
+2026-11-26 21:55:29,754 ghidriff INFO     	engine:             StructualGraphDiff
+2026-11-26 21:55:29,760 ghidriff INFO     	output_path:        ghidriffs
+2026-11-26 21:55:29,766 ghidriff INFO     	summary:            False
+2026-11-26 21:55:29,772 ghidriff INFO     	project_location:   ghidra_projects
+2026-11-26 21:55:29,778 ghidriff INFO     	project_name:       ghidriff
+2026-11-26 21:55:29,784 ghidriff INFO     	symbols_path:       symbols
+2026-11-26 21:55:29,790 ghidriff INFO     	gzfs_path:          gzfs
+2026-11-26 21:55:29,796 ghidriff INFO     	base_address:       None
+2026-11-26 21:55:29,804 ghidriff INFO     	program_options:    None
+2026-11-26 21:55:29,810 ghidriff INFO     	threaded:           True
+2026-11-26 21:55:29,817 ghidriff INFO     	force_analysis:     False
+2026-11-26 21:55:29,823 ghidriff INFO     	force_diff:         False
+2026-11-26 21:55:29,830 ghidriff INFO     	no_symbols:         False
+2026-11-26 21:55:29,836 ghidriff INFO     	log_level:          INFO
+2026-11-26 21:55:29,843 ghidriff INFO     	file_log_level:     INFO
+2026-11-26 21:55:29,849 ghidriff INFO     	log_path:           ghidriff.log
+2026-11-26 21:55:29,855 ghidriff INFO     	va:                 False
+2026-11-26 21:55:29,861 ghidriff INFO     	min_func_len:       10
+2026-11-26 21:55:29,868 ghidriff INFO     	use_calling_counts: False
+2026-11-26 21:55:29,873 ghidriff INFO     	gdt:                []
+2026-11-26 21:55:29,879 ghidriff INFO     	bsim:               True
+2026-11-26 21:55:29,884 ghidriff INFO     	bsim_full:          True
+2026-11-26 21:55:29,890 ghidriff INFO     	max_ram_percent:    60.0
+2026-11-26 21:55:29,897 ghidriff INFO     	print_flags:        False
+2026-11-26 21:55:29,905 ghidriff INFO     	jvm_args:           []
+2026-11-26 21:55:29,912 ghidriff INFO     	decompiler_timeout: 60
+2026-11-26 21:55:29,918 ghidriff INFO     	side_by_side:       False
+2026-11-26 21:55:29,925 ghidriff INFO     	max_section_funcs:  200
+2026-11-26 21:55:29,932 ghidriff INFO     	md_title:           None
+2026-11-26 21:55:29,938 ghidriff INFO     Setting Up Ghidra Project...
+2026-11-26 21:55:29,959 ghidriff INFO     Opened project: ghidra
+2026-11-26 21:55:29,965 ghidriff INFO     Project Location: @@PATCHLENS_ROOT@@/proyectos/demo_04_vsftpd/ghidra/
+2026-11-26 21:55:29,972 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/demo_04_vsftpd/binaries/old/vsftpd-2.3.2
+2026-11-26 21:55:30,111 ghidriff INFO     Loaded vsftpd-2.3.2 - .ProgramDB
+2026-11-26 21:55:30,119 ghidriff INFO     Image base address: 0x00100000
+2026-11-26 21:55:30,127 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/demo_04_vsftpd/binaries/new/vsftpd-2.3.4
+2026-11-26 21:55:30,260 ghidriff INFO     Loaded vsftpd-2.3.4 - .ProgramDB
+2026-11-26 21:55:30,266 ghidriff INFO     Image base address: 0x00100000
+2026-11-26 21:55:30,272 ghidriff INFO     Project Files:
+2026-11-26 21:55:30,279 ghidriff INFO     ghidra:/vsftpd-2.3.2-e3a1d9
+2026-11-26 21:55:30,287 ghidriff INFO     ghidra:/vsftpd-2.3.4-909f6e
+2026-11-26 21:55:30,300 ghidriff INFO     Setting up Symbol Server for symbols...
+2026-11-26 21:55:30,306 ghidriff INFO     path: @@PATCHLENS_ROOT@@/proyectos/demo_04_vsftpd/ghidra/symbols level: 0
+2026-11-26 21:55:30,314 ghidriff INFO     Symbol Server Configured path: SymbolServerService:
+	symbolStore: LocalSymbolStore: [ rootDir: @@PATCHLENS_ROOT@@/proyectos/demo_04_vsftpd/ghidra/symbols, storageLevel: -1],
+	symbolServers:
+		HttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]
+2026-11-26 21:55:30,321 ghidriff WARNING  PDB not found for vsftpd-2.3.2!
+2026-11-26 21:55:30,329 ghidriff WARNING  PDB not found for vsftpd-2.3.4!
+2026-11-26 21:55:30,337 ghidriff INFO     Program: vsftpd-2.3.2-e3a1d9 imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-26 21:55:30,344 ghidriff INFO     Program: vsftpd-2.3.4-909f6e imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-26 21:55:30,349 ghidriff INFO     Starting analysis for 2 binaries
+2026-11-26 21:55:30,476 ghidriff INFO     Analyzing: vsftpd-2.3.2 - .ProgramDB
+2026-11-26 21:55:30,593 ghidriff INFO     Analysis already complete.. skipping vsftpd-2.3.2 - .ProgramDB!
+2026-11-26 21:55:30,593 ghidriff INFO     Analyzing: vsftpd-2.3.4 - .ProgramDB
+2026-11-26 21:55:30,606 ghidriff INFO     Analysis already complete.. skipping vsftpd-2.3.4 - .ProgramDB!
+2026-11-26 21:55:30,864 ghidriff INFO     Analysis for ghidra:/vsftpd-2.3.2-e3a1d9 complete
+2026-11-26 21:55:30,870 ghidriff INFO     Analyis % complete: 50.0
+2026-11-26 21:55:30,933 ghidriff INFO     Analysis for ghidra:/vsftpd-2.3.4-909f6e complete
+2026-11-26 21:55:30,941 ghidriff INFO     Analyis % complete: 100.0
+2026-11-26 21:55:30,948 ghidriff INFO     Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_04_vsftpd/binaries/old/vsftpd-2.3.2 - @@PATCHLENS_ROOT@@/proyectos/demo_04_vsftpd/binaries/new/vsftpd-2.3.4
+2026-11-26 21:55:57,941 ghidriff INFO     Setup 64 decompliers
+2026-11-26 21:55:57,952 ghidriff INFO     Loaded old program: vsftpd-2.3.2
+2026-11-26 21:55:57,959 ghidriff INFO     Loaded new program: vsftpd-2.3.4
+2026-11-26 21:55:58,167 ghidriff INFO     p1 sym count: reported: 2137 analyzed: 544
+2026-11-26 21:55:58,338 ghidriff INFO     p2 sym count: reported: 2142 analyzed: 544
+2026-11-26 21:55:58,346 ghidriff INFO     Found unmatched: 6 matched: 541 symbols
+2026-11-26 21:55:58,353 ghidriff INFO     Calculating initial structural signature for all 
+2026-11-26 21:55:59,323 ghidriff INFO     p1 structural signature time: 0.5118908882141113
+2026-11-26 21:55:59,329 ghidriff INFO     p2 structural signature time: 0.4522421360015869
+2026-11-26 21:55:59,336 ghidriff INFO     non-unique p1: 77
+2026-11-26 21:55:59,342 ghidriff INFO     non-unique p2: 77
+2026-11-26 21:55:59,350 ghidriff INFO     modified_old: 6
+2026-11-26 21:55:59,356 ghidriff INFO     modified_new: 6
+2026-11-26 21:55:59,362 ghidriff INFO     matching_compare_keys: 342
+2026-11-26 21:55:59,368 ghidriff INFO     
+modified_old_modified
+2026-11-26 21:55:59,374 ghidriff INFO     FUN_0010ac10
+2026-11-26 21:55:59,380 ghidriff INFO     FUN_0010b2d0
+2026-11-26 21:55:59,386 ghidriff INFO     FUN_0010bb00
+2026-11-26 21:55:59,392 ghidriff INFO     FUN_0010beb0
+2026-11-26 21:55:59,398 ghidriff INFO     FUN_00112560
+2026-11-26 21:55:59,403 ghidriff INFO     FUN_00112600
+2026-11-26 21:55:59,409 ghidriff INFO     FUN_001165a0
+2026-11-26 21:55:59,415 ghidriff INFO     
+modified_new_modified
+2026-11-26 21:55:59,421 ghidriff INFO     FUN_0010ac10
+2026-11-26 21:55:59,427 ghidriff INFO     FUN_0010b2e0
+2026-11-26 21:55:59,433 ghidriff INFO     FUN_0010bb00
+2026-11-26 21:55:59,440 ghidriff INFO     FUN_0010bf20
+2026-11-26 21:55:59,446 ghidriff INFO     FUN_001125e0
+2026-11-26 21:55:59,453 ghidriff INFO     FUN_00112690
+2026-11-26 21:55:59,459 ghidriff INFO     FUN_00116640
+2026-11-26 21:55:59,466 ghidriff INFO     
+Matching functions...
+2026-11-26 21:55:59,472 ghidriff INFO     FullName + Paramcount FUN_0010ac10 FUN_0010ac10
+2026-11-26 21:55:59,478 ghidriff INFO     FullName + Paramcount FUN_0010bb00 FUN_0010bb00
+2026-11-26 21:55:59,489 ghidriff INFO     Deleted func found: FUN_0010b2d0
+2026-11-26 21:55:59,496 ghidriff INFO     Deleted func found: (74, 3, 268, 0, 'ebdbdc266c59a1d39221d6670c32fadf1b1f98f5792623205d003778958f99e3')
+2026-11-26 21:55:59,505 ghidriff INFO     Deleted func found: FUN_0010beb0
+2026-11-26 21:55:59,511 ghidriff INFO     Deleted func found: (433, 4, 1895, 0, '58a83d1ba71958c3c083ab725c2b7c5a808b3d254cf2e7315bf9b0657b097b7d')
+2026-11-26 21:55:59,518 ghidriff INFO     Deleted func found: FUN_00112560
+2026-11-26 21:55:59,524 ghidriff INFO     Deleted func found: (43, 17, 135, 0, '38cf29b18cc8e2aab639d0c9a0d19d53e82d85cecb3fbfd0654298165b0dbbd6')
+2026-11-26 21:55:59,531 ghidriff INFO     Deleted func found: FUN_00112600
+2026-11-26 21:55:59,538 ghidriff INFO     Deleted func found: (43, 3, 135, 0, '38cf29b18cc8e2aab639d0c9a0d19d53e82d85cecb3fbfd0654298165b0dbbd6')
+2026-11-26 21:55:59,545 ghidriff INFO     MnemonicOrdered:Hash match FUN_001165a0 FUN_00116640
+2026-11-26 21:55:59,554 ghidriff INFO     Added func found: FUN_0010b2e0
+2026-11-26 21:55:59,562 ghidriff INFO     Added func found: FUN_0010bf20
+2026-11-26 21:55:59,570 ghidriff INFO     Added func found: FUN_001125e0
+2026-11-26 21:55:59,576 ghidriff INFO     Added func found: FUN_00112690
+2026-11-26 21:55:59,582 ghidriff INFO     7
+2026-11-26 21:55:59,587 ghidriff INFO     7
+2026-11-26 21:55:59,594 ghidriff INFO     Generating matches json...
+2026-11-26 21:55:59,600 ghidriff INFO     Deduping symbols and functions...
+2026-11-26 21:55:59,606 ghidriff INFO     Sorting symbols and strings...
+2026-11-26 21:55:59,612 ghidriff INFO     Sorting functions...
+2026-11-26 21:55:59,618 ghidriff INFO     Starting esym lookups for 28 symbols using 32 threads
+2026-11-26 21:55:59,675 ghidriff INFO     Completed 2 at 7%
+2026-11-26 21:55:59,703 ghidriff INFO     Completed 4 at 14%
+2026-11-26 21:55:59,733 ghidriff INFO     Completed 6 at 21%
+2026-11-26 21:55:59,931 ghidriff INFO     Completed 8 at 28%
+2026-11-26 21:55:59,951 ghidriff INFO     Completed 10 at 35%
+2026-11-26 21:55:59,973 ghidriff INFO     Completed 12 at 42%
+2026-11-26 21:55:59,995 ghidriff INFO     Completed 14 at 50%
+2026-11-26 21:56:00,024 ghidriff INFO     Completed 16 at 57%
+2026-11-26 21:56:00,050 ghidriff INFO     Completed 18 at 64%
+2026-11-26 21:56:00,076 ghidriff INFO     Completed 20 at 71%
+2026-11-26 21:56:00,442 ghidriff INFO     Completed 22 at 78%
+2026-11-26 21:56:00,463 ghidriff INFO     Completed 24 at 85%
+2026-11-26 21:56:00,577 ghidriff INFO     Completed 26 at 92%
+2026-11-26 21:56:00,597 ghidriff INFO     Completed 28 at 100%
+2026-11-26 21:56:00,669 ghidriff INFO     Finished diffing old program: vsftpd-2.3.2
+2026-11-26 21:56:00,678 ghidriff INFO     Finished diffing program: vsftpd-2.3.4

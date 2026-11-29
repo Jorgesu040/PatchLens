@@ -1,0 +1,2 @@
+<!DOCTYPE d [<!ENTITY e "<x a='1'>hi</x>">]>
+<d xmlns:q="A"><e q:b="2" z="1"/>&e;</d>

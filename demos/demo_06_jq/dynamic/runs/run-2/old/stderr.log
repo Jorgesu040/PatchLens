@@ -1,0 +1,1 @@
+jq: error (at <unknown>): Invalid literal at EOF at line 1, column 6 (while parsing 'nan123')

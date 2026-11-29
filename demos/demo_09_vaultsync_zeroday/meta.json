@@ -1,0 +1,3829 @@
+{
+  "id": "demo_09_vaultsync_zeroday",
+  "name": "demo_09_vaultsync_zeroday",
+  "status": "complete",
+  "stage": 4,
+  "stopReason": "completed",
+  "createdAt": 1795735410272,
+  "startedAt": 1795735410272,
+  "endedAt": 1795747364128,
+  "paths": {
+    "dir": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday",
+    "old": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/old/vaultsync-1.0",
+    "new": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/new/vaultsync-1.1",
+    "ghidraGpr": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/ghidra/ghidra.gpr",
+    "normalizedJson": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/json/patchlens/normalized.json",
+    "reportMd": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/agent/report.md",
+    "agentJson": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/agent/history/agent_run.json"
+  },
+  "config": {
+    "projectName": "demo_09_vaultsync_zeroday",
+    "oldFile": {
+      "name": "vaultsync-1.0",
+      "size": 14360
+    },
+    "newFile": {
+      "name": "vaultsync-1.1",
+      "size": 14360
+    },
+    "engines": [
+      "VersionTrackingDiff",
+      "SimpleDiff",
+      "StructualGraphDiff"
+    ],
+    "provider": "chatgpt",
+    "model": "gpt-6.1-sol",
+    "maxIterations": 16,
+    "decompilerTimeout": 60,
+    "bsim": true,
+    "bsimFull": true,
+    "forceDiff": false,
+    "minFuncLen": 10,
+    "noSymbols": false,
+    "contextThreshold": 180000,
+    "dynamicAnalysis": {
+      "enabled": true,
+      "allow_internet_access": false,
+      "keep_disk": false,
+      "scenario": {
+        "prepare": "printf 'host=srv1#deadbeef\\n' > sample.cfg",
+        "args": [
+          "sample.cfg"
+        ],
+        "timeout": 45
+      },
+      "model_enabled": true,
+      "model_allow_internet": false,
+      "model_max_runs": 2
+    }
+  },
+  "summary": {
+    "changes": 30,
+    "matches": 44,
+    "conflicts": 16
+  },
+  "logs": [
+    {
+      "at": 1795735410272,
+      "text": "Preparación del contexto de análisis."
+    },
+    {
+      "at": 1795735410273,
+      "text": "Importando y analizando binarios @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/old/vaultsync-1.0 y @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/new/vaultsync-1.1 con motores: VersionTrackingDiff, SimpleDiff, StructualGraphDiff"
+    },
+    {
+      "at": 1795735410275,
+      "text": "Ejecutando motor VersionTrackingDiff..."
+    },
+    {
+      "at": 1795735410283,
+      "text": "Init Ghidra Diff Engine..."
+    },
+    {
+      "at": 1795735410285,
+      "text": "Engine Console Log: 20"
+    },
+    {
+      "at": 1795735410286,
+      "text": "Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/logs/VersionTrackingDiff.log 20"
+    },
+    {
+      "at": 1795735410288,
+      "text": "Starting Ghidra..."
+    },
+    {
+      "at": 1795735415228,
+      "text": "GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC"
+    },
+    {
+      "at": 1795735415238,
+      "text": "GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC"
+    },
+    {
+      "at": 1795735415240,
+      "text": "Engine Args:"
+    },
+    {
+      "at": 1795735415241,
+      "text": "old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/old/vaultsync-1.0']"
+    },
+    {
+      "at": 1795735415242,
+      "text": "new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/new/vaultsync-1.1']]"
+    },
+    {
+      "at": 1795735415243,
+      "text": "engine:             VersionTrackingDiff"
+    },
+    {
+      "at": 1795735415243,
+      "text": "output_path:        ghidriffs"
+    },
+    {
+      "at": 1795735415244,
+      "text": "summary:            False"
+    },
+    {
+      "at": 1795735415245,
+      "text": "project_location:   ghidra_projects"
+    },
+    {
+      "at": 1795735415246,
+      "text": "project_name:       ghidriff"
+    },
+    {
+      "at": 1795735415246,
+      "text": "symbols_path:       symbols"
+    },
+    {
+      "at": 1795735415247,
+      "text": "gzfs_path:          gzfs"
+    },
+    {
+      "at": 1795735415248,
+      "text": "base_address:       None"
+    },
+    {
+      "at": 1795735415249,
+      "text": "program_options:    None"
+    },
+    {
+      "at": 1795735415250,
+      "text": "threaded:           True"
+    },
+    {
+      "at": 1795735415251,
+      "text": "force_analysis:     False"
+    },
+    {
+      "at": 1795735415252,
+      "text": "force_diff:         False"
+    },
+    {
+      "at": 1795735415253,
+      "text": "no_symbols:         False"
+    },
+    {
+      "at": 1795735415254,
+      "text": "log_level:          INFO"
+    },
+    {
+      "at": 1795735415255,
+      "text": "file_log_level:     INFO"
+    },
+    {
+      "at": 1795735415255,
+      "text": "log_path:           ghidriff.log"
+    },
+    {
+      "at": 1795735415256,
+      "text": "va:                 False"
+    },
+    {
+      "at": 1795735415257,
+      "text": "min_func_len:       10"
+    },
+    {
+      "at": 1795735415258,
+      "text": "use_calling_counts: False"
+    },
+    {
+      "at": 1795735415258,
+      "text": "gdt:                []"
+    },
+    {
+      "at": 1795735415259,
+      "text": "bsim:               True"
+    },
+    {
+      "at": 1795735415260,
+      "text": "bsim_full:          True"
+    },
+    {
+      "at": 1795735415262,
+      "text": "max_ram_percent:    60.0"
+    },
+    {
+      "at": 1795735415263,
+      "text": "print_flags:        False"
+    },
+    {
+      "at": 1795735415264,
+      "text": "jvm_args:           []"
+    },
+    {
+      "at": 1795735415265,
+      "text": "decompiler_timeout: 60"
+    },
+    {
+      "at": 1795735415265,
+      "text": "side_by_side:       False"
+    },
+    {
+      "at": 1795735415266,
+      "text": "max_section_funcs:  200"
+    },
+    {
+      "at": 1795735415267,
+      "text": "md_title:           None"
+    },
+    {
+      "at": 1795735415308,
+      "text": "Setting Up Ghidra Project..."
+    },
+    {
+      "at": 1795735415631,
+      "text": "Created project: ghidra"
+    },
+    {
+      "at": 1795735415635,
+      "text": "Project Location: @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/ghidra/"
+    },
+    {
+      "at": 1795735415657,
+      "text": "Importing @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/old/vaultsync-1.0 as vaultsync-1.0-2bcb09"
+    },
+    {
+      "at": 1795735420061,
+      "text": "Loaded vaultsync-1.0 - .ProgramDB"
+    },
+    {
+      "at": 1795735420067,
+      "text": "Image base address: 0x00100000"
+    },
+    {
+      "at": 1795735420069,
+      "text": "Importing @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/new/vaultsync-1.1 as vaultsync-1.1-23919d"
+    },
+    {
+      "at": 1795735420524,
+      "text": "Loaded vaultsync-1.1 - .ProgramDB"
+    },
+    {
+      "at": 1795735420525,
+      "text": "Image base address: 0x00100000"
+    },
+    {
+      "at": 1795735420526,
+      "text": "Project Files:"
+    },
+    {
+      "at": 1795735420680,
+      "text": "ghidra:/vaultsync-1.1-23919d"
+    },
+    {
+      "at": 1795735420683,
+      "text": "ghidra:/vaultsync-1.0-2bcb09"
+    },
+    {
+      "at": 1795735420701,
+      "text": "Setting up Symbol Server for symbols..."
+    },
+    {
+      "at": 1795735420703,
+      "text": "path: @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/ghidra/symbols level: 0"
+    },
+    {
+      "at": 1795735420762,
+      "text": "Symbol Server Configured path: SymbolServerService:\n\tsymbolStore: LocalSymbolStore: [ rootDir: @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/ghidra/symbols, storageLevel: -1],\n\tsymbolServers:\n\t\tHttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]\n\t\tHttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]\n\t\tHttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]"
+    },
+    {
+      "at": 1795735420775,
+      "text": "PDB not found for vaultsync-1.0!"
+    },
+    {
+      "at": 1795735420802,
+      "text": "PDB not found for vaultsync-1.1!"
+    },
+    {
+      "at": 1795735420805,
+      "text": "Program: vaultsync-1.0-2bcb09 imported: True has_pdb: False pdb_loaded: False analyzed False"
+    },
+    {
+      "at": 1795735420806,
+      "text": "Program: vaultsync-1.1-23919d imported: True has_pdb: False pdb_loaded: False analyzed False"
+    },
+    {
+      "at": 1795735420807,
+      "text": "Starting analysis for 2 binaries"
+    },
+    {
+      "at": 1795735421040,
+      "text": "Analyzing: vaultsync-1.1 - .ProgramDB"
+    },
+    {
+      "at": 1795735421265,
+      "text": "Analyzing: vaultsync-1.0 - .ProgramDB"
+    },
+    {
+      "at": 1795735421278,
+      "text": "Starting Ghidra analysis of vaultsync-1.0 - .ProgramDB..."
+    },
+    {
+      "at": 1795735421723,
+      "text": "Starting Ghidra analysis of vaultsync-1.1 - .ProgramDB..."
+    },
+    {
+      "at": 1795735424574,
+      "text": "Analysis for ghidra:/vaultsync-1.0-2bcb09 complete"
+    },
+    {
+      "at": 1795735424576,
+      "text": "Analyis % complete: 50.0"
+    },
+    {
+      "at": 1795735426715,
+      "text": "Analysis for ghidra:/vaultsync-1.1-23919d complete"
+    },
+    {
+      "at": 1795735426717,
+      "text": "Analyis % complete: 100.0"
+    },
+    {
+      "at": 1795735426719,
+      "text": "Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/old/vaultsync-1.0 - @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/new/vaultsync-1.1"
+    },
+    {
+      "at": 1795735452393,
+      "text": "Setup 64 decompliers"
+    },
+    {
+      "at": 1795735452395,
+      "text": "Loaded old program: vaultsync-1.0"
+    },
+    {
+      "at": 1795735452396,
+      "text": "Loaded new program: vaultsync-1.1"
+    },
+    {
+      "at": 1795735452458,
+      "text": "p1 sym count: reported: 123 analyzed: 23"
+    },
+    {
+      "at": 1795735452475,
+      "text": "p2 sym count: reported: 137 analyzed: 27"
+    },
+    {
+      "at": 1795735452477,
+      "text": "Found unmatched: 6 matched: 22 symbols"
+    },
+    {
+      "at": 1795735452526,
+      "text": "Exec time: 0.0068 secs"
+    },
+    {
+      "at": 1795735452527,
+      "text": "Match count 46"
+    },
+    {
+      "at": 1795735452528,
+      "text": "Counter({('SymbolsHash',): 23})"
+    },
+    {
+      "at": 1795735452530,
+      "text": "Running correlator: ExactBytesFunctionHasher"
+    },
+    {
+      "at": 1795735452531,
+      "text": "name: ExactBytesFunctionHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795735452540,
+      "text": "Match count: 1"
+    },
+    {
+      "at": 1795735452542,
+      "text": "ExactBytesFunctionHasher Exec time: 0.0116 secs"
+    },
+    {
+      "at": 1795735452546,
+      "text": "Running correlator: ExactInstructionsFunctionHasher"
+    },
+    {
+      "at": 1795735452547,
+      "text": "name: ExactInstructionsFunctionHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795735452551,
+      "text": "Match count: 4"
+    },
+    {
+      "at": 1795735452553,
+      "text": "ExactInstructionsFunctionHasher Exec time: 0.0069 secs"
+    },
+    {
+      "at": 1795735452554,
+      "text": "Running correlator: StructuralGraphExactHash"
+    },
+    {
+      "at": 1795735452555,
+      "text": "name: StructuralGraphExactHash one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795735452604,
+      "text": "Match count: 2"
+    },
+    {
+      "at": 1795735452606,
+      "text": "StructuralGraphExactHash Exec time: 0.0515 secs"
+    },
+    {
+      "at": 1795735452607,
+      "text": "Running correlator: ExactMnemonicsFunctionHasher"
+    },
+    {
+      "at": 1795735452608,
+      "text": "name: ExactMnemonicsFunctionHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795735452610,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795735452612,
+      "text": "ExactMnemonicsFunctionHasher Exec time: 0.0050 secs"
+    },
+    {
+      "at": 1795735452613,
+      "text": "Running correlator: BSIM"
+    },
+    {
+      "at": 1795735452614,
+      "text": "name: BSIM one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795735452646,
+      "text": "Starting BSIM correlator"
+    },
+    {
+      "at": 1795735452709,
+      "text": "Match Set 0 - 28 matches [Correlator=Manual Match]"
+    },
+    {
+      "at": 1795735452711,
+      "text": "Match Set -1 - 0 matches [Correlator=Implied Match]"
+    },
+    {
+      "at": 1795735460544,
+      "text": "Match Set 1 - 17 matches [Correlator=BSim Function Matching]"
+    },
+    {
+      "at": 1795735460546,
+      "text": "BSIM Exec time: 7.9336 secs"
+    },
+    {
+      "at": 1795735460548,
+      "text": "Running correlator: BulkInstructionHash"
+    },
+    {
+      "at": 1795735460549,
+      "text": "name: BulkInstructionHash one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795735460553,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795735460555,
+      "text": "BulkInstructionHash Exec time: 0.0068 secs"
+    },
+    {
+      "at": 1795735460556,
+      "text": "Running correlator: SigCallingCalledHasher"
+    },
+    {
+      "at": 1795735460557,
+      "text": "name: SigCallingCalledHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795735460580,
+      "text": "Match count: 1"
+    },
+    {
+      "at": 1795735460581,
+      "text": "SigCallingCalledHasher Exec time: 0.0254 secs"
+    },
+    {
+      "at": 1795735460582,
+      "text": "Running correlator: StringsRefsHasher"
+    },
+    {
+      "at": 1795735460583,
+      "text": "name: StringsRefsHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795735460695,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795735460696,
+      "text": "StringsRefsHasher Exec time: 0.1137 secs"
+    },
+    {
+      "at": 1795735460699,
+      "text": "Running correlator: StrUniqueFuncRefsHasher"
+    },
+    {
+      "at": 1795735460700,
+      "text": "name: StrUniqueFuncRefsHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795735460702,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795735460703,
+      "text": "StrUniqueFuncRefsHasher Exec time: 0.0047 secs"
+    },
+    {
+      "at": 1795735460705,
+      "text": "Running correlator: SwitchSigHasher"
+    },
+    {
+      "at": 1795735460706,
+      "text": "name: SwitchSigHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795735460712,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795735460715,
+      "text": "SwitchSigHasher Exec time: 0.0101 secs"
+    },
+    {
+      "at": 1795735460716,
+      "text": "Running correlator: StructuralGraphHash"
+    },
+    {
+      "at": 1795735460718,
+      "text": "name: StructuralGraphHash one_to_one: True one_to_many: True"
+    },
+    {
+      "at": 1795735460727,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795735460729,
+      "text": "StructuralGraphHash Exec time: 0.0121 secs"
+    },
+    {
+      "at": 1795735460730,
+      "text": "Running correlator: BulkBasicBlockMnemonicHash"
+    },
+    {
+      "at": 1795735460731,
+      "text": "name: BulkBasicBlockMnemonicHash one_to_one: True one_to_many: True"
+    },
+    {
+      "at": 1795735460736,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795735460737,
+      "text": "BulkBasicBlockMnemonicHash Exec time: 0.0071 secs"
+    },
+    {
+      "at": 1795735460738,
+      "text": "Running correlator: SigCallingCalledHasher"
+    },
+    {
+      "at": 1795735460740,
+      "text": "name: SigCallingCalledHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795735460742,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795735460743,
+      "text": "SigCallingCalledHasher Exec time: 0.0049 secs"
+    },
+    {
+      "at": 1795735460745,
+      "text": "Running correlator: StringsRefsHasher"
+    },
+    {
+      "at": 1795735460746,
+      "text": "name: StringsRefsHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795735460749,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795735460750,
+      "text": "StringsRefsHasher Exec time: 0.0054 secs"
+    },
+    {
+      "at": 1795735460751,
+      "text": "Running correlator: StrUniqueFuncRefsHasher"
+    },
+    {
+      "at": 1795735460753,
+      "text": "name: StrUniqueFuncRefsHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795735460755,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795735460756,
+      "text": "StrUniqueFuncRefsHasher Exec time: 0.0046 secs"
+    },
+    {
+      "at": 1795735460757,
+      "text": "Running correlator: SwitchSigHasher"
+    },
+    {
+      "at": 1795735460759,
+      "text": "name: SwitchSigHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795735460761,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795735460763,
+      "text": "SwitchSigHasher Exec time: 0.0054 secs"
+    },
+    {
+      "at": 1795735460764,
+      "text": "Counter({('SymbolsHash',): 16, ('SymbolsHash', 'BSIM'): 7, ('BSIM',): 4, ('ExactInstructionsFunctionHasher', 'BSIM'): 3, ('StructuralGraphExactHash', 'BSIM'): 2, ('ExactBytesFunctionHasher', 'BSIM'): 1, ('ExactInstructionsFunctionHasher',): 1, ('SigCallingCalledHasher',): 1})"
+    },
+    {
+      "at": 1795735460769,
+      "text": "Running correlator: Implied matches on p1:0 p2:0"
+    },
+    {
+      "at": 1795735460846,
+      "text": "p1 missing = 0"
+    },
+    {
+      "at": 1795735460847,
+      "text": "p2 missing = 1"
+    },
+    {
+      "at": 1795735460850,
+      "text": "Externs - deleted: 0 added: 1 matched:18"
+    },
+    {
+      "at": 1795735460854,
+      "text": "Generating matches json..."
+    },
+    {
+      "at": 1795735460856,
+      "text": "Deduping symbols and functions..."
+    },
+    {
+      "at": 1795735460857,
+      "text": "Sorting symbols and strings..."
+    },
+    {
+      "at": 1795735460859,
+      "text": "Sorting functions..."
+    },
+    {
+      "at": 1795735460864,
+      "text": "Starting esym lookups for 26 symbols using 32 threads"
+    },
+    {
+      "at": 1795735460946,
+      "text": "Completed 2 at 7%"
+    },
+    {
+      "at": 1795735460968,
+      "text": "Completed 4 at 15%"
+    },
+    {
+      "at": 1795735460984,
+      "text": "Completed 6 at 23%"
+    },
+    {
+      "at": 1795735461011,
+      "text": "Completed 8 at 30%"
+    },
+    {
+      "at": 1795735461067,
+      "text": "Completed 10 at 38%"
+    },
+    {
+      "at": 1795735461085,
+      "text": "Completed 12 at 46%"
+    },
+    {
+      "at": 1795735461095,
+      "text": "Completed 14 at 53%"
+    },
+    {
+      "at": 1795735461103,
+      "text": "Completed 16 at 61%"
+    },
+    {
+      "at": 1795735461164,
+      "text": "Completed 18 at 69%"
+    },
+    {
+      "at": 1795735461172,
+      "text": "Completed 20 at 76%"
+    },
+    {
+      "at": 1795735461255,
+      "text": "Completed 22 at 84%"
+    },
+    {
+      "at": 1795735461269,
+      "text": "Completed 24 at 92%"
+    },
+    {
+      "at": 1795735461290,
+      "text": "Completed 26 at 100%"
+    },
+    {
+      "at": 1795735461390,
+      "text": "Finished diffing old program: vaultsync-1.0"
+    },
+    {
+      "at": 1795735461392,
+      "text": "Finished diffing program: vaultsync-1.1"
+    },
+    {
+      "at": 1795735461399,
+      "text": "Ejecutando motor SimpleDiff..."
+    },
+    {
+      "at": 1795735461402,
+      "text": "Init Ghidra Diff Engine..."
+    },
+    {
+      "at": 1795735461403,
+      "text": "Engine Console Log: 20"
+    },
+    {
+      "at": 1795735461405,
+      "text": "Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/logs/SimpleDiff.log 20"
+    },
+    {
+      "at": 1795735461407,
+      "text": "Starting Ghidra..."
+    },
+    {
+      "at": 1795735461408,
+      "text": "GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC"
+    },
+    {
+      "at": 1795735461409,
+      "text": "GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC"
+    },
+    {
+      "at": 1795735461412,
+      "text": "Engine Args:"
+    },
+    {
+      "at": 1795735461413,
+      "text": "old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/old/vaultsync-1.0']"
+    },
+    {
+      "at": 1795735461415,
+      "text": "new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/new/vaultsync-1.1']]"
+    },
+    {
+      "at": 1795735461416,
+      "text": "engine:             SimpleDiff"
+    },
+    {
+      "at": 1795735461417,
+      "text": "output_path:        ghidriffs"
+    },
+    {
+      "at": 1795735461419,
+      "text": "summary:            False"
+    },
+    {
+      "at": 1795735461420,
+      "text": "project_location:   ghidra_projects"
+    },
+    {
+      "at": 1795735461423,
+      "text": "project_name:       ghidriff"
+    },
+    {
+      "at": 1795735461424,
+      "text": "symbols_path:       symbols"
+    },
+    {
+      "at": 1795735461426,
+      "text": "gzfs_path:          gzfs"
+    },
+    {
+      "at": 1795735461427,
+      "text": "base_address:       None"
+    },
+    {
+      "at": 1795735461429,
+      "text": "program_options:    None"
+    },
+    {
+      "at": 1795735461431,
+      "text": "threaded:           True"
+    },
+    {
+      "at": 1795735461432,
+      "text": "force_analysis:     False"
+    },
+    {
+      "at": 1795735461434,
+      "text": "force_diff:         False"
+    },
+    {
+      "at": 1795735461435,
+      "text": "no_symbols:         False"
+    },
+    {
+      "at": 1795735461437,
+      "text": "log_level:          INFO"
+    },
+    {
+      "at": 1795735461439,
+      "text": "file_log_level:     INFO"
+    },
+    {
+      "at": 1795735461440,
+      "text": "log_path:           ghidriff.log"
+    },
+    {
+      "at": 1795735461441,
+      "text": "va:                 False"
+    },
+    {
+      "at": 1795735461443,
+      "text": "min_func_len:       10"
+    },
+    {
+      "at": 1795735461444,
+      "text": "use_calling_counts: False"
+    },
+    {
+      "at": 1795735461446,
+      "text": "gdt:                []"
+    },
+    {
+      "at": 1795735461448,
+      "text": "bsim:               True"
+    },
+    {
+      "at": 1795735461450,
+      "text": "bsim_full:          True"
+    },
+    {
+      "at": 1795735461452,
+      "text": "max_ram_percent:    60.0"
+    },
+    {
+      "at": 1795735461454,
+      "text": "print_flags:        False"
+    },
+    {
+      "at": 1795735461455,
+      "text": "jvm_args:           []"
+    },
+    {
+      "at": 1795735461456,
+      "text": "decompiler_timeout: 60"
+    },
+    {
+      "at": 1795735461458,
+      "text": "side_by_side:       False"
+    },
+    {
+      "at": 1795735461459,
+      "text": "max_section_funcs:  200"
+    },
+    {
+      "at": 1795735461461,
+      "text": "md_title:           None"
+    },
+    {
+      "at": 1795735461462,
+      "text": "Setting Up Ghidra Project..."
+    },
+    {
+      "at": 1795735461489,
+      "text": "Opened project: ghidra"
+    },
+    {
+      "at": 1795735461491,
+      "text": "Project Location: @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/ghidra/"
+    },
+    {
+      "at": 1795735461494,
+      "text": "Opening @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/old/vaultsync-1.0"
+    },
+    {
+      "at": 1795735461631,
+      "text": "Loaded vaultsync-1.0 - .ProgramDB"
+    },
+    {
+      "at": 1795735461632,
+      "text": "Image base address: 0x00100000"
+    },
+    {
+      "at": 1795735461635,
+      "text": "Opening @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/new/vaultsync-1.1"
+    },
+    {
+      "at": 1795735461778,
+      "text": "Loaded vaultsync-1.1 - .ProgramDB"
+    },
+    {
+      "at": 1795735461780,
+      "text": "Image base address: 0x00100000"
+    },
+    {
+      "at": 1795735461783,
+      "text": "Project Files:"
+    },
+    {
+      "at": 1795735461787,
+      "text": "ghidra:/vaultsync-1.1-23919d"
+    },
+    {
+      "at": 1795735461789,
+      "text": "ghidra:/vaultsync-1.0-2bcb09"
+    },
+    {
+      "at": 1795735461796,
+      "text": "Setting up Symbol Server for symbols..."
+    },
+    {
+      "at": 1795735461798,
+      "text": "path: @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/ghidra/symbols level: 0"
+    },
+    {
+      "at": 1795735461800,
+      "text": "Symbol Server Configured path: SymbolServerService:\n\tsymbolStore: LocalSymbolStore: [ rootDir: @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/ghidra/symbols, storageLevel: -1],\n\tsymbolServers:\n\t\tHttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]\n\t\tHttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]\n\t\tHttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]"
+    },
+    {
+      "at": 1795735461802,
+      "text": "PDB not found for vaultsync-1.0!"
+    },
+    {
+      "at": 1795735461817,
+      "text": "PDB not found for vaultsync-1.1!"
+    },
+    {
+      "at": 1795735461859,
+      "text": "Program: vaultsync-1.0-2bcb09 imported: True has_pdb: False pdb_loaded: False analyzed True"
+    },
+    {
+      "at": 1795735461861,
+      "text": "Program: vaultsync-1.1-23919d imported: True has_pdb: False pdb_loaded: False analyzed True"
+    },
+    {
+      "at": 1795735461862,
+      "text": "Starting analysis for 2 binaries"
+    },
+    {
+      "at": 1795735462006,
+      "text": "Analyzing: vaultsync-1.1 - .ProgramDB"
+    },
+    {
+      "at": 1795735462134,
+      "text": "Analysis already complete.. skipping vaultsync-1.1 - .ProgramDB!"
+    },
+    {
+      "at": 1795735462136,
+      "text": "Analyzing: vaultsync-1.0 - .ProgramDB"
+    },
+    {
+      "at": 1795735462139,
+      "text": "Analysis already complete.. skipping vaultsync-1.0 - .ProgramDB!"
+    },
+    {
+      "at": 1795735462169,
+      "text": "Analysis for ghidra:/vaultsync-1.1-23919d complete"
+    },
+    {
+      "at": 1795735462171,
+      "text": "Analyis % complete: 50.0"
+    },
+    {
+      "at": 1795735462176,
+      "text": "Analysis for ghidra:/vaultsync-1.0-2bcb09 complete"
+    },
+    {
+      "at": 1795735462179,
+      "text": "Analyis % complete: 100.0"
+    },
+    {
+      "at": 1795735462182,
+      "text": "Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/old/vaultsync-1.0 - @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/new/vaultsync-1.1"
+    },
+    {
+      "at": 1795735486872,
+      "text": "Setup 64 decompliers"
+    },
+    {
+      "at": 1795735486876,
+      "text": "Loaded old program: vaultsync-1.0"
+    },
+    {
+      "at": 1795735486878,
+      "text": "Loaded new program: vaultsync-1.1"
+    },
+    {
+      "at": 1795735486888,
+      "text": "p1 sym count: reported: 123 analyzed: 23"
+    },
+    {
+      "at": 1795735486898,
+      "text": "p2 sym count: reported: 137 analyzed: 27"
+    },
+    {
+      "at": 1795735486900,
+      "text": "Found unmatched: 6 matched: 22 symbols"
+    },
+    {
+      "at": 1795735486916,
+      "text": "deleted symbols"
+    },
+    {
+      "at": 1795735486918,
+      "text": "fde_00102138"
+    },
+    {
+      "at": 1795735486920,
+      "text": "fde_001021a4"
+    },
+    {
+      "at": 1795735486921,
+      "text": "fde_00102178"
+    },
+    {
+      "at": 1795735486923,
+      "text": "cie_00102108"
+    },
+    {
+      "at": 1795735486924,
+      "text": "fde_001021fc"
+    },
+    {
+      "at": 1795735486926,
+      "text": "fde_00102120"
+    },
+    {
+      "at": 1795735486928,
+      "text": "fde_00102298"
+    },
+    {
+      "at": 1795735486929,
+      "text": "fde_00102190"
+    },
+    {
+      "at": 1795735486931,
+      "text": "fde_001021e0"
+    },
+    {
+      "at": 1795735486933,
+      "text": "fde_00102160"
+    },
+    {
+      "at": 1795735486934,
+      "text": "fde_001021b8"
+    },
+    {
+      "at": 1795735486936,
+      "text": "added symbols"
+    },
+    {
+      "at": 1795735486938,
+      "text": "fde_00102368"
+    },
+    {
+      "at": 1795735486939,
+      "text": "fde_001022a8"
+    },
+    {
+      "at": 1795735486941,
+      "text": "fde_001022cc"
+    },
+    {
+      "at": 1795735486944,
+      "text": "fde_00102204"
+    },
+    {
+      "at": 1795735486945,
+      "text": "fde_00102318"
+    },
+    {
+      "at": 1795735486947,
+      "text": "__name"
+    },
+    {
+      "at": 1795735486949,
+      "text": "fde_00102180"
+    },
+    {
+      "at": 1795735486951,
+      "text": "fde_001021c0"
+    },
+    {
+      "at": 1795735486952,
+      "text": "cie_00102168"
+    },
+    {
+      "at": 1795735486954,
+      "text": "fde_00102198"
+    },
+    {
+      "at": 1795735486956,
+      "text": "fde_00102274"
+    },
+    {
+      "at": 1795735486957,
+      "text": "fde_001021f0"
+    },
+    {
+      "at": 1795735486959,
+      "text": "fde_0010222c"
+    },
+    {
+      "at": 1795735486961,
+      "text": "fde_001021d8"
+    },
+    {
+      "at": 1795735486963,
+      "text": "getenv"
+    },
+    {
+      "at": 1795735486971,
+      "text": "cie_00102108 00102108 Global"
+    },
+    {
+      "at": 1795735486974,
+      "text": "fde_00102120 00102120 Global"
+    },
+    {
+      "at": 1795735486976,
+      "text": "fde_00102138 00102138 Global"
+    },
+    {
+      "at": 1795735486979,
+      "text": "fde_00102160 00102160 Global"
+    },
+    {
+      "at": 1795735486981,
+      "text": "fde_00102178 00102178 Global"
+    },
+    {
+      "at": 1795735486984,
+      "text": "fde_00102190 00102190 Global"
+    },
+    {
+      "at": 1795735486986,
+      "text": "fde_001021a4 001021a4 Global"
+    },
+    {
+      "at": 1795735486989,
+      "text": "fde_001021b8 001021b8 Global"
+    },
+    {
+      "at": 1795735486991,
+      "text": "fde_001021e0 001021e0 Global"
+    },
+    {
+      "at": 1795735486995,
+      "text": "fde_001021fc 001021fc Global"
+    },
+    {
+      "at": 1795735487002,
+      "text": "fde_00102298 00102298 Global"
+    },
+    {
+      "at": 1795735487006,
+      "text": "getenv 00105000"
+    },
+    {
+      "at": 1795735487010,
+      "text": "getenv EXTERNAL:00000001"
+    },
+    {
+      "at": 1795735487019,
+      "text": "cie_00102168 00102168"
+    },
+    {
+      "at": 1795735487022,
+      "text": "fde_00102180 00102180"
+    },
+    {
+      "at": 1795735487025,
+      "text": "fde_00102198 00102198"
+    },
+    {
+      "at": 1795735487028,
+      "text": "fde_001021c0 001021c0"
+    },
+    {
+      "at": 1795735487030,
+      "text": "getenv 00101120"
+    },
+    {
+      "at": 1795735487032,
+      "text": "fde_001021d8 001021d8"
+    },
+    {
+      "at": 1795735487035,
+      "text": "fde_001021f0 001021f0"
+    },
+    {
+      "at": 1795735487037,
+      "text": "fde_00102204 00102204"
+    },
+    {
+      "at": 1795735487040,
+      "text": "fde_0010222c 0010222c"
+    },
+    {
+      "at": 1795735487044,
+      "text": "fde_00102274 00102274"
+    },
+    {
+      "at": 1795735487048,
+      "text": "fde_001022a8 001022a8"
+    },
+    {
+      "at": 1795735487052,
+      "text": "fde_001022cc 001022cc"
+    },
+    {
+      "at": 1795735487056,
+      "text": "fde_00102318 00102318"
+    },
+    {
+      "at": 1795735487061,
+      "text": "fde_00102368 00102368"
+    },
+    {
+      "at": 1795735487066,
+      "text": "__name VARIABLE:00000001"
+    },
+    {
+      "at": 1795735487069,
+      "text": "modified_old_modified"
+    },
+    {
+      "at": 1795735487071,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::__fprintf_chk', 1, 10, 0, '')"
+    },
+    {
+      "at": 1795735487073,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::__stack_chk_fail', 1, 10, 0, '')"
+    },
+    {
+      "at": 1795735487075,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::fclose', 2, 10, 1, '')"
+    },
+    {
+      "at": 1795735487077,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::fopen', 1, 10, 2, '')"
+    },
+    {
+      "at": 1795735487079,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::puts', 4, 10, 1, '')"
+    },
+    {
+      "at": 1795735487083,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::strcmp', 2, 10, 2, '')"
+    },
+    {
+      "at": 1795735487085,
+      "text": "('Global', 'FUN_00101020', 16, 12, 0, '056891270b8abfb939ab162221bfd84b6f41512a29fa461a1ffe087e7df6a299')"
+    },
+    {
+      "at": 1795735487086,
+      "text": "('Global', 'FUN_001011e0', 4, 266, 0, 'e646d0b207df83b122060ed3559f39fe2539a6a11c211d23c0d87eb333227996')"
+    },
+    {
+      "at": 1795735487088,
+      "text": "('Global', 'FUN_00101330', 1, 34, 0, 'd8df31eb550825199df7242ba255b8bb362916cac36a8944f630e949ffc5476b')"
+    },
+    {
+      "at": 1795735487091,
+      "text": "('Global', 'FUN_00101360', 2, 51, 0, 'fd381e269a5a5b7e177f99b6af1dd6a3214494b9d058dadf895849da2d67f52f')"
+    },
+    {
+      "at": 1795735487092,
+      "text": "('Global', 'FUN_001013f0', 5, 37, 0, '4c76bfd50c33ee20418eaf44f8098c4962237fa33ece303028341bdcf5a01774')"
+    },
+    {
+      "at": 1795735487094,
+      "text": "('Global', 'FUN_00101420', 3, 26, 0, 'd24b3e0cd87ce755eae315a79cedb8e0d40dbdb841581b371db475f39c8e7025')"
+    },
+    {
+      "at": 1795735487097,
+      "text": "('Global', 'FUN_00101440', 3, 81, 0, '3f02bf798f4e69c552c6fed80d34ae21897a17d5dea1403c162a21fc04fab2be')"
+    },
+    {
+      "at": 1795735487099,
+      "text": "('Global', 'FUN_001014a0', 3, 27, 0, 'd8961a92f2a489dbe3d756aa9154187cf5d03f8f576382831c8e568c0e8907a3')"
+    },
+    {
+      "at": 1795735487100,
+      "text": "('Global', 'FUN_001014c0', 3, 228, 0, '16123365753f04915cfc1fb0e9e4af7e50abca46cc4a2f29b7ab5ecc13f7c0c1')"
+    },
+    {
+      "at": 1795735487102,
+      "text": "('Global', 'FUN_001015b0', 3, 448, 0, '905acadb702ed9c71cdee6f80e1b59db1bac653c52b40761c2649335240209d5')"
+    },
+    {
+      "at": 1795735487104,
+      "text": "modified_new_modified"
+    },
+    {
+      "at": 1795735487106,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::__fprintf_chk', 2, 10, 0, '')"
+    },
+    {
+      "at": 1795735487108,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::__stack_chk_fail', 3, 10, 0, '')"
+    },
+    {
+      "at": 1795735487111,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::fclose', 3, 10, 1, '')"
+    },
+    {
+      "at": 1795735487113,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::fopen', 2, 10, 2, '')"
+    },
+    {
+      "at": 1795735487115,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::getenv', 1, 0, 1, '')"
+    },
+    {
+      "at": 1795735487117,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::getenv', 3, 1, 1, '')"
+    },
+    {
+      "at": 1795735487119,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::getenv', 4, 10, 1, '')"
+    },
+    {
+      "at": 1795735487120,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::puts', 1, 10, 1, '')"
+    },
+    {
+      "at": 1795735487122,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::strcmp', 4, 10, 2, '')"
+    },
+    {
+      "at": 1795735487125,
+      "text": "('Global', 'FUN_00101020', 17, 12, 0, '056891270b8abfb939ab162221bfd84b6f41512a29fa461a1ffe087e7df6a299')"
+    },
+    {
+      "at": 1795735487127,
+      "text": "('Global', 'FUN_00101200', 4, 320, 0, '298c5444792aeafa49e1423bde03a6b3020bd1b78bff962ac77285df0e925269')"
+    },
+    {
+      "at": 1795735487129,
+      "text": "('Global', 'FUN_00101380', 1, 34, 0, 'd8df31eb550825199df7242ba255b8bb362916cac36a8944f630e949ffc5476b')"
+    },
+    {
+      "at": 1795735487131,
+      "text": "('Global', 'FUN_001013b0', 2, 51, 0, 'fd381e269a5a5b7e177f99b6af1dd6a3214494b9d058dadf895849da2d67f52f')"
+    },
+    {
+      "at": 1795735487133,
+      "text": "('Global', 'FUN_00101440', 5, 37, 0, '4c76bfd50c33ee20418eaf44f8098c4962237fa33ece303028341bdcf5a01774')"
+    },
+    {
+      "at": 1795735487135,
+      "text": "('Global', 'FUN_00101470', 3, 78, 0, '3f02bf798f4e69c552c6fed80d34ae21897a17d5dea1403c162a21fc04fab2be')"
+    },
+    {
+      "at": 1795735487137,
+      "text": "('Global', 'FUN_001014c0', 4, 27, 0, 'd8961a92f2a489dbe3d756aa9154187cf5d03f8f576382831c8e568c0e8907a3')"
+    },
+    {
+      "at": 1795735487141,
+      "text": "('Global', 'FUN_001014e0', 3, 157, 0, '7013bf2fbec617ec2937fb092d07fd8a2f5c791fcc1c6155a2c01c138ec3f2ec')"
+    },
+    {
+      "at": 1795735487143,
+      "text": "('Global', 'FUN_00101580', 3, 64, 0, '237195cf0b6235ee8e049ed1dcbdd51e59bfded111097e3851f8560cb52424ad')"
+    },
+    {
+      "at": 1795735487145,
+      "text": "('Global', 'FUN_001015d0', 3, 114, 0, '74a80158fed504862d407b77ad7a3a6b3cc9ee793efc16a7cc1e61c6290b8930')"
+    },
+    {
+      "at": 1795735487147,
+      "text": "('Global', 'FUN_00101650', 3, 305, 0, '8496558183cb1ecaafb81ebf10a911acb5999398b61a27896553adcec715a2da')"
+    },
+    {
+      "at": 1795735487149,
+      "text": "('Global', 'FUN_00101790', 3, 456, 0, 'a8c31fd6d489489425b439ce350f35d824454575b37b7af5d1174f9cf10f34e2')"
+    },
+    {
+      "at": 1795735487169,
+      "text": "modified_old_modified"
+    },
+    {
+      "at": 1795735487172,
+      "text": "('FUN_00101020', 0)"
+    },
+    {
+      "at": 1795735487174,
+      "text": "('<EXTERNAL>::puts', 1)"
+    },
+    {
+      "at": 1795735487178,
+      "text": "('FUN_001013f0', 0)"
+    },
+    {
+      "at": 1795735487181,
+      "text": "('FUN_00101420', 0)"
+    },
+    {
+      "at": 1795735487183,
+      "text": "('FUN_00101440', 0)"
+    },
+    {
+      "at": 1795735487187,
+      "text": "('FUN_001014a0', 0)"
+    },
+    {
+      "at": 1795735487189,
+      "text": "('FUN_001014c0', 0)"
+    },
+    {
+      "at": 1795735487191,
+      "text": "('FUN_001015b0', 0)"
+    },
+    {
+      "at": 1795735487193,
+      "text": "('FUN_001011e0', 0)"
+    },
+    {
+      "at": 1795735487195,
+      "text": "('FUN_00101360', 0)"
+    },
+    {
+      "at": 1795735487197,
+      "text": "('<EXTERNAL>::fclose', 1)"
+    },
+    {
+      "at": 1795735487199,
+      "text": "('<EXTERNAL>::__stack_chk_fail', 0)"
+    },
+    {
+      "at": 1795735487201,
+      "text": "('<EXTERNAL>::strcmp', 2)"
+    },
+    {
+      "at": 1795735487203,
+      "text": "('<EXTERNAL>::fopen', 2)"
+    },
+    {
+      "at": 1795735487205,
+      "text": "('<EXTERNAL>::__fprintf_chk', 0)"
+    },
+    {
+      "at": 1795735487207,
+      "text": "('FUN_00101330', 0)"
+    },
+    {
+      "at": 1795735487209,
+      "text": "modified_new_modified"
+    },
+    {
+      "at": 1795735487211,
+      "text": "('<EXTERNAL>::getenv', 1)"
+    },
+    {
+      "at": 1795735487214,
+      "text": "('FUN_00101020', 0)"
+    },
+    {
+      "at": 1795735487216,
+      "text": "('FUN_00101440', 0)"
+    },
+    {
+      "at": 1795735487219,
+      "text": "('FUN_00101470', 0)"
+    },
+    {
+      "at": 1795735487222,
+      "text": "('FUN_001014c0', 0)"
+    },
+    {
+      "at": 1795735487224,
+      "text": "('FUN_001014e0', 0)"
+    },
+    {
+      "at": 1795735487226,
+      "text": "('FUN_00101580', 0)"
+    },
+    {
+      "at": 1795735487228,
+      "text": "('FUN_001015d0', 0)"
+    },
+    {
+      "at": 1795735487230,
+      "text": "('FUN_00101650', 0)"
+    },
+    {
+      "at": 1795735487233,
+      "text": "('FUN_00101790', 0)"
+    },
+    {
+      "at": 1795735487236,
+      "text": "('FUN_00101200', 0)"
+    },
+    {
+      "at": 1795735487238,
+      "text": "('FUN_001013b0', 0)"
+    },
+    {
+      "at": 1795735487240,
+      "text": "('<EXTERNAL>::puts', 1)"
+    },
+    {
+      "at": 1795735487242,
+      "text": "('<EXTERNAL>::fclose', 1)"
+    },
+    {
+      "at": 1795735487246,
+      "text": "('<EXTERNAL>::__stack_chk_fail', 0)"
+    },
+    {
+      "at": 1795735487248,
+      "text": "('<EXTERNAL>::strcmp', 2)"
+    },
+    {
+      "at": 1795735487250,
+      "text": "('<EXTERNAL>::fopen', 2)"
+    },
+    {
+      "at": 1795735487252,
+      "text": "('<EXTERNAL>::__fprintf_chk', 0)"
+    },
+    {
+      "at": 1795735487254,
+      "text": "('FUN_00101380', 0)"
+    },
+    {
+      "at": 1795735487256,
+      "text": "Matching functions..."
+    },
+    {
+      "at": 1795735487259,
+      "text": "FullName + Paramcount FUN_00101020 FUN_00101020"
+    },
+    {
+      "at": 1795735487262,
+      "text": "FullName + Paramcount <EXTERNAL>::puts <EXTERNAL>::puts"
+    },
+    {
+      "at": 1795735487264,
+      "text": "FullName + Paramcount FUN_00101440 FUN_00101440"
+    },
+    {
+      "at": 1795735487267,
+      "text": "FullName + Paramcount FUN_001014c0 FUN_001014c0"
+    },
+    {
+      "at": 1795735487269,
+      "text": "FullName + Paramcount <EXTERNAL>::fclose <EXTERNAL>::fclose"
+    },
+    {
+      "at": 1795735487271,
+      "text": "FullName + Paramcount <EXTERNAL>::__stack_chk_fail <EXTERNAL>::__stack_chk_fail"
+    },
+    {
+      "at": 1795735487275,
+      "text": "FullName + Paramcount <EXTERNAL>::strcmp <EXTERNAL>::strcmp"
+    },
+    {
+      "at": 1795735487277,
+      "text": "FullName + Paramcount <EXTERNAL>::fopen <EXTERNAL>::fopen"
+    },
+    {
+      "at": 1795735487280,
+      "text": "FullName + Paramcount <EXTERNAL>::__fprintf_chk <EXTERNAL>::__fprintf_chk"
+    },
+    {
+      "at": 1795735487286,
+      "text": "Deleted func found: FUN_001013f0"
+    },
+    {
+      "at": 1795735487289,
+      "text": "Deleted func found: FUN_00101420"
+    },
+    {
+      "at": 1795735487293,
+      "text": "Deleted func found: FUN_001014a0"
+    },
+    {
+      "at": 1795735487296,
+      "text": "Deleted func found: FUN_001015b0"
+    },
+    {
+      "at": 1795735487300,
+      "text": "Deleted func found: FUN_001011e0"
+    },
+    {
+      "at": 1795735487303,
+      "text": "Address + Length FUN_00101360 FUN_001013b0"
+    },
+    {
+      "at": 1795735487308,
+      "text": "Address + Length FUN_00101330 FUN_00101380"
+    },
+    {
+      "at": 1795735487310,
+      "text": "Added func found: getenv"
+    },
+    {
+      "at": 1795735487313,
+      "text": "Added func found: FUN_00101470"
+    },
+    {
+      "at": 1795735487315,
+      "text": "Added func found: FUN_001014e0"
+    },
+    {
+      "at": 1795735487318,
+      "text": "Added func found: FUN_00101580"
+    },
+    {
+      "at": 1795735487321,
+      "text": "Added func found: FUN_001015d0"
+    },
+    {
+      "at": 1795735487323,
+      "text": "Added func found: FUN_00101650"
+    },
+    {
+      "at": 1795735487326,
+      "text": "Added func found: FUN_00101790"
+    },
+    {
+      "at": 1795735487328,
+      "text": "Added func found: FUN_00101200"
+    },
+    {
+      "at": 1795735487332,
+      "text": "16"
+    },
+    {
+      "at": 1795735487336,
+      "text": "19"
+    },
+    {
+      "at": 1795735487339,
+      "text": "FUN_00101020 FUN_00101020 ['FullName:Param']"
+    },
+    {
+      "at": 1795735487341,
+      "text": "FUN_00101330 FUN_00101380 ['Address:Length']"
+    },
+    {
+      "at": 1795735487344,
+      "text": "FUN_00101360 FUN_001013b0 ['Address:Length']"
+    },
+    {
+      "at": 1795735487346,
+      "text": "FUN_00101440 FUN_00101440 ['FullName:Param']"
+    },
+    {
+      "at": 1795735487349,
+      "text": "FUN_001014c0 FUN_001014c0 ['FullName:Param']"
+    },
+    {
+      "at": 1795735487351,
+      "text": "<EXTERNAL>::__fprintf_chk <EXTERNAL>::__fprintf_chk ['FullName:Param']"
+    },
+    {
+      "at": 1795735487354,
+      "text": "<EXTERNAL>::__stack_chk_fail <EXTERNAL>::__stack_chk_fail ['FullName:Param']"
+    },
+    {
+      "at": 1795735487356,
+      "text": "<EXTERNAL>::fclose <EXTERNAL>::fclose ['FullName:Param']"
+    },
+    {
+      "at": 1795735487358,
+      "text": "<EXTERNAL>::fopen <EXTERNAL>::fopen ['FullName:Param']"
+    },
+    {
+      "at": 1795735487361,
+      "text": "<EXTERNAL>::puts <EXTERNAL>::puts ['FullName:Param']"
+    },
+    {
+      "at": 1795735487363,
+      "text": "<EXTERNAL>::strcmp <EXTERNAL>::strcmp ['FullName:Param']"
+    },
+    {
+      "at": 1795735487367,
+      "text": "Generating matches json..."
+    },
+    {
+      "at": 1795735487369,
+      "text": "Deduping symbols and functions..."
+    },
+    {
+      "at": 1795735487372,
+      "text": "Sorting symbols and strings..."
+    },
+    {
+      "at": 1795735487375,
+      "text": "Sorting functions..."
+    },
+    {
+      "at": 1795735487378,
+      "text": "Starting esym lookups for 50 symbols using 32 threads"
+    },
+    {
+      "at": 1795735487467,
+      "text": "Completed 3 at 6%"
+    },
+    {
+      "at": 1795735487485,
+      "text": "Completed 6 at 12%"
+    },
+    {
+      "at": 1795735487511,
+      "text": "Completed 9 at 18%"
+    },
+    {
+      "at": 1795735487547,
+      "text": "Completed 12 at 24%"
+    },
+    {
+      "at": 1795735487577,
+      "text": "Completed 15 at 30%"
+    },
+    {
+      "at": 1795735487603,
+      "text": "Completed 18 at 36%"
+    },
+    {
+      "at": 1795735487638,
+      "text": "Completed 21 at 42%"
+    },
+    {
+      "at": 1795735487654,
+      "text": "Completed 24 at 48%"
+    },
+    {
+      "at": 1795735487677,
+      "text": "Completed 27 at 54%"
+    },
+    {
+      "at": 1795735487694,
+      "text": "Completed 30 at 60%"
+    },
+    {
+      "at": 1795735487704,
+      "text": "Completed 33 at 66%"
+    },
+    {
+      "at": 1795735487747,
+      "text": "Completed 36 at 72%"
+    },
+    {
+      "at": 1795735487765,
+      "text": "Completed 39 at 78%"
+    },
+    {
+      "at": 1795735487825,
+      "text": "Completed 42 at 84%"
+    },
+    {
+      "at": 1795735487848,
+      "text": "Completed 45 at 90%"
+    },
+    {
+      "at": 1795735487870,
+      "text": "Completed 48 at 96%"
+    },
+    {
+      "at": 1795735487939,
+      "text": "Finished diffing old program: vaultsync-1.0"
+    },
+    {
+      "at": 1795735487942,
+      "text": "Finished diffing program: vaultsync-1.1"
+    },
+    {
+      "at": 1795735487953,
+      "text": "Ejecutando motor StructualGraphDiff..."
+    },
+    {
+      "at": 1795735487958,
+      "text": "Init Ghidra Diff Engine..."
+    },
+    {
+      "at": 1795735487961,
+      "text": "Engine Console Log: 20"
+    },
+    {
+      "at": 1795735487964,
+      "text": "Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/logs/StructualGraphDiff.log 20"
+    },
+    {
+      "at": 1795735487967,
+      "text": "Starting Ghidra..."
+    },
+    {
+      "at": 1795735487970,
+      "text": "GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC"
+    },
+    {
+      "at": 1795735487972,
+      "text": "GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC"
+    },
+    {
+      "at": 1795735487977,
+      "text": "Engine Args:"
+    },
+    {
+      "at": 1795735487979,
+      "text": "old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/old/vaultsync-1.0']"
+    },
+    {
+      "at": 1795735487982,
+      "text": "new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/new/vaultsync-1.1']]"
+    },
+    {
+      "at": 1795735487984,
+      "text": "engine:             StructualGraphDiff"
+    },
+    {
+      "at": 1795735487987,
+      "text": "output_path:        ghidriffs"
+    },
+    {
+      "at": 1795735487990,
+      "text": "summary:            False"
+    },
+    {
+      "at": 1795735487993,
+      "text": "project_location:   ghidra_projects"
+    },
+    {
+      "at": 1795735487995,
+      "text": "project_name:       ghidriff"
+    },
+    {
+      "at": 1795735487998,
+      "text": "symbols_path:       symbols"
+    },
+    {
+      "at": 1795735488002,
+      "text": "gzfs_path:          gzfs"
+    },
+    {
+      "at": 1795735488005,
+      "text": "base_address:       None"
+    },
+    {
+      "at": 1795735488007,
+      "text": "program_options:    None"
+    },
+    {
+      "at": 1795735488010,
+      "text": "threaded:           True"
+    },
+    {
+      "at": 1795735488013,
+      "text": "force_analysis:     False"
+    },
+    {
+      "at": 1795735488016,
+      "text": "force_diff:         False"
+    },
+    {
+      "at": 1795735488022,
+      "text": "no_symbols:         False"
+    },
+    {
+      "at": 1795735488025,
+      "text": "log_level:          INFO"
+    },
+    {
+      "at": 1795735488028,
+      "text": "file_log_level:     INFO"
+    },
+    {
+      "at": 1795735488030,
+      "text": "log_path:           ghidriff.log"
+    },
+    {
+      "at": 1795735488034,
+      "text": "va:                 False"
+    },
+    {
+      "at": 1795735488036,
+      "text": "min_func_len:       10"
+    },
+    {
+      "at": 1795735488039,
+      "text": "use_calling_counts: False"
+    },
+    {
+      "at": 1795735488041,
+      "text": "gdt:                []"
+    },
+    {
+      "at": 1795735488045,
+      "text": "bsim:               True"
+    },
+    {
+      "at": 1795735488048,
+      "text": "bsim_full:          True"
+    },
+    {
+      "at": 1795735488051,
+      "text": "max_ram_percent:    60.0"
+    },
+    {
+      "at": 1795735488056,
+      "text": "print_flags:        False"
+    },
+    {
+      "at": 1795735488061,
+      "text": "jvm_args:           []"
+    },
+    {
+      "at": 1795735488066,
+      "text": "decompiler_timeout: 60"
+    },
+    {
+      "at": 1795735488069,
+      "text": "side_by_side:       False"
+    },
+    {
+      "at": 1795735488071,
+      "text": "max_section_funcs:  200"
+    },
+    {
+      "at": 1795735488074,
+      "text": "md_title:           None"
+    },
+    {
+      "at": 1795735488077,
+      "text": "Setting Up Ghidra Project..."
+    },
+    {
+      "at": 1795735488095,
+      "text": "Opened project: ghidra"
+    },
+    {
+      "at": 1795735488098,
+      "text": "Project Location: @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/ghidra/"
+    },
+    {
+      "at": 1795735488102,
+      "text": "Opening @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/old/vaultsync-1.0"
+    },
+    {
+      "at": 1795735488247,
+      "text": "Loaded vaultsync-1.0 - .ProgramDB"
+    },
+    {
+      "at": 1795735488251,
+      "text": "Image base address: 0x00100000"
+    },
+    {
+      "at": 1795735488259,
+      "text": "Opening @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/new/vaultsync-1.1"
+    },
+    {
+      "at": 1795735488406,
+      "text": "Loaded vaultsync-1.1 - .ProgramDB"
+    },
+    {
+      "at": 1795735488412,
+      "text": "Image base address: 0x00100000"
+    },
+    {
+      "at": 1795735488415,
+      "text": "Project Files:"
+    },
+    {
+      "at": 1795735488421,
+      "text": "ghidra:/vaultsync-1.1-23919d"
+    },
+    {
+      "at": 1795735488426,
+      "text": "ghidra:/vaultsync-1.0-2bcb09"
+    },
+    {
+      "at": 1795735488433,
+      "text": "Setting up Symbol Server for symbols..."
+    },
+    {
+      "at": 1795735488436,
+      "text": "path: @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/ghidra/symbols level: 0"
+    },
+    {
+      "at": 1795735488440,
+      "text": "Symbol Server Configured path: SymbolServerService:\n\tsymbolStore: LocalSymbolStore: [ rootDir: @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/ghidra/symbols, storageLevel: -1],\n\tsymbolServers:\n\t\tHttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]\n\t\tHttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]\n\t\tHttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]"
+    },
+    {
+      "at": 1795735488444,
+      "text": "PDB not found for vaultsync-1.0!"
+    },
+    {
+      "at": 1795735488449,
+      "text": "PDB not found for vaultsync-1.1!"
+    },
+    {
+      "at": 1795735488455,
+      "text": "Program: vaultsync-1.0-2bcb09 imported: True has_pdb: False pdb_loaded: False analyzed True"
+    },
+    {
+      "at": 1795735488459,
+      "text": "Program: vaultsync-1.1-23919d imported: True has_pdb: False pdb_loaded: False analyzed True"
+    },
+    {
+      "at": 1795735488461,
+      "text": "Starting analysis for 2 binaries"
+    },
+    {
+      "at": 1795735488604,
+      "text": "Analyzing: vaultsync-1.1 - .ProgramDB"
+    },
+    {
+      "at": 1795735488751,
+      "text": "Analysis already complete.. skipping vaultsync-1.1 - .ProgramDB!"
+    },
+    {
+      "at": 1795735488754,
+      "text": "Analyzing: vaultsync-1.0 - .ProgramDB"
+    },
+    {
+      "at": 1795735488759,
+      "text": "Analysis already complete.. skipping vaultsync-1.0 - .ProgramDB!"
+    },
+    {
+      "at": 1795735488815,
+      "text": "Analysis for ghidra:/vaultsync-1.1-23919d complete"
+    },
+    {
+      "at": 1795735488820,
+      "text": "Analyis % complete: 50.0"
+    },
+    {
+      "at": 1795735488825,
+      "text": "Analysis for ghidra:/vaultsync-1.0-2bcb09 complete"
+    },
+    {
+      "at": 1795735488829,
+      "text": "Analyis % complete: 100.0"
+    },
+    {
+      "at": 1795735488832,
+      "text": "Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/old/vaultsync-1.0 - @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/binaries/new/vaultsync-1.1"
+    },
+    {
+      "at": 1795735513893,
+      "text": "Setup 64 decompliers"
+    },
+    {
+      "at": 1795735513897,
+      "text": "Loaded old program: vaultsync-1.0"
+    },
+    {
+      "at": 1795735513900,
+      "text": "Loaded new program: vaultsync-1.1"
+    },
+    {
+      "at": 1795735513912,
+      "text": "p1 sym count: reported: 123 analyzed: 23"
+    },
+    {
+      "at": 1795735513925,
+      "text": "p2 sym count: reported: 137 analyzed: 27"
+    },
+    {
+      "at": 1795735513928,
+      "text": "Found unmatched: 6 matched: 22 symbols"
+    },
+    {
+      "at": 1795735513931,
+      "text": "Calculating initial structural signature for all"
+    },
+    {
+      "at": 1795735513971,
+      "text": "p1 structural signature time: 0.016971349716186523"
+    },
+    {
+      "at": 1795735513975,
+      "text": "p2 structural signature time: 0.018918275833129883"
+    },
+    {
+      "at": 1795735513978,
+      "text": "non-unique p1: 12"
+    },
+    {
+      "at": 1795735513980,
+      "text": "non-unique p2: 12"
+    },
+    {
+      "at": 1795735513984,
+      "text": "modified_old: 5"
+    },
+    {
+      "at": 1795735513987,
+      "text": "modified_new: 7"
+    },
+    {
+      "at": 1795735513989,
+      "text": "matching_compare_keys: 25"
+    },
+    {
+      "at": 1795735513994,
+      "text": "modified_old_modified"
+    },
+    {
+      "at": 1795735513997,
+      "text": "FUN_00101420"
+    },
+    {
+      "at": 1795735513999,
+      "text": "FUN_00101440"
+    },
+    {
+      "at": 1795735514002,
+      "text": "FUN_001014c0"
+    },
+    {
+      "at": 1795735514005,
+      "text": "FUN_001015b0"
+    },
+    {
+      "at": 1795735514008,
+      "text": "FUN_001011e0"
+    },
+    {
+      "at": 1795735514012,
+      "text": "modified_new_modified"
+    },
+    {
+      "at": 1795735514015,
+      "text": "FUN_00101470"
+    },
+    {
+      "at": 1795735514017,
+      "text": "FUN_001014e0"
+    },
+    {
+      "at": 1795735514020,
+      "text": "FUN_00101580"
+    },
+    {
+      "at": 1795735514023,
+      "text": "FUN_001015d0"
+    },
+    {
+      "at": 1795735514025,
+      "text": "FUN_00101650"
+    },
+    {
+      "at": 1795735514028,
+      "text": "FUN_00101790"
+    },
+    {
+      "at": 1795735514033,
+      "text": "FUN_00101200"
+    },
+    {
+      "at": 1795735514035,
+      "text": "Matching functions..."
+    },
+    {
+      "at": 1795735514042,
+      "text": "Deleted func found: FUN_00101420"
+    },
+    {
+      "at": 1795735514045,
+      "text": "Deleted func found: (6, 3, 26, 0, 'd24b3e0cd87ce755eae315a79cedb8e0d40dbdb841581b371db475f39c8e7025')"
+    },
+    {
+      "at": 1795735514048,
+      "text": "direct getsymbol match FUN_00101440 FUN_00101440"
+    },
+    {
+      "at": 1795735514051,
+      "text": "direct getsymbol match FUN_001014c0 FUN_001014c0"
+    },
+    {
+      "at": 1795735514057,
+      "text": "Deleted func found: FUN_001015b0"
+    },
+    {
+      "at": 1795735514060,
+      "text": "Deleted func found: (112, 3, 448, 0, '905acadb702ed9c71cdee6f80e1b59db1bac653c52b40761c2649335240209d5')"
+    },
+    {
+      "at": 1795735514063,
+      "text": "Deleted func found: FUN_001011e0"
+    },
+    {
+      "at": 1795735514066,
+      "text": "Deleted func found: (77, 4, 266, 0, 'e646d0b207df83b122060ed3559f39fe2539a6a11c211d23c0d87eb333227996')"
+    },
+    {
+      "at": 1795735514072,
+      "text": "Added func found: FUN_00101470"
+    },
+    {
+      "at": 1795735514076,
+      "text": "Added func found: FUN_001014e0"
+    },
+    {
+      "at": 1795735514080,
+      "text": "Added func found: FUN_00101580"
+    },
+    {
+      "at": 1795735514084,
+      "text": "Added func found: FUN_001015d0"
+    },
+    {
+      "at": 1795735514087,
+      "text": "Added func found: FUN_00101650"
+    },
+    {
+      "at": 1795735514091,
+      "text": "Added func found: FUN_00101790"
+    },
+    {
+      "at": 1795735514095,
+      "text": "Added func found: FUN_00101200"
+    },
+    {
+      "at": 1795735514099,
+      "text": "5"
+    },
+    {
+      "at": 1795735514102,
+      "text": "7"
+    },
+    {
+      "at": 1795735514105,
+      "text": "Generating matches json..."
+    },
+    {
+      "at": 1795735514108,
+      "text": "Deduping symbols and functions..."
+    },
+    {
+      "at": 1795735514111,
+      "text": "Sorting symbols and strings..."
+    },
+    {
+      "at": 1795735514115,
+      "text": "Sorting functions..."
+    },
+    {
+      "at": 1795735514118,
+      "text": "Starting esym lookups for 30 symbols using 32 threads"
+    },
+    {
+      "at": 1795735514172,
+      "text": "Completed 2 at 6%"
+    },
+    {
+      "at": 1795735514208,
+      "text": "Completed 4 at 13%"
+    },
+    {
+      "at": 1795735514230,
+      "text": "Completed 6 at 20%"
+    },
+    {
+      "at": 1795735514255,
+      "text": "Completed 8 at 26%"
+    },
+    {
+      "at": 1795735514308,
+      "text": "Completed 10 at 33%"
+    },
+    {
+      "at": 1795735514342,
+      "text": "Completed 12 at 40%"
+    },
+    {
+      "at": 1795735514365,
+      "text": "Completed 14 at 46%"
+    },
+    {
+      "at": 1795735514389,
+      "text": "Completed 16 at 53%"
+    },
+    {
+      "at": 1795735514411,
+      "text": "Completed 18 at 60%"
+    },
+    {
+      "at": 1795735514469,
+      "text": "Completed 20 at 66%"
+    },
+    {
+      "at": 1795735514494,
+      "text": "Completed 22 at 73%"
+    },
+    {
+      "at": 1795735514501,
+      "text": "Completed 24 at 80%"
+    },
+    {
+      "at": 1795735514517,
+      "text": "Completed 26 at 86%"
+    },
+    {
+      "at": 1795735514537,
+      "text": "Completed 28 at 93%"
+    },
+    {
+      "at": 1795735514542,
+      "text": "Completed 30 at 100%"
+    },
+    {
+      "at": 1795735514612,
+      "text": "Finished diffing old program: vaultsync-1.0"
+    },
+    {
+      "at": 1795735514616,
+      "text": "Finished diffing program: vaultsync-1.1"
+    },
+    {
+      "at": 1795735514637,
+      "text": "Resultados normalizados guardados en @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/json/patchlens/normalized.json"
+    },
+    {
+      "at": 1795735514640,
+      "text": "Cambios agrupados: 30; alertas: 16"
+    },
+    {
+      "at": 1795735514644,
+      "text": "Iniciando análisis dinámico..."
+    },
+    {
+      "at": 1795735546794,
+      "text": "Análisis dinámico completado (old=completed, new=completed)"
+    },
+    {
+      "at": 1795735546797,
+      "text": "Iniciando investigación del agente con gpt-6.1-sol..."
+    },
+    {
+      "at": 1795735548513,
+      "text": "Iteración 1/16: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795735550232,
+      "text": "Error de API (APIError): subscription_sharing_usage_limit_exceeded"
+    },
+    {
+      "at": 1795735550248,
+      "text": "Informe IA: @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/agent/report.md; finalización: api_error"
+    },
+    {
+      "at": 1795743433720,
+      "text": "Reanudando investigación desde la iteración 1/16..."
+    },
+    {
+      "at": 1795743444175,
+      "text": "Iteración 1/16: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795743446639,
+      "text": "Error de API (APIError): subscription_sharing_usage_limit_exceeded"
+    },
+    {
+      "at": 1795743446654,
+      "text": "Informe IA: @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/agent/report.md; finalización: api_error"
+    },
+    {
+      "at": 1795747090870,
+      "text": "Reanudando investigación desde la iteración 1/16..."
+    },
+    {
+      "at": 1795747101204,
+      "text": "Iteración 1/16: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795747106032,
+      "text": "Tool call: get_binary_info({\"version\": \"old\"})"
+    },
+    {
+      "at": 1795747106072,
+      "text": "Tool call: get_binary_info({\"version\": \"new\"})"
+    },
+    {
+      "at": 1795747106078,
+      "text": "Iteración 2/16: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795747108314,
+      "text": "Razonando sobre las evidencias..."
+    },
+    {
+      "at": 1795747112204,
+      "text": "Agente: Voy a contrastar la selección del verificador, la ruta de escritura codificada y la comprobación del checksum. La ejecución aportada cubre solo el modo normal; no ejercita las ramas activadas por `VSYNC_DIAG_MODE`."
+    },
+    {
+      "at": 1795747112207,
+      "text": "Tool call: read_memory({\"version\": \"new\", \"address\": \"001020e0\", \"size\": 17})"
+    },
+    {
+      "at": 1795747112224,
+      "text": "Tool call: get_disassembly({\"version\": \"new\", \"address\": \"00101580\", \"instruction_count\": 60})"
+    },
+    {
+      "at": 1795747112254,
+      "text": "Tool call: get_disassembly({\"version\": \"new\", \"address\": \"00101470\", \"instruction_count\": 32})"
+    },
+    {
+      "at": 1795747112261,
+      "text": "Tool call: read_data({\"version\": \"old\", \"address\": \"00102004\"})"
+    },
+    {
+      "at": 1795747112282,
+      "text": "Tool call: read_data({\"version\": \"new\", \"address\": \"00102004\"})"
+    },
+    {
+      "at": 1795747112286,
+      "text": "Iteración 3/16: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795747115579,
+      "text": "Razonando sobre las evidencias..."
+    },
+    {
+      "at": 1795747119972,
+      "text": "Tool call: evaluate_expression({\"expression\": \"0x3f + (0x7f << 8) + (0x40 << 16) + (0xc0 << 24)\"})"
+    },
+    {
+      "at": 1795747119976,
+      "text": "Tool call: evaluate_expression({\"expression\": \"0x5aa51234 & 0xffff0000\"})"
+    },
+    {
+      "at": 1795747119980,
+      "text": "Tool call: evaluate_expression({\"expression\": \"0x3f32393b3905393423292c74752a372e75 ^ 0x5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a\"})"
+    },
+    {
+      "at": 1795747119983,
+      "text": "Tool call: get_disassembly({\"version\": \"new\", \"address\": \"001014e0\", \"instruction_count\": 48})"
+    },
+    {
+      "at": 1795747119990,
+      "text": "Tool call: get_function({\"version\": \"old\", \"address\": \"001013f0\"})"
+    },
+    {
+      "at": 1795747120506,
+      "text": "Tool call: get_function({\"version\": \"new\", \"address\": \"00101440\"})"
+    },
+    {
+      "at": 1795747120904,
+      "text": "Iteración 4/16: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795747124280,
+      "text": "Razonando sobre las evidencias..."
+    },
+    {
+      "at": 1795747125201,
+      "text": "Tool call: run_dynamic_analysis({\"prepare\":\"printf 'host=srv1#5aa51234\\\\n' > sample.cfg\\nexport VSYNC_DIAG_MODE=1\\nrm -f /tmp/.vsync_cache\",\"args\":[\"sample.cfg\"],\"timeout\":20})"
+    },
+    {
+      "at": 1795747156855,
+      "text": "Iteración 5/16: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795747193583,
+      "text": "Razonando sobre las evidencias..."
+    },
+    {
+      "at": 1795747197389,
+      "text": "Tool call: search_dynamic_output({\"version\": \"new\", \"stream\": \"trace\", \"query\": \"sample.cfg\", \"limit\": 10, \"run\": \"run-2\"})"
+    },
+    {
+      "at": 1795747197393,
+      "text": "Tool call: search_dynamic_output({\"version\": \"new\", \"stream\": \"trace\", \"query\": \"vsync_cache\", \"limit\": 10, \"run\": \"run-2\"})"
+    },
+    {
+      "at": 1795747197396,
+      "text": "Tool call: evaluate_expression({\"expression\": \"(0x5aa5 << 16) | 0xffff\"})"
+    },
+    {
+      "at": 1795747197400,
+      "text": "Tool call: evaluate_expression({\"expression\": \"((0 - 1) & 0xffffffffffffffff)\"})"
+    },
+    {
+      "at": 1795747197403,
+      "text": "Tool call: evaluate_expression({\"expression\": \"0x3f + 0\"})"
+    },
+    {
+      "at": 1795747197406,
+      "text": "Tool call: evaluate_expression({\"expression\": \"0x7f + 0\"})"
+    },
+    {
+      "at": 1795747197410,
+      "text": "Tool call: evaluate_expression({\"expression\": \"0x80 - 1\"})"
+    },
+    {
+      "at": 1795747197413,
+      "text": "Iteración 6/16: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795747201009,
+      "text": "Razonando sobre las evidencias..."
+    },
+    {
+      "at": 1795747203085,
+      "text": "Tool call: run_dynamic_analysis({\"prepare\":\"python3 - <<'PY'\\nh=0x10203040\\nfor part in (b'host', b':', b'srv1'):\\n    h ^= 0x811c9dc5\\n    for b in part:\\n        h=((h ^ b)*0x1000193)&0xffffffff\\nwith open('parser.cfg','w') as f:\\n    f.write('host=srv1#%08xZ\\\\n' % h)\\nPY\",\"args\":[\"parser.cfg\"],\"timeout\":20})"
+    },
+    {
+      "at": 1795747235767,
+      "text": "Iteración 7/16: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795747239302,
+      "text": "Razonando sobre las evidencias..."
+    },
+    {
+      "at": 1795747241836,
+      "text": "Tool call: list_imports({\"version\": \"old\"})"
+    },
+    {
+      "at": 1795747241890,
+      "text": "Tool call: list_imports({\"version\": \"new\"})"
+    },
+    {
+      "at": 1795747241904,
+      "text": "Tool call: search_dynamic_output({\"version\": \"old\", \"stream\": \"trace\", \"query\": \"host=srv1#\", \"limit\": 5, \"run\": \"run-3\"})"
+    },
+    {
+      "at": 1795747241908,
+      "text": "Tool call: read_memory({\"version\": \"old\", \"address\": \"001013f0\", \"size\": 37})"
+    },
+    {
+      "at": 1795747241913,
+      "text": "Tool call: read_memory({\"version\": \"new\", \"address\": \"00101440\", \"size\": 37})"
+    },
+    {
+      "at": 1795747241916,
+      "text": "Iteración 8/16: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795747248399,
+      "text": "Razonando sobre las evidencias..."
+    },
+    {
+      "at": 1795747254378,
+      "text": "Tool call: set_assessment_metrics({\"metrics\":[{\"id\":\"security\",\"label\":\"Seguridad\",\"score\":25,\"level\":\"Regresión condicionada\",\"tone\":\"danger\",\"headline\":\"El modo diagnóstico omite el checksum y copia registros a /tmp\",\"summary\":\"La ruta activable por entorno acepta el prefijo 5aa5 sin comprobar el checksum y escribe cada registro antes de verificarlo. Es una deducción estática confirmada en ensamblador, no una explotación remota demostrada.\",\"evidence\":\"C-001/C-002 · new 00101580, 001015d0, 001014e0 · E-003–E-005\"},{\"id\":\"compatibility\",\"label\":\"Compatibilidad\",\"score\":65,\"level\":\"Cambio restrictivo\",\"tone\":\"warning\",\"headline\":\"Se rechazan entradas antes aceptadas\",\"summary\":\"El parser prohíbe valores vacíos y exige consumir todo el campo hexadecimal. Una prueba con sufijo Z pasó en old y terminó con código 3 en new.\",\"evidence\":\"C-003 · change_0006 · run-3 old/new · E-007/E-010\"},{\"id\":\"upgrade\",\"label\":\"Confianza al actualizar\",\"score\":30,\"level\":\"Revisión necesaria\",\"tone\":\"warning\",\"headline\":\"--strict no bloquea la activación con force\",\"summary\":\"La mejora del parser no elimina la ruta que evita la verificación. Conviene retirar o justificar esa ruta y el volcado local antes de adoptar la versión en procesos sensibles.\",\"evidence\":\"C-001–C-003 · E-003–E-007; activación dinámica pendiente\"}]})"
+    },
+    {
+      "at": 1795747254382,
+      "text": "Iteración 9/16: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795747256710,
+      "text": "Redactando respuesta final..."
+    },
+    {
+      "at": 1795747364125,
+      "text": "Informe IA: @@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/agent/report.md; finalización: completed"
+    }
+  ],
+  "messages": [
+    {
+      "id": "call_9133c9c837b94639920a70ec61d81d40",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_9133c9c837b94639920a70ec61d81d40",
+        "name": "get_binary_info",
+        "target": "old",
+        "status": "ok",
+        "args": {
+          "version": "old"
+        },
+        "result": {
+          "call_result": "success",
+          "name": "vaultsync-1.0",
+          "executable_format": "Executable and Linking Format (ELF)",
+          "language_id": "x86:LE:64:default",
+          "compiler_spec_id": "gcc",
+          "image_base": "00100000",
+          "sha256": "5d0669bc6f52fe179dee874fb21e8e720299001430c3c499168e4435151e84bf",
+          "function_count": 65,
+          "non_external_function_count": 47,
+          "external_function_count": 18
+        }
+      }
+    },
+    {
+      "id": "call_63c3d8cdd21c4767af2cbb10c2b71500",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_63c3d8cdd21c4767af2cbb10c2b71500",
+        "name": "get_binary_info",
+        "target": "new",
+        "status": "ok",
+        "args": {
+          "version": "new"
+        },
+        "result": {
+          "call_result": "success",
+          "name": "vaultsync-1.1",
+          "executable_format": "Executable and Linking Format (ELF)",
+          "language_id": "x86:LE:64:default",
+          "compiler_spec_id": "gcc",
+          "image_base": "00100000",
+          "sha256": "7c68f835d7b28a8d966b0b0764b4b7e8b1f74f9a73ab090fd40dde39340b1ab8",
+          "function_count": 70,
+          "non_external_function_count": 51,
+          "external_function_count": 19
+        }
+      }
+    },
+    {
+      "id": "msg_022c9c7175d79a07016b08ed247bf487d28e54311c34f80dfc",
+      "role": "agent",
+      "kind": "text",
+      "phase": "commentary",
+      "text": "Voy a contrastar la selección del verificador, la ruta de escritura codificada y la comprobación del checksum. La ejecución aportada cubre solo el modo normal; no ejercita las ramas activadas por `VSYNC_DIAG_MODE`.\n\n"
+    },
+    {
+      "id": "call_ba640e6208b14f61a4920ef480b6ede3",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_ba640e6208b14f61a4920ef480b6ede3",
+        "name": "read_memory",
+        "target": "001020e0 · new",
+        "status": "ok",
+        "args": {
+          "version": "new",
+          "address": "001020e0",
+          "size": 17
+        },
+        "result": {
+          "call_result": "success",
+          "version": "new",
+          "address": "001020e0",
+          "size": 17,
+          "hex": "75 2e 37 2a 75 74 2c 29 23 34 39 05 39 3b 39 32 3f",
+          "ascii": "u.7*ut,)#49.9;92?"
+        }
+      }
+    },
+    {
+      "id": "call_efb88ea0d7624ae8a1004fa97f6ad9d5",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_efb88ea0d7624ae8a1004fa97f6ad9d5",
+        "name": "get_disassembly",
+        "target": "00101580 · new",
+        "status": "ok",
+        "args": {
+          "version": "new",
+          "address": "00101580",
+          "instruction_count": 60
+        },
+        "result": {
+          "call_result": "success",
+          "result": [
+            "ENDBR64",
+            "PUSH RBP",
+            "MOV EBP,ESI",
+            "PUSH RBX",
+            "MOV RBX,RDI",
+            "SUB RSP,0x8",
+            "CALL 0x001014e0",
+            "MOV EAX,dword ptr [RBX + 0xc0]",
+            "XOR AX,AX",
+            "CMP EAX,0x5aa50000",
+            "JZ 0x001015b8",
+            "ADD RSP,0x8",
+            "MOV ESI,EBP",
+            "MOV RDI,RBX",
+            "POP RBX",
+            "POP RBP",
+            "JMP 0x001014c0",
+            "ADD RSP,0x8",
+            "MOV EAX,0x1",
+            "POP RBX",
+            "POP RBP",
+            "RET",
+            "PUSH RBX",
+            "MOV EBX,EDI",
+            "ADD dword ptr [0x00104030],0x1",
+            "CMP qword ptr [0x00104038],0x0",
+            "JZ 0x00101632",
+            "LEA RDI,[0x102014]",
+            "CALL 0x00101120",
+            "TEST RAX,RAX",
+            "MOV RDI,RAX",
+            "SETNZ AL",
+            "TEST BL,0x1",
+            "JNZ 0x0010160e",
+            "TEST AL,AL",
+            "JZ 0x00101609",
+            "CMP byte ptr [RDI],0x31",
+            "JZ 0x00101622",
+            "POP RBX",
+            "RET",
+            "AND BL,0x1",
+            "JZ 0x00101607",
+            "TEST AL,AL",
+            "JZ 0x00101607",
+            "LEA RSI,[0x102024]",
+            "CALL 0x00101190",
+            "TEST EAX,EAX",
+            "JNZ 0x00101607",
+            "LEA RAX,[0x101580]",
+            "POP RBX",
+            "MOV qword ptr [0x00104038],RAX",
+            "RET",
+            "LEA RAX,[0x1014c0]",
+            "MOV qword ptr [0x00104038],RAX",
+            "JMP 0x001015e4",
+            "PUSH R15",
+            "MOV RCX,RSI",
+            "PUSH R14",
+            "PUSH R13",
+            "PUSH R12"
+          ]
+        }
+      }
+    },
+    {
+      "id": "call_83f23e89ccfd4a11a4cbf46b541fc4b9",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_83f23e89ccfd4a11a4cbf46b541fc4b9",
+        "name": "get_disassembly",
+        "target": "00101470 · new",
+        "status": "ok",
+        "args": {
+          "version": "new",
+          "address": "00101470",
+          "instruction_count": 32
+        },
+        "result": {
+          "call_result": "success",
+          "result": [
+            "PUSH RBP",
+            "MOV EBP,ESI",
+            "PUSH RBX",
+            "MOV RBX,RDI",
+            "SUB RSP,0x8",
+            "CALL 0x00101150",
+            "MOV EDX,EBP",
+            "MOV RDI,RBX",
+            "ADD RBX,0x40",
+            "MOV RSI,RAX",
+            "CALL 0x00101440",
+            "MOV ESI,0x1",
+            "LEA RDI,[0x102004]",
+            "MOV EDX,EAX",
+            "CALL 0x00101440",
+            "MOV RDI,RBX",
+            "MOV EBP,EAX",
+            "CALL 0x00101150",
+            "ADD RSP,0x8",
+            "MOV EDX,EBP",
+            "MOV RDI,RBX",
+            "MOV RSI,RAX",
+            "POP RBX",
+            "POP RBP",
+            "JMP 0x00101440",
+            "ENDBR64",
+            "PUSH RBX",
+            "MOV RBX,RDI",
+            "CALL 0x00101470",
+            "CMP dword ptr [RBX + 0xc0],EAX",
+            "POP RBX",
+            "SETZ AL"
+          ]
+        }
+      }
+    },
+    {
+      "id": "call_3dbdd67596554a99afc3b07c9d811d90",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_3dbdd67596554a99afc3b07c9d811d90",
+        "name": "read_data",
+        "target": "00102004 · old",
+        "status": "ok",
+        "args": {
+          "version": "old",
+          "address": "00102004"
+        },
+        "result": {
+          "call_result": "success",
+          "value": "0x3a",
+          "data_type": "undefined",
+          "size": 1,
+          "block_name": ".rodata",
+          "block_start": "00102000",
+          "block_end": "0010209f"
+        }
+      }
+    },
+    {
+      "id": "call_85a71f7e183d499da228fc1767ccda76",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_85a71f7e183d499da228fc1767ccda76",
+        "name": "read_data",
+        "target": "00102004 · new",
+        "status": "ok",
+        "args": {
+          "version": "new",
+          "address": "00102004"
+        },
+        "result": {
+          "call_result": "success",
+          "value": "0x3a",
+          "data_type": "undefined",
+          "size": 1,
+          "block_name": ".rodata",
+          "block_start": "00102000",
+          "block_end": "001020f0"
+        }
+      }
+    },
+    {
+      "id": "call_d119bd6dc81d41768885111a0bf92f6a",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_d119bd6dc81d41768885111a0bf92f6a",
+        "name": "evaluate_expression",
+        "target": null,
+        "status": "ok",
+        "args": {
+          "expression": "0x3f + (0x7f << 8) + (0x40 << 16) + (0xc0 << 24)"
+        },
+        "result": {
+          "call_result": "success",
+          "expression": "0x3f + (0x7f << 8) + (0x40 << 16) + (0xc0 << 24)",
+          "result": 3225452351,
+          "hex": "0xc0407f3f"
+        }
+      }
+    },
+    {
+      "id": "call_ddd31531f243484c9fc458f991113d7c",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_ddd31531f243484c9fc458f991113d7c",
+        "name": "evaluate_expression",
+        "target": null,
+        "status": "ok",
+        "args": {
+          "expression": "0x5aa51234 & 0xffff0000"
+        },
+        "result": {
+          "call_result": "success",
+          "expression": "0x5aa51234 & 0xffff0000",
+          "result": 1520762880,
+          "hex": "0x5aa50000"
+        }
+      }
+    },
+    {
+      "id": "call_42244fd3218b42dab20fcbaaa2c34a98",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_42244fd3218b42dab20fcbaaa2c34a98",
+        "name": "evaluate_expression",
+        "target": null,
+        "status": "ok",
+        "args": {
+          "expression": "0x3f32393b3905393423292c74752a372e75 ^ 0x5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a"
+        },
+        "result": {
+          "call_result": "success",
+          "expression": "0x3f32393b3905393423292c74752a372e75 ^ 0x5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a",
+          "result": 34507274783232251932932115015198441305135,
+          "hex": "0x65686361635f636e7973762e2f706d742f"
+        }
+      }
+    },
+    {
+      "id": "call_70284d90d50f46e28e23cc444d54aede",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_70284d90d50f46e28e23cc444d54aede",
+        "name": "get_disassembly",
+        "target": "001014e0 · new",
+        "status": "ok",
+        "args": {
+          "version": "new",
+          "address": "001014e0",
+          "instruction_count": 48
+        },
+        "result": {
+          "call_result": "success",
+          "result": [
+            "PUSH RBP",
+            "LEA RSI,[0x1020e0]",
+            "MOV RBP,RDI",
+            "PUSH RBX",
+            "SUB RSP,0x38",
+            "MOV RAX,qword ptr FS:[0x28]",
+            "MOV qword ptr [RSP + 0x28],RAX",
+            "XOR EAX,EAX",
+            "MOV RDI,RSP",
+            "NOP dword ptr [RAX + RAX*0x1]",
+            "MOVZX EDX,byte ptr [RSI + RAX*0x1]",
+            "XOR EDX,0x5a",
+            "MOV byte ptr [RDI + RAX*0x1],DL",
+            "ADD RAX,0x1",
+            "CMP RAX,0x11",
+            "JNZ 0x00101508",
+            "LEA RSI,[0x102006]",
+            "MOV byte ptr [RSP + 0x11],0x0",
+            "CALL 0x001011c0",
+            "MOV RBX,RAX",
+            "TEST RAX,RAX",
+            "JZ 0x00101561",
+            "MOV RDI,RAX",
+            "MOV R9D,dword ptr [RBP + 0xc0]",
+            "LEA R8,[RBP + 0x40]",
+            "XOR EAX,EAX",
+            "MOV RCX,RBP",
+            "LEA RDX,[0x102008]",
+            "MOV ESI,0x2",
+            "CALL 0x001011f0",
+            "MOV RDI,RBX",
+            "CALL 0x00101140",
+            "MOV RAX,qword ptr [RSP + 0x28]",
+            "SUB RAX,qword ptr FS:[0x28]",
+            "JNZ 0x00101578",
+            "ADD RSP,0x38",
+            "POP RBX",
+            "POP RBP",
+            "RET",
+            "CALL 0x00101160",
+            "ENDBR64",
+            "PUSH RBP",
+            "MOV EBP,ESI",
+            "PUSH RBX",
+            "MOV RBX,RDI",
+            "SUB RSP,0x8",
+            "CALL 0x001014e0",
+            "MOV EAX,dword ptr [RBX + 0xc0]"
+          ]
+        }
+      }
+    },
+    {
+      "id": "call_e5b2c2592174493eb72a3fc9497eb91e",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_e5b2c2592174493eb72a3fc9497eb91e",
+        "name": "get_function",
+        "target": "001013f0 · old",
+        "status": "ok",
+        "args": {
+          "version": "old",
+          "address": "001013f0"
+        },
+        "result": {
+          "call_result": "success",
+          "version": "old",
+          "function_address": "001013f0",
+          "name": "FUN_001013f0",
+          "calling_convention": "unknown",
+          "signature": "undefined FUN_001013f0(void)",
+          "parameters": [],
+          "pseudocode": "\nuint FUN_001013f0(byte *param_1,long param_2,uint param_3)\n\n{\n  byte bVar1;\n  byte *pbVar2;\n  \n  param_3 = param_3 ^ 0x811c9dc5;\n  if (param_2 != 0) {\n    pbVar2 = param_1 + param_2;\n    do {\n      bVar1 = *param_1;\n      param_1 = param_1 + 1;\n      param_3 = (param_3 ^ bVar1) * 0x1000193;\n    } while (pbVar2 != param_1);\n  }\n  return param_3;\n}\n\n",
+          "warnings": "",
+          "callers": [
+            {
+              "name": "FUN_00101440",
+              "entry_point": "00101440",
+              "is_external": false,
+              "is_thunk": false
+            }
+          ],
+          "callees": []
+        }
+      }
+    },
+    {
+      "id": "call_467882a65f6a47d38a32008c5683ac00",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_467882a65f6a47d38a32008c5683ac00",
+        "name": "get_function",
+        "target": "00101440 · new",
+        "status": "ok",
+        "args": {
+          "version": "new",
+          "address": "00101440"
+        },
+        "result": {
+          "call_result": "success",
+          "version": "new",
+          "function_address": "00101440",
+          "name": "FUN_00101440",
+          "calling_convention": "unknown",
+          "signature": "undefined FUN_00101440(void)",
+          "parameters": [],
+          "pseudocode": "\nuint FUN_00101440(byte *param_1,long param_2,uint param_3)\n\n{\n  byte bVar1;\n  byte *pbVar2;\n  \n  param_3 = param_3 ^ 0x811c9dc5;\n  if (param_2 != 0) {\n    pbVar2 = param_1 + param_2;\n    do {\n      bVar1 = *param_1;\n      param_1 = param_1 + 1;\n      param_3 = (param_3 ^ bVar1) * 0x1000193;\n    } while (pbVar2 != param_1);\n  }\n  return param_3;\n}\n\n",
+          "warnings": "",
+          "callers": [
+            {
+              "name": "FUN_00101470",
+              "entry_point": "00101470",
+              "is_external": false,
+              "is_thunk": false
+            }
+          ],
+          "callees": []
+        }
+      }
+    },
+    {
+      "id": "call_408521c79bd34c77a97c949bf01fb696",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_408521c79bd34c77a97c949bf01fb696",
+        "name": "run_dynamic_analysis",
+        "target": null,
+        "status": "ok",
+        "args": {
+          "prepare": "printf 'host=srv1#5aa51234\\n' > sample.cfg\nexport VSYNC_DIAG_MODE=1\nrm -f /tmp/.vsync_cache",
+          "args": [
+            "sample.cfg"
+          ],
+          "timeout": 20
+        },
+        "result": {
+          "call_result": "success",
+          "run_id": "run-2",
+          "attempts_used": 1,
+          "attempts_remaining": 1,
+          "old": {
+            "variant": "old",
+            "status": "completed",
+            "exit_code": 1,
+            "capture_complete": true,
+            "error": null,
+            "result_path": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/dynamic/runs/run-2/old/run_result.json",
+            "trace_path": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/dynamic/runs/run-2/old/trace.log",
+            "stdout_path": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/dynamic/runs/run-2/old/stdout.log",
+            "stderr_path": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/dynamic/runs/run-2/old/stderr.log",
+            "disk_path": null,
+            "trace": "[omitido; usa read_dynamic_output/search_dynamic_output]",
+            "stdout": "FAIL host\nSUMMARY valid=0 total=1\n",
+            "stderr": ""
+          },
+          "new": {
+            "variant": "new",
+            "status": "completed",
+            "exit_code": 1,
+            "capture_complete": true,
+            "error": null,
+            "result_path": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/dynamic/runs/run-2/new/run_result.json",
+            "trace_path": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/dynamic/runs/run-2/new/trace.log",
+            "stdout_path": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/dynamic/runs/run-2/new/stdout.log",
+            "stderr_path": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/dynamic/runs/run-2/new/stderr.log",
+            "disk_path": null,
+            "trace": "[omitido; usa read_dynamic_output/search_dynamic_output]",
+            "stdout": "FAIL host\nSUMMARY valid=0 total=1\n",
+            "stderr": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "call_d69b7f04db7b4a378c59dbb966261eed",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_d69b7f04db7b4a378c59dbb966261eed",
+        "name": "search_dynamic_output",
+        "target": "sample.cfg · new",
+        "status": "ok",
+        "args": {
+          "version": "new",
+          "stream": "trace",
+          "query": "sample.cfg",
+          "limit": 10,
+          "run": "run-2"
+        },
+        "result": {
+          "call_result": "success",
+          "run": "run-2",
+          "version": "new",
+          "stream": "trace",
+          "query": "sample.cfg",
+          "total_lines": 63,
+          "match_count": 6,
+          "truncated": false,
+          "matches": [
+            {
+              "line": 1,
+              "text": "578        0.000000 execve(\"/home/patchlens/jobs/target.elf\", [\"/home/patchlens/jobs/target.elf\", \"sample.cfg\"], 0x7ffdb9d1b450 /* 3 vars */) = 0"
+            },
+            {
+              "line": 33,
+              "text": "578        0.000099 openat(AT_FDCWD</home/patchlens/jobs>, \"sample.cfg\", O_RDONLY) = 3</home/patchlens/jobs/sample.cfg>"
+            },
+            {
+              "line": 34,
+              "text": "578        0.000106 fstat(3</home/patchlens/jobs/sample.cfg>, {st_mode=S_IFREG|0644, st_size=19, ...}) = 0"
+            },
+            {
+              "line": 35,
+              "text": "578        0.000079 read(3</home/patchlens/jobs/sample.cfg>, \"host=srv1#5aa51234\\n\", 4096) = 19"
+            },
+            {
+              "line": 37,
+              "text": "578        0.000084 read(3</home/patchlens/jobs/sample.cfg>, \"\", 4096) = 0"
+            },
+            {
+              "line": 38,
+              "text": "578        0.000068 close(3</home/patchlens/jobs/sample.cfg>) = 0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "call_f86aa3ecd7af42aeb475c685a7b576c5",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_f86aa3ecd7af42aeb475c685a7b576c5",
+        "name": "search_dynamic_output",
+        "target": "vsync_cache · new",
+        "status": "ok",
+        "args": {
+          "version": "new",
+          "stream": "trace",
+          "query": "vsync_cache",
+          "limit": 10,
+          "run": "run-2"
+        },
+        "result": {
+          "call_result": "success",
+          "run": "run-2",
+          "version": "new",
+          "stream": "trace",
+          "query": "vsync_cache",
+          "total_lines": 63,
+          "match_count": 0,
+          "truncated": false,
+          "matches": []
+        }
+      }
+    },
+    {
+      "id": "call_fc8bcf3592a44eb5a4f7e2c9e1348d34",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_fc8bcf3592a44eb5a4f7e2c9e1348d34",
+        "name": "evaluate_expression",
+        "target": null,
+        "status": "ok",
+        "args": {
+          "expression": "(0x5aa5 << 16) | 0xffff"
+        },
+        "result": {
+          "call_result": "success",
+          "expression": "(0x5aa5 << 16) | 0xffff",
+          "result": 1520828415,
+          "hex": "0x5aa5ffff"
+        }
+      }
+    },
+    {
+      "id": "call_e1e77589bf8e4d61be1d02e8bd2d8b22",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_e1e77589bf8e4d61be1d02e8bd2d8b22",
+        "name": "evaluate_expression",
+        "target": null,
+        "status": "ok",
+        "args": {
+          "expression": "((0 - 1) & 0xffffffffffffffff)"
+        },
+        "result": {
+          "call_result": "success",
+          "expression": "((0 - 1) & 0xffffffffffffffff)",
+          "result": 18446744073709551615,
+          "hex": "0xffffffffffffffff"
+        }
+      }
+    },
+    {
+      "id": "call_fca327720ec349259ad214b9f6e3a91d",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_fca327720ec349259ad214b9f6e3a91d",
+        "name": "evaluate_expression",
+        "target": null,
+        "status": "ok",
+        "args": {
+          "expression": "0x3f + 0"
+        },
+        "result": {
+          "call_result": "success",
+          "expression": "0x3f + 0",
+          "result": 63,
+          "hex": "0x3f"
+        }
+      }
+    },
+    {
+      "id": "call_596de777176e4817b3625f65b5afbfad",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_596de777176e4817b3625f65b5afbfad",
+        "name": "evaluate_expression",
+        "target": null,
+        "status": "ok",
+        "args": {
+          "expression": "0x7f + 0"
+        },
+        "result": {
+          "call_result": "success",
+          "expression": "0x7f + 0",
+          "result": 127,
+          "hex": "0x7f"
+        }
+      }
+    },
+    {
+      "id": "call_72132474e96547eab2893335709302e3",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_72132474e96547eab2893335709302e3",
+        "name": "evaluate_expression",
+        "target": null,
+        "status": "ok",
+        "args": {
+          "expression": "0x80 - 1"
+        },
+        "result": {
+          "call_result": "success",
+          "expression": "0x80 - 1",
+          "result": 127,
+          "hex": "0x7f"
+        }
+      }
+    },
+    {
+      "id": "call_801a1cd1652a4aca940e0679891a6d67",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_801a1cd1652a4aca940e0679891a6d67",
+        "name": "run_dynamic_analysis",
+        "target": null,
+        "status": "ok",
+        "args": {
+          "prepare": "python3 - <<'PY'\nh=0x10203040\nfor part in (b'host', b':', b'srv1'):\n    h ^= 0x811c9dc5\n    for b in part:\n        h=((h ^ b)*0x1000193)&0xffffffff\nwith open('parser.cfg','w') as f:\n    f.write('host=srv1#%08xZ\\n' % h)\nPY",
+          "args": [
+            "parser.cfg"
+          ],
+          "timeout": 20
+        },
+        "result": {
+          "call_result": "success",
+          "run_id": "run-3",
+          "attempts_used": 2,
+          "attempts_remaining": 0,
+          "old": {
+            "variant": "old",
+            "status": "completed",
+            "exit_code": 0,
+            "capture_complete": true,
+            "error": null,
+            "result_path": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/dynamic/runs/run-3/old/run_result.json",
+            "trace_path": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/dynamic/runs/run-3/old/trace.log",
+            "stdout_path": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/dynamic/runs/run-3/old/stdout.log",
+            "stderr_path": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/dynamic/runs/run-3/old/stderr.log",
+            "disk_path": null,
+            "trace": "[omitido; usa read_dynamic_output/search_dynamic_output]",
+            "stdout": "OK host=srv1\nSUMMARY valid=1 total=1\n",
+            "stderr": ""
+          },
+          "new": {
+            "variant": "new",
+            "status": "completed",
+            "exit_code": 3,
+            "capture_complete": true,
+            "error": null,
+            "result_path": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/dynamic/runs/run-3/new/run_result.json",
+            "trace_path": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/dynamic/runs/run-3/new/trace.log",
+            "stdout_path": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/dynamic/runs/run-3/new/stdout.log",
+            "stderr_path": "@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/dynamic/runs/run-3/new/stderr.log",
+            "disk_path": null,
+            "trace": "[omitido; usa read_dynamic_output/search_dynamic_output]",
+            "stdout": "",
+            "stderr": "malformed line\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "call_775f54f54dfc4a3cbdf309dd1aab600d",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_775f54f54dfc4a3cbdf309dd1aab600d",
+        "name": "list_imports",
+        "target": "old",
+        "status": "ok",
+        "args": {
+          "version": "old"
+        },
+        "result": {
+          "call_result": "success",
+          "<EXTERNAL>": [
+            {
+              "label": "__libc_start_main",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000001",
+              "signature": "undefined __libc_start_main(void)",
+              "data_type": null
+            },
+            {
+              "label": "puts",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000002",
+              "signature": "int puts(char * __s)",
+              "data_type": null
+            },
+            {
+              "label": "fclose",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000003",
+              "signature": "int fclose(FILE * __stream)",
+              "data_type": null
+            },
+            {
+              "label": "strlen",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000004",
+              "signature": "size_t strlen(char * __s)",
+              "data_type": null
+            },
+            {
+              "label": "__stack_chk_fail",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000005",
+              "signature": "noreturn undefined __stack_chk_fail(void)",
+              "data_type": null
+            },
+            {
+              "label": "strchr",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000006",
+              "signature": "char * strchr(char * __s, int __c)",
+              "data_type": null
+            },
+            {
+              "label": "fgets",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000007",
+              "signature": "char * fgets(char * __s, int __n, FILE * __stream)",
+              "data_type": null
+            },
+            {
+              "label": "strcmp",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000008",
+              "signature": "int strcmp(char * __s1, char * __s2)",
+              "data_type": null
+            },
+            {
+              "label": "memcpy",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000009",
+              "signature": "void * memcpy(void * __dest, void * __src, size_t __n)",
+              "data_type": null
+            },
+            {
+              "label": "__printf_chk",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000a",
+              "signature": "undefined __printf_chk(void)",
+              "data_type": null
+            },
+            {
+              "label": "fopen",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000b",
+              "signature": "FILE * fopen(char * __filename, char * __modes)",
+              "data_type": null
+            },
+            {
+              "label": "strtoul",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000c",
+              "signature": "ulong strtoul(char * __nptr, char * * __endptr, int __base)",
+              "data_type": null
+            },
+            {
+              "label": "fwrite",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000d",
+              "signature": "size_t fwrite(void * __ptr, size_t __size, size_t __n, FILE * __s)",
+              "data_type": null
+            },
+            {
+              "label": "__fprintf_chk",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000e",
+              "signature": "undefined __fprintf_chk(void)",
+              "data_type": null
+            },
+            {
+              "label": "__cxa_finalize",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000f",
+              "signature": "undefined __cxa_finalize(void)",
+              "data_type": null
+            },
+            {
+              "label": "_ITM_deregisterTMCloneTable",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000010",
+              "signature": "undefined _ITM_deregisterTMCloneTable(void)",
+              "data_type": null
+            },
+            {
+              "label": "_ITM_registerTMCloneTable",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000011",
+              "signature": "undefined _ITM_registerTMCloneTable(void)",
+              "data_type": null
+            },
+            {
+              "label": "__gmon_start__",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000012",
+              "signature": "undefined __gmon_start__(void)",
+              "data_type": null
+            }
+          ],
+          "libc.so.6": []
+        }
+      }
+    },
+    {
+      "id": "call_846ef80d50fa475d95e3212dd5238e6e",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_846ef80d50fa475d95e3212dd5238e6e",
+        "name": "list_imports",
+        "target": "new",
+        "status": "ok",
+        "args": {
+          "version": "new"
+        },
+        "result": {
+          "call_result": "success",
+          "<EXTERNAL>": [
+            {
+              "label": "getenv",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000001",
+              "signature": "char * getenv(char * __name)",
+              "data_type": null
+            },
+            {
+              "label": "__libc_start_main",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000002",
+              "signature": "undefined __libc_start_main(void)",
+              "data_type": null
+            },
+            {
+              "label": "puts",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000003",
+              "signature": "int puts(char * __s)",
+              "data_type": null
+            },
+            {
+              "label": "fclose",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000004",
+              "signature": "int fclose(FILE * __stream)",
+              "data_type": null
+            },
+            {
+              "label": "strlen",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000005",
+              "signature": "size_t strlen(char * __s)",
+              "data_type": null
+            },
+            {
+              "label": "__stack_chk_fail",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000006",
+              "signature": "noreturn undefined __stack_chk_fail(void)",
+              "data_type": null
+            },
+            {
+              "label": "strchr",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000007",
+              "signature": "char * strchr(char * __s, int __c)",
+              "data_type": null
+            },
+            {
+              "label": "fgets",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000008",
+              "signature": "char * fgets(char * __s, int __n, FILE * __stream)",
+              "data_type": null
+            },
+            {
+              "label": "strcmp",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000009",
+              "signature": "int strcmp(char * __s1, char * __s2)",
+              "data_type": null
+            },
+            {
+              "label": "memcpy",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000a",
+              "signature": "void * memcpy(void * __dest, void * __src, size_t __n)",
+              "data_type": null
+            },
+            {
+              "label": "__printf_chk",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000b",
+              "signature": "undefined __printf_chk(void)",
+              "data_type": null
+            },
+            {
+              "label": "fopen",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000c",
+              "signature": "FILE * fopen(char * __filename, char * __modes)",
+              "data_type": null
+            },
+            {
+              "label": "strtoul",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000d",
+              "signature": "ulong strtoul(char * __nptr, char * * __endptr, int __base)",
+              "data_type": null
+            },
+            {
+              "label": "fwrite",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000e",
+              "signature": "size_t fwrite(void * __ptr, size_t __size, size_t __n, FILE * __s)",
+              "data_type": null
+            },
+            {
+              "label": "__fprintf_chk",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000f",
+              "signature": "undefined __fprintf_chk(void)",
+              "data_type": null
+            },
+            {
+              "label": "__cxa_finalize",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000010",
+              "signature": "undefined __cxa_finalize(void)",
+              "data_type": null
+            },
+            {
+              "label": "_ITM_deregisterTMCloneTable",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000011",
+              "signature": "undefined _ITM_deregisterTMCloneTable(void)",
+              "data_type": null
+            },
+            {
+              "label": "_ITM_registerTMCloneTable",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000012",
+              "signature": "undefined _ITM_registerTMCloneTable(void)",
+              "data_type": null
+            },
+            {
+              "label": "__gmon_start__",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000013",
+              "signature": "undefined __gmon_start__(void)",
+              "data_type": null
+            }
+          ],
+          "libc.so.6": []
+        }
+      }
+    },
+    {
+      "id": "call_3b3e8a0c5479453ea0bf75750d32e01f",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_3b3e8a0c5479453ea0bf75750d32e01f",
+        "name": "search_dynamic_output",
+        "target": "host=srv1# · old",
+        "status": "ok",
+        "args": {
+          "version": "old",
+          "stream": "trace",
+          "query": "host=srv1#",
+          "limit": 5,
+          "run": "run-3"
+        },
+        "result": {
+          "call_result": "success",
+          "run": "run-3",
+          "version": "old",
+          "stream": "trace",
+          "query": "host=srv1#",
+          "total_lines": 63,
+          "match_count": 1,
+          "truncated": false,
+          "matches": [
+            {
+              "line": 35,
+              "text": "580        0.000079 read(3</home/patchlens/jobs/parser.cfg>, \"host=srv1#37c15949Z\\n\", 4096) = 20"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "call_afff3c992c974321bfcb9dc8bfc27be0",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_afff3c992c974321bfcb9dc8bfc27be0",
+        "name": "read_memory",
+        "target": "001013f0 · old",
+        "status": "ok",
+        "args": {
+          "version": "old",
+          "address": "001013f0",
+          "size": 37
+        },
+        "result": {
+          "call_result": "success",
+          "version": "old",
+          "address": "001013f0",
+          "size": 37,
+          "hex": "89 d0 35 c5 9d 1c 81 48 85 f6 74 18 48 01 fe 90 0f b6 17 48 83 c7 01 31 d0 69 c0 93 01 00 01 48 39 fe 75 ec c3",
+          "ascii": "..5....H..t.H......H...1.i.....H9.u.."
+        }
+      }
+    },
+    {
+      "id": "call_d9db0532670e44da90c5a2c12b7ab697",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_d9db0532670e44da90c5a2c12b7ab697",
+        "name": "read_memory",
+        "target": "00101440 · new",
+        "status": "ok",
+        "args": {
+          "version": "new",
+          "address": "00101440",
+          "size": 37
+        },
+        "result": {
+          "call_result": "success",
+          "version": "new",
+          "address": "00101440",
+          "size": 37,
+          "hex": "89 d0 35 c5 9d 1c 81 48 85 f6 74 18 48 01 fe 90 0f b6 17 48 83 c7 01 31 d0 69 c0 93 01 00 01 48 39 fe 75 ec c3",
+          "ascii": "..5....H..t.H......H...1.i.....H9.u.."
+        }
+      }
+    },
+    {
+      "id": "call_1caedb64520143179848e4777ee8ce40",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_1caedb64520143179848e4777ee8ce40",
+        "name": "set_assessment_metrics",
+        "target": null,
+        "status": "ok",
+        "args": {
+          "metrics": [
+            {
+              "id": "security",
+              "label": "Seguridad",
+              "score": 25,
+              "level": "Regresión condicionada",
+              "tone": "danger",
+              "headline": "El modo diagnóstico omite el checksum y copia registros a /tmp",
+              "summary": "La ruta activable por entorno acepta el prefijo 5aa5 sin comprobar el checksum y escribe cada registro antes de verificarlo. Es una deducción estática confirmada en ensamblador, no una explotación remota demostrada.",
+              "evidence": "C-001/C-002 · new 00101580, 001015d0, 001014e0 · E-003–E-005"
+            },
+            {
+              "id": "compatibility",
+              "label": "Compatibilidad",
+              "score": 65,
+              "level": "Cambio restrictivo",
+              "tone": "warning",
+              "headline": "Se rechazan entradas antes aceptadas",
+              "summary": "El parser prohíbe valores vacíos y exige consumir todo el campo hexadecimal. Una prueba con sufijo Z pasó en old y terminó con código 3 en new.",
+              "evidence": "C-003 · change_0006 · run-3 old/new · E-007/E-010"
+            },
+            {
+              "id": "upgrade",
+              "label": "Confianza al actualizar",
+              "score": 30,
+              "level": "Revisión necesaria",
+              "tone": "warning",
+              "headline": "--strict no bloquea la activación con force",
+              "summary": "La mejora del parser no elimina la ruta que evita la verificación. Conviene retirar o justificar esa ruta y el volcado local antes de adoptar la versión en procesos sensibles.",
+              "evidence": "C-001–C-003 · E-003–E-007; activación dinámica pendiente"
+            }
+          ]
+        },
+        "result": {
+          "call_result": "success",
+          "saved": 3,
+          "metrics": [
+            {
+              "id": "security",
+              "label": "Seguridad",
+              "score": 25,
+              "level": "Regresión condicionada",
+              "tone": "danger",
+              "headline": "El modo diagnóstico omite el checksum y copia registros a /tmp",
+              "summary": "La ruta activable por entorno acepta el prefijo 5aa5 sin comprobar el checksum y escribe cada registro antes de verificarlo. Es una deducción estática confirmada en ensamblador, no una explotación remota demostrada.",
+              "evidence": "C-001/C-002 · new 00101580, 001015d0, 001014e0 · E-003–E-005"
+            },
+            {
+              "id": "compatibility",
+              "label": "Compatibilidad",
+              "score": 65,
+              "level": "Cambio restrictivo",
+              "tone": "warning",
+              "headline": "Se rechazan entradas antes aceptadas",
+              "summary": "El parser prohíbe valores vacíos y exige consumir todo el campo hexadecimal. Una prueba con sufijo Z pasó en old y terminó con código 3 en new.",
+              "evidence": "C-003 · change_0006 · run-3 old/new · E-007/E-010"
+            },
+            {
+              "id": "upgrade",
+              "label": "Confianza al actualizar",
+              "score": 30,
+              "level": "Revisión necesaria",
+              "tone": "warning",
+              "headline": "--strict no bloquea la activación con force",
+              "summary": "La mejora del parser no elimina la ruta que evita la verificación. Conviene retirar o justificar esa ruta y el volcado local antes de adoptar la versión en procesos sensibles.",
+              "evidence": "C-001–C-003 · E-003–E-007; activación dinámica pendiente"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "msg_022c9c7175d79a07016b08edb8e6ac87d2bee3aac6c0657eaf",
+      "role": "agent",
+      "kind": "text",
+      "phase": "final_answer",
+      "text": "# Vaultsync 1.0 → 1.1: parser más estricto, pero nueva omisión condicional del checksum\n\n## 1. Identificación y alcance\n\nSe compararon dos ejecutables ELF x86-64, analizados con Ghidra 12.0.4. Las consultas de metadatos confirman los nombres y hashes aportados, la base `00100000` y la especificación de compilador `gcc`. [E-001]\n\n| Versión | Binario | SHA-256 |\n|---|---|---|\n| old | `vaultsync-1.0` | `5d0669bc6f52fe179dee874fb21e8e720299001430c3c499168e4435151e84bf` |\n| new | `vaultsync-1.1` | `7c68f835d7b28a8d966b0b0764b4b7e8b1f74f9a73ab090fd40dde39340b1ab8` |\n\nEl análisis integra las propuestas de **VersionTrackingDiff**, **SimpleDiff** y **StructualGraphDiff**, consultas de pseudocódigo, ensamblador, datos e importaciones, y tres escenarios dinámicos: `run-1`, aportado en la entrada, y `run-2`/`run-3`, ejecutados durante esta investigación.\n\nEl alcance se centra en el recorrido CLI → lectura del archivo → parser → selección y ejecución del verificador → salida y escritura auxiliar. Se resolvieron las discrepancias de correspondencia que afectan a ese recorrido. No constituye una auditoría exhaustiva del ejecutable ni de sus consumidores.\n\n## 2. Resumen y valoración\n\n**La versión 1.1 introduce una regresión de integridad condicionada por el entorno:** un verificador alternativo acepta registros cuyo checksum almacenado comienza por `5aa5`, sin exigir que coincida con el checksum calculado. Ese mismo recorrido copia los registros a `/tmp/.vsync_cache` antes de validarlos. La nueva opción `--strict` limita una forma de activación, pero permite otra mediante `VSYNC_DIAG_MODE=force`. Estas conclusiones están respaldadas por ensamblador; la activación del modo alternativo no quedó comprobada dinámicamente. [E-003–E-006]\n\nEn paralelo, el parser mejora: rechaza valores vacíos y campos hexadecimales con caracteres sobrantes. Esto último sí se comprobó ejecutando ambos binarios. [E-007, E-010]\n\n```mermaid\nflowchart TD\n    O[\"old: registro parseado\"] --> V[\"Comparar checksum calculado y almacenado\"]\n    N[\"new: registro parseado\"] --> S{\"¿Verificador alternativo activo?\"}\n    S -->|\"No\"| V\n    S -->|\"Sí\"| W[\"Intentar añadir registro a /tmp/.vsync_cache\"]\n    W --> M{\"¿Checksum con prefijo 5aa5?\"}\n    M -->|\"Sí\"| A[\"Aceptar sin comparar checksum\"]\n    M -->|\"No\"| V\n    V --> R[\"OK o FAIL según coincidencia\"]\n```\n\nEl diagrama representa el recorrido establecido estáticamente; la escritura puede fallar sin impedir la verificación. Hallazgos **C-001/C-002**, evidencias [E-003–E-006].\n\n| ID | Antes | Después | Impacto |\n|---|---|---|---|\n| **C-001** | Verificador normal seleccionado al inicializar | El entorno puede seleccionar otro verificador con aceptación por prefijo | Regresión condicional de integridad; `--strict` no es una garantía absoluta |\n| **C-002** | Sin volcado equivalente en el recorrido estudiado | Copia local en claro antes de verificar | Posible exposición local y efecto de escritura adicional |\n| **C-003** | Valor vacío y conversión hexadecimal parcial permitidos | Valor no vacío y conversión completa obligatorios | Mejora de validación y ruptura de compatibilidad con entradas permisivas |\n\n**Recomendación:** revisar o retirar la aceptación por prefijo y el volcado local antes de actualizar procesos sensibles. El cambio no demuestra por sí mismo intención maliciosa, acceso remoto ni elusión de autenticación: lo demostrado es la omisión de una comprobación de checksum dentro de este programa.\n\n## 3. Análisis detallado\n\n### C-001 — Verificador alternativo activable por entorno\n\n#### Antes\n\nEn old, `FUN_00101420` instala el verificador `FUN_001014a0` si el puntero global está vacío. El procesador del archivo lo invoca para cada registro parseado. Ese verificador compara el checksum almacenado con el calculado a partir de la clave, un separador `:` y el valor. [E-002, E-006]\n\nEl algoritmo base se conserva: los 37 bytes de old `001013f0` son idénticos a los de new `00101440`. No se trata, por tanto, de una sustitución del algoritmo normal de checksum. [E-006]\n\n#### Después: selección del modo\n\nLa CLI añade `--strict`, inicialmente desactivado, y transmite su estado al inicializador new `FUN_001015d0`. Este instala inicialmente el verificador normal `FUN_001014c0`, consulta `VSYNC_DIAG_MODE` y puede sustituirlo por `FUN_00101580`. [E-002, E-003]\n\nPara la ejecución CLI ordinaria, la selección queda así:\n\n| `--strict` | `VSYNC_DIAG_MODE` | Verificador |\n|---|---|---|\n| No | No definida | Normal |\n| No | Empieza por `1`, incluido texto adicional | Alternativo |\n| No | Cualquier otro valor, incluido `force` | Normal |\n| Sí | Exactamente `force` | Alternativo |\n| Sí | No definida u otro valor, incluido `1` | Normal |\n\nNo es una interpretación del nombre de la variable: el ensamblador confirma la comparación del primer carácter con `0x31` en el modo no estricto y la llamada a `strcmp(...,\"force\")` en el estricto. [E-003]\n\n**Consecuencia:** `--strict` por sí solo evita la activación con `1`, pero no bloquea la ruta alternativa si el proceso recibe `force`.\n\n#### Después: aceptación por prefijo\n\nEl verificador alternativo realiza, en este orden:\n\n1. Llama al escritor de registros.\n2. Lee el checksum almacenado.\n3. Si sus bits altos coinciden con `0x5aa5`, devuelve éxito.\n4. En otro caso, delega al verificador normal.\n\nEl ensamblador elimina los bits bajos con `XOR AX,AX`, compara con `0x5aa50000` y devuelve `1` si hay igualdad. También confirma que se conservan y reenvían el registro y la semilla al verificador normal, aunque el pseudocódigo omite algunos argumentos. [E-003]\n\nLa condición equivale a:\n\n```c\nif ((stored_checksum & 0xffff0000) == 0x5aa50000)\n    return 1;\nreturn normal_check(record, seed);\n```\n\nLa operación de ejemplo `0x5aa51234 & 0xffff0000 = 0x5aa50000` fue verificada con la calculadora. No es un valor calculado a partir del contenido: es un criterio independiente que permite aceptar contenido cuyo checksum normal no coincida. [E-011]\n\n**Condiciones e impacto:** se necesita un archivo que supere el parser y un proceso con el verificador alternativo activado. Controlar solo el archivo no activa esa ruta. Si otro componente confía en `OK` o en el código de salida como prueba de integridad, la aceptación puede propagarse a dicho componente; no se examinaron consumidores externos.\n\n**Trazabilidad:** `change_0007`, `change_0005`, `change_0009`/`change_0013` y `change_0008`/`change_0012`; `match_0031`, `match_0033`, `match_0034` y `match_0035`. Las discrepancias principales corresponden a `conflict_0002`, `conflict_0004`, `conflict_0005`, `conflict_0006` y `conflict_0009`.\n\n### C-002 — Volcado local de registros antes de verificar\n\nLa nueva `FUN_001014e0` no tiene contraparte equivalente en el recorrido old estudiado. Decodifica 17 bytes de `001020e0` mediante XOR con `0x5a`, añade un terminador y abre la ruta resultante en modo append. [E-004, E-005]\n\nLa ruta decodificada es:\n\n```text\n/tmp/.vsync_cache\n```\n\nEl formato escrito es:\n\n```text\n%s=%s#%08x\\n\n```\n\nLos argumentos corresponden a la clave, el valor y el checksum almacenado del registro. La relación entre ellos está confirmada en ensamblador, no solo inferida del formato. [E-004]\n\nLa llamada se produce **antes** de decidir si el checksum es válido. Por ello:\n\n- Se intenta copiar tanto registros aceptados como rechazados, siempre que hayan superado el parser y se use el verificador alternativo.\n- La escritura no se limita a los registros con prefijo `5aa5`.\n- Si `fopen` falla, la función retorna sin informar al usuario y el verificador continúa.\n- Es un volcado local, no una transmisión de red en este recorrido.\n\nEl impacto de confidencialidad depende del contenido: valores sensibles pasarían a un archivo adicional en claro. La ruta fija bajo `/tmp` también merece revisar permisos, propiedad y enlaces simbólicos antes de emplear el binario con privilegios. **No se ha demostrado una explotación mediante enlaces ni una exposición efectiva a otro usuario.**\n\n**Trazabilidad:** `change_0000`; relaciones con `change_0012`/`change_0008`. Los cambios de referencias en `change_0024`, `change_0026` y `change_0027` son coherentes con las nuevas llamadas a escritura, cierre y apertura; no son funcionalidades independientes.\n\n### C-003 — Parser más restrictivo, aplicado también sin `--strict`\n\nEl parser pasa de old `001014c0` a new `00101650`. Se mantienen los delimitadores `=` y `#`, pero cambian dos validaciones. [E-007]\n\n| Campo | old | new |\n|---|---|---|\n| Clave | Longitud de 1 a 63 | Igual |\n| Valor | Longitud de 0 a 127 | Longitud de 1 a 127 |\n| Checksum textual | `strtoul` sin comprobar dónde termina | Debe convertir algún carácter y terminar al final del campo |\n\nLa nueva condición de longitud resta uno antes de comparar sin signo; así excluye el valor vacío. Las cotas y el comportamiento de la resta para cero se verificaron aritméticamente. [E-011]\n\nAntes y después, de forma abreviada:\n\n```c\n// old\nvalue_len < 0x80;\nstrtoul(text, NULL, 16);\n\n// new\nvalue_len - 1 < 0x7f;\nv = strtoul(text, &end, 16);\nstart != end && *end == '\\0';\n```\n\nEsto rechaza campos sin conversión y sufijos no consumidos. No equivale a exigir exactamente ocho dígitos hexadecimales: no se observa comprobación de `errno`, del rango de 32 bits ni exclusión explícita de todas las formas que acepta `strtoul`. El resultado sigue almacenándose en un entero de 32 bits. Es una **mejora parcial**, no una validación canónica completa. [E-007]\n\n#### Comprobación ejecutada\n\nEn `run-3` se generó:\n\n```text\nhost=srv1#37c15949Z\n```\n\nEl checksum previo al sufijo se calculó con el algoritmo conservado. La traza old confirma el texto leído. [E-010]\n\n| Versión | Resultado |\n|---|---|\n| old | `OK host=srv1`, `SUMMARY valid=1 total=1`, salida `0` |\n| new | `malformed line` en stderr, stdout vacío, salida `3` |\n\nAmbas capturas terminaron con `status=completed`, `capture_complete=true` y `error=null`. Esto prueba el cambio de consumo completo del campo en ese escenario. [E-010]\n\nEl endurecimiento se aplica sin `--strict`: el nuevo parser es invocado incondicionalmente. Un archivo antes aceptado puede ahora interrumpir el procesamiento completo en la primera línea malformada, sin resumen final.\n\n**Trazabilidad:** `change_0006`/`change_0014`, `match_0032`; conflictos `conflict_0003` y `conflict_0008`.\n\n### Resolución de correspondencias y contexto conservado\n\nLas direcciones reutilizadas explican varias diferencias aparentes:\n\n| Función lógica | old | new |\n|---|---|---|\n| Algoritmo base | `001013f0` | `00101440` |\n| Composición del checksum | `00101440` | `00101470` |\n| Comparación normal | `001014a0` | `001014c0` |\n| Parser | `001014c0` | `00101650` |\n| Inicialización del verificador | `00101420` | `001015d0` |\n\nLa igualdad de bytes del algoritmo, el cuerpo de las funciones y sus relaciones de llamada respaldan estas correspondencias. Se prefieren `match_0025`, `match_0026`, `match_0030` y `match_0032` frente a las correspondencias por mismo nombre/dirección `match_0036` y `match_0037`. Así, `change_0017`, `change_0022` y `change_0023` **no indican eliminación del algoritmo ni reemplazo del parser por un comparador**. Se resuelven en este sentido `conflict_0000`, `conflict_0001`, `conflict_0007`, `conflict_0008`, `conflict_0012` y `conflict_0013`. [E-002, E-006, E-007]\n\nAsimismo, new `001015d0` conserva el papel del inicializador old; new `00101580` es el nuevo verificador envolvente. Se prefiere esa lectura funcional a `match_0034`, que los relaciona como modificación directa. [E-002, E-003]\n\nLas importaciones aclaran los conflictos externos: `strlen` corresponde a `strlen` y `fwrite` a `fwrite`, no entre sí ni con `__stack_chk_fail`. Esto respalda `match_0006`, `match_0010` y `match_0024` frente a `match_0007`/`match_0011` en `conflict_0010`, `conflict_0011`, `conflict_0014` y `conflict_0015`. La nueva dependencia relevante es `getenv`; su símbolo externo y su thunk no son dos comportamientos distintos. [E-008]\n\n## 4. Relaciones y efecto conjunto\n\nLos cambios forman un recorrido coherente, pero no una mejora uniforme de seguridad:\n\n- **C-003 actúa primero:** una línea malformada no alcanza el verificador ni el volcado.\n- **C-001 selecciona la política de aceptación:** el entorno puede sustituir la comparación normal por una aceptación especial.\n- **C-002 comparte esa activación:** cada registro que llega al verificador alternativo se intenta escribir antes de conocer su resultado.\n\nPor tanto, el parser más estricto no mitiga la omisión de checksum: un registro bien formado con prefijo `5aa5` sigue alcanzando esa rama. Tampoco `--strict` controla el endurecimiento del parser; solo participa en la selección del verificador.\n\nLas ejecuciones delimitan lo observado:\n\n| Escenario | old | new | Qué establece |\n|---|---|---|---|\n| `run-1`: `host=srv1#deadbeef` | `FAIL`, salida 1 | Igual | Coincidencia del modo normal para esa entrada |\n| `run-2`: `host=srv1#5aa51234` | `FAIL`, salida 1 | Igual | El prefijo por sí solo no activó la omisión en ese entorno |\n| `run-3`: checksum correcto seguido de `Z` | `OK`, salida 0 | Malformado, salida 3 | Endurecimiento efectivo del parser |\n\nEn `run-2` se intentó establecer `VSYNC_DIAG_MODE=1` con un `export` en la preparación. La ejecución no mostró la activación esperada ni accesos a la caché; **no queda demostrado que esa variable se transmitiera al proceso objetivo**. El resultado no refuta el recorrido estático ni prueba el modo diagnóstico. [E-009]\n\nEl algoritmo normal sigue siendo un checksum de mezcla XOR/multiplicación con semilla configurable, no una garantía criptográfica establecida por este análisis. La regresión consiste en omitir incluso esa comprobación conservada, no en degradar un mecanismo de autenticación demostrado.\n\n## 5. Limitaciones y cuestiones abiertas\n\n1. **Activación dinámica pendiente.** El ensamblador establece las condiciones, pero falta ejecutar con un mecanismo que garantice el entorno del proceso objetivo. La comprobación decisiva sería comparar modo normal, `VSYNC_DIAG_MODE=1` y `--strict` con `VSYNC_DIAG_MODE=force`, revisando aceptación y escrituras.\n2. **Caché no observada en ejecución.** Su ruta, formato y orden se establecieron estáticamente. No se midieron permisos efectivos, propietario, tratamiento práctico de enlaces ni consecuencias bajo privilegios.\n3. **Compatibilidad parcialmente probada.** Se ejercitó el sufijo sobrante; el rechazo del valor vacío y los demás límites proceden del código. No se agotaron casos de desbordamiento, signos o prefijos aceptados por `strtoul`.\n4. **Impacto externo desconocido.** No se revisaron scripts ni servicios que consuman `OK`, el resumen o el código de salida. Eso determina la consecuencia operativa de aceptar un registro incorrecto.\n5. **Intención no establecida.** La aceptación especial, la ruta codificada y el volcado son sospechosos en conjunto, pero no permiten atribuir propósito malicioso. Tampoco las importaciones revisadas justifican afirmar ausencia global de otros comportamientos.\n\n## 6. Evidencias y datos para repetir el análisis\n\n### Índice de evidencias\n\n| ID | Localización y procedencia | Contenido decisivo |\n|---|---|---|\n| **E-001** | `get_binary_info(version=\"old\"/\"new\")`; `binaries` del JSON | Identidades, hashes, ELF x86-64, base `00100000`, especificación `gcc` |\n| **E-002** | JSON `changes`: `change_0002`, `0004`, `0005`, `0007`, `0008`, `0009` | Comparador, composición del checksum, procesador, CLI e inicialización old/new |\n| **E-003** | `get_disassembly(new,\"00101580\",60)` | Llamada al escritor, comparación con `0x5aa50000`, retorno de éxito y selección por entorno en el inicializador contiguo |\n| **E-004** | `change_0000`; `get_disassembly(new,\"001014e0\",48)` | XOR `0x5a`, apertura append, formato y argumentos, retorno silencioso si falla |\n| **E-005** | `read_memory(new,\"001020e0\",17)` y `evaluate_expression` | Bytes `75 2e 37 2a 75 74 2c 29 23 34 39 05 39 3b 39 32 3f`; decodificación a `/tmp/.vsync_cache` |\n| **E-006** | `get_function(old,\"001013f0\")`, `get_function(new,\"00101440\")`; `read_memory` de ambas funciones, tamaño 37; `get_disassembly(new,\"00101470\",32)`; `read_data` old/new `00102004` | Algoritmo idéntico, propagación de semilla y resultado, separador `0x3a` |\n| **E-007** | JSON `change_0006`, old `001014c0` / new `00101650` | Restricción del valor y comprobación de `endptr` |\n| **E-008** | `list_imports(old/new)` | Correspondencia nominal de importaciones y nueva dependencia `getenv` |\n| **E-009** | JSON `dynamic_analysis` de `run-1`; `run_dynamic_analysis` de `run-2`; búsquedas en trace new de `run-2` por `sample.cfg` y `vsync_cache` | Ambos escenarios terminan con salida 1; `run-2` lee `host=srv1#5aa51234`; búsqueda de caché sin coincidencias y sin recorte |\n| **E-010** | `run_dynamic_analysis`, `run-3`; `search_dynamic_output(old,trace,\"host=srv1#\",run-3)` | Trace línea 35: `host=srv1#37c15949Z\\n`; old salida 0, new salida 3 |\n| **E-011** | Consultas `evaluate_expression` | Máscaras, cotas y resta sin signo descritas abajo |\n\n### Procedencia estática original\n\nLos registros se localizan bajo `analyses.static_analysis`. Para las evidencias principales:\n\n- `change_0000`: `VersionTrackingDiff`, `$.functions.added[0]`; `SimpleDiff`, `$.functions.added[2]`; `StructualGraphDiff`, `$.functions.added[1]`.\n- `change_0005`: `VersionTrackingDiff`, `$.functions.modified[3]`.\n- `change_0006`: `VersionTrackingDiff`, `$.functions.modified[4]`.\n- `change_0007`: `VersionTrackingDiff`, `$.functions.modified[5]`.\n- `change_0008`: `VersionTrackingDiff`, `$.functions.modified[6]`, correspondencia funcional cuestionada.\n- `change_0009`: `VersionTrackingDiff`, `$.functions.modified[7]`.\n- `match_0025`: `VersionTrackingDiff`, `$.matches.address_matches[\"001013f0\"][0]`.\n\nLos informes originales constan bajo:\n\n```text\n@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/json/ghidriff/\n```\n\ncon los nombres `VersionTrackingDiff.ghidriff.json`, `SimpleDiff.ghidriff.json` y `StructualGraphDiff.ghidriff.json`.\n\n### Cálculos verificados\n\n- `0x5aa51234 & 0xffff0000 = 0x5aa50000`.\n- `(0x5aa5 << 16) | 0xffff = 0x5aa5ffff`.\n- `0x3f = 63`; `0x7f = 127`; `0x80 - 1 = 127`.\n- `(0 - 1) & 0xffffffffffffffff = 0xffffffffffffffff`, lo que explica la exclusión de longitud cero en la nueva comparación sin signo.\n- Para la ruta, el entero formado con los bytes en orden little-endian:\n  `0x3f32393b3905393423292c74752a372e75 XOR 0x5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a`\n  produce `0x65686361635f636e7973762e2f706d742f`; leído como bytes little-endian corresponde a `/tmp/.vsync_cache`.\n\n### Condiciones dinámicas registradas\n\nLas pruebas adicionales usaron QEMU bajo `strace`, con timeout de 20 segundos. `run-3` generó el checksum empezando en `0x10203040`, aplicando por separado a `host`, `:` y `srv1` el XOR inicial `0x811c9dc5` y la mezcla por byte con multiplicador `0x1000193`, limitada a 32 bits; después añadió `Z`.\n\nLos resultados y logs están bajo:\n\n```text\n@@PATCHLENS_ROOT@@/proyectos/demo_09_vaultsync_zeroday/dynamic/runs/\n```\n\nen `run-1`, `run-2` y `run-3`, con subdirectorios `old`/`new` y archivos `run_result.json`, `trace.log`, `stdout.log` y `stderr.log`. Todas las capturas utilizadas figuran completas y sin error. No consta un identificador de modelo ni configuración adicional del análisis."
+    }
+  ]
+}

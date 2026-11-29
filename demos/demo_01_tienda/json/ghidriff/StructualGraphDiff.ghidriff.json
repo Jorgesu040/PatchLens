@@ -1,0 +1,1176 @@
+{
+  "program_options": {
+    "tienda-v1": {
+      "Decompiler": {
+        "Prototype Evaluation": "__stdcall"
+      },
+      "Specification Extensions": {
+        "FormatVersion": "0",
+        "VersionCounter": "0"
+      },
+      "Analyzers": {
+        "ASCII Strings": "true",
+        "ASCII Strings.Create Strings Containing Existing Strings": "true",
+        "ASCII Strings.Create Strings Containing References": "true",
+        "ASCII Strings.Force Model Reload": "false",
+        "ASCII Strings.Minimum String Length": "LEN_5",
+        "ASCII Strings.Model File": "StringModel.sng",
+        "ASCII Strings.Require Null Termination for String": "true",
+        "ASCII Strings.Search Only in Accessible Memory Blocks": "true",
+        "ASCII Strings.String Start Alignment": "ALIGN_1",
+        "ASCII Strings.String end alignment": "4",
+        "Aggressive Instruction Finder": "false",
+        "Aggressive Instruction Finder.Create Analysis Bookmarks": "true",
+        "Apply Data Archives": "true",
+        "Apply Data Archives.Archive Chooser": "[Auto-Detect]",
+        "Apply Data Archives.Create Analysis Bookmarks": "true",
+        "Apply Data Archives.GDT User File Archive Path": null,
+        "Apply Data Archives.User Project Archive Path": null,
+        "Call Convention ID": "true",
+        "Call Convention ID.Analysis Decompiler Timeout (sec)": "60",
+        "Call-Fixup Installer": "true",
+        "Condense Filler Bytes": "false",
+        "Condense Filler Bytes.Filler Value": "Auto",
+        "Condense Filler Bytes.Minimum number of sequential bytes": "1",
+        "Create Address Tables": "true",
+        "Create Address Tables.Allow Offcut References": "false",
+        "Create Address Tables.Auto Label Table": "false",
+        "Create Address Tables.Create Analysis Bookmarks": "true",
+        "Create Address Tables.Maxmimum Pointer Distance": "16777215",
+        "Create Address Tables.Minimum Pointer Address": "4132",
+        "Create Address Tables.Minimum Table Size": "2",
+        "Create Address Tables.Pointer Alignment": "1",
+        "Create Address Tables.Relocation Table Guide": "true",
+        "Create Address Tables.Table Alignment": "4",
+        "DWARF": "true",
+        "DWARF.Add Inlined Functions Comments": "false",
+        "DWARF.Add Lexical Block Comments": "false",
+        "DWARF.Copy External Debug File Symbols": "true",
+        "DWARF.Create Enums from Macros": "IGNORE_COMMAND_LINE",
+        "DWARF.Create Function Signatures": "true",
+        "DWARF.Debug Strings Charset": "",
+        "DWARF.Default Calling Convention": "",
+        "DWARF.Ignore Parameter Storage Info": "false",
+        "DWARF.Import Data Types": "true",
+        "DWARF.Import Functions": "true",
+        "DWARF.Import Local Variable Info": "true",
+        "DWARF.Import Source Line Info": "true",
+        "DWARF.Maximum Source Map Entry Length": "2000",
+        "DWARF.Output DWARF DIE Info": "false",
+        "DWARF.Output Source Info": "false",
+        "DWARF.Output Storage Info": "false",
+        "DWARF.Try To Pack Structs": "true",
+        "Data Reference": "true",
+        "Data Reference.Address Table Alignment": "1",
+        "Data Reference.Address Table Minimum Size": "2",
+        "Data Reference.Align End of Strings": "false",
+        "Data Reference.Ascii String References": "true",
+        "Data Reference.Create Address Tables": "false",
+        "Data Reference.Minimum String Length": "5",
+        "Data Reference.References to Pointers": "true",
+        "Data Reference.Relocation Table Guide": "true",
+        "Data Reference.Respect Execute Flag": "true",
+        "Data Reference.Subroutine References": "true",
+        "Data Reference.Switch Table References": "false",
+        "Data Reference.Unicode String References": "true",
+        "Decompiler Parameter ID": "false",
+        "Decompiler Parameter ID.Analysis Clear Level": "ANALYSIS",
+        "Decompiler Parameter ID.Analysis Decompiler Timeout (sec)": "60",
+        "Decompiler Parameter ID.Commit Data Types": "true",
+        "Decompiler Parameter ID.Commit Void Return Values": "false",
+        "Decompiler Parameter ID.Prototype Evaluation": "__stdcall",
+        "Decompiler Switch Analysis": "true",
+        "Decompiler Switch Analysis.Analysis Decompiler Timeout (sec)": "60",
+        "Demangler GNU": "true",
+        "Demangler GNU.Apply Function Calling Conventions": "true",
+        "Demangler GNU.Apply Function Signatures": "true",
+        "Demangler GNU.Demangle Only Known Mangled Symbols": "false",
+        "Demangler GNU.Demangler Format": "AUTO",
+        "Demangler GNU.Timeout (seconds)": "3",
+        "Demangler GNU.Use Deprecated Demangler": "false",
+        "Demangler GNU.Use Standard Text Replacements": "true",
+        "Disassemble Entry Points": "true",
+        "Disassemble Entry Points.Respect Execute Flag": "true",
+        "ELF Scalar Operand References": "true",
+        "ELF Scalar Operand References.Relocation Table Guide": "true",
+        "Embedded Media": "true",
+        "Embedded Media.Create Analysis Bookmarks": "true",
+        "External Entry References": "true",
+        "External Symbol Resolver": "true",
+        "Function ID": "true",
+        "Function ID.Always Apply FID Labels": "false",
+        "Function ID.Create Analysis Bookmarks": "true",
+        "Function ID.Instruction Count Threshold": "14.6",
+        "Function ID.Multiple Match Threshold": "30.0",
+        "Function Start Pre Search": "true",
+        "Function Start Pre Search.Bookmark Functions": "false",
+        "Function Start Pre Search.Search Data Blocks": "false",
+        "Function Start Search": "true",
+        "Function Start Search After Code": "true",
+        "Function Start Search After Code.Bookmark Functions": "false",
+        "Function Start Search After Code.Search Data Blocks": "false",
+        "Function Start Search After Data": "true",
+        "Function Start Search After Data.Bookmark Functions": "false",
+        "Function Start Search After Data.Search Data Blocks": "false",
+        "Function Start Search.Bookmark Functions": "false",
+        "Function Start Search.Search Data Blocks": "false",
+        "GCC Exception Handlers": "true",
+        "GCC Exception Handlers.Create Try Catch Comments": "true",
+        "Non-Returning Functions - Discovered": "true",
+        "Non-Returning Functions - Discovered.Create Analysis Bookmarks": "true",
+        "Non-Returning Functions - Discovered.Function Non-return Threshold": "3",
+        "Non-Returning Functions - Discovered.Repair Flow Damage": "true",
+        "Non-Returning Functions - Known": "true",
+        "Non-Returning Functions - Known.Create Analysis Bookmarks": "true",
+        "Reference": "true",
+        "Reference.Address Table Alignment": "1",
+        "Reference.Address Table Minimum Size": "2",
+        "Reference.Align End of Strings": "false",
+        "Reference.Ascii String References": "true",
+        "Reference.Create Address Tables": "false",
+        "Reference.Minimum String Length": "5",
+        "Reference.References to Pointers": "true",
+        "Reference.Relocation Table Guide": "true",
+        "Reference.Respect Execute Flag": "true",
+        "Reference.Subroutine References": "true",
+        "Reference.Switch Table References": "false",
+        "Reference.Unicode String References": "true",
+        "Shared Return Calls": "true",
+        "Shared Return Calls.Allow Conditional Jumps": "false",
+        "Shared Return Calls.Assume Contiguous Functions Only": "true",
+        "Stack": "true",
+        "Stack.Create Local Variables": "true",
+        "Stack.Create Param Variables": "false",
+        "Stack.Max Threads": "2",
+        "Subroutine References": "true",
+        "Subroutine References.Create Thunks Early": "true",
+        "Variadic Function Signature Override": "false",
+        "Variadic Function Signature Override.Create Analysis Bookmarks": "false",
+        "x86 Constant Reference Analyzer": "true",
+        "x86 Constant Reference Analyzer.Create Data from pointer": "false",
+        "x86 Constant Reference Analyzer.Function parameter/return Pointer analysis": "true",
+        "x86 Constant Reference Analyzer.Max Threads": "2",
+        "x86 Constant Reference Analyzer.Min absolute reference": "4",
+        "x86 Constant Reference Analyzer.Require pointer param data type": "false",
+        "x86 Constant Reference Analyzer.Speculative reference max": "256",
+        "x86 Constant Reference Analyzer.Speculative reference min": "1024",
+        "x86 Constant Reference Analyzer.Stored Value Pointer analysis": "true",
+        "x86 Constant Reference Analyzer.Trust values read from writable memory": "true"
+      },
+      "Program Information": {
+        "Analyzed": "true",
+        "Compiler": "unknown",
+        "Created With Ghidra Version": "12.0.4",
+        "DWARF Loaded": "true",
+        "Date Created": "Wed Nov 25 19:42:04 CET 2026",
+        "ELF File Type": "shared object",
+        "ELF GNU Program Prop[processor opt 0xc0000002]": "03 00 00 00",
+        "ELF GNU Program Prop[processor opt 0xc0008002]": "01 00 00 00",
+        "ELF Note[GNU BuildId]": "f796d825ec444f7e49e04cc97cd3b2ed15143619",
+        "ELF Note[required kernel ABI]": "Linux 3.2.0",
+        "ELF Original Image Base": "0x0",
+        "ELF Prelinked": "false",
+        "ELF Source File [   0]": "Scrt1.o",
+        "ELF Source File [   1]": "crtstuff.c",
+        "ELF Source File [   2]": "tienda-v1.c",
+        "ELF Source File [   3]": "crtstuff.c",
+        "ELF Source File [   4]": "",
+        "Elf Comment[0]": "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+        "Executable Format": "Executable and Linking Format (ELF)",
+        "Executable Location": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/old/tienda-v1",
+        "Executable MD5": "abd80ace3b92e142899913a42fdfb5dc",
+        "Executable SHA256": "03f4aaaa72b18eaef3ce8f9bb5503ebb9e6fd9961238f63696bdeba2ac67446b",
+        "FSRL": "file://@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/old/tienda-v1?MD5=abd80ace3b92e142899913a42fdfb5dc",
+        "Preferred Root Namespace Category": "",
+        "Relocatable": "true",
+        "Required Library [    0]": "libc.so.6",
+        "Should Ask To Analyze": "false"
+      }
+    },
+    "tienda-v2": {
+      "Decompiler": {
+        "Prototype Evaluation": "__stdcall"
+      },
+      "Specification Extensions": {
+        "FormatVersion": "0",
+        "VersionCounter": "0"
+      },
+      "Analyzers": {
+        "ASCII Strings": "true",
+        "ASCII Strings.Create Strings Containing Existing Strings": "true",
+        "ASCII Strings.Create Strings Containing References": "true",
+        "ASCII Strings.Force Model Reload": "false",
+        "ASCII Strings.Minimum String Length": "LEN_5",
+        "ASCII Strings.Model File": "StringModel.sng",
+        "ASCII Strings.Require Null Termination for String": "true",
+        "ASCII Strings.Search Only in Accessible Memory Blocks": "true",
+        "ASCII Strings.String Start Alignment": "ALIGN_1",
+        "ASCII Strings.String end alignment": "4",
+        "Aggressive Instruction Finder": "false",
+        "Aggressive Instruction Finder.Create Analysis Bookmarks": "true",
+        "Apply Data Archives": "true",
+        "Apply Data Archives.Archive Chooser": "[Auto-Detect]",
+        "Apply Data Archives.Create Analysis Bookmarks": "true",
+        "Apply Data Archives.GDT User File Archive Path": null,
+        "Apply Data Archives.User Project Archive Path": null,
+        "Call Convention ID": "true",
+        "Call Convention ID.Analysis Decompiler Timeout (sec)": "60",
+        "Call-Fixup Installer": "true",
+        "Condense Filler Bytes": "false",
+        "Condense Filler Bytes.Filler Value": "Auto",
+        "Condense Filler Bytes.Minimum number of sequential bytes": "1",
+        "Create Address Tables": "true",
+        "Create Address Tables.Allow Offcut References": "false",
+        "Create Address Tables.Auto Label Table": "false",
+        "Create Address Tables.Create Analysis Bookmarks": "true",
+        "Create Address Tables.Maxmimum Pointer Distance": "16777215",
+        "Create Address Tables.Minimum Pointer Address": "4132",
+        "Create Address Tables.Minimum Table Size": "2",
+        "Create Address Tables.Pointer Alignment": "1",
+        "Create Address Tables.Relocation Table Guide": "true",
+        "Create Address Tables.Table Alignment": "4",
+        "DWARF": "true",
+        "DWARF.Add Inlined Functions Comments": "false",
+        "DWARF.Add Lexical Block Comments": "false",
+        "DWARF.Copy External Debug File Symbols": "true",
+        "DWARF.Create Enums from Macros": "IGNORE_COMMAND_LINE",
+        "DWARF.Create Function Signatures": "true",
+        "DWARF.Debug Strings Charset": "",
+        "DWARF.Default Calling Convention": "",
+        "DWARF.Ignore Parameter Storage Info": "false",
+        "DWARF.Import Data Types": "true",
+        "DWARF.Import Functions": "true",
+        "DWARF.Import Local Variable Info": "true",
+        "DWARF.Import Source Line Info": "true",
+        "DWARF.Maximum Source Map Entry Length": "2000",
+        "DWARF.Output DWARF DIE Info": "false",
+        "DWARF.Output Source Info": "false",
+        "DWARF.Output Storage Info": "false",
+        "DWARF.Try To Pack Structs": "true",
+        "Data Reference": "true",
+        "Data Reference.Address Table Alignment": "1",
+        "Data Reference.Address Table Minimum Size": "2",
+        "Data Reference.Align End of Strings": "false",
+        "Data Reference.Ascii String References": "true",
+        "Data Reference.Create Address Tables": "false",
+        "Data Reference.Minimum String Length": "5",
+        "Data Reference.References to Pointers": "true",
+        "Data Reference.Relocation Table Guide": "true",
+        "Data Reference.Respect Execute Flag": "true",
+        "Data Reference.Subroutine References": "true",
+        "Data Reference.Switch Table References": "false",
+        "Data Reference.Unicode String References": "true",
+        "Decompiler Parameter ID": "false",
+        "Decompiler Parameter ID.Analysis Clear Level": "ANALYSIS",
+        "Decompiler Parameter ID.Analysis Decompiler Timeout (sec)": "60",
+        "Decompiler Parameter ID.Commit Data Types": "true",
+        "Decompiler Parameter ID.Commit Void Return Values": "false",
+        "Decompiler Parameter ID.Prototype Evaluation": "__stdcall",
+        "Decompiler Switch Analysis": "true",
+        "Decompiler Switch Analysis.Analysis Decompiler Timeout (sec)": "60",
+        "Demangler GNU": "true",
+        "Demangler GNU.Apply Function Calling Conventions": "true",
+        "Demangler GNU.Apply Function Signatures": "true",
+        "Demangler GNU.Demangle Only Known Mangled Symbols": "false",
+        "Demangler GNU.Demangler Format": "AUTO",
+        "Demangler GNU.Timeout (seconds)": "3",
+        "Demangler GNU.Use Deprecated Demangler": "false",
+        "Demangler GNU.Use Standard Text Replacements": "true",
+        "Disassemble Entry Points": "true",
+        "Disassemble Entry Points.Respect Execute Flag": "true",
+        "ELF Scalar Operand References": "true",
+        "ELF Scalar Operand References.Relocation Table Guide": "true",
+        "Embedded Media": "true",
+        "Embedded Media.Create Analysis Bookmarks": "true",
+        "External Entry References": "true",
+        "External Symbol Resolver": "true",
+        "Function ID": "true",
+        "Function ID.Always Apply FID Labels": "false",
+        "Function ID.Create Analysis Bookmarks": "true",
+        "Function ID.Instruction Count Threshold": "14.6",
+        "Function ID.Multiple Match Threshold": "30.0",
+        "Function Start Pre Search": "true",
+        "Function Start Pre Search.Bookmark Functions": "false",
+        "Function Start Pre Search.Search Data Blocks": "false",
+        "Function Start Search": "true",
+        "Function Start Search After Code": "true",
+        "Function Start Search After Code.Bookmark Functions": "false",
+        "Function Start Search After Code.Search Data Blocks": "false",
+        "Function Start Search After Data": "true",
+        "Function Start Search After Data.Bookmark Functions": "false",
+        "Function Start Search After Data.Search Data Blocks": "false",
+        "Function Start Search.Bookmark Functions": "false",
+        "Function Start Search.Search Data Blocks": "false",
+        "GCC Exception Handlers": "true",
+        "GCC Exception Handlers.Create Try Catch Comments": "true",
+        "Non-Returning Functions - Discovered": "true",
+        "Non-Returning Functions - Discovered.Create Analysis Bookmarks": "true",
+        "Non-Returning Functions - Discovered.Function Non-return Threshold": "3",
+        "Non-Returning Functions - Discovered.Repair Flow Damage": "true",
+        "Non-Returning Functions - Known": "true",
+        "Non-Returning Functions - Known.Create Analysis Bookmarks": "true",
+        "Reference": "true",
+        "Reference.Address Table Alignment": "1",
+        "Reference.Address Table Minimum Size": "2",
+        "Reference.Align End of Strings": "false",
+        "Reference.Ascii String References": "true",
+        "Reference.Create Address Tables": "false",
+        "Reference.Minimum String Length": "5",
+        "Reference.References to Pointers": "true",
+        "Reference.Relocation Table Guide": "true",
+        "Reference.Respect Execute Flag": "true",
+        "Reference.Subroutine References": "true",
+        "Reference.Switch Table References": "false",
+        "Reference.Unicode String References": "true",
+        "Shared Return Calls": "true",
+        "Shared Return Calls.Allow Conditional Jumps": "false",
+        "Shared Return Calls.Assume Contiguous Functions Only": "true",
+        "Stack": "true",
+        "Stack.Create Local Variables": "true",
+        "Stack.Create Param Variables": "false",
+        "Stack.Max Threads": "2",
+        "Subroutine References": "true",
+        "Subroutine References.Create Thunks Early": "true",
+        "Variadic Function Signature Override": "false",
+        "Variadic Function Signature Override.Create Analysis Bookmarks": "false",
+        "x86 Constant Reference Analyzer": "true",
+        "x86 Constant Reference Analyzer.Create Data from pointer": "false",
+        "x86 Constant Reference Analyzer.Function parameter/return Pointer analysis": "true",
+        "x86 Constant Reference Analyzer.Max Threads": "2",
+        "x86 Constant Reference Analyzer.Min absolute reference": "4",
+        "x86 Constant Reference Analyzer.Require pointer param data type": "false",
+        "x86 Constant Reference Analyzer.Speculative reference max": "256",
+        "x86 Constant Reference Analyzer.Speculative reference min": "1024",
+        "x86 Constant Reference Analyzer.Stored Value Pointer analysis": "true",
+        "x86 Constant Reference Analyzer.Trust values read from writable memory": "true"
+      },
+      "Program Information": {
+        "Analyzed": "true",
+        "Compiler": "unknown",
+        "Created With Ghidra Version": "12.0.4",
+        "DWARF Loaded": "true",
+        "Date Created": "Wed Nov 25 19:42:06 CET 2026",
+        "ELF File Type": "shared object",
+        "ELF GNU Program Prop[processor opt 0xc0000002]": "03 00 00 00",
+        "ELF GNU Program Prop[processor opt 0xc0008002]": "01 00 00 00",
+        "ELF Note[GNU BuildId]": "9627f3bc2bc8b4bffbcb06b47bbcc7ebd705f05e",
+        "ELF Note[required kernel ABI]": "Linux 3.2.0",
+        "ELF Original Image Base": "0x0",
+        "ELF Prelinked": "false",
+        "ELF Source File [   0]": "Scrt1.o",
+        "ELF Source File [   1]": "crtstuff.c",
+        "ELF Source File [   2]": "tienda-v2.c",
+        "ELF Source File [   3]": "crtstuff.c",
+        "ELF Source File [   4]": "",
+        "Elf Comment[0]": "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+        "Executable Format": "Executable and Linking Format (ELF)",
+        "Executable Location": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/new/tienda-v2",
+        "Executable MD5": "a9d25294277a67745436f380de219f70",
+        "Executable SHA256": "68a9c4789e1fd5a86bc43cfd7bb5ba360171650362c01eb9e390603d0b7c568e",
+        "FSRL": "file://@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/new/tienda-v2?MD5=a9d25294277a67745436f380de219f70",
+        "Preferred Root Namespace Category": "",
+        "Relocatable": "true",
+        "Required Library [    0]": "libm.so.6",
+        "Required Library [    1]": "libc.so.6",
+        "Should Ask To Analyze": "false"
+      }
+    }
+  },
+  "matches": {
+    "address_matches": {
+      "0010143e": [
+        [
+          "001015a2",
+          [
+            "FullName:Param"
+          ]
+        ]
+      ],
+      "001016d0": [
+        [
+          "001018ad",
+          [
+            "Fullname"
+          ]
+        ]
+      ],
+      "00101827": [
+        [
+          "00101a29",
+          [
+            "FullName:Param"
+          ]
+        ]
+      ],
+      "00101362": [
+        [
+          "0010140b",
+          [
+            "FullName:Param"
+          ]
+        ]
+      ]
+    },
+    "name_matches": {
+      "cargar_pedido": [
+        [
+          "cargar_pedido",
+          [
+            "FullName:Param"
+          ]
+        ]
+      ],
+      "escribir_recibo": [
+        [
+          "escribir_recibo",
+          [
+            "Fullname"
+          ]
+        ]
+      ],
+      "main": [
+        [
+          "main",
+          [
+            "FullName:Param"
+          ]
+        ]
+      ],
+      "verificar_cupon": [
+        [
+          "verificar_cupon",
+          [
+            "FullName:Param"
+          ]
+        ]
+      ]
+    }
+  },
+  "stats": {
+    "added_funcs_len": 2,
+    "deleted_funcs_len": 2,
+    "modified_funcs_len": 4,
+    "added_symbols_len": 0,
+    "deleted_symbols_len": 0,
+    "diff_time": 30.759378910064697,
+    "deleted_strings_len": 4,
+    "added_strings_len": 8,
+    "match_types": {
+      "FullName:Param": 3,
+      "Fullname": 1
+    },
+    "items_to_process": 8,
+    "diff_types": {
+      "code": 4,
+      "length": 4,
+      "address": 4,
+      "called": 3,
+      "sig": 1
+    },
+    "unmatched_funcs_len": 4,
+    "total_funcs_len": 119,
+    "matched_funcs_len": 115,
+    "matched_funcs_with_code_changes_len": 4,
+    "matched_funcs_with_non_code_changes_len": 0,
+    "matched_funcs_no_changes_len": 111,
+    "match_func_similarity_percent": "96.5217%",
+    "func_match_overall_percent": "96.6387%",
+    "first_matches": {
+      "FullName:Param": 3,
+      "Fullname": 1
+    }
+  },
+  "symbols": {
+    "added": [],
+    "deleted": []
+  },
+  "strings": {
+    "added": [
+      {
+        "name": "s_RECIBO_TIENDA_v2_0010222e",
+        "fullname": "s_RECIBO_TIENDA_v2_0010222e",
+        "parent": null,
+        "refcount": 2,
+        "reftypes": [
+          "PARAM",
+          "DATA"
+        ],
+        "calling": [
+          "escribir_recibo"
+        ],
+        "address": "0010222e",
+        "sym_type": "Label",
+        "sym_source": "DEFAULT",
+        "external": false
+      },
+      {
+        "name": "s_Error_de_verificacion:_cupon_'%s_001020f8",
+        "fullname": "s_Error_de_verificacion:_cupon_'%s_001020f8",
+        "parent": null,
+        "refcount": 2,
+        "reftypes": [
+          "PARAM",
+          "DATA"
+        ],
+        "calling": [
+          "verificar_cupon"
+        ],
+        "address": "001020f8",
+        "sym_type": "Label",
+        "sym_source": "DEFAULT",
+        "external": false
+      },
+      {
+        "name": "s_Pedido_rechazado:_el_archivo_no_c_001021c8",
+        "fullname": "s_Pedido_rechazado:_el_archivo_no_c_001021c8",
+        "parent": null,
+        "refcount": 2,
+        "reftypes": [
+          "PARAM",
+          "DATA"
+        ],
+        "calling": [
+          "cargar_pedido"
+        ],
+        "address": "001021c8",
+        "sym_type": "Label",
+        "sym_source": "DEFAULT",
+        "external": false
+      },
+      {
+        "name": "s_Resumen_verificado_del_pedido_(v_00102330",
+        "fullname": "s_Resumen_verificado_del_pedido_(v_00102330",
+        "parent": null,
+        "refcount": 2,
+        "reftypes": [
+          "PARAM",
+          "DATA"
+        ],
+        "calling": [
+          "main"
+        ],
+        "address": "00102330",
+        "sym_type": "Label",
+        "sym_source": "DEFAULT",
+        "external": false
+      },
+      {
+        "name": "s_VIP20_001020a0",
+        "fullname": "s_VIP20_001020a0",
+        "parent": null,
+        "refcount": 2,
+        "reftypes": [
+          "PARAM",
+          "DATA"
+        ],
+        "calling": [
+          "verificar_cupon"
+        ],
+        "address": "001020a0",
+        "sym_type": "Label",
+        "sym_source": "DEFAULT",
+        "external": false
+      },
+      {
+        "name": "s_Error_de_verificacion:_el_cupon_V_001020a8",
+        "fullname": "s_Error_de_verificacion:_el_cupon_V_001020a8",
+        "parent": null,
+        "refcount": 2,
+        "reftypes": [
+          "PARAM",
+          "DATA"
+        ],
+        "calling": [
+          "verificar_cupon"
+        ],
+        "address": "001020a8",
+        "sym_type": "Label",
+        "sym_source": "DEFAULT",
+        "external": false
+      },
+      {
+        "name": "s_Pedido_rechazado_(linea_%zu_'%s'_00102050",
+        "fullname": "s_Pedido_rechazado_(linea_%zu_'%s'_00102050",
+        "parent": null,
+        "refcount": 1,
+        "reftypes": [
+          "DATA"
+        ],
+        "calling": [
+          "validar_linea_pedido"
+        ],
+        "address": "00102050",
+        "sym_type": "Label",
+        "sym_source": "DEFAULT",
+        "external": false
+      },
+      {
+        "name": "s_Sello-Verificacion:_0x%04X_00102298",
+        "fullname": "s_Sello-Verificacion:_0x%04X_00102298",
+        "parent": null,
+        "refcount": 4,
+        "reftypes": [
+          "PARAM",
+          "DATA"
+        ],
+        "calling": [
+          "escribir_recibo",
+          "main"
+        ],
+        "address": "00102298",
+        "sym_type": "Label",
+        "sym_source": "DEFAULT",
+        "external": false
+      }
+    ],
+    "deleted": [
+      {
+        "name": "s_RECIBO_TIENDA_v1_00102146",
+        "fullname": "s_RECIBO_TIENDA_v1_00102146",
+        "parent": null,
+        "refcount": 2,
+        "reftypes": [
+          "PARAM",
+          "DATA"
+        ],
+        "calling": [
+          "escribir_recibo"
+        ],
+        "address": "00102146",
+        "sym_type": "Label",
+        "sym_source": "DEFAULT",
+        "external": false
+      },
+      {
+        "name": "s_===_TIENDA_PATCHLENS_v1.0_(MODO_L_00102008",
+        "fullname": "s_===_TIENDA_PATCHLENS_v1.0_(MODO_L_00102008",
+        "parent": null,
+        "refcount": 2,
+        "reftypes": [
+          "PARAM",
+          "DATA"
+        ],
+        "calling": [
+          "imprimir_cabecera_legacy"
+        ],
+        "address": "00102008",
+        "sym_type": "Label",
+        "sym_source": "DEFAULT",
+        "external": false
+      },
+      {
+        "name": "s_Aviso:_cupon_'%s'_ignorado_(desc_00102048",
+        "fullname": "s_Aviso:_cupon_'%s'_ignorado_(desc_00102048",
+        "parent": null,
+        "refcount": 2,
+        "reftypes": [
+          "PARAM",
+          "DATA"
+        ],
+        "calling": [
+          "verificar_cupon"
+        ],
+        "address": "00102048",
+        "sym_type": "Label",
+        "sym_source": "DEFAULT",
+        "external": false
+      },
+      {
+        "name": "s_STAFF50_00102040",
+        "fullname": "s_STAFF50_00102040",
+        "parent": null,
+        "refcount": 2,
+        "reftypes": [
+          "PARAM",
+          "DATA"
+        ],
+        "calling": [
+          "verificar_cupon"
+        ],
+        "address": "00102040",
+        "sym_type": "Label",
+        "sym_source": "DEFAULT",
+        "external": false
+      }
+    ]
+  },
+  "functions": {
+    "added": [
+      {
+        "name": "validar_linea_pedido",
+        "fullname": "validar_linea_pedido",
+        "parent": "Global",
+        "refcount": 4,
+        "length": 195,
+        "called": [
+          "<EXTERNAL>::fprintf"
+        ],
+        "calling": [
+          "cargar_pedido"
+        ],
+        "paramcount": 2,
+        "address": "00101289",
+        "sig": "int __stdcall validar_linea_pedido(size_t num_linea, LineaPedido * item)",
+        "code": "\nint validar_linea_pedido(size_t num_linea,LineaPedido *item)\n\n{\n  int iVar1;\n  LineaPedido *item_local;\n  size_t num_linea_local;\n  \n  if ((item->unidades < 1) || (100 < item->unidades)) {\n    fprintf(stderr,\"Pedido rechazado (linea %zu \\'%s\\'): unidades fuera de rango (%d)\\n\",num_linea,\n            item,(ulong)(uint)item->unidades);\n    iVar1 = 0;\n  }\n  else if ((item->precio_unitario < 0.0) || (10000.0 < item->precio_unitario)) {\n    fprintf(stderr,\"Pedido rechazado (linea %zu \\'%s\\'): precio unitario invalido (%.2f)\\n\",\n            item->precio_unitario,num_linea,item);\n    iVar1 = 0;\n  }\n  else {\n    iVar1 = 1;\n  }\n  return iVar1;\n}\n\n",
+        "instructions": 4376152513915821106,
+        "mnemonics": 1515566035794898214,
+        "blocks": 6741655366508746406,
+        "sym_type": "Function",
+        "sym_source": "IMPORTED",
+        "external": false
+      },
+      {
+        "name": "calcular_sello_recibo",
+        "fullname": "calcular_sello_recibo",
+        "parent": "Global",
+        "refcount": 4,
+        "length": 87,
+        "called": [
+          "<EXTERNAL>::llround"
+        ],
+        "calling": [
+          "main"
+        ],
+        "paramcount": 2,
+        "address": "0010154b",
+        "sig": "uint16_t __stdcall calcular_sello_recibo(double total, size_t cantidad)",
+        "code": "\nuint16_t calcular_sello_recibo(double total,size_t cantidad)\n\n{\n  longlong lVar1;\n  size_t cantidad_local;\n  double total_local;\n  uint32_t centimos;\n  uint32_t mezcla;\n  \n  lVar1 = llround(total * 100.0);\n  return (short)lVar1 * 0x1021 ^ (ushort)((int)cantidad << 8) ^ 0x5a3c;\n}\n\n",
+        "instructions": -8723492748031462382,
+        "mnemonics": 7848001557285507856,
+        "blocks": 862666432300891304,
+        "sym_type": "Function",
+        "sym_source": "IMPORTED",
+        "external": false
+      }
+    ],
+    "deleted": [
+      {
+        "name": "imprimir_cabecera_legacy",
+        "fullname": "imprimir_cabecera_legacy",
+        "parent": "Global",
+        "refcount": 4,
+        "length": 26,
+        "called": [
+          "<EXTERNAL>::puts"
+        ],
+        "calling": [
+          "main"
+        ],
+        "paramcount": 0,
+        "address": "00101289",
+        "sig": "void imprimir_cabecera_legacy(void)",
+        "code": "\n/* WARNING: Unknown calling convention -- yet parameter storage is locked */\n\nvoid imprimir_cabecera_legacy(void)\n\n{\n  puts(\"=== TIENDA PATCHLENS v1.0 (MODO LEGACY) ===\");\n  return;\n}\n\n",
+        "instructions": -8252917430255865789,
+        "mnemonics": 8837146901972717291,
+        "blocks": -7117509850751538679,
+        "sym_type": "Function",
+        "sym_source": "IMPORTED",
+        "external": false
+      },
+      {
+        "name": "escribir_recibo",
+        "fullname": "escribir_recibo",
+        "parent": "Global",
+        "refcount": 4,
+        "length": 343,
+        "called": [
+          "<EXTERNAL>::fclose",
+          "<EXTERNAL>::fopen",
+          "<EXTERNAL>::fprintf",
+          "<EXTERNAL>::fwrite"
+        ],
+        "calling": [
+          "main"
+        ],
+        "paramcount": 6,
+        "address": "001016d0",
+        "sig": "int __stdcall escribir_recibo(char * ruta, size_t cantidad, double subtotal, double descuento, double envio, double total)",
+        "code": "\nint escribir_recibo(char *ruta,size_t cantidad,double subtotal,double descuento,double envio,\n                   double total)\n\n{\n  FILE *__s;\n  double total_local;\n  double envio_local;\n  double descuento_local;\n  double subtotal_local;\n  size_t cantidad_local;\n  char *ruta_local;\n  FILE *fp;\n  \n  __s = fopen(ruta,\"w\");\n  if (__s != (FILE *)0x0) {\n    fwrite(\"RECIBO TIENDA v1\\n\",1,0x11,__s);\n    fprintf(__s,\"Lineas: %zu\\n\",cantidad);\n    fprintf(__s,\"Subtotal: %.2f EUR\\n\",subtotal);\n    fprintf(__s,\"Descuento: %.2f EUR\\n\",descuento);\n    fprintf(__s,\"Envio: %.2f EUR\\n\",envio);\n    fprintf(__s,\"Total: %.2f EUR\\n\",total);\n    fclose(__s);\n  }\n  else {\n    fprintf(stderr,\"Error: no se pudo escribir el recibo en \\'%s\\'\\n\",ruta);\n  }\n  return (int)(__s != (FILE *)0x0);\n}\n\n",
+        "instructions": -6579745836661450205,
+        "mnemonics": 3133122796679010143,
+        "blocks": -1182773898173129364,
+        "sym_type": "Function",
+        "sym_source": "IMPORTED",
+        "external": false
+      }
+    ],
+    "modified": [
+      {
+        "old": {
+          "name": "cargar_pedido",
+          "fullname": "cargar_pedido",
+          "parent": "Global",
+          "refcount": 4,
+          "length": 658,
+          "called": [
+            "<EXTERNAL>::__isoc99_sscanf",
+            "<EXTERNAL>::__stack_chk_fail",
+            "<EXTERNAL>::fclose",
+            "<EXTERNAL>::fgets",
+            "<EXTERNAL>::fopen",
+            "<EXTERNAL>::fprintf"
+          ],
+          "calling": [
+            "main"
+          ],
+          "paramcount": 3,
+          "address": "0010143e",
+          "sig": "int __stdcall cargar_pedido(char * ruta, LineaPedido * lineas, size_t * cantidad_out)",
+          "code": "\nint cargar_pedido(char *ruta,LineaPedido *lineas,size_t *cantidad_out)\n\n{\n  long lVar1;\n  int iVar2;\n  FILE *__stream;\n  LineaPedido *pLVar3;\n  char *pcVar4;\n  long in_FS_OFFSET;\n  size_t *cantidad_out_local;\n  LineaPedido *lineas_local;\n  char *ruta_local;\n  size_t n;\n  FILE *fp;\n  LineaPedido item;\n  char buffer [256];\n  \n  lVar1 = *(long *)(in_FS_OFFSET + 0x28);\n  __stream = fopen(ruta,\"r\");\n  if (__stream == (FILE *)0x0) {\n    fprintf(stderr,\"Error: no se pudo abrir el archivo de pedido \\'%s\\'\\n\",ruta);\n    iVar2 = 0;\n  }\n  else {\n    n = 0;\n    while( true ) {\n      pcVar4 = fgets(buffer,0x100,__stream);\n      if (pcVar4 == (char *)0x0) break;\n      if (((buffer[0] != '\\n') && (buffer[0] != '\\r')) && (buffer[0] != '#')) {\n        if (0x3f < n) {\n          fprintf(stderr,\"Error: maximo de lineas superado (%d)\\n\",0x40);\n          fclose(__stream);\n          iVar2 = 0;\n          goto LAB_001016b6;\n        }\n        iVar2 = __isoc99_sscanf(buffer,\"%63s %d %lf\",&item,&item.unidades,&item.precio_unitario);\n        if (iVar2 != 3) {\n          fprintf(stderr,\"Error de formato en linea %zu\\n\",n + 1);\n          fclose(__stream);\n          iVar2 = 0;\n          goto LAB_001016b6;\n        }\n        pLVar3 = lineas + n;\n        *(undefined8 *)pLVar3->nombre = item.nombre._0_8_;\n        *(undefined8 *)(pLVar3->nombre + 8) = item.nombre._8_8_;\n        *(undefined8 *)(pLVar3->nombre + 0x10) = item.nombre._16_8_;\n        *(undefined8 *)(pLVar3->nombre + 0x18) = item.nombre._24_8_;\n        *(undefined8 *)(pLVar3->nombre + 0x20) = item.nombre._32_8_;\n        *(undefined8 *)(pLVar3->nombre + 0x28) = item.nombre._40_8_;\n        *(undefined8 *)(pLVar3->nombre + 0x30) = item.nombre._48_8_;\n        *(undefined8 *)(pLVar3->nombre + 0x38) = item.nombre._56_8_;\n        pLVar3->unidades = item.unidades;\n        *(undefined4 *)&pLVar3->field_0x44 = item._68_4_;\n        pLVar3->precio_unitario = item.precio_unitario;\n        n = n + 1;\n      }\n    }\n    fclose(__stream);\n    *cantidad_out = n;\n    iVar2 = 1;\n  }\nLAB_001016b6:\n  if (lVar1 != *(long *)(in_FS_OFFSET + 0x28)) {\n                    /* WARNING: Subroutine does not return */\n    __stack_chk_fail();\n  }\n  return iVar2;\n}\n\n",
+          "instructions": -1668020922986159286,
+          "mnemonics": 7222594751619345432,
+          "blocks": -3778277590194584070,
+          "sym_type": "Function",
+          "sym_source": "IMPORTED",
+          "external": false
+        },
+        "new": {
+          "name": "cargar_pedido",
+          "fullname": "cargar_pedido",
+          "parent": "Global",
+          "refcount": 4,
+          "length": 779,
+          "called": [
+            "<EXTERNAL>::__isoc99_sscanf",
+            "<EXTERNAL>::__stack_chk_fail",
+            "<EXTERNAL>::fclose",
+            "<EXTERNAL>::fgets",
+            "<EXTERNAL>::fopen",
+            "<EXTERNAL>::fprintf",
+            "<EXTERNAL>::fwrite",
+            "validar_linea_pedido"
+          ],
+          "calling": [
+            "main"
+          ],
+          "paramcount": 3,
+          "address": "001015a2",
+          "sig": "int __stdcall cargar_pedido(char * ruta, LineaPedido * lineas, size_t * cantidad_out)",
+          "code": "\nint cargar_pedido(char *ruta,LineaPedido *lineas,size_t *cantidad_out)\n\n{\n  long lVar1;\n  int iVar2;\n  FILE *__stream;\n  LineaPedido *pLVar3;\n  char *pcVar4;\n  long in_FS_OFFSET;\n  size_t *cantidad_out_local;\n  LineaPedido *lineas_local;\n  char *ruta_local;\n  size_t n;\n  size_t linea_actual;\n  FILE *fp;\n  LineaPedido item;\n  char buffer [256];\n  \n  lVar1 = *(long *)(in_FS_OFFSET + 0x28);\n  __stream = fopen(ruta,\"r\");\n  if (__stream == (FILE *)0x0) {\n    fprintf(stderr,\"Error: no se pudo abrir el archivo de pedido \\'%s\\'\\n\",ruta);\n    iVar2 = -1;\n  }\n  else {\n    n = 0;\n    linea_actual = 0;\n    while( true ) {\n      pcVar4 = fgets(buffer,0x100,__stream);\n      if (pcVar4 == (char *)0x0) break;\n      linea_actual = linea_actual + 1;\n      if (((buffer[0] != '\\n') && (buffer[0] != '\\r')) && (buffer[0] != '#')) {\n        if (0x3f < n) {\n          fprintf(stderr,\"Error: maximo de lineas superado (%d)\\n\",0x40);\n          fclose(__stream);\n          iVar2 = -1;\n          goto LAB_00101893;\n        }\n        iVar2 = __isoc99_sscanf(buffer,\"%63s %d %lf\",&item,&item.unidades,&item.precio_unitario);\n        if (iVar2 != 3) {\n          fprintf(stderr,\"Error de formato en linea %zu\\n\",linea_actual);\n          fclose(__stream);\n          iVar2 = -1;\n          goto LAB_00101893;\n        }\n        iVar2 = validar_linea_pedido(linea_actual,&item);\n        if (iVar2 == 0) {\n          fclose(__stream);\n          iVar2 = -2;\n          goto LAB_00101893;\n        }\n        pLVar3 = lineas + n;\n        *(undefined8 *)pLVar3->nombre = item.nombre._0_8_;\n        *(undefined8 *)(pLVar3->nombre + 8) = item.nombre._8_8_;\n        *(undefined8 *)(pLVar3->nombre + 0x10) = item.nombre._16_8_;\n        *(undefined8 *)(pLVar3->nombre + 0x18) = item.nombre._24_8_;\n        *(undefined8 *)(pLVar3->nombre + 0x20) = item.nombre._32_8_;\n        *(undefined8 *)(pLVar3->nombre + 0x28) = item.nombre._40_8_;\n        *(undefined8 *)(pLVar3->nombre + 0x30) = item.nombre._48_8_;\n        *(undefined8 *)(pLVar3->nombre + 0x38) = item.nombre._56_8_;\n        pLVar3->unidades = item.unidades;\n        *(undefined4 *)&pLVar3->field_0x44 = item._68_4_;\n        pLVar3->precio_unitario = item.precio_unitario;\n        n = n + 1;\n      }\n    }\n    fclose(__stream);\n    if (n == 0) {\n      fwrite(\"Pedido rechazado: el archivo no contiene articulos\\n\",1,0x33,stderr);\n      iVar2 = -2;\n    }\n    else {\n      *cantidad_out = n;\n      iVar2 = 1;\n    }\n  }\nLAB_00101893:\n  if (lVar1 != *(long *)(in_FS_OFFSET + 0x28)) {\n                    /* WARNING: Subroutine does not return */\n    __stack_chk_fail();\n  }\n  return iVar2;\n}\n\n",
+          "instructions": -8700307685384892926,
+          "mnemonics": -5640472442669721725,
+          "blocks": -7579083750658526356,
+          "sym_type": "Function",
+          "sym_source": "IMPORTED",
+          "external": false
+        },
+        "diff": "--- cargar_pedido\n+++ cargar_pedido\n@@ -1,70 +1,85 @@\n \n int cargar_pedido(char *ruta,LineaPedido *lineas,size_t *cantidad_out)\n \n {\n   long lVar1;\n   int iVar2;\n   FILE *__stream;\n   LineaPedido *pLVar3;\n   char *pcVar4;\n   long in_FS_OFFSET;\n   size_t *cantidad_out_local;\n   LineaPedido *lineas_local;\n   char *ruta_local;\n   size_t n;\n+  size_t linea_actual;\n   FILE *fp;\n   LineaPedido item;\n   char buffer [256];\n   \n   lVar1 = *(long *)(in_FS_OFFSET + 0x28);\n   __stream = fopen(ruta,\"r\");\n   if (__stream == (FILE *)0x0) {\n     fprintf(stderr,\"Error: no se pudo abrir el archivo de pedido \\'%s\\'\\n\",ruta);\n-    iVar2 = 0;\n+    iVar2 = -1;\n   }\n   else {\n     n = 0;\n+    linea_actual = 0;\n     while( true ) {\n       pcVar4 = fgets(buffer,0x100,__stream);\n       if (pcVar4 == (char *)0x0) break;\n+      linea_actual = linea_actual + 1;\n       if (((buffer[0] != '\\n') && (buffer[0] != '\\r')) && (buffer[0] != '#')) {\n         if (0x3f < n) {\n           fprintf(stderr,\"Error: maximo de lineas superado (%d)\\n\",0x40);\n           fclose(__stream);\n-          iVar2 = 0;\n+          iVar2 = -1;\n           goto LAB_0;\n         }\n         iVar2 = __isoc99_sscanf(buffer,\"%63s %d %lf\",&item,&item.unidades,&item.precio_unitario);\n         if (iVar2 != 3) {\n-          fprintf(stderr,\"Error de formato en linea %zu\\n\",n + 1);\n+          fprintf(stderr,\"Error de formato en linea %zu\\n\",linea_actual);\n           fclose(__stream);\n-          iVar2 = 0;\n+          iVar2 = -1;\n+          goto LAB_0;\n+        }\n+        iVar2 = validar_linea_pedido(linea_actual,&item);\n+        if (iVar2 == 0) {\n+          fclose(__stream);\n+          iVar2 = -2;\n           goto LAB_0;\n         }\n         pLVar3 = lineas + n;\n         *(undefined8 *)pLVar3->nombre = item.nombre._0_8_;\n         *(undefined8 *)(pLVar3->nombre + 8) = item.nombre._8_8_;\n         *(undefined8 *)(pLVar3->nombre + 0x10) = item.nombre._16_8_;\n         *(undefined8 *)(pLVar3->nombre + 0x18) = item.nombre._24_8_;\n         *(undefined8 *)(pLVar3->nombre + 0x20) = item.nombre._32_8_;\n         *(undefined8 *)(pLVar3->nombre + 0x28) = item.nombre._40_8_;\n         *(undefined8 *)(pLVar3->nombre + 0x30) = item.nombre._48_8_;\n         *(undefined8 *)(pLVar3->nombre + 0x38) = item.nombre._56_8_;\n         pLVar3->unidades = item.unidades;\n         *(undefined4 *)&pLVar3->field_0x44 = item._68_4_;\n         pLVar3->precio_unitario = item.precio_unitario;\n         n = n + 1;\n       }\n     }\n     fclose(__stream);\n-    *cantidad_out = n;\n-    iVar2 = 1;\n+    if (n == 0) {\n+      fwrite(\"Pedido rechazado: el archivo no contiene articulos\\n\",1,0x33,stderr);\n+      iVar2 = -2;\n+    }\n+    else {\n+      *cantidad_out = n;\n+      iVar2 = 1;\n+    }\n   }\n LAB_0:\n   if (lVar1 != *(long *)(in_FS_OFFSET + 0x28)) {\n                     /* WARNING: Subroutine does not return */\n     __stack_chk_fail();\n   }\n   return iVar2;\n }\n \n",
+        "diff_type": [
+          "code",
+          "length",
+          "address",
+          "called"
+        ],
+        "ratio": 0.82,
+        "i_ratio": 0.6,
+        "m_ratio": 0.92,
+        "b_ratio": 0.91,
+        "match_types": [
+          "FullName:Param"
+        ]
+      },
+      {
+        "old": {
+          "name": "escribir_recibo",
+          "fullname": "escribir_recibo",
+          "parent": "Global",
+          "refcount": 4,
+          "length": 343,
+          "called": [
+            "<EXTERNAL>::fclose",
+            "<EXTERNAL>::fopen",
+            "<EXTERNAL>::fprintf",
+            "<EXTERNAL>::fwrite"
+          ],
+          "calling": [
+            "main"
+          ],
+          "paramcount": 6,
+          "address": "001016d0",
+          "sig": "int __stdcall escribir_recibo(char * ruta, size_t cantidad, double subtotal, double descuento, double envio, double total)",
+          "code": "\nint escribir_recibo(char *ruta,size_t cantidad,double subtotal,double descuento,double envio,\n                   double total)\n\n{\n  FILE *__s;\n  double total_local;\n  double envio_local;\n  double descuento_local;\n  double subtotal_local;\n  size_t cantidad_local;\n  char *ruta_local;\n  FILE *fp;\n  \n  __s = fopen(ruta,\"w\");\n  if (__s != (FILE *)0x0) {\n    fwrite(\"RECIBO TIENDA v1\\n\",1,0x11,__s);\n    fprintf(__s,\"Lineas: %zu\\n\",cantidad);\n    fprintf(__s,\"Subtotal: %.2f EUR\\n\",subtotal);\n    fprintf(__s,\"Descuento: %.2f EUR\\n\",descuento);\n    fprintf(__s,\"Envio: %.2f EUR\\n\",envio);\n    fprintf(__s,\"Total: %.2f EUR\\n\",total);\n    fclose(__s);\n  }\n  else {\n    fprintf(stderr,\"Error: no se pudo escribir el recibo en \\'%s\\'\\n\",ruta);\n  }\n  return (int)(__s != (FILE *)0x0);\n}\n\n",
+          "instructions": -6579745836661450205,
+          "mnemonics": 3133122796679010143,
+          "blocks": -1182773898173129364,
+          "sym_type": "Function",
+          "sym_source": "IMPORTED",
+          "external": false
+        },
+        "new": {
+          "name": "escribir_recibo",
+          "fullname": "escribir_recibo",
+          "parent": "Global",
+          "refcount": 4,
+          "length": 380,
+          "called": [
+            "<EXTERNAL>::fclose",
+            "<EXTERNAL>::fopen",
+            "<EXTERNAL>::fprintf",
+            "<EXTERNAL>::fwrite"
+          ],
+          "calling": [
+            "main"
+          ],
+          "paramcount": 7,
+          "address": "001018ad",
+          "sig": "int __stdcall escribir_recibo(char * ruta, size_t cantidad, double subtotal, double descuento, double envio, double total, uint16_t sello)",
+          "code": "\nint escribir_recibo(char *ruta,size_t cantidad,double subtotal,double descuento,double envio,\n                   double total,uint16_t sello)\n\n{\n  FILE *__s;\n  uint16_t sello_local;\n  double total_local;\n  double envio_local;\n  double descuento_local;\n  double subtotal_local;\n  size_t cantidad_local;\n  char *ruta_local;\n  FILE *fp;\n  \n  __s = fopen(ruta,\"w\");\n  if (__s != (FILE *)0x0) {\n    fwrite(\"RECIBO TIENDA v2\\n\",1,0x11,__s);\n    fprintf(__s,\"Lineas: %zu\\n\",cantidad);\n    fprintf(__s,\"Subtotal: %.2f EUR\\n\",subtotal);\n    fprintf(__s,\"Descuento: %.2f EUR\\n\",descuento);\n    fprintf(__s,\"Envio: %.2f EUR\\n\",envio);\n    fprintf(__s,\"Total: %.2f EUR\\n\",total);\n    fprintf(__s,\"Sello-Verificacion: 0x%04X\\n\",(ulong)sello);\n    fclose(__s);\n  }\n  else {\n    fprintf(stderr,\"Error: no se pudo escribir el recibo en \\'%s\\'\\n\",ruta);\n  }\n  return (int)(__s != (FILE *)0x0);\n}\n\n",
+          "instructions": -3774176319894855733,
+          "mnemonics": -6391422217987526582,
+          "blocks": 7477320644881044579,
+          "sym_type": "Function",
+          "sym_source": "IMPORTED",
+          "external": false
+        },
+        "diff": "--- escribir_recibo\n+++ escribir_recibo\n@@ -1,30 +1,32 @@\n \n int escribir_recibo(char *ruta,size_t cantidad,double subtotal,double descuento,double envio,\n-                   double total)\n+                   double total,uint16_t sello)\n \n {\n   FILE *__s;\n+  uint16_t sello_local;\n   double total_local;\n   double envio_local;\n   double descuento_local;\n   double subtotal_local;\n   size_t cantidad_local;\n   char *ruta_local;\n   FILE *fp;\n   \n   __s = fopen(ruta,\"w\");\n   if (__s != (FILE *)0x0) {\n-    fwrite(\"RECIBO TIENDA v1\\n\",1,0x11,__s);\n+    fwrite(\"RECIBO TIENDA v2\\n\",1,0x11,__s);\n     fprintf(__s,\"Lineas: %zu\\n\",cantidad);\n     fprintf(__s,\"Subtotal: %.2f EUR\\n\",subtotal);\n     fprintf(__s,\"Descuento: %.2f EUR\\n\",descuento);\n     fprintf(__s,\"Envio: %.2f EUR\\n\",envio);\n     fprintf(__s,\"Total: %.2f EUR\\n\",total);\n+    fprintf(__s,\"Sello-Verificacion: 0x%04X\\n\",(ulong)sello);\n     fclose(__s);\n   }\n   else {\n     fprintf(stderr,\"Error: no se pudo escribir el recibo en \\'%s\\'\\n\",ruta);\n   }\n   return (int)(__s != (FILE *)0x0);\n }\n \n",
+        "diff_type": [
+          "code",
+          "length",
+          "sig",
+          "address"
+        ],
+        "ratio": 0.93,
+        "i_ratio": 0.72,
+        "m_ratio": 0.95,
+        "b_ratio": 0.95,
+        "match_types": [
+          "Fullname"
+        ]
+      },
+      {
+        "old": {
+          "name": "main",
+          "fullname": "main",
+          "parent": "Global",
+          "refcount": 4,
+          "length": 988,
+          "called": [
+            "<EXTERNAL>::__stack_chk_fail",
+            "<EXTERNAL>::fprintf",
+            "<EXTERNAL>::printf",
+            "<EXTERNAL>::strcmp",
+            "calcular_envio",
+            "calcular_subtotal",
+            "cargar_pedido",
+            "escribir_recibo",
+            "imprimir_cabecera_legacy",
+            "verificar_cupon"
+          ],
+          "calling": [],
+          "paramcount": 2,
+          "address": "00101827",
+          "sig": "int __stdcall main(int argc, char * * argv)",
+          "code": "\nint main(int argc,char **argv)\n\n{\n  long lVar1;\n  int iVar2;\n  long in_FS_OFFSET;\n  char **argv_local;\n  int argc_local;\n  int i;\n  size_t cantidad;\n  double descuento;\n  char *cupon;\n  char *ruta_recibo;\n  char *ruta_pedido;\n  double subtotal;\n  double envio;\n  double total;\n  LineaPedido lineas [64];\n  \n  lVar1 = *(long *)(in_FS_OFFSET + 0x28);\n  if (argc < 2) {\n    fprintf(stderr,\"Uso: %s <pedido.txt> [--cupon CODIGO] [--recibo salida.txt]\\n\",*argv);\n    iVar2 = 1;\n  }\n  else {\n    ruta_pedido = argv[1];\n    cupon = (char *)0x0;\n    ruta_recibo = (char *)0x0;\n    for (i = 2; i < argc; i = i + 2) {\n      iVar2 = strcmp(argv[i],\"--cupon\");\n      if ((iVar2 == 0) && (i + 1 < argc)) {\n        cupon = argv[i + 1];\n      }\n      else {\n        iVar2 = strcmp(argv[i],\"--recibo\");\n        if ((iVar2 != 0) || (argc <= i + 1)) {\n          fprintf(stderr,\"Error: argumento no reconocido \\'%s\\'\\n\",argv[i]);\n          iVar2 = 1;\n          goto LAB_00101bed;\n        }\n        ruta_recibo = argv[i + 1];\n      }\n    }\n    imprimir_cabecera_legacy();\n    cantidad = 0;\n    iVar2 = cargar_pedido(ruta_pedido,lineas,&cantidad);\n    if (iVar2 == 0) {\n      iVar2 = 1;\n    }\n    else {\n      subtotal = calcular_subtotal(lineas,cantidad);\n      descuento = 0.0;\n      verificar_cupon(cupon,subtotal,&descuento);\n      envio = calcular_envio(subtotal);\n      total = (subtotal - descuento) + envio;\n      printf(\"Lineas procesadas: %zu\\n\",cantidad);\n      printf(\"Subtotal: %.2f EUR\\n\",subtotal);\n      printf(\"Descuento: %.2f EUR\\n\",descuento);\n      printf(\"Envio: %.2f EUR\\n\",envio);\n      printf(\"Total: %.2f EUR\\n\",total);\n      if (ruta_recibo != (char *)0x0) {\n        iVar2 = escribir_recibo(ruta_recibo,cantidad,subtotal,descuento,envio,total);\n        if (iVar2 == 0) {\n          iVar2 = 1;\n          goto LAB_00101bed;\n        }\n      }\n      iVar2 = 0;\n    }\n  }\nLAB_00101bed:\n  if (lVar1 != *(long *)(in_FS_OFFSET + 0x28)) {\n                    /* WARNING: Subroutine does not return */\n    __stack_chk_fail();\n  }\n  return iVar2;\n}\n\n",
+          "instructions": 4268271573436585720,
+          "mnemonics": -5018448775396745112,
+          "blocks": -2233813080031314331,
+          "sym_type": "Function",
+          "sym_source": "IMPORTED",
+          "external": false
+        },
+        "new": {
+          "name": "main",
+          "fullname": "main",
+          "parent": "Global",
+          "refcount": 4,
+          "length": 1112,
+          "called": [
+            "<EXTERNAL>::__stack_chk_fail",
+            "<EXTERNAL>::fprintf",
+            "<EXTERNAL>::printf",
+            "<EXTERNAL>::puts",
+            "<EXTERNAL>::strcmp",
+            "calcular_envio",
+            "calcular_sello_recibo",
+            "calcular_subtotal",
+            "cargar_pedido",
+            "escribir_recibo",
+            "verificar_cupon"
+          ],
+          "calling": [],
+          "paramcount": 2,
+          "address": "00101a29",
+          "sig": "int __stdcall main(int argc, char * * argv)",
+          "code": "\nint main(int argc,char **argv)\n\n{\n  long lVar1;\n  uint16_t sello_00;\n  int iVar2;\n  long in_FS_OFFSET;\n  char **argv_local;\n  int argc_local;\n  uint16_t sello;\n  int i;\n  int estado_carga;\n  size_t cantidad;\n  double descuento;\n  char *cupon;\n  char *ruta_recibo;\n  char *ruta_pedido;\n  double subtotal;\n  double envio;\n  double total;\n  LineaPedido lineas [64];\n  \n  lVar1 = *(long *)(in_FS_OFFSET + 0x28);\n  if (argc < 2) {\n    fprintf(stderr,\"Uso: %s <pedido.txt> [--cupon CODIGO] [--recibo salida.txt]\\n\",*argv);\n    iVar2 = 1;\n  }\n  else {\n    ruta_pedido = argv[1];\n    cupon = (char *)0x0;\n    ruta_recibo = (char *)0x0;\n    for (i = 2; i < argc; i = i + 2) {\n      iVar2 = strcmp(argv[i],\"--cupon\");\n      if ((iVar2 == 0) && (i + 1 < argc)) {\n        cupon = argv[i + 1];\n      }\n      else {\n        iVar2 = strcmp(argv[i],\"--recibo\");\n        if ((iVar2 != 0) || (argc <= i + 1)) {\n          fprintf(stderr,\"Error: argumento no reconocido \\'%s\\'\\n\",argv[i]);\n          iVar2 = 1;\n          goto LAB_00101e6b;\n        }\n        ruta_recibo = argv[i + 1];\n      }\n    }\n    cantidad = 0;\n    iVar2 = cargar_pedido(ruta_pedido,lineas,&cantidad);\n    if (iVar2 == -1) {\n      iVar2 = 1;\n    }\n    else if (iVar2 == -2) {\n      iVar2 = 2;\n    }\n    else {\n      subtotal = calcular_subtotal(lineas,cantidad);\n      descuento = 0.0;\n      iVar2 = verificar_cupon(cupon,subtotal,&descuento);\n      if (iVar2 == 0) {\n        iVar2 = 2;\n      }\n      else {\n        envio = calcular_envio(subtotal);\n        total = (subtotal - descuento) + envio;\n        sello_00 = calcular_sello_recibo(total,cantidad);\n        puts(\"Resumen verificado del pedido (v2)\");\n        printf(\"Lineas procesadas: %zu\\n\",cantidad);\n        printf(\"Subtotal: %.2f EUR\\n\",subtotal);\n        printf(\"Descuento: %.2f EUR\\n\",descuento);\n        printf(\"Envio: %.2f EUR\\n\",envio);\n        printf(\"Total: %.2f EUR\\n\",total);\n        printf(\"Sello-Verificacion: 0x%04X\\n\",(ulong)sello_00);\n        if (ruta_recibo != (char *)0x0) {\n          iVar2 = escribir_recibo(ruta_recibo,cantidad,subtotal,descuento,envio,total,sello_00);\n          if (iVar2 == 0) {\n            iVar2 = 1;\n            goto LAB_00101e6b;\n          }\n        }\n        iVar2 = 0;\n      }\n    }\n  }\nLAB_00101e6b:\n  if (lVar1 != *(long *)(in_FS_OFFSET + 0x28)) {\n                    /* WARNING: Subroutine does not return */\n    __stack_chk_fail();\n  }\n  return iVar2;\n}\n\n",
+          "instructions": 1707904469686921134,
+          "mnemonics": -6459996638324951301,
+          "blocks": 643146868209886200,
+          "sym_type": "Function",
+          "sym_source": "IMPORTED",
+          "external": false
+        },
+        "diff": "--- main\n+++ main\n@@ -1,79 +1,92 @@\n \n int main(int argc,char **argv)\n \n {\n   long lVar1;\n+  uint16_t sello_00;\n   int iVar2;\n   long in_FS_OFFSET;\n   char **argv_local;\n   int argc_local;\n+  uint16_t sello;\n   int i;\n+  int estado_carga;\n   size_t cantidad;\n   double descuento;\n   char *cupon;\n   char *ruta_recibo;\n   char *ruta_pedido;\n   double subtotal;\n   double envio;\n   double total;\n   LineaPedido lineas [64];\n   \n   lVar1 = *(long *)(in_FS_OFFSET + 0x28);\n   if (argc < 2) {\n     fprintf(stderr,\"Uso: %s <pedido.txt> [--cupon CODIGO] [--recibo salida.txt]\\n\",*argv);\n     iVar2 = 1;\n   }\n   else {\n     ruta_pedido = argv[1];\n     cupon = (char *)0x0;\n     ruta_recibo = (char *)0x0;\n     for (i = 2; i < argc; i = i + 2) {\n       iVar2 = strcmp(argv[i],\"--cupon\");\n       if ((iVar2 == 0) && (i + 1 < argc)) {\n         cupon = argv[i + 1];\n       }\n       else {\n         iVar2 = strcmp(argv[i],\"--recibo\");\n         if ((iVar2 != 0) || (argc <= i + 1)) {\n           fprintf(stderr,\"Error: argumento no reconocido \\'%s\\'\\n\",argv[i]);\n           iVar2 = 1;\n           goto LAB_0;\n         }\n         ruta_recibo = argv[i + 1];\n       }\n     }\n-    imprimir_cabecera_legacy();\n     cantidad = 0;\n     iVar2 = cargar_pedido(ruta_pedido,lineas,&cantidad);\n-    if (iVar2 == 0) {\n+    if (iVar2 == -1) {\n       iVar2 = 1;\n+    }\n+    else if (iVar2 == -2) {\n+      iVar2 = 2;\n     }\n     else {\n       subtotal = calcular_subtotal(lineas,cantidad);\n       descuento = 0.0;\n-      verificar_cupon(cupon,subtotal,&descuento);\n-      envio = calcular_envio(subtotal);\n-      total = (subtotal - descuento) + envio;\n-      printf(\"Lineas procesadas: %zu\\n\",cantidad);\n-      printf(\"Subtotal: %.2f EUR\\n\",subtotal);\n-      printf(\"Descuento: %.2f EUR\\n\",descuento);\n-      printf(\"Envio: %.2f EUR\\n\",envio);\n-      printf(\"Total: %.2f EUR\\n\",total);\n-      if (ruta_recibo != (char *)0x0) {\n-        iVar2 = escribir_recibo(ruta_recibo,cantidad,subtotal,descuento,envio,total);\n-        if (iVar2 == 0) {\n-          iVar2 = 1;\n-          goto LAB_0;\n+      iVar2 = verificar_cupon(cupon,subtotal,&descuento);\n+      if (iVar2 == 0) {\n+        iVar2 = 2;\n+      }\n+      else {\n+        envio = calcular_envio(subtotal);\n+        total = (subtotal - descuento) + envio;\n+        sello_00 = calcular_sello_recibo(total,cantidad);\n+        puts(\"Resumen verificado del pedido (v2)\");\n+        printf(\"Lineas procesadas: %zu\\n\",cantidad);\n+        printf(\"Subtotal: %.2f EUR\\n\",subtotal);\n+        printf(\"Descuento: %.2f EUR\\n\",descuento);\n+        printf(\"Envio: %.2f EUR\\n\",envio);\n+        printf(\"Total: %.2f EUR\\n\",total);\n+        printf(\"Sello-Verificacion: 0x%04X\\n\",(ulong)sello_00);\n+        if (ruta_recibo != (char *)0x0) {\n+          iVar2 = escribir_recibo(ruta_recibo,cantidad,subtotal,descuento,envio,total,sello_00);\n+          if (iVar2 == 0) {\n+            iVar2 = 1;\n+            goto LAB_0;\n+          }\n         }\n+        iVar2 = 0;\n       }\n-      iVar2 = 0;\n     }\n   }\n LAB_0:\n   if (lVar1 != *(long *)(in_FS_OFFSET + 0x28)) {\n                     /* WARNING: Subroutine does not return */\n     __stack_chk_fail();\n   }\n   return iVar2;\n }\n \n",
+        "diff_type": [
+          "code",
+          "length",
+          "address",
+          "called"
+        ],
+        "ratio": 0.73,
+        "i_ratio": 0.49,
+        "m_ratio": 0.94,
+        "b_ratio": 0.87,
+        "match_types": [
+          "FullName:Param"
+        ]
+      },
+      {
+        "old": {
+          "name": "verificar_cupon",
+          "fullname": "verificar_cupon",
+          "parent": "Global",
+          "refcount": 4,
+          "length": 220,
+          "called": [
+            "<EXTERNAL>::printf",
+            "<EXTERNAL>::strcmp",
+            "<EXTERNAL>::strncmp"
+          ],
+          "calling": [
+            "main"
+          ],
+          "paramcount": 3,
+          "address": "00101362",
+          "sig": "int __stdcall verificar_cupon(char * cupon, double subtotal, double * descuento_out)",
+          "code": "\nint verificar_cupon(char *cupon,double subtotal,double *descuento_out)\n\n{\n  int iVar1;\n  double *descuento_out_local;\n  double subtotal_local;\n  char *cupon_local;\n  \n  *descuento_out = 0.0;\n  if ((cupon != (char *)0x0) && (*cupon != '\\0')) {\n    iVar1 = strncmp(cupon,\"DESCUENTO10\",0xb);\n    if (iVar1 == 0) {\n      *descuento_out = subtotal * 0.1;\n    }\n    else {\n      iVar1 = strcmp(cupon,\"STAFF50\");\n      if (iVar1 == 0) {\n        *descuento_out = subtotal * 0.5;\n      }\n      else {\n        printf(\"Aviso: cupon \\'%s\\' ignorado (descuento 0.00 EUR)\\n\",cupon);\n      }\n    }\n  }\n  return 1;\n}\n\n",
+          "instructions": -8072882853702261898,
+          "mnemonics": 4039560828029047205,
+          "blocks": -1777952578453214335,
+          "sym_type": "Function",
+          "sym_source": "IMPORTED",
+          "external": false
+        },
+        "new": {
+          "name": "verificar_cupon",
+          "fullname": "verificar_cupon",
+          "parent": "Global",
+          "refcount": 4,
+          "length": 320,
+          "called": [
+            "<EXTERNAL>::fprintf",
+            "<EXTERNAL>::fwrite",
+            "<EXTERNAL>::strcmp"
+          ],
+          "calling": [
+            "main"
+          ],
+          "paramcount": 3,
+          "address": "0010140b",
+          "sig": "int __stdcall verificar_cupon(char * cupon, double subtotal, double * descuento_out)",
+          "code": "\nint verificar_cupon(char *cupon,double subtotal,double *descuento_out)\n\n{\n  int iVar1;\n  double *descuento_out_local;\n  double subtotal_local;\n  char *cupon_local;\n  double d;\n  \n  *descuento_out = 0.0;\n  if ((cupon == (char *)0x0) || (*cupon == '\\0')) {\n    iVar1 = 1;\n  }\n  else {\n    iVar1 = strcmp(cupon,\"DESCUENTO10\");\n    if (iVar1 == 0) {\n      d = subtotal * 0.1;\n      if (25.0 < d) {\n        d = 25.0;\n      }\n      *descuento_out = d;\n      iVar1 = 1;\n    }\n    else {\n      iVar1 = strcmp(cupon,\"VIP20\");\n      if (iVar1 == 0) {\n        if (100.0 <= subtotal) {\n          *descuento_out = subtotal * 0.2;\n          iVar1 = 1;\n        }\n        else {\n          fwrite(\"Error de verificacion: el cupon VIP20 exige un subtotal minimo de 100.00 EUR\\n\",1,\n                 0x4d,stderr);\n          iVar1 = 0;\n        }\n      }\n      else {\n        fprintf(stderr,\"Error de verificacion: cupon \\'%s\\' no valido o revocado\\n\",cupon);\n        iVar1 = 0;\n      }\n    }\n  }\n  return iVar1;\n}\n\n",
+          "instructions": -6656019588319752740,
+          "mnemonics": -5466508047452000327,
+          "blocks": 7140982792832487615,
+          "sym_type": "Function",
+          "sym_source": "IMPORTED",
+          "external": false
+        },
+        "diff": "--- verificar_cupon\n+++ verificar_cupon\n@@ -1,28 +1,46 @@\n \n int verificar_cupon(char *cupon,double subtotal,double *descuento_out)\n \n {\n   int iVar1;\n   double *descuento_out_local;\n   double subtotal_local;\n   char *cupon_local;\n+  double d;\n   \n   *descuento_out = 0.0;\n-  if ((cupon != (char *)0x0) && (*cupon != '\\0')) {\n-    iVar1 = strncmp(cupon,\"DESCUENTO10\",0xb);\n+  if ((cupon == (char *)0x0) || (*cupon == '\\0')) {\n+    iVar1 = 1;\n+  }\n+  else {\n+    iVar1 = strcmp(cupon,\"DESCUENTO10\");\n     if (iVar1 == 0) {\n-      *descuento_out = subtotal * 0.1;\n+      d = subtotal * 0.1;\n+      if (25.0 < d) {\n+        d = 25.0;\n+      }\n+      *descuento_out = d;\n+      iVar1 = 1;\n     }\n     else {\n-      iVar1 = strcmp(cupon,\"STAFF50\");\n+      iVar1 = strcmp(cupon,\"VIP20\");\n       if (iVar1 == 0) {\n-        *descuento_out = subtotal * 0.5;\n+        if (100.0 <= subtotal) {\n+          *descuento_out = subtotal * 0.2;\n+          iVar1 = 1;\n+        }\n+        else {\n+          fwrite(\"Error de verificacion: el cupon VIP20 exige un subtotal minimo de 100.00 EUR\\n\",1,\n+                 0x4d,stderr);\n+          iVar1 = 0;\n+        }\n       }\n       else {\n-        printf(\"Aviso: cupon \\'%s\\' ignorado (descuento 0.00 EUR)\\n\",cupon);\n+        fprintf(stderr,\"Error de verificacion: cupon \\'%s\\' no valido o revocado\\n\",cupon);\n+        iVar1 = 0;\n       }\n     }\n   }\n-  return 1;\n+  return iVar1;\n }\n \n",
+        "diff_type": [
+          "code",
+          "length",
+          "address",
+          "called"
+        ],
+        "ratio": 0.53,
+        "i_ratio": 0.21,
+        "m_ratio": 0.85,
+        "b_ratio": 0.81,
+        "match_types": [
+          "FullName:Param"
+        ]
+      }
+    ]
+  },
+  "old_meta": {
+    "Program Name": "tienda-v1",
+    "Language ID": "x86:LE:64:default (4.6)",
+    "Compiler ID": "gcc",
+    "Processor": "x86",
+    "Endian": "Little",
+    "Address Size": "64",
+    "Minimum Address": "00100000",
+    "Maximum Address": "_elfSectionHeaders::0000093f",
+    "# of Bytes": "16256",
+    "# of Memory Blocks": "39",
+    "# of Instructions": "655",
+    "# of Defined Data": "282",
+    "# of Functions": "59",
+    "# of Symbols": "179",
+    "# of Data Types": "108",
+    "# of Data Type Categories": "12",
+    "Analyzed": "true",
+    "Created With Ghidra Version": "12.0.4",
+    "DWARF Loaded": "true",
+    "Date Created": "Wed Nov 25 19:42:04 CET 2026",
+    "ELF File Type": "shared object",
+    "ELF GNU Program Prop[processor opt 0xc0000002]": "03 00 00 00",
+    "ELF GNU Program Prop[processor opt 0xc0008002]": "01 00 00 00",
+    "ELF Note[GNU BuildId]": "f796d825ec444f7e49e04cc97cd3b2ed15143619",
+    "ELF Note[required kernel ABI]": "Linux 3.2.0",
+    "ELF Original Image Base": "0x0",
+    "ELF Prelinked": "false",
+    "ELF Source File [   0]": "Scrt1.o",
+    "ELF Source File [   1]": "crtstuff.c",
+    "ELF Source File [   2]": "tienda-v1.c",
+    "ELF Source File [   3]": "crtstuff.c",
+    "ELF Source File [   4]": "",
+    "Elf Comment[0]": "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "Executable Format": "Executable and Linking Format (ELF)",
+    "Executable Location": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/old/tienda-v1",
+    "Executable MD5": "abd80ace3b92e142899913a42fdfb5dc",
+    "Executable SHA256": "03f4aaaa72b18eaef3ce8f9bb5503ebb9e6fd9961238f63696bdeba2ac67446b",
+    "FSRL": "file://@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/old/tienda-v1?MD5=abd80ace3b92e142899913a42fdfb5dc",
+    "Preferred Root Namespace Category": "",
+    "Relocatable": "true",
+    "Required Library [    0]": "libc.so.6",
+    "Should Ask To Analyze": "false"
+  },
+  "new_meta": {
+    "Program Name": "tienda-v2",
+    "Language ID": "x86:LE:64:default (4.6)",
+    "Compiler ID": "gcc",
+    "Processor": "x86",
+    "Endian": "Little",
+    "Address Size": "64",
+    "Minimum Address": "00100000",
+    "Maximum Address": "_elfSectionHeaders::0000093f",
+    "# of Bytes": "17942",
+    "# of Memory Blocks": "39",
+    "# of Instructions": "795",
+    "# of Defined Data": "298",
+    "# of Functions": "60",
+    "# of Symbols": "196",
+    "# of Data Types": "114",
+    "# of Data Type Categories": "13",
+    "Analyzed": "true",
+    "Created With Ghidra Version": "12.0.4",
+    "DWARF Loaded": "true",
+    "Date Created": "Wed Nov 25 19:42:06 CET 2026",
+    "ELF File Type": "shared object",
+    "ELF GNU Program Prop[processor opt 0xc0000002]": "03 00 00 00",
+    "ELF GNU Program Prop[processor opt 0xc0008002]": "01 00 00 00",
+    "ELF Note[GNU BuildId]": "9627f3bc2bc8b4bffbcb06b47bbcc7ebd705f05e",
+    "ELF Note[required kernel ABI]": "Linux 3.2.0",
+    "ELF Original Image Base": "0x0",
+    "ELF Prelinked": "false",
+    "ELF Source File [   0]": "Scrt1.o",
+    "ELF Source File [   1]": "crtstuff.c",
+    "ELF Source File [   2]": "tienda-v2.c",
+    "ELF Source File [   3]": "crtstuff.c",
+    "ELF Source File [   4]": "",
+    "Elf Comment[0]": "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "Executable Format": "Executable and Linking Format (ELF)",
+    "Executable Location": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/new/tienda-v2",
+    "Executable MD5": "a9d25294277a67745436f380de219f70",
+    "Executable SHA256": "68a9c4789e1fd5a86bc43cfd7bb5ba360171650362c01eb9e390603d0b7c568e",
+    "FSRL": "file://@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/new/tienda-v2?MD5=a9d25294277a67745436f380de219f70",
+    "Preferred Root Namespace Category": "",
+    "Relocatable": "true",
+    "Required Library [    0]": "libm.so.6",
+    "Required Library [    1]": "libc.so.6",
+    "Should Ask To Analyze": "false"
+  },
+  "md_credits": "\n<sub>Generated with `ghidriff` version: 1.0.0 on 2026-11-25T19:44:06</sub>",
+  "html_credits": "\n<sub>Generated with <code>ghidriff</code> version: 1.0.0 on 2026-11-25T19:44:06</sub>"
+}

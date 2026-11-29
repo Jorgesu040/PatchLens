@@ -1,0 +1,4207 @@
+{
+  "id": "demo_01_tienda",
+  "name": "demo_01_tienda",
+  "status": "complete",
+  "stage": 4,
+  "stopReason": "completed",
+  "createdAt": 1795632111399,
+  "startedAt": 1795632111399,
+  "endedAt": 1795632507776,
+  "paths": {
+    "dir": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda",
+    "old": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/old/tienda-v1",
+    "new": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/new/tienda-v2",
+    "ghidraGpr": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/ghidra/ghidra.gpr",
+    "normalizedJson": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/json/patchlens/normalized.json",
+    "reportMd": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/agent/report.md",
+    "agentJson": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/agent/history/agent_run.json"
+  },
+  "config": {
+    "projectName": "demo_01_tienda",
+    "oldFile": {
+      "name": "tienda-v1",
+      "size": 21328
+    },
+    "newFile": {
+      "name": "tienda-v2",
+      "size": 21952
+    },
+    "engines": [
+      "VersionTrackingDiff",
+      "SimpleDiff",
+      "StructualGraphDiff"
+    ],
+    "provider": "chatgpt",
+    "model": "gpt-6.1-sol",
+    "maxIterations": 45,
+    "decompilerTimeout": 60,
+    "bsim": true,
+    "bsimFull": true,
+    "forceDiff": false,
+    "minFuncLen": 10,
+    "noSymbols": false,
+    "contextThreshold": 256000,
+    "dynamicAnalysis": {
+      "enabled": true,
+      "allow_internet_access": false,
+      "keep_disk": false,
+      "scenario": {
+        "prepare": "printf \"Teclado_Mecanico 1 45.00\\nRaton_Optico 2 15.00\\n\" > pedido.txt",
+        "args": [
+          "pedido.txt",
+          "--cupon",
+          "DESCUENTO10",
+          "--recibo",
+          "recibo.txt"
+        ],
+        "timeout": 60
+      },
+      "model_enabled": true,
+      "model_allow_internet": false,
+      "model_max_runs": 2
+    }
+  },
+  "summary": {
+    "changes": 18,
+    "matches": 44,
+    "conflicts": 17
+  },
+  "logs": [
+    {
+      "at": 1795632111399,
+      "text": "Preparación del contexto de análisis."
+    },
+    {
+      "at": 1795632111405,
+      "text": "Importando y analizando binarios @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/old/tienda-v1 y @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/new/tienda-v2 con motores: VersionTrackingDiff, SimpleDiff, StructualGraphDiff"
+    },
+    {
+      "at": 1795632111407,
+      "text": "Ejecutando motor VersionTrackingDiff..."
+    },
+    {
+      "at": 1795632111415,
+      "text": "Init Ghidra Diff Engine..."
+    },
+    {
+      "at": 1795632111416,
+      "text": "Engine Console Log: 20"
+    },
+    {
+      "at": 1795632111417,
+      "text": "Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/logs/VersionTrackingDiff.log 20"
+    },
+    {
+      "at": 1795632111424,
+      "text": "Starting Ghidra..."
+    },
+    {
+      "at": 1795632119597,
+      "text": "GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC"
+    },
+    {
+      "at": 1795632119613,
+      "text": "GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC"
+    },
+    {
+      "at": 1795632119616,
+      "text": "Engine Args:"
+    },
+    {
+      "at": 1795632119617,
+      "text": "old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/old/tienda-v1']"
+    },
+    {
+      "at": 1795632119618,
+      "text": "new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/new/tienda-v2']]"
+    },
+    {
+      "at": 1795632119618,
+      "text": "engine:             VersionTrackingDiff"
+    },
+    {
+      "at": 1795632119619,
+      "text": "output_path:        ghidriffs"
+    },
+    {
+      "at": 1795632119620,
+      "text": "summary:            False"
+    },
+    {
+      "at": 1795632119621,
+      "text": "project_location:   ghidra_projects"
+    },
+    {
+      "at": 1795632119622,
+      "text": "project_name:       ghidriff"
+    },
+    {
+      "at": 1795632119623,
+      "text": "symbols_path:       symbols"
+    },
+    {
+      "at": 1795632119623,
+      "text": "gzfs_path:          gzfs"
+    },
+    {
+      "at": 1795632119624,
+      "text": "base_address:       None"
+    },
+    {
+      "at": 1795632119625,
+      "text": "program_options:    None"
+    },
+    {
+      "at": 1795632119625,
+      "text": "threaded:           True"
+    },
+    {
+      "at": 1795632119626,
+      "text": "force_analysis:     False"
+    },
+    {
+      "at": 1795632119627,
+      "text": "force_diff:         False"
+    },
+    {
+      "at": 1795632119627,
+      "text": "no_symbols:         False"
+    },
+    {
+      "at": 1795632119628,
+      "text": "log_level:          INFO"
+    },
+    {
+      "at": 1795632119628,
+      "text": "file_log_level:     INFO"
+    },
+    {
+      "at": 1795632119629,
+      "text": "log_path:           ghidriff.log"
+    },
+    {
+      "at": 1795632119630,
+      "text": "va:                 False"
+    },
+    {
+      "at": 1795632119630,
+      "text": "min_func_len:       10"
+    },
+    {
+      "at": 1795632119631,
+      "text": "use_calling_counts: False"
+    },
+    {
+      "at": 1795632119631,
+      "text": "gdt:                []"
+    },
+    {
+      "at": 1795632119632,
+      "text": "bsim:               True"
+    },
+    {
+      "at": 1795632119633,
+      "text": "bsim_full:          True"
+    },
+    {
+      "at": 1795632119634,
+      "text": "max_ram_percent:    60.0"
+    },
+    {
+      "at": 1795632119634,
+      "text": "print_flags:        False"
+    },
+    {
+      "at": 1795632119635,
+      "text": "jvm_args:           []"
+    },
+    {
+      "at": 1795632119636,
+      "text": "decompiler_timeout: 60"
+    },
+    {
+      "at": 1795632119637,
+      "text": "side_by_side:       False"
+    },
+    {
+      "at": 1795632119637,
+      "text": "max_section_funcs:  200"
+    },
+    {
+      "at": 1795632119638,
+      "text": "md_title:           None"
+    },
+    {
+      "at": 1795632119703,
+      "text": "Setting Up Ghidra Project..."
+    },
+    {
+      "at": 1795632120300,
+      "text": "Created project: ghidra"
+    },
+    {
+      "at": 1795632120304,
+      "text": "Project Location: @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/ghidra/"
+    },
+    {
+      "at": 1795632120335,
+      "text": "Importing @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/old/tienda-v1 as tienda-v1-bf2640"
+    },
+    {
+      "at": 1795632126455,
+      "text": "Loaded tienda-v1 - .ProgramDB"
+    },
+    {
+      "at": 1795632126465,
+      "text": "Image base address: 0x00100000"
+    },
+    {
+      "at": 1795632126467,
+      "text": "Importing @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/new/tienda-v2 as tienda-v2-307872"
+    },
+    {
+      "at": 1795632127166,
+      "text": "Loaded tienda-v2 - .ProgramDB"
+    },
+    {
+      "at": 1795632127168,
+      "text": "Image base address: 0x00100000"
+    },
+    {
+      "at": 1795632127170,
+      "text": "Project Files:"
+    },
+    {
+      "at": 1795632127181,
+      "text": "ghidra:/tienda-v1-bf2640"
+    },
+    {
+      "at": 1795632127184,
+      "text": "ghidra:/tienda-v2-307872"
+    },
+    {
+      "at": 1795632127217,
+      "text": "Setting up Symbol Server for symbols..."
+    },
+    {
+      "at": 1795632127219,
+      "text": "path: @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/ghidra/symbols level: 0"
+    },
+    {
+      "at": 1795632127304,
+      "text": "Symbol Server Configured path: SymbolServerService:\n\tsymbolStore: LocalSymbolStore: [ rootDir: @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/ghidra/symbols, storageLevel: -1],\n\tsymbolServers:\n\t\tHttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]\n\t\tHttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]\n\t\tHttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]"
+    },
+    {
+      "at": 1795632127333,
+      "text": "PDB not found for tienda-v1!"
+    },
+    {
+      "at": 1795632127377,
+      "text": "PDB not found for tienda-v2!"
+    },
+    {
+      "at": 1795632127383,
+      "text": "Program: tienda-v1-bf2640 imported: True has_pdb: False pdb_loaded: False analyzed False"
+    },
+    {
+      "at": 1795632127385,
+      "text": "Program: tienda-v2-307872 imported: True has_pdb: False pdb_loaded: False analyzed False"
+    },
+    {
+      "at": 1795632127387,
+      "text": "Starting analysis for 2 binaries"
+    },
+    {
+      "at": 1795632127789,
+      "text": "Analyzing: tienda-v1 - .ProgramDB"
+    },
+    {
+      "at": 1795632128050,
+      "text": "Analyzing: tienda-v2 - .ProgramDB"
+    },
+    {
+      "at": 1795632128100,
+      "text": "Starting Ghidra analysis of tienda-v2 - .ProgramDB..."
+    },
+    {
+      "at": 1795632128870,
+      "text": "Starting Ghidra analysis of tienda-v1 - .ProgramDB..."
+    },
+    {
+      "at": 1795632136798,
+      "text": "Analysis for ghidra:/tienda-v2-307872 complete"
+    },
+    {
+      "at": 1795632136801,
+      "text": "Analyis % complete: 50.0"
+    },
+    {
+      "at": 1795632142370,
+      "text": "Analysis for ghidra:/tienda-v1-bf2640 complete"
+    },
+    {
+      "at": 1795632142371,
+      "text": "Analyis % complete: 100.0"
+    },
+    {
+      "at": 1795632142373,
+      "text": "Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/old/tienda-v1 - @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/new/tienda-v2"
+    },
+    {
+      "at": 1795632171225,
+      "text": "Setup 64 decompliers"
+    },
+    {
+      "at": 1795632171226,
+      "text": "Loaded old program: tienda-v1"
+    },
+    {
+      "at": 1795632171227,
+      "text": "Loaded new program: tienda-v2"
+    },
+    {
+      "at": 1795632171305,
+      "text": "p1 sym count: reported: 179 analyzed: 46"
+    },
+    {
+      "at": 1795632171327,
+      "text": "p2 sym count: reported: 196 analyzed: 50"
+    },
+    {
+      "at": 1795632171329,
+      "text": "Found unmatched: 12 matched: 42 symbols"
+    },
+    {
+      "at": 1795632171383,
+      "text": "Exec time: 0.0092 secs"
+    },
+    {
+      "at": 1795632171384,
+      "text": "Match count 76"
+    },
+    {
+      "at": 1795632171387,
+      "text": "Counter({('SymbolsHash',): 28})"
+    },
+    {
+      "at": 1795632171389,
+      "text": "Running correlator: ExactBytesFunctionHasher"
+    },
+    {
+      "at": 1795632171391,
+      "text": "name: ExactBytesFunctionHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795632171399,
+      "text": "Match count: 1"
+    },
+    {
+      "at": 1795632171402,
+      "text": "ExactBytesFunctionHasher Exec time: 0.0124 secs"
+    },
+    {
+      "at": 1795632171406,
+      "text": "Running correlator: ExactInstructionsFunctionHasher"
+    },
+    {
+      "at": 1795632171407,
+      "text": "name: ExactInstructionsFunctionHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795632171410,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795632171411,
+      "text": "ExactInstructionsFunctionHasher Exec time: 0.0056 secs"
+    },
+    {
+      "at": 1795632171412,
+      "text": "Running correlator: StructuralGraphExactHash"
+    },
+    {
+      "at": 1795632171414,
+      "text": "name: StructuralGraphExactHash one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795632171450,
+      "text": "Match count: 1"
+    },
+    {
+      "at": 1795632171452,
+      "text": "StructuralGraphExactHash Exec time: 0.0391 secs"
+    },
+    {
+      "at": 1795632171453,
+      "text": "Running correlator: ExactMnemonicsFunctionHasher"
+    },
+    {
+      "at": 1795632171455,
+      "text": "name: ExactMnemonicsFunctionHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795632171458,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795632171460,
+      "text": "ExactMnemonicsFunctionHasher Exec time: 0.0066 secs"
+    },
+    {
+      "at": 1795632171462,
+      "text": "Running correlator: BSIM"
+    },
+    {
+      "at": 1795632171463,
+      "text": "name: BSIM one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795632171529,
+      "text": "Starting BSIM correlator"
+    },
+    {
+      "at": 1795632171624,
+      "text": "Match Set 0 - 29 matches [Correlator=Manual Match]"
+    },
+    {
+      "at": 1795632171626,
+      "text": "Match Set -1 - 0 matches [Correlator=Implied Match]"
+    },
+    {
+      "at": 1795632180982,
+      "text": "Match Set 1 - 24 matches [Correlator=BSim Function Matching]"
+    },
+    {
+      "at": 1795632180985,
+      "text": "BSIM Exec time: 9.5236 secs"
+    },
+    {
+      "at": 1795632180986,
+      "text": "Running correlator: BulkInstructionHash"
+    },
+    {
+      "at": 1795632180990,
+      "text": "name: BulkInstructionHash one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795632180993,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795632180994,
+      "text": "BulkInstructionHash Exec time: 0.0078 secs"
+    },
+    {
+      "at": 1795632180996,
+      "text": "Running correlator: SigCallingCalledHasher"
+    },
+    {
+      "at": 1795632180997,
+      "text": "name: SigCallingCalledHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795632180999,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795632181000,
+      "text": "SigCallingCalledHasher Exec time: 0.0040 secs"
+    },
+    {
+      "at": 1795632181001,
+      "text": "Running correlator: StringsRefsHasher"
+    },
+    {
+      "at": 1795632181002,
+      "text": "name: StringsRefsHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795632181004,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795632181006,
+      "text": "StringsRefsHasher Exec time: 0.0046 secs"
+    },
+    {
+      "at": 1795632181009,
+      "text": "Running correlator: StrUniqueFuncRefsHasher"
+    },
+    {
+      "at": 1795632181011,
+      "text": "name: StrUniqueFuncRefsHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795632181013,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795632181016,
+      "text": "StrUniqueFuncRefsHasher Exec time: 0.0061 secs"
+    },
+    {
+      "at": 1795632181018,
+      "text": "Running correlator: SwitchSigHasher"
+    },
+    {
+      "at": 1795632181020,
+      "text": "name: SwitchSigHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795632181023,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795632181024,
+      "text": "SwitchSigHasher Exec time: 0.0059 secs"
+    },
+    {
+      "at": 1795632181026,
+      "text": "Running correlator: StructuralGraphHash"
+    },
+    {
+      "at": 1795632181027,
+      "text": "name: StructuralGraphHash one_to_one: True one_to_many: True"
+    },
+    {
+      "at": 1795632181029,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795632181032,
+      "text": "StructuralGraphHash Exec time: 0.0056 secs"
+    },
+    {
+      "at": 1795632181033,
+      "text": "Running correlator: BulkBasicBlockMnemonicHash"
+    },
+    {
+      "at": 1795632181034,
+      "text": "name: BulkBasicBlockMnemonicHash one_to_one: True one_to_many: True"
+    },
+    {
+      "at": 1795632181036,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795632181037,
+      "text": "BulkBasicBlockMnemonicHash Exec time: 0.0043 secs"
+    },
+    {
+      "at": 1795632181039,
+      "text": "Running correlator: SigCallingCalledHasher"
+    },
+    {
+      "at": 1795632181040,
+      "text": "name: SigCallingCalledHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795632181041,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795632181043,
+      "text": "SigCallingCalledHasher Exec time: 0.0040 secs"
+    },
+    {
+      "at": 1795632181046,
+      "text": "Running correlator: StringsRefsHasher"
+    },
+    {
+      "at": 1795632181047,
+      "text": "name: StringsRefsHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795632181049,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795632181051,
+      "text": "StringsRefsHasher Exec time: 0.0048 secs"
+    },
+    {
+      "at": 1795632181052,
+      "text": "Running correlator: StrUniqueFuncRefsHasher"
+    },
+    {
+      "at": 1795632181054,
+      "text": "name: StrUniqueFuncRefsHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795632181056,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795632181057,
+      "text": "StrUniqueFuncRefsHasher Exec time: 0.0047 secs"
+    },
+    {
+      "at": 1795632181058,
+      "text": "Running correlator: SwitchSigHasher"
+    },
+    {
+      "at": 1795632181059,
+      "text": "name: SwitchSigHasher one_to_one: True one_to_many: False"
+    },
+    {
+      "at": 1795632181061,
+      "text": "Match count: 0"
+    },
+    {
+      "at": 1795632181063,
+      "text": "SwitchSigHasher Exec time: 0.0044 secs"
+    },
+    {
+      "at": 1795632181064,
+      "text": "Counter({('SymbolsHash',): 15, ('SymbolsHash', 'BSIM'): 13, ('BSIM',): 9, ('ExactBytesFunctionHasher', 'BSIM'): 1, ('StructuralGraphExactHash', 'BSIM'): 1})"
+    },
+    {
+      "at": 1795632181068,
+      "text": "Running correlator: Implied matches on p1:0 p2:0"
+    },
+    {
+      "at": 1795632181071,
+      "text": "p1 missing = 0"
+    },
+    {
+      "at": 1795632181072,
+      "text": "p2 missing = 0"
+    },
+    {
+      "at": 1795632181075,
+      "text": "Externs - deleted: 1 added: 1 matched:15"
+    },
+    {
+      "at": 1795632181081,
+      "text": "Generating matches json..."
+    },
+    {
+      "at": 1795632181083,
+      "text": "Deduping symbols and functions..."
+    },
+    {
+      "at": 1795632181086,
+      "text": "Sorting symbols and strings..."
+    },
+    {
+      "at": 1795632181089,
+      "text": "Sorting functions..."
+    },
+    {
+      "at": 1795632181096,
+      "text": "Starting esym lookups for 28 symbols using 32 threads"
+    },
+    {
+      "at": 1795632181576,
+      "text": "Completed 2 at 7%"
+    },
+    {
+      "at": 1795632181591,
+      "text": "Completed 4 at 14%"
+    },
+    {
+      "at": 1795632181607,
+      "text": "Completed 6 at 21%"
+    },
+    {
+      "at": 1795632181632,
+      "text": "Completed 8 at 28%"
+    },
+    {
+      "at": 1795632181652,
+      "text": "Completed 10 at 35%"
+    },
+    {
+      "at": 1795632181671,
+      "text": "Completed 12 at 42%"
+    },
+    {
+      "at": 1795632181900,
+      "text": "Completed 14 at 50%"
+    },
+    {
+      "at": 1795632181906,
+      "text": "Completed 16 at 57%"
+    },
+    {
+      "at": 1795632181913,
+      "text": "Completed 18 at 64%"
+    },
+    {
+      "at": 1795632181916,
+      "text": "Completed 20 at 71%"
+    },
+    {
+      "at": 1795632181918,
+      "text": "Completed 22 at 78%"
+    },
+    {
+      "at": 1795632181920,
+      "text": "Completed 24 at 85%"
+    },
+    {
+      "at": 1795632181932,
+      "text": "Completed 26 at 92%"
+    },
+    {
+      "at": 1795632182038,
+      "text": "Completed 28 at 100%"
+    },
+    {
+      "at": 1795632182082,
+      "text": "Skipping match: __isoc99_sscanf -  validar_linea_pedido with match_types: ['BSIM']! Ratio 0.0 B Ratio: 0.0"
+    },
+    {
+      "at": 1795632182181,
+      "text": "Finished diffing old program: tienda-v1"
+    },
+    {
+      "at": 1795632182184,
+      "text": "Finished diffing program: tienda-v2"
+    },
+    {
+      "at": 1795632182195,
+      "text": "Ejecutando motor SimpleDiff..."
+    },
+    {
+      "at": 1795632182200,
+      "text": "Init Ghidra Diff Engine..."
+    },
+    {
+      "at": 1795632182201,
+      "text": "Engine Console Log: 20"
+    },
+    {
+      "at": 1795632182203,
+      "text": "Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/logs/SimpleDiff.log 20"
+    },
+    {
+      "at": 1795632182205,
+      "text": "Starting Ghidra..."
+    },
+    {
+      "at": 1795632182206,
+      "text": "GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC"
+    },
+    {
+      "at": 1795632182208,
+      "text": "GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC"
+    },
+    {
+      "at": 1795632182210,
+      "text": "Engine Args:"
+    },
+    {
+      "at": 1795632182212,
+      "text": "old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/old/tienda-v1']"
+    },
+    {
+      "at": 1795632182213,
+      "text": "new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/new/tienda-v2']]"
+    },
+    {
+      "at": 1795632182215,
+      "text": "engine:             SimpleDiff"
+    },
+    {
+      "at": 1795632182216,
+      "text": "output_path:        ghidriffs"
+    },
+    {
+      "at": 1795632182218,
+      "text": "summary:            False"
+    },
+    {
+      "at": 1795632182219,
+      "text": "project_location:   ghidra_projects"
+    },
+    {
+      "at": 1795632182221,
+      "text": "project_name:       ghidriff"
+    },
+    {
+      "at": 1795632182225,
+      "text": "symbols_path:       symbols"
+    },
+    {
+      "at": 1795632182229,
+      "text": "gzfs_path:          gzfs"
+    },
+    {
+      "at": 1795632182233,
+      "text": "base_address:       None"
+    },
+    {
+      "at": 1795632182235,
+      "text": "program_options:    None"
+    },
+    {
+      "at": 1795632182238,
+      "text": "threaded:           True"
+    },
+    {
+      "at": 1795632182239,
+      "text": "force_analysis:     False"
+    },
+    {
+      "at": 1795632182241,
+      "text": "force_diff:         False"
+    },
+    {
+      "at": 1795632182243,
+      "text": "no_symbols:         False"
+    },
+    {
+      "at": 1795632182245,
+      "text": "log_level:          INFO"
+    },
+    {
+      "at": 1795632182246,
+      "text": "file_log_level:     INFO"
+    },
+    {
+      "at": 1795632182248,
+      "text": "log_path:           ghidriff.log"
+    },
+    {
+      "at": 1795632182250,
+      "text": "va:                 False"
+    },
+    {
+      "at": 1795632182251,
+      "text": "min_func_len:       10"
+    },
+    {
+      "at": 1795632182254,
+      "text": "use_calling_counts: False"
+    },
+    {
+      "at": 1795632182257,
+      "text": "gdt:                []"
+    },
+    {
+      "at": 1795632182261,
+      "text": "bsim:               True"
+    },
+    {
+      "at": 1795632182264,
+      "text": "bsim_full:          True"
+    },
+    {
+      "at": 1795632182266,
+      "text": "max_ram_percent:    60.0"
+    },
+    {
+      "at": 1795632182269,
+      "text": "print_flags:        False"
+    },
+    {
+      "at": 1795632182272,
+      "text": "jvm_args:           []"
+    },
+    {
+      "at": 1795632182276,
+      "text": "decompiler_timeout: 60"
+    },
+    {
+      "at": 1795632182278,
+      "text": "side_by_side:       False"
+    },
+    {
+      "at": 1795632182280,
+      "text": "max_section_funcs:  200"
+    },
+    {
+      "at": 1795632182284,
+      "text": "md_title:           None"
+    },
+    {
+      "at": 1795632182286,
+      "text": "Setting Up Ghidra Project..."
+    },
+    {
+      "at": 1795632182327,
+      "text": "Opened project: ghidra"
+    },
+    {
+      "at": 1795632182330,
+      "text": "Project Location: @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/ghidra/"
+    },
+    {
+      "at": 1795632182334,
+      "text": "Opening @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/old/tienda-v1"
+    },
+    {
+      "at": 1795632182506,
+      "text": "Loaded tienda-v1 - .ProgramDB"
+    },
+    {
+      "at": 1795632182510,
+      "text": "Image base address: 0x00100000"
+    },
+    {
+      "at": 1795632182513,
+      "text": "Opening @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/new/tienda-v2"
+    },
+    {
+      "at": 1795632182701,
+      "text": "Loaded tienda-v2 - .ProgramDB"
+    },
+    {
+      "at": 1795632182703,
+      "text": "Image base address: 0x00100000"
+    },
+    {
+      "at": 1795632182705,
+      "text": "Project Files:"
+    },
+    {
+      "at": 1795632182710,
+      "text": "ghidra:/tienda-v1-bf2640"
+    },
+    {
+      "at": 1795632182712,
+      "text": "ghidra:/tienda-v2-307872"
+    },
+    {
+      "at": 1795632182727,
+      "text": "Setting up Symbol Server for symbols..."
+    },
+    {
+      "at": 1795632182730,
+      "text": "path: @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/ghidra/symbols level: 0"
+    },
+    {
+      "at": 1795632182735,
+      "text": "Symbol Server Configured path: SymbolServerService:\n\tsymbolStore: LocalSymbolStore: [ rootDir: @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/ghidra/symbols, storageLevel: -1],\n\tsymbolServers:\n\t\tHttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]\n\t\tHttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]\n\t\tHttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]"
+    },
+    {
+      "at": 1795632182740,
+      "text": "PDB not found for tienda-v1!"
+    },
+    {
+      "at": 1795632182747,
+      "text": "PDB not found for tienda-v2!"
+    },
+    {
+      "at": 1795632182756,
+      "text": "Program: tienda-v1-bf2640 imported: True has_pdb: False pdb_loaded: False analyzed True"
+    },
+    {
+      "at": 1795632182759,
+      "text": "Program: tienda-v2-307872 imported: True has_pdb: False pdb_loaded: False analyzed True"
+    },
+    {
+      "at": 1795632183007,
+      "text": "Starting analysis for 2 binaries"
+    },
+    {
+      "at": 1795632183196,
+      "text": "Analyzing: tienda-v1 - .ProgramDB"
+    },
+    {
+      "at": 1795632183377,
+      "text": "Analyzing: tienda-v2 - .ProgramDB"
+    },
+    {
+      "at": 1795632183380,
+      "text": "Analysis already complete.. skipping tienda-v1 - .ProgramDB!"
+    },
+    {
+      "at": 1795632183384,
+      "text": "Analysis already complete.. skipping tienda-v2 - .ProgramDB!"
+    },
+    {
+      "at": 1795632183912,
+      "text": "Analysis for ghidra:/tienda-v1-bf2640 complete"
+    },
+    {
+      "at": 1795632183916,
+      "text": "Analyis % complete: 50.0"
+    },
+    {
+      "at": 1795632183920,
+      "text": "Analysis for ghidra:/tienda-v2-307872 complete"
+    },
+    {
+      "at": 1795632183924,
+      "text": "Analyis % complete: 100.0"
+    },
+    {
+      "at": 1795632183927,
+      "text": "Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/old/tienda-v1 - @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/new/tienda-v2"
+    },
+    {
+      "at": 1795632212921,
+      "text": "Setup 64 decompliers"
+    },
+    {
+      "at": 1795632212923,
+      "text": "Loaded old program: tienda-v1"
+    },
+    {
+      "at": 1795632212926,
+      "text": "Loaded new program: tienda-v2"
+    },
+    {
+      "at": 1795632212946,
+      "text": "p1 sym count: reported: 179 analyzed: 46"
+    },
+    {
+      "at": 1795632212962,
+      "text": "p2 sym count: reported: 196 analyzed: 50"
+    },
+    {
+      "at": 1795632212965,
+      "text": "Found unmatched: 12 matched: 42 symbols"
+    },
+    {
+      "at": 1795632212985,
+      "text": "deleted symbols"
+    },
+    {
+      "at": 1795632212987,
+      "text": "fde_001022f8"
+    },
+    {
+      "at": 1795632212989,
+      "text": "cie_001022c8"
+    },
+    {
+      "at": 1795632212991,
+      "text": "fde_00102390"
+    },
+    {
+      "at": 1795632212993,
+      "text": "imprimir_cabecera_legacy"
+    },
+    {
+      "at": 1795632212995,
+      "text": "fde_00102370"
+    },
+    {
+      "at": 1795632212997,
+      "text": "fde_00102350"
+    },
+    {
+      "at": 1795632213000,
+      "text": "fde_001022e0"
+    },
+    {
+      "at": 1795632213003,
+      "text": "fde_00102338"
+    },
+    {
+      "at": 1795632213005,
+      "text": "strncmp"
+    },
+    {
+      "at": 1795632213006,
+      "text": "fde_001023d0"
+    },
+    {
+      "at": 1795632213008,
+      "text": "fde_001023f4"
+    },
+    {
+      "at": 1795632213010,
+      "text": "fde_001023b0"
+    },
+    {
+      "at": 1795632213012,
+      "text": "fde_00102414"
+    },
+    {
+      "at": 1795632213014,
+      "text": "fde_00102320"
+    },
+    {
+      "at": 1795632213016,
+      "text": "added symbols"
+    },
+    {
+      "at": 1795632213022,
+      "text": "fde_00102448"
+    },
+    {
+      "at": 1795632213025,
+      "text": "sello"
+    },
+    {
+      "at": 1795632213027,
+      "text": "fde_00102470"
+    },
+    {
+      "at": 1795632213029,
+      "text": "fde_001024a0"
+    },
+    {
+      "at": 1795632213031,
+      "text": "__x"
+    },
+    {
+      "at": 1795632213034,
+      "text": "fde_00102520"
+    },
+    {
+      "at": 1795632213036,
+      "text": "fde_001024e0"
+    },
+    {
+      "at": 1795632213037,
+      "text": "mezcla"
+    },
+    {
+      "at": 1795632213039,
+      "text": "fde_00102500"
+    },
+    {
+      "at": 1795632213042,
+      "text": "d"
+    },
+    {
+      "at": 1795632213045,
+      "text": "estado_carga"
+    },
+    {
+      "at": 1795632213047,
+      "text": "llround"
+    },
+    {
+      "at": 1795632213049,
+      "text": "linea_actual"
+    },
+    {
+      "at": 1795632213051,
+      "text": "validar_linea_pedido"
+    },
+    {
+      "at": 1795632213053,
+      "text": "libm.so.6"
+    },
+    {
+      "at": 1795632213055,
+      "text": "sello_local"
+    },
+    {
+      "at": 1795632213059,
+      "text": "fde_001024c0"
+    },
+    {
+      "at": 1795632213063,
+      "text": "calcular_sello_recibo"
+    },
+    {
+      "at": 1795632213065,
+      "text": "fde_00102430"
+    },
+    {
+      "at": 1795632213067,
+      "text": "num_linea_local"
+    },
+    {
+      "at": 1795632213069,
+      "text": "num_linea"
+    },
+    {
+      "at": 1795632213071,
+      "text": "item_local"
+    },
+    {
+      "at": 1795632213073,
+      "text": "centimos"
+    },
+    {
+      "at": 1795632213076,
+      "text": "fde_00102540"
+    },
+    {
+      "at": 1795632213078,
+      "text": "fde_00102584"
+    },
+    {
+      "at": 1795632213080,
+      "text": "fde_00102488"
+    },
+    {
+      "at": 1795632213083,
+      "text": "fde_00102564"
+    },
+    {
+      "at": 1795632213087,
+      "text": "cie_00102418"
+    },
+    {
+      "at": 1795632213091,
+      "text": "strncmp 00105008 <EXTERNAL>"
+    },
+    {
+      "at": 1795632213094,
+      "text": "strncmp EXTERNAL:00000002 <EXTERNAL>"
+    },
+    {
+      "at": 1795632213102,
+      "text": "imprimir_cabecera_legacy 00101289 Global"
+    },
+    {
+      "at": 1795632213121,
+      "text": "cie_001022c8 001022c8 Global"
+    },
+    {
+      "at": 1795632213125,
+      "text": "fde_001022e0 001022e0 Global"
+    },
+    {
+      "at": 1795632213128,
+      "text": "fde_001022f8 001022f8 Global"
+    },
+    {
+      "at": 1795632213131,
+      "text": "fde_00102320 00102320 Global"
+    },
+    {
+      "at": 1795632213133,
+      "text": "strncmp 001010f0 <EXTERNAL>"
+    },
+    {
+      "at": 1795632213135,
+      "text": "fde_00102338 00102338 Global"
+    },
+    {
+      "at": 1795632213139,
+      "text": "fde_00102350 00102350 Global"
+    },
+    {
+      "at": 1795632213143,
+      "text": "fde_00102370 00102370 Global"
+    },
+    {
+      "at": 1795632213148,
+      "text": "fde_00102390 00102390 Global"
+    },
+    {
+      "at": 1795632213150,
+      "text": "fde_001023b0 001023b0 Global"
+    },
+    {
+      "at": 1795632213153,
+      "text": "fde_001023d0 001023d0 Global"
+    },
+    {
+      "at": 1795632213156,
+      "text": "fde_001023f4 001023f4 Global"
+    },
+    {
+      "at": 1795632213160,
+      "text": "fde_00102414 00102414 Global"
+    },
+    {
+      "at": 1795632213170,
+      "text": "llround 00105060"
+    },
+    {
+      "at": 1795632213174,
+      "text": "llround EXTERNAL:0000000b"
+    },
+    {
+      "at": 1795632213187,
+      "text": "validar_linea_pedido 00101289"
+    },
+    {
+      "at": 1795632213194,
+      "text": "calcular_sello_recibo 0010154b"
+    },
+    {
+      "at": 1795632213207,
+      "text": "libm.so.6 NO ADDRESS"
+    },
+    {
+      "at": 1795632213214,
+      "text": "estado_carga VARIABLE:00000007"
+    },
+    {
+      "at": 1795632213218,
+      "text": "sello VARIABLE:0000000c"
+    },
+    {
+      "at": 1795632213222,
+      "text": "sello VARIABLE:00000001"
+    },
+    {
+      "at": 1795632213226,
+      "text": "sello_local VARIABLE:00000017"
+    },
+    {
+      "at": 1795632213230,
+      "text": "linea_actual VARIABLE:0000001b"
+    },
+    {
+      "at": 1795632213234,
+      "text": "centimos VARIABLE:00000020"
+    },
+    {
+      "at": 1795632213236,
+      "text": "mezcla VARIABLE:00000021"
+    },
+    {
+      "at": 1795632213238,
+      "text": "d VARIABLE:00000010"
+    },
+    {
+      "at": 1795632213242,
+      "text": "num_linea VARIABLE:00000001"
+    },
+    {
+      "at": 1795632213247,
+      "text": "num_linea_local VARIABLE:00000010"
+    },
+    {
+      "at": 1795632213251,
+      "text": "item_local VARIABLE:00000022"
+    },
+    {
+      "at": 1795632213254,
+      "text": "cie_00102418 00102418"
+    },
+    {
+      "at": 1795632213259,
+      "text": "fde_00102430 00102430"
+    },
+    {
+      "at": 1795632213263,
+      "text": "fde_00102448 00102448"
+    },
+    {
+      "at": 1795632213269,
+      "text": "fde_00102470 00102470"
+    },
+    {
+      "at": 1795632213272,
+      "text": "fde_00102488 00102488"
+    },
+    {
+      "at": 1795632213274,
+      "text": "fde_001024a0 001024a0"
+    },
+    {
+      "at": 1795632213278,
+      "text": "fde_001024c0 001024c0"
+    },
+    {
+      "at": 1795632213282,
+      "text": "fde_001024e0 001024e0"
+    },
+    {
+      "at": 1795632213286,
+      "text": "fde_00102500 00102500"
+    },
+    {
+      "at": 1795632213289,
+      "text": "fde_00102520 00102520"
+    },
+    {
+      "at": 1795632213292,
+      "text": "fde_00102540 00102540"
+    },
+    {
+      "at": 1795632213295,
+      "text": "fde_00102564 00102564"
+    },
+    {
+      "at": 1795632213300,
+      "text": "fde_00102584 00102584"
+    },
+    {
+      "at": 1795632213305,
+      "text": "llround 00101180"
+    },
+    {
+      "at": 1795632213311,
+      "text": "__x VARIABLE:00000001"
+    },
+    {
+      "at": 1795632213319,
+      "text": "modified_old_modified"
+    },
+    {
+      "at": 1795632213324,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::fclose', 4, 10, 1, '')"
+    },
+    {
+      "at": 1795632213328,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::fprintf', 11, 10, 2, '')"
+    },
+    {
+      "at": 1795632213332,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::fwrite', 1, 10, 4, '')"
+    },
+    {
+      "at": 1795632213336,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::puts', 1, 10, 1, '')"
+    },
+    {
+      "at": 1795632213340,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::strcmp', 3, 10, 2, '')"
+    },
+    {
+      "at": 1795632213344,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::strncmp', 1, 0, 3, '')"
+    },
+    {
+      "at": 1795632213347,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::strncmp', 3, 1, 3, '')"
+    },
+    {
+      "at": 1795632213351,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::strncmp', 4, 10, 3, '')"
+    },
+    {
+      "at": 1795632213355,
+      "text": "('Global', 'cargar_pedido', 4, 658, 3, '97c0afa380a397e607fa025e2250ebd0bd630cee26f626228e8a6057d435fe89')"
+    },
+    {
+      "at": 1795632213357,
+      "text": "('Global', 'escribir_recibo', 4, 343, 6, 'e39e6f8b19dc26262d8ef071eef26ac06fdb19f3a769f2f235648d936aa5e200')"
+    },
+    {
+      "at": 1795632213361,
+      "text": "('Global', 'imprimir_cabecera_legacy', 4, 26, 0, 'b3299d1d08c426123a09d60624a573f81da6d1502ac55b3fc7ea506902ede0da')"
+    },
+    {
+      "at": 1795632213364,
+      "text": "('Global', 'main', 4, 988, 2, '37acf2a9fd6f46891ba37b4e3e8efde55886a7e8f6d6db9fcc5523decc335fea')"
+    },
+    {
+      "at": 1795632213371,
+      "text": "('Global', 'verificar_cupon', 4, 220, 3, '51bb3c899db0836234b0776e2ce13ae20066a1415630e23ad8bfd3fc0653682b')"
+    },
+    {
+      "at": 1795632213374,
+      "text": "modified_new_modified"
+    },
+    {
+      "at": 1795632213379,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::fclose', 5, 10, 1, '')"
+    },
+    {
+      "at": 1795632213383,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::fprintf', 15, 10, 2, '')"
+    },
+    {
+      "at": 1795632213386,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::fwrite', 3, 10, 4, '')"
+    },
+    {
+      "at": 1795632213388,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::llround', 1, 0, 1, '')"
+    },
+    {
+      "at": 1795632213390,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::llround', 1, 10, 1, '')"
+    },
+    {
+      "at": 1795632213393,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::llround', 3, 1, 1, '')"
+    },
+    {
+      "at": 1795632213395,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::puts', 4, 10, 1, '')"
+    },
+    {
+      "at": 1795632213398,
+      "text": "('<EXTERNAL>', '<EXTERNAL>::strcmp', 4, 10, 2, '')"
+    },
+    {
+      "at": 1795632213401,
+      "text": "('Global', 'calcular_sello_recibo', 4, 87, 2, 'e7acddb42050bb90da38c1114c9783116c6f4ca805a32525f6f1ede2a82c65a6')"
+    },
+    {
+      "at": 1795632213403,
+      "text": "('Global', 'cargar_pedido', 4, 779, 3, '9b49a6572d9e6c006276d7b06c1b06f0730fb0fca0537c1e857fdd91e58860dd')"
+    },
+    {
+      "at": 1795632213406,
+      "text": "('Global', 'escribir_recibo', 4, 380, 7, '32dbcf0dd454867c62f61bab806741ca95d1008549a8de89616c743c2542a8e8')"
+    },
+    {
+      "at": 1795632213410,
+      "text": "('Global', 'main', 4, 1112, 2, '267878ebb196e0fbdeeee6b9e16119d245bf2c2cca462b336da203468c2d114f')"
+    },
+    {
+      "at": 1795632213413,
+      "text": "('Global', 'validar_linea_pedido', 4, 195, 2, 'a803db45610d7b1ef44f9ca7a22f354d74cbb056d53b6b748fcbabdb5f4e3a18')"
+    },
+    {
+      "at": 1795632213418,
+      "text": "('Global', 'verificar_cupon', 4, 320, 3, '47d77d6f8739e19bfb3ca6e269370f0ecfb72c50c5813ccc54eb119ef90b2036')"
+    },
+    {
+      "at": 1795632213448,
+      "text": "modified_old_modified"
+    },
+    {
+      "at": 1795632213451,
+      "text": "('<EXTERNAL>::strncmp', 3)"
+    },
+    {
+      "at": 1795632213454,
+      "text": "('imprimir_cabecera_legacy', 0)"
+    },
+    {
+      "at": 1795632213457,
+      "text": "('cargar_pedido', 3)"
+    },
+    {
+      "at": 1795632213461,
+      "text": "('verificar_cupon', 3)"
+    },
+    {
+      "at": 1795632213463,
+      "text": "('escribir_recibo', 6)"
+    },
+    {
+      "at": 1795632213466,
+      "text": "('main', 2)"
+    },
+    {
+      "at": 1795632213469,
+      "text": "('<EXTERNAL>::puts', 1)"
+    },
+    {
+      "at": 1795632213474,
+      "text": "('<EXTERNAL>::fclose', 1)"
+    },
+    {
+      "at": 1795632213477,
+      "text": "('<EXTERNAL>::strcmp', 2)"
+    },
+    {
+      "at": 1795632213479,
+      "text": "('<EXTERNAL>::fprintf', 2)"
+    },
+    {
+      "at": 1795632213481,
+      "text": "('<EXTERNAL>::fwrite', 4)"
+    },
+    {
+      "at": 1795632213484,
+      "text": "modified_new_modified"
+    },
+    {
+      "at": 1795632213486,
+      "text": "('<EXTERNAL>::llround', 1)"
+    },
+    {
+      "at": 1795632213488,
+      "text": "('cargar_pedido', 3)"
+    },
+    {
+      "at": 1795632213492,
+      "text": "('verificar_cupon', 3)"
+    },
+    {
+      "at": 1795632213494,
+      "text": "('escribir_recibo', 7)"
+    },
+    {
+      "at": 1795632213497,
+      "text": "('validar_linea_pedido', 2)"
+    },
+    {
+      "at": 1795632213500,
+      "text": "('calcular_sello_recibo', 2)"
+    },
+    {
+      "at": 1795632213502,
+      "text": "('main', 2)"
+    },
+    {
+      "at": 1795632213507,
+      "text": "('<EXTERNAL>::puts', 1)"
+    },
+    {
+      "at": 1795632213511,
+      "text": "('<EXTERNAL>::fclose', 1)"
+    },
+    {
+      "at": 1795632213514,
+      "text": "('<EXTERNAL>::strcmp', 2)"
+    },
+    {
+      "at": 1795632213516,
+      "text": "('<EXTERNAL>::fprintf', 2)"
+    },
+    {
+      "at": 1795632213518,
+      "text": "('<EXTERNAL>::fwrite', 4)"
+    },
+    {
+      "at": 1795632213521,
+      "text": "Matching functions..."
+    },
+    {
+      "at": 1795632213524,
+      "text": "FullName + Paramcount cargar_pedido cargar_pedido"
+    },
+    {
+      "at": 1795632213527,
+      "text": "FullName + Paramcount verificar_cupon verificar_cupon"
+    },
+    {
+      "at": 1795632213530,
+      "text": "FullName + Paramcount main main"
+    },
+    {
+      "at": 1795632213534,
+      "text": "FullName + Paramcount <EXTERNAL>::puts <EXTERNAL>::puts"
+    },
+    {
+      "at": 1795632213538,
+      "text": "FullName + Paramcount <EXTERNAL>::fclose <EXTERNAL>::fclose"
+    },
+    {
+      "at": 1795632213540,
+      "text": "FullName + Paramcount <EXTERNAL>::strcmp <EXTERNAL>::strcmp"
+    },
+    {
+      "at": 1795632213545,
+      "text": "FullName + Paramcount <EXTERNAL>::fprintf <EXTERNAL>::fprintf"
+    },
+    {
+      "at": 1795632213548,
+      "text": "FullName + Paramcount <EXTERNAL>::fwrite <EXTERNAL>::fwrite"
+    },
+    {
+      "at": 1795632213555,
+      "text": "Deleted func found: strncmp"
+    },
+    {
+      "at": 1795632213559,
+      "text": "Deleted func found: imprimir_cabecera_legacy"
+    },
+    {
+      "at": 1795632213564,
+      "text": "Name Exact escribir_recibo escribir_recibo"
+    },
+    {
+      "at": 1795632213570,
+      "text": "Added func found: llround"
+    },
+    {
+      "at": 1795632213574,
+      "text": "Added func found: validar_linea_pedido"
+    },
+    {
+      "at": 1795632213579,
+      "text": "Added func found: calcular_sello_recibo"
+    },
+    {
+      "at": 1795632213588,
+      "text": "11"
+    },
+    {
+      "at": 1795632213598,
+      "text": "12"
+    },
+    {
+      "at": 1795632213601,
+      "text": "cargar_pedido cargar_pedido ['FullName:Param']"
+    },
+    {
+      "at": 1795632213604,
+      "text": "escribir_recibo escribir_recibo ['Fullname']"
+    },
+    {
+      "at": 1795632213608,
+      "text": "<EXTERNAL>::fclose <EXTERNAL>::fclose ['FullName:Param']"
+    },
+    {
+      "at": 1795632213611,
+      "text": "<EXTERNAL>::fprintf <EXTERNAL>::fprintf ['FullName:Param']"
+    },
+    {
+      "at": 1795632213615,
+      "text": "<EXTERNAL>::fwrite <EXTERNAL>::fwrite ['FullName:Param']"
+    },
+    {
+      "at": 1795632213619,
+      "text": "main main ['FullName:Param']"
+    },
+    {
+      "at": 1795632213622,
+      "text": "<EXTERNAL>::puts <EXTERNAL>::puts ['FullName:Param']"
+    },
+    {
+      "at": 1795632213624,
+      "text": "<EXTERNAL>::strcmp <EXTERNAL>::strcmp ['FullName:Param']"
+    },
+    {
+      "at": 1795632213627,
+      "text": "verificar_cupon verificar_cupon ['FullName:Param']"
+    },
+    {
+      "at": 1795632213630,
+      "text": "Generating matches json..."
+    },
+    {
+      "at": 1795632213633,
+      "text": "Deduping symbols and functions..."
+    },
+    {
+      "at": 1795632213635,
+      "text": "Sorting symbols and strings..."
+    },
+    {
+      "at": 1795632213638,
+      "text": "Sorting functions..."
+    },
+    {
+      "at": 1795632213642,
+      "text": "Starting esym lookups for 40 symbols using 32 threads"
+    },
+    {
+      "at": 1795632213780,
+      "text": "Completed 3 at 7%"
+    },
+    {
+      "at": 1795632213878,
+      "text": "Completed 6 at 15%"
+    },
+    {
+      "at": 1795632213907,
+      "text": "Completed 9 at 22%"
+    },
+    {
+      "at": 1795632213941,
+      "text": "Completed 12 at 30%"
+    },
+    {
+      "at": 1795632213986,
+      "text": "Completed 15 at 37%"
+    },
+    {
+      "at": 1795632214010,
+      "text": "Completed 18 at 45%"
+    },
+    {
+      "at": 1795632214028,
+      "text": "Completed 21 at 52%"
+    },
+    {
+      "at": 1795632214051,
+      "text": "Completed 24 at 60%"
+    },
+    {
+      "at": 1795632214067,
+      "text": "Completed 27 at 67%"
+    },
+    {
+      "at": 1795632214083,
+      "text": "Completed 30 at 75%"
+    },
+    {
+      "at": 1795632214202,
+      "text": "Completed 33 at 82%"
+    },
+    {
+      "at": 1795632214279,
+      "text": "Completed 36 at 90%"
+    },
+    {
+      "at": 1795632214426,
+      "text": "Completed 39 at 97%"
+    },
+    {
+      "at": 1795632214527,
+      "text": "Finished diffing old program: tienda-v1"
+    },
+    {
+      "at": 1795632214530,
+      "text": "Finished diffing program: tienda-v2"
+    },
+    {
+      "at": 1795632214538,
+      "text": "Ejecutando motor StructualGraphDiff..."
+    },
+    {
+      "at": 1795632214542,
+      "text": "Init Ghidra Diff Engine..."
+    },
+    {
+      "at": 1795632214546,
+      "text": "Engine Console Log: 20"
+    },
+    {
+      "at": 1795632214550,
+      "text": "Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/logs/StructualGraphDiff.log 20"
+    },
+    {
+      "at": 1795632214554,
+      "text": "Starting Ghidra..."
+    },
+    {
+      "at": 1795632214557,
+      "text": "GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC"
+    },
+    {
+      "at": 1795632214561,
+      "text": "GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC"
+    },
+    {
+      "at": 1795632214570,
+      "text": "Engine Args:"
+    },
+    {
+      "at": 1795632214574,
+      "text": "old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/old/tienda-v1']"
+    },
+    {
+      "at": 1795632214578,
+      "text": "new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/new/tienda-v2']]"
+    },
+    {
+      "at": 1795632214582,
+      "text": "engine:             StructualGraphDiff"
+    },
+    {
+      "at": 1795632214587,
+      "text": "output_path:        ghidriffs"
+    },
+    {
+      "at": 1795632214591,
+      "text": "summary:            False"
+    },
+    {
+      "at": 1795632214594,
+      "text": "project_location:   ghidra_projects"
+    },
+    {
+      "at": 1795632214597,
+      "text": "project_name:       ghidriff"
+    },
+    {
+      "at": 1795632214600,
+      "text": "symbols_path:       symbols"
+    },
+    {
+      "at": 1795632214605,
+      "text": "gzfs_path:          gzfs"
+    },
+    {
+      "at": 1795632214607,
+      "text": "base_address:       None"
+    },
+    {
+      "at": 1795632214611,
+      "text": "program_options:    None"
+    },
+    {
+      "at": 1795632214613,
+      "text": "threaded:           True"
+    },
+    {
+      "at": 1795632214616,
+      "text": "force_analysis:     False"
+    },
+    {
+      "at": 1795632214619,
+      "text": "force_diff:         False"
+    },
+    {
+      "at": 1795632214621,
+      "text": "no_symbols:         False"
+    },
+    {
+      "at": 1795632214624,
+      "text": "log_level:          INFO"
+    },
+    {
+      "at": 1795632214629,
+      "text": "file_log_level:     INFO"
+    },
+    {
+      "at": 1795632214634,
+      "text": "log_path:           ghidriff.log"
+    },
+    {
+      "at": 1795632214639,
+      "text": "va:                 False"
+    },
+    {
+      "at": 1795632214643,
+      "text": "min_func_len:       10"
+    },
+    {
+      "at": 1795632214646,
+      "text": "use_calling_counts: False"
+    },
+    {
+      "at": 1795632214652,
+      "text": "gdt:                []"
+    },
+    {
+      "at": 1795632214654,
+      "text": "bsim:               True"
+    },
+    {
+      "at": 1795632214657,
+      "text": "bsim_full:          True"
+    },
+    {
+      "at": 1795632214660,
+      "text": "max_ram_percent:    60.0"
+    },
+    {
+      "at": 1795632214662,
+      "text": "print_flags:        False"
+    },
+    {
+      "at": 1795632214665,
+      "text": "jvm_args:           []"
+    },
+    {
+      "at": 1795632214670,
+      "text": "decompiler_timeout: 60"
+    },
+    {
+      "at": 1795632214673,
+      "text": "side_by_side:       False"
+    },
+    {
+      "at": 1795632214676,
+      "text": "max_section_funcs:  200"
+    },
+    {
+      "at": 1795632214679,
+      "text": "md_title:           None"
+    },
+    {
+      "at": 1795632214683,
+      "text": "Setting Up Ghidra Project..."
+    },
+    {
+      "at": 1795632214710,
+      "text": "Opened project: ghidra"
+    },
+    {
+      "at": 1795632214716,
+      "text": "Project Location: @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/ghidra/"
+    },
+    {
+      "at": 1795632214726,
+      "text": "Opening @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/old/tienda-v1"
+    },
+    {
+      "at": 1795632214991,
+      "text": "Loaded tienda-v1 - .ProgramDB"
+    },
+    {
+      "at": 1795632214995,
+      "text": "Image base address: 0x00100000"
+    },
+    {
+      "at": 1795632215000,
+      "text": "Opening @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/new/tienda-v2"
+    },
+    {
+      "at": 1795632215190,
+      "text": "Loaded tienda-v2 - .ProgramDB"
+    },
+    {
+      "at": 1795632215193,
+      "text": "Image base address: 0x00100000"
+    },
+    {
+      "at": 1795632215198,
+      "text": "Project Files:"
+    },
+    {
+      "at": 1795632215205,
+      "text": "ghidra:/tienda-v1-bf2640"
+    },
+    {
+      "at": 1795632215210,
+      "text": "ghidra:/tienda-v2-307872"
+    },
+    {
+      "at": 1795632215227,
+      "text": "Setting up Symbol Server for symbols..."
+    },
+    {
+      "at": 1795632215235,
+      "text": "path: @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/ghidra/symbols level: 0"
+    },
+    {
+      "at": 1795632215241,
+      "text": "Symbol Server Configured path: SymbolServerService:\n\tsymbolStore: LocalSymbolStore: [ rootDir: @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/ghidra/symbols, storageLevel: -1],\n\tsymbolServers:\n\t\tHttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]\n\t\tHttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]\n\t\tHttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]"
+    },
+    {
+      "at": 1795632215248,
+      "text": "PDB not found for tienda-v1!"
+    },
+    {
+      "at": 1795632215255,
+      "text": "PDB not found for tienda-v2!"
+    },
+    {
+      "at": 1795632215262,
+      "text": "Program: tienda-v1-bf2640 imported: True has_pdb: False pdb_loaded: False analyzed True"
+    },
+    {
+      "at": 1795632215265,
+      "text": "Program: tienda-v2-307872 imported: True has_pdb: False pdb_loaded: False analyzed True"
+    },
+    {
+      "at": 1795632215268,
+      "text": "Starting analysis for 2 binaries"
+    },
+    {
+      "at": 1795632215464,
+      "text": "Analyzing: tienda-v1 - .ProgramDB"
+    },
+    {
+      "at": 1795632215636,
+      "text": "Analysis already complete.. skipping tienda-v1 - .ProgramDB!"
+    },
+    {
+      "at": 1795632215642,
+      "text": "Analyzing: tienda-v2 - .ProgramDB"
+    },
+    {
+      "at": 1795632215646,
+      "text": "Analysis already complete.. skipping tienda-v2 - .ProgramDB!"
+    },
+    {
+      "at": 1795632215697,
+      "text": "Analysis for ghidra:/tienda-v1-bf2640 complete"
+    },
+    {
+      "at": 1795632215703,
+      "text": "Analyis % complete: 50.0"
+    },
+    {
+      "at": 1795632215709,
+      "text": "Analysis for ghidra:/tienda-v2-307872 complete"
+    },
+    {
+      "at": 1795632215712,
+      "text": "Analyis % complete: 100.0"
+    },
+    {
+      "at": 1795632215717,
+      "text": "Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/old/tienda-v1 - @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/binaries/new/tienda-v2"
+    },
+    {
+      "at": 1795632245280,
+      "text": "Setup 64 decompliers"
+    },
+    {
+      "at": 1795632245284,
+      "text": "Loaded old program: tienda-v1"
+    },
+    {
+      "at": 1795632245287,
+      "text": "Loaded new program: tienda-v2"
+    },
+    {
+      "at": 1795632245307,
+      "text": "p1 sym count: reported: 179 analyzed: 46"
+    },
+    {
+      "at": 1795632245321,
+      "text": "p2 sym count: reported: 196 analyzed: 50"
+    },
+    {
+      "at": 1795632245327,
+      "text": "Found unmatched: 12 matched: 42 symbols"
+    },
+    {
+      "at": 1795632245331,
+      "text": "Calculating initial structural signature for all"
+    },
+    {
+      "at": 1795632245420,
+      "text": "p1 structural signature time: 0.04484081268310547"
+    },
+    {
+      "at": 1795632245424,
+      "text": "p2 structural signature time: 0.03844714164733887"
+    },
+    {
+      "at": 1795632245430,
+      "text": "non-unique p1: 12"
+    },
+    {
+      "at": 1795632245434,
+      "text": "non-unique p2: 12"
+    },
+    {
+      "at": 1795632245438,
+      "text": "modified_old: 5"
+    },
+    {
+      "at": 1795632245441,
+      "text": "modified_new: 6"
+    },
+    {
+      "at": 1795632245447,
+      "text": "matching_compare_keys: 25"
+    },
+    {
+      "at": 1795632245451,
+      "text": "modified_old_modified"
+    },
+    {
+      "at": 1795632245454,
+      "text": "imprimir_cabecera_legacy"
+    },
+    {
+      "at": 1795632245457,
+      "text": "cargar_pedido"
+    },
+    {
+      "at": 1795632245461,
+      "text": "verificar_cupon"
+    },
+    {
+      "at": 1795632245467,
+      "text": "escribir_recibo"
+    },
+    {
+      "at": 1795632245472,
+      "text": "main"
+    },
+    {
+      "at": 1795632245480,
+      "text": "modified_new_modified"
+    },
+    {
+      "at": 1795632245485,
+      "text": "cargar_pedido"
+    },
+    {
+      "at": 1795632245488,
+      "text": "verificar_cupon"
+    },
+    {
+      "at": 1795632245492,
+      "text": "escribir_recibo"
+    },
+    {
+      "at": 1795632245497,
+      "text": "validar_linea_pedido"
+    },
+    {
+      "at": 1795632245502,
+      "text": "calcular_sello_recibo"
+    },
+    {
+      "at": 1795632245507,
+      "text": "main"
+    },
+    {
+      "at": 1795632245515,
+      "text": "Matching functions..."
+    },
+    {
+      "at": 1795632245521,
+      "text": "FullName + Paramcount cargar_pedido cargar_pedido"
+    },
+    {
+      "at": 1795632245526,
+      "text": "FullName + Paramcount verificar_cupon verificar_cupon"
+    },
+    {
+      "at": 1795632245532,
+      "text": "FullName + Paramcount main main"
+    },
+    {
+      "at": 1795632245541,
+      "text": "Deleted func found: imprimir_cabecera_legacy"
+    },
+    {
+      "at": 1795632245546,
+      "text": "Deleted func found: (9, 4, 26, 0, 'b3299d1d08c426123a09d60624a573f81da6d1502ac55b3fc7ea506902ede0da')"
+    },
+    {
+      "at": 1795632245553,
+      "text": "Deleted func found: escribir_recibo"
+    },
+    {
+      "at": 1795632245557,
+      "text": "Deleted func found: (79, 4, 343, 6, 'e39e6f8b19dc26262d8ef071eef26ac06fdb19f3a769f2f235648d936aa5e200')"
+    },
+    {
+      "at": 1795632245565,
+      "text": "Name Exact escribir_recibo escribir_recibo"
+    },
+    {
+      "at": 1795632245571,
+      "text": "Added func found: validar_linea_pedido"
+    },
+    {
+      "at": 1795632245578,
+      "text": "Added func found: calcular_sello_recibo"
+    },
+    {
+      "at": 1795632245583,
+      "text": "5"
+    },
+    {
+      "at": 1795632245590,
+      "text": "6"
+    },
+    {
+      "at": 1795632245594,
+      "text": "Generating matches json..."
+    },
+    {
+      "at": 1795632245600,
+      "text": "Deduping symbols and functions..."
+    },
+    {
+      "at": 1795632245604,
+      "text": "Sorting symbols and strings..."
+    },
+    {
+      "at": 1795632245610,
+      "text": "Sorting functions..."
+    },
+    {
+      "at": 1795632245613,
+      "text": "Starting esym lookups for 28 symbols using 32 threads"
+    },
+    {
+      "at": 1795632245704,
+      "text": "Completed 2 at 7%"
+    },
+    {
+      "at": 1795632245727,
+      "text": "Completed 4 at 14%"
+    },
+    {
+      "at": 1795632245763,
+      "text": "Completed 6 at 21%"
+    },
+    {
+      "at": 1795632245871,
+      "text": "Completed 8 at 28%"
+    },
+    {
+      "at": 1795632245916,
+      "text": "Completed 10 at 35%"
+    },
+    {
+      "at": 1795632245969,
+      "text": "Completed 12 at 42%"
+    },
+    {
+      "at": 1795632246001,
+      "text": "Completed 14 at 50%"
+    },
+    {
+      "at": 1795632246025,
+      "text": "Completed 16 at 57%"
+    },
+    {
+      "at": 1795632246189,
+      "text": "Completed 18 at 64%"
+    },
+    {
+      "at": 1795632246214,
+      "text": "Completed 20 at 71%"
+    },
+    {
+      "at": 1795632246229,
+      "text": "Completed 22 at 78%"
+    },
+    {
+      "at": 1795632246259,
+      "text": "Completed 24 at 85%"
+    },
+    {
+      "at": 1795632246413,
+      "text": "Completed 26 at 92%"
+    },
+    {
+      "at": 1795632246450,
+      "text": "Completed 28 at 100%"
+    },
+    {
+      "at": 1795632246544,
+      "text": "Finished diffing old program: tienda-v1"
+    },
+    {
+      "at": 1795632246551,
+      "text": "Finished diffing program: tienda-v2"
+    },
+    {
+      "at": 1795632246588,
+      "text": "Resultados normalizados guardados en @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/json/patchlens/normalized.json"
+    },
+    {
+      "at": 1795632246592,
+      "text": "Cambios agrupados: 18; alertas: 17"
+    },
+    {
+      "at": 1795632246595,
+      "text": "Iniciando análisis dinámico..."
+    },
+    {
+      "at": 1795632285820,
+      "text": "Análisis dinámico completado (old=completed, new=completed)"
+    },
+    {
+      "at": 1795632285823,
+      "text": "Iniciando investigación del agente con gpt-6.1-sol..."
+    },
+    {
+      "at": 1795632287134,
+      "text": "Iteración 1/45: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795632294904,
+      "text": "Tool call: get_binary_info({\"version\": \"old\"})"
+    },
+    {
+      "at": 1795632294919,
+      "text": "Tool call: get_binary_info({\"version\": \"new\"})"
+    },
+    {
+      "at": 1795632294922,
+      "text": "Iteración 2/45: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795632299945,
+      "text": "Tool call: get_function_by_name({\"version\": \"old\", \"query\": \"calcular_envio\"})"
+    },
+    {
+      "at": 1795632300424,
+      "text": "Tool call: get_function_by_name({\"version\": \"new\", \"query\": \"calcular_envio\"})"
+    },
+    {
+      "at": 1795632300892,
+      "text": "Tool call: get_function_by_name({\"version\": \"old\", \"query\": \"calcular_subtotal\"})"
+    },
+    {
+      "at": 1795632301343,
+      "text": "Tool call: get_function_by_name({\"version\": \"new\", \"query\": \"calcular_subtotal\"})"
+    },
+    {
+      "at": 1795632301803,
+      "text": "Tool call: get_disassembly({\"version\": \"new\", \"address\": \"00101289\", \"instruction_count\": 65})"
+    },
+    {
+      "at": 1795632301813,
+      "text": "Tool call: get_disassembly({\"version\": \"new\", \"address\": \"0010154b\", \"instruction_count\": 30})"
+    },
+    {
+      "at": 1795632301818,
+      "text": "Iteración 3/45: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795632304071,
+      "text": "Razonando sobre las evidencias..."
+    },
+    {
+      "at": 1795632309007,
+      "text": "Agente: La tarifa de envío cambia aunque no figure como función modificada en el inventario; esto explica la diferencia de total en la ejecución aportada. También voy a comprobar si la nueva validación de precios admite `NaN`, porque las comparaciones de rango podrían dejarlo pasar."
+    },
+    {
+      "at": 1795632309010,
+      "text": "Tool call: run_dynamic_analysis({\"prepare\": \"printf 'Articulo 1 nan\\\\n' > pedido_nan.txt\", \"args\": [\"pedido_nan.txt\", \"--recibo\", \"recibo_nan.txt\"], \"timeout\": 30})"
+    },
+    {
+      "at": 1795632347857,
+      "text": "Tool call: list_imports({\"version\": \"old\"})"
+    },
+    {
+      "at": 1795632347877,
+      "text": "Tool call: list_imports({\"version\": \"new\"})"
+    },
+    {
+      "at": 1795632347882,
+      "text": "Tool call: evaluate_expression({\"expression\": \"((7400 * 0x1021) ^ (2 << 8) ^ 0x5a3c) & 0xffff\"})"
+    },
+    {
+      "at": 1795632347887,
+      "text": "Tool call: evaluate_expression({\"expression\": \"0x10000\"})"
+    },
+    {
+      "at": 1795632347890,
+      "text": "Tool call: evaluate_expression({\"expression\": \"64 * 100 * 10000\"})"
+    },
+    {
+      "at": 1795632347894,
+      "text": "Iteración 4/45: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795632350885,
+      "text": "Razonando sobre las evidencias..."
+    },
+    {
+      "at": 1795632354422,
+      "text": "Tool call: run_dynamic_analysis({\"prepare\": \"printf 'Articulo 1 300.00\\\\n' > pedido_cupon.txt\", \"args\": [\"pedido_cupon.txt\", \"--cupon\", \"DESCUENTO10extra\", \"--recibo\", \"recibo_cupon.txt\"], \"timeout\": 30})"
+    },
+    {
+      "at": 1795632394442,
+      "text": "Tool call: search_dynamic_output({\"version\": \"new\", \"stream\": \"trace\", \"query\": \"recibo_nan\", \"limit\": 10, \"run\": \"run-2\"})"
+    },
+    {
+      "at": 1795632394446,
+      "text": "Tool call: evaluate_expression({\"expression\": \"(650-499)\"})"
+    },
+    {
+      "at": 1795632394449,
+      "text": "Tool call: evaluate_expression({\"expression\": \"((7400 + 65536) * 0x1021 ^ (2 << 8) ^ 0x5a3c) & 0xffff\"})"
+    },
+    {
+      "at": 1795632394452,
+      "text": "Iteración 5/45: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795632398141,
+      "text": "Razonando sobre las evidencias..."
+    },
+    {
+      "at": 1795632404594,
+      "text": "Tool call: set_assessment_metrics({\"metrics\":[{\"id\":\"security\",\"label\":\"Integridad de datos\",\"score\":55,\"level\":\"Mejora incompleta\",\"tone\":\"warning\",\"headline\":\"Se restringen pedidos y cupones, pero NaN supera la validación\",\"summary\":\"La nueva versión limita cantidades y precios y rechaza cupones inválidos. Se comprobó que un precio NaN produce un recibo «verificado» con total NaN y salida 0; el sello no es autenticación criptográfica.\",\"evidence\":\"change_0003/0004/0008; run-2 new stdout y trace, línea 50\"},{\"id\":\"compatibility\",\"label\":\"Compatibilidad\",\"score\":50,\"level\":\"Cambios relevantes\",\"tone\":\"warning\",\"headline\":\"Cambian tarifas, cupones, recibos y códigos de salida\",\"summary\":\"El escenario aportado pasa de 67,50 a 74,00 EUR. Un cupón con sufijo antes aceptado ahora termina con código 2; los consumidores del recibo deben admitir una línea adicional.\",\"evidence\":\"run-1 old/new; run-3 old/new; calcular_envio 00101336 → 001013df\"},{\"id\":\"performance\",\"label\":\"Rendimiento\",\"score\":null,\"level\":\"Pendiente de medir\",\"tone\":\"neutral\",\"headline\":\"No hay una medición comparativa representativa\",\"summary\":\"La nueva versión carga libm para llround. Los tiempos de estas ejecuciones bajo strace no permiten atribuir una regresión de rendimiento.\",\"evidence\":\"run-1 new trace: apertura de libm.so.6; change_0000/0007\"}]})"
+    },
+    {
+      "at": 1795632404598,
+      "text": "Iteración 6/45: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795632406739,
+      "text": "Redactando respuesta final..."
+    },
+    {
+      "at": 1795632507769,
+      "text": "Informe IA: @@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/agent/report.md; finalización: completed"
+    },
+    {
+      "at": 1795632710608,
+      "text": "Iteración 1/45: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795632712665,
+      "text": "Redactando respuesta final..."
+    },
+    {
+      "at": 1795632730035,
+      "text": "Iteración 1/45: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795632732493,
+      "text": "Tool call: search_strings({\"version\":\"new\",\"query\":\"\"})"
+    },
+    {
+      "at": 1795632732528,
+      "text": "Iteración 2/45: consultando a gpt-6.1-sol..."
+    },
+    {
+      "at": 1795632734371,
+      "text": "Redactando respuesta final..."
+    }
+  ],
+  "messages": [
+    {
+      "id": "call_d7ea8d725b7c4f10a653b7247b2949e3",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_d7ea8d725b7c4f10a653b7247b2949e3",
+        "name": "get_binary_info",
+        "target": "old",
+        "status": "ok",
+        "args": {
+          "version": "old"
+        },
+        "result": {
+          "call_result": "success",
+          "name": "tienda-v1",
+          "executable_format": "Executable and Linking Format (ELF)",
+          "language_id": "x86:LE:64:default",
+          "compiler_spec_id": "gcc",
+          "image_base": "00100000",
+          "sha256": "03f4aaaa72b18eaef3ce8f9bb5503ebb9e6fd9961238f63696bdeba2ac67446b",
+          "function_count": 59,
+          "non_external_function_count": 43,
+          "external_function_count": 16
+        }
+      }
+    },
+    {
+      "id": "call_ecef30b512da449289a6266d97d9ac56",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_ecef30b512da449289a6266d97d9ac56",
+        "name": "get_binary_info",
+        "target": "new",
+        "status": "ok",
+        "args": {
+          "version": "new"
+        },
+        "result": {
+          "call_result": "success",
+          "name": "tienda-v2",
+          "executable_format": "Executable and Linking Format (ELF)",
+          "language_id": "x86:LE:64:default",
+          "compiler_spec_id": "gcc",
+          "image_base": "00100000",
+          "sha256": "68a9c4789e1fd5a86bc43cfd7bb5ba360171650362c01eb9e390603d0b7c568e",
+          "function_count": 60,
+          "non_external_function_count": 44,
+          "external_function_count": 16
+        }
+      }
+    },
+    {
+      "id": "call_d9c590cba8d546558a88f9d40d9db4aa",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_d9c590cba8d546558a88f9d40d9db4aa",
+        "name": "get_function_by_name",
+        "target": "calcular_envio · old",
+        "status": "ok",
+        "args": {
+          "version": "old",
+          "query": "calcular_envio"
+        },
+        "result": {
+          "call_result": "success",
+          "version": "old",
+          "function_address": "00101336",
+          "name": "calcular_envio",
+          "calling_convention": "__stdcall",
+          "signature": "double __stdcall calcular_envio(double subtotal)",
+          "parameters": [
+            {
+              "name": "subtotal",
+              "type": "double",
+              "storage": "XMM0_Qa:8"
+            }
+          ],
+          "pseudocode": "\ndouble calcular_envio(double subtotal)\n\n{\n  double dVar1;\n  double subtotal_local;\n  \n  if (subtotal < 50.0) {\n    dVar1 = 4.99;\n  }\n  else {\n    dVar1 = 0.0;\n  }\n  return dVar1;\n}\n\n",
+          "warnings": "",
+          "callers": [
+            {
+              "name": "main",
+              "entry_point": "00101827",
+              "is_external": false,
+              "is_thunk": false
+            }
+          ],
+          "callees": []
+        }
+      }
+    },
+    {
+      "id": "call_b18cdcf99c9c46fcb11ee99f9a6e82f0",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_b18cdcf99c9c46fcb11ee99f9a6e82f0",
+        "name": "get_function_by_name",
+        "target": "calcular_envio · new",
+        "status": "ok",
+        "args": {
+          "version": "new",
+          "query": "calcular_envio"
+        },
+        "result": {
+          "call_result": "success",
+          "version": "new",
+          "function_address": "001013df",
+          "name": "calcular_envio",
+          "calling_convention": "__stdcall",
+          "signature": "double __stdcall calcular_envio(double subtotal)",
+          "parameters": [
+            {
+              "name": "subtotal",
+              "type": "double",
+              "storage": "XMM0_Qa:8"
+            }
+          ],
+          "pseudocode": "\ndouble calcular_envio(double subtotal)\n\n{\n  double dVar1;\n  double subtotal_local;\n  \n  if (subtotal < 80.0) {\n    dVar1 = 6.5;\n  }\n  else {\n    dVar1 = 0.0;\n  }\n  return dVar1;\n}\n\n",
+          "warnings": "",
+          "callers": [
+            {
+              "name": "main",
+              "entry_point": "00101a29",
+              "is_external": false,
+              "is_thunk": false
+            }
+          ],
+          "callees": []
+        }
+      }
+    },
+    {
+      "id": "call_c7a58a94f67140889c9b02cf4583f55c",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_c7a58a94f67140889c9b02cf4583f55c",
+        "name": "get_function_by_name",
+        "target": "calcular_subtotal · old",
+        "status": "ok",
+        "args": {
+          "version": "old",
+          "query": "calcular_subtotal"
+        },
+        "result": {
+          "call_result": "success",
+          "version": "old",
+          "function_address": "001012a3",
+          "name": "calcular_subtotal",
+          "calling_convention": "__stdcall",
+          "signature": "double __stdcall calcular_subtotal(LineaPedido * lineas, size_t cantidad)",
+          "parameters": [
+            {
+              "name": "lineas",
+              "type": "LineaPedido *",
+              "storage": "RDI:8"
+            },
+            {
+              "name": "cantidad",
+              "type": "size_t",
+              "storage": "RSI:8"
+            }
+          ],
+          "pseudocode": "\ndouble calcular_subtotal(LineaPedido *lineas,size_t cantidad)\n\n{\n  size_t cantidad_local;\n  LineaPedido *lineas_local;\n  double subtotal;\n  size_t i;\n  \n  subtotal = 0.0;\n  for (i = 0; i < cantidad; i = i + 1) {\n    subtotal = lineas[i].precio_unitario * (double)lineas[i].unidades + subtotal;\n  }\n  return subtotal;\n}\n\n",
+          "warnings": "",
+          "callers": [
+            {
+              "name": "main",
+              "entry_point": "00101827",
+              "is_external": false,
+              "is_thunk": false
+            }
+          ],
+          "callees": []
+        }
+      }
+    },
+    {
+      "id": "call_b91804f3a22248b082208b66e44f17c6",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_b91804f3a22248b082208b66e44f17c6",
+        "name": "get_function_by_name",
+        "target": "calcular_subtotal · new",
+        "status": "ok",
+        "args": {
+          "version": "new",
+          "query": "calcular_subtotal"
+        },
+        "result": {
+          "call_result": "success",
+          "version": "new",
+          "function_address": "0010134c",
+          "name": "calcular_subtotal",
+          "calling_convention": "__stdcall",
+          "signature": "double __stdcall calcular_subtotal(LineaPedido * lineas, size_t cantidad)",
+          "parameters": [
+            {
+              "name": "lineas",
+              "type": "LineaPedido *",
+              "storage": "RDI:8"
+            },
+            {
+              "name": "cantidad",
+              "type": "size_t",
+              "storage": "RSI:8"
+            }
+          ],
+          "pseudocode": "\ndouble calcular_subtotal(LineaPedido *lineas,size_t cantidad)\n\n{\n  size_t cantidad_local;\n  LineaPedido *lineas_local;\n  double subtotal;\n  size_t i;\n  \n  subtotal = 0.0;\n  for (i = 0; i < cantidad; i = i + 1) {\n    subtotal = lineas[i].precio_unitario * (double)lineas[i].unidades + subtotal;\n  }\n  return subtotal;\n}\n\n",
+          "warnings": "",
+          "callers": [
+            {
+              "name": "main",
+              "entry_point": "00101a29",
+              "is_external": false,
+              "is_thunk": false
+            }
+          ],
+          "callees": []
+        }
+      }
+    },
+    {
+      "id": "call_91ada0bef0f346d69bfcda90d04d1860",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_91ada0bef0f346d69bfcda90d04d1860",
+        "name": "get_disassembly",
+        "target": "00101289 · new",
+        "status": "ok",
+        "args": {
+          "version": "new",
+          "address": "00101289",
+          "instruction_count": 65
+        },
+        "result": {
+          "call_result": "success",
+          "result": [
+            "ENDBR64",
+            "PUSH RBP",
+            "MOV RBP,RSP",
+            "SUB RSP,0x10",
+            "MOV qword ptr [RBP + -0x8],RDI",
+            "MOV qword ptr [RBP + -0x10],RSI",
+            "MOV RAX,qword ptr [RBP + -0x10]",
+            "MOV EAX,dword ptr [RAX + 0x40]",
+            "TEST EAX,EAX",
+            "JLE 0x001012b4",
+            "MOV RAX,qword ptr [RBP + -0x10]",
+            "MOV EAX,dword ptr [RAX + 0x40]",
+            "CMP EAX,0x64",
+            "JLE 0x001012e8",
+            "MOV RAX,qword ptr [RBP + -0x10]",
+            "MOV ESI,dword ptr [RAX + 0x40]",
+            "MOV RCX,qword ptr [RBP + -0x10]",
+            "MOV RAX,qword ptr [0x00104020]",
+            "MOV RDX,qword ptr [RBP + -0x8]",
+            "MOV R8D,ESI",
+            "LEA RSI,[0x102008]",
+            "MOV RDI,RAX",
+            "MOV EAX,0x0",
+            "CALL 0x00101150",
+            "MOV EAX,0x0",
+            "JMP 0x0010134a",
+            "MOV RAX,qword ptr [RBP + -0x10]",
+            "MOVSD XMM1,qword ptr [RAX + 0x48]",
+            "PXOR XMM0,XMM0",
+            "COMISD XMM0,XMM1",
+            "JA 0x0010130e",
+            "MOV RAX,qword ptr [RBP + -0x10]",
+            "MOVSD XMM0,qword ptr [RAX + 0x48]",
+            "COMISD XMM0,qword ptr [0x00102370]",
+            "JBE 0x00101345",
+            "MOV RAX,qword ptr [RBP + -0x10]",
+            "MOV RSI,qword ptr [RAX + 0x48]",
+            "MOV RCX,qword ptr [RBP + -0x10]",
+            "MOV RAX,qword ptr [0x00104020]",
+            "MOV RDX,qword ptr [RBP + -0x8]",
+            "MOVQ XMM0,RSI",
+            "LEA RSI,[0x102050]",
+            "MOV RDI,RAX",
+            "MOV EAX,0x1",
+            "CALL 0x00101150",
+            "MOV EAX,0x0",
+            "JMP 0x0010134a",
+            "MOV EAX,0x1",
+            "LEAVE",
+            "RET",
+            "ENDBR64",
+            "PUSH RBP",
+            "MOV RBP,RSP",
+            "MOV qword ptr [RBP + -0x18],RDI",
+            "MOV qword ptr [RBP + -0x20],RSI",
+            "PXOR XMM0,XMM0",
+            "MOVSD qword ptr [RBP + -0x10],XMM0",
+            "MOV qword ptr [RBP + -0x8],0x0",
+            "JMP 0x001013ce",
+            "MOV RDX,qword ptr [RBP + -0x8]",
+            "MOV RAX,RDX",
+            "SHL RAX,0x2",
+            "ADD RAX,RDX",
+            "SHL RAX,0x4",
+            "MOV RDX,RAX"
+          ]
+        }
+      }
+    },
+    {
+      "id": "call_e53465d577e3464e9111f4f1375954d9",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_e53465d577e3464e9111f4f1375954d9",
+        "name": "get_disassembly",
+        "target": "0010154b · new",
+        "status": "ok",
+        "args": {
+          "version": "new",
+          "address": "0010154b",
+          "instruction_count": 30
+        },
+        "result": {
+          "call_result": "success",
+          "result": [
+            "ENDBR64",
+            "PUSH RBP",
+            "MOV RBP,RSP",
+            "SUB RSP,0x20",
+            "MOVSD qword ptr [RBP + -0x18],XMM0",
+            "MOV qword ptr [RBP + -0x20],RDI",
+            "MOVSD XMM1,qword ptr [RBP + -0x18]",
+            "MOVSD XMM0,qword ptr [0x00102398]",
+            "MULSD XMM1,XMM0",
+            "MOVQ RAX,XMM1",
+            "MOVQ XMM0,RAX",
+            "CALL 0x00101180",
+            "MOV dword ptr [RBP + -0x8],EAX",
+            "MOV EAX,dword ptr [RBP + -0x8]",
+            "IMUL EAX,EAX,0x1021",
+            "MOV RDX,qword ptr [RBP + -0x20]",
+            "SHL EDX,0x8",
+            "XOR EAX,EDX",
+            "XOR EAX,0x5a3c",
+            "MOV dword ptr [RBP + -0x4],EAX",
+            "MOV EAX,dword ptr [RBP + -0x4]",
+            "LEAVE",
+            "RET",
+            "ENDBR64",
+            "PUSH RBP",
+            "MOV RBP,RSP",
+            "PUSH RBX",
+            "SUB RSP,0x1a8",
+            "MOV qword ptr [RBP + -0x198],RDI",
+            "MOV qword ptr [RBP + -0x1a0],RSI"
+          ]
+        }
+      }
+    },
+    {
+      "id": "msg_01c1c0f6500f3344016b072cb066a887d28ddc0cfe8d407cc1",
+      "role": "agent",
+      "kind": "text",
+      "phase": "commentary",
+      "text": "La tarifa de envío cambia aunque no figure como función modificada en el inventario; esto explica la diferencia de total en la ejecución aportada. También voy a comprobar si la nueva validación de precios admite `NaN`, porque las comparaciones de rango podrían dejarlo pasar.\n\n"
+    },
+    {
+      "id": "call_0b2bd570fc3041e3991e157b229acc0c",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_0b2bd570fc3041e3991e157b229acc0c",
+        "name": "run_dynamic_analysis",
+        "target": null,
+        "status": "ok",
+        "args": {
+          "prepare": "printf 'Articulo 1 nan\\n' > pedido_nan.txt",
+          "args": [
+            "pedido_nan.txt",
+            "--recibo",
+            "recibo_nan.txt"
+          ],
+          "timeout": 30
+        },
+        "result": {
+          "call_result": "success",
+          "run_id": "run-2",
+          "attempts_used": 1,
+          "attempts_remaining": 1,
+          "old": {
+            "variant": "old",
+            "status": "completed",
+            "exit_code": 0,
+            "capture_complete": true,
+            "error": null,
+            "result_path": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/dynamic/runs/run-2/old/run_result.json",
+            "trace_path": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/dynamic/runs/run-2/old/trace.log",
+            "stdout_path": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/dynamic/runs/run-2/old/stdout.log",
+            "stderr_path": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/dynamic/runs/run-2/old/stderr.log",
+            "disk_path": null,
+            "trace": "[omitido; usa read_dynamic_output/search_dynamic_output]",
+            "stdout": "=== TIENDA PATCHLENS v1.0 (MODO LEGACY) ===\nLineas procesadas: 1\nSubtotal: nan EUR\nDescuento: 0.00 EUR\nEnvio: 4.99 EUR\nTotal: nan EUR\n",
+            "stderr": ""
+          },
+          "new": {
+            "variant": "new",
+            "status": "completed",
+            "exit_code": 0,
+            "capture_complete": true,
+            "error": null,
+            "result_path": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/dynamic/runs/run-2/new/run_result.json",
+            "trace_path": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/dynamic/runs/run-2/new/trace.log",
+            "stdout_path": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/dynamic/runs/run-2/new/stdout.log",
+            "stderr_path": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/dynamic/runs/run-2/new/stderr.log",
+            "disk_path": null,
+            "trace": "[omitido; usa read_dynamic_output/search_dynamic_output]",
+            "stdout": "Resumen verificado del pedido (v2)\nLineas procesadas: 1\nSubtotal: nan EUR\nDescuento: 0.00 EUR\nEnvio: 6.50 EUR\nTotal: nan EUR\nSello-Verificacion: 0x5B3C\n",
+            "stderr": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "call_807d30142bbe40a288760c26b53f0a4e",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_807d30142bbe40a288760c26b53f0a4e",
+        "name": "list_imports",
+        "target": "old",
+        "status": "ok",
+        "args": {
+          "version": "old"
+        },
+        "result": {
+          "call_result": "success",
+          "<EXTERNAL>": [
+            {
+              "label": "__libc_start_main",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000001",
+              "signature": "undefined __libc_start_main(void)",
+              "data_type": null
+            },
+            {
+              "label": "strncmp",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000002",
+              "signature": "int strncmp(char * __s1, char * __s2, size_t __n)",
+              "data_type": null
+            },
+            {
+              "label": "puts",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000003",
+              "signature": "int puts(char * __s)",
+              "data_type": null
+            },
+            {
+              "label": "fclose",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000004",
+              "signature": "int fclose(FILE * __stream)",
+              "data_type": null
+            },
+            {
+              "label": "__stack_chk_fail",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000005",
+              "signature": "noreturn undefined __stack_chk_fail(void)",
+              "data_type": null
+            },
+            {
+              "label": "printf",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000006",
+              "signature": "int printf(char * __format, ...)",
+              "data_type": null
+            },
+            {
+              "label": "fgets",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000007",
+              "signature": "char * fgets(char * __s, int __n, FILE * __stream)",
+              "data_type": null
+            },
+            {
+              "label": "strcmp",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000008",
+              "signature": "int strcmp(char * __s1, char * __s2)",
+              "data_type": null
+            },
+            {
+              "label": "fprintf",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000009",
+              "signature": "int fprintf(FILE * __stream, char * __format, ...)",
+              "data_type": null
+            },
+            {
+              "label": "__isoc99_sscanf",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000a",
+              "signature": "undefined __isoc99_sscanf(void)",
+              "data_type": null
+            },
+            {
+              "label": "fopen",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000b",
+              "signature": "FILE * fopen(char * __filename, char * __modes)",
+              "data_type": null
+            },
+            {
+              "label": "fwrite",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000c",
+              "signature": "size_t fwrite(void * __ptr, size_t __size, size_t __n, FILE * __s)",
+              "data_type": null
+            },
+            {
+              "label": "__cxa_finalize",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000d",
+              "signature": "undefined __cxa_finalize(void)",
+              "data_type": null
+            },
+            {
+              "label": "_ITM_deregisterTMCloneTable",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000e",
+              "signature": "undefined _ITM_deregisterTMCloneTable(void)",
+              "data_type": null
+            },
+            {
+              "label": "_ITM_registerTMCloneTable",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000f",
+              "signature": "undefined _ITM_registerTMCloneTable(void)",
+              "data_type": null
+            },
+            {
+              "label": "__gmon_start__",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000010",
+              "signature": "undefined __gmon_start__(void)",
+              "data_type": null
+            }
+          ],
+          "libc.so.6": []
+        }
+      }
+    },
+    {
+      "id": "call_64b54f2dfd58475db200586a3c8aef77",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_64b54f2dfd58475db200586a3c8aef77",
+        "name": "list_imports",
+        "target": "new",
+        "status": "ok",
+        "args": {
+          "version": "new"
+        },
+        "result": {
+          "call_result": "success",
+          "<EXTERNAL>": [
+            {
+              "label": "__libc_start_main",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000001",
+              "signature": "undefined __libc_start_main(void)",
+              "data_type": null
+            },
+            {
+              "label": "puts",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000002",
+              "signature": "int puts(char * __s)",
+              "data_type": null
+            },
+            {
+              "label": "fclose",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000003",
+              "signature": "int fclose(FILE * __stream)",
+              "data_type": null
+            },
+            {
+              "label": "__stack_chk_fail",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000004",
+              "signature": "noreturn undefined __stack_chk_fail(void)",
+              "data_type": null
+            },
+            {
+              "label": "printf",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000005",
+              "signature": "int printf(char * __format, ...)",
+              "data_type": null
+            },
+            {
+              "label": "fgets",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000006",
+              "signature": "char * fgets(char * __s, int __n, FILE * __stream)",
+              "data_type": null
+            },
+            {
+              "label": "strcmp",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000007",
+              "signature": "int strcmp(char * __s1, char * __s2)",
+              "data_type": null
+            },
+            {
+              "label": "fprintf",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000008",
+              "signature": "int fprintf(FILE * __stream, char * __format, ...)",
+              "data_type": null
+            },
+            {
+              "label": "__isoc99_sscanf",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000009",
+              "signature": "undefined __isoc99_sscanf(void)",
+              "data_type": null
+            },
+            {
+              "label": "fopen",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000a",
+              "signature": "FILE * fopen(char * __filename, char * __modes)",
+              "data_type": null
+            },
+            {
+              "label": "llround",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000b",
+              "signature": "longlong llround(double __x)",
+              "data_type": null
+            },
+            {
+              "label": "fwrite",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000c",
+              "signature": "size_t fwrite(void * __ptr, size_t __size, size_t __n, FILE * __s)",
+              "data_type": null
+            },
+            {
+              "label": "__cxa_finalize",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000d",
+              "signature": "undefined __cxa_finalize(void)",
+              "data_type": null
+            },
+            {
+              "label": "_ITM_deregisterTMCloneTable",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000e",
+              "signature": "undefined _ITM_deregisterTMCloneTable(void)",
+              "data_type": null
+            },
+            {
+              "label": "_ITM_registerTMCloneTable",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:0000000f",
+              "signature": "undefined _ITM_registerTMCloneTable(void)",
+              "data_type": null
+            },
+            {
+              "label": "__gmon_start__",
+              "isFunction": true,
+              "ExternalSpaceAddress": "EXTERNAL:00000010",
+              "signature": "undefined __gmon_start__(void)",
+              "data_type": null
+            }
+          ],
+          "libm.so.6": [],
+          "libc.so.6": []
+        }
+      }
+    },
+    {
+      "id": "call_b0e6391d13ff4c26b76341a566604827",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_b0e6391d13ff4c26b76341a566604827",
+        "name": "evaluate_expression",
+        "target": null,
+        "status": "ok",
+        "args": {
+          "expression": "((7400 * 0x1021) ^ (2 << 8) ^ 0x5a3c) & 0xffff"
+        },
+        "result": {
+          "call_result": "success",
+          "expression": "((7400 * 0x1021) ^ (2 << 8) ^ 0x5a3c) & 0xffff",
+          "result": 25044,
+          "hex": "0x61d4"
+        }
+      }
+    },
+    {
+      "id": "call_06aea24922c5401988a29e68af7f2225",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_06aea24922c5401988a29e68af7f2225",
+        "name": "evaluate_expression",
+        "target": null,
+        "status": "ok",
+        "args": {
+          "expression": "0x10000"
+        },
+        "result": {
+          "call_result": "success",
+          "expression": "0x10000",
+          "result": 65536,
+          "hex": "0x10000"
+        }
+      }
+    },
+    {
+      "id": "call_041520f57f874f08a79f72e93c9bc171",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_041520f57f874f08a79f72e93c9bc171",
+        "name": "evaluate_expression",
+        "target": null,
+        "status": "ok",
+        "args": {
+          "expression": "64 * 100 * 10000"
+        },
+        "result": {
+          "call_result": "success",
+          "expression": "64 * 100 * 10000",
+          "result": 64000000,
+          "hex": "0x3d09000"
+        }
+      }
+    },
+    {
+      "id": "call_e7c893f14d3a473d86aa23c74a17ba09",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_e7c893f14d3a473d86aa23c74a17ba09",
+        "name": "run_dynamic_analysis",
+        "target": null,
+        "status": "ok",
+        "args": {
+          "prepare": "printf 'Articulo 1 300.00\\n' > pedido_cupon.txt",
+          "args": [
+            "pedido_cupon.txt",
+            "--cupon",
+            "DESCUENTO10extra",
+            "--recibo",
+            "recibo_cupon.txt"
+          ],
+          "timeout": 30
+        },
+        "result": {
+          "call_result": "success",
+          "run_id": "run-3",
+          "attempts_used": 2,
+          "attempts_remaining": 0,
+          "old": {
+            "variant": "old",
+            "status": "completed",
+            "exit_code": 0,
+            "capture_complete": true,
+            "error": null,
+            "result_path": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/dynamic/runs/run-3/old/run_result.json",
+            "trace_path": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/dynamic/runs/run-3/old/trace.log",
+            "stdout_path": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/dynamic/runs/run-3/old/stdout.log",
+            "stderr_path": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/dynamic/runs/run-3/old/stderr.log",
+            "disk_path": null,
+            "trace": "[omitido; usa read_dynamic_output/search_dynamic_output]",
+            "stdout": "=== TIENDA PATCHLENS v1.0 (MODO LEGACY) ===\nLineas procesadas: 1\nSubtotal: 300.00 EUR\nDescuento: 30.00 EUR\nEnvio: 0.00 EUR\nTotal: 270.00 EUR\n",
+            "stderr": ""
+          },
+          "new": {
+            "variant": "new",
+            "status": "completed",
+            "exit_code": 2,
+            "capture_complete": true,
+            "error": null,
+            "result_path": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/dynamic/runs/run-3/new/run_result.json",
+            "trace_path": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/dynamic/runs/run-3/new/trace.log",
+            "stdout_path": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/dynamic/runs/run-3/new/stdout.log",
+            "stderr_path": "@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/dynamic/runs/run-3/new/stderr.log",
+            "disk_path": null,
+            "trace": "[omitido; usa read_dynamic_output/search_dynamic_output]",
+            "stdout": "",
+            "stderr": "Error de verificacion: cupon 'DESCUENTO10extra' no valido o revocado\n"
+          }
+        }
+      }
+    },
+    {
+      "id": "call_69405978ccd4494e94cf37954b928f40",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_69405978ccd4494e94cf37954b928f40",
+        "name": "search_dynamic_output",
+        "target": "recibo_nan · new",
+        "status": "ok",
+        "args": {
+          "version": "new",
+          "stream": "trace",
+          "query": "recibo_nan",
+          "limit": 10,
+          "run": "run-2"
+        },
+        "result": {
+          "call_result": "success",
+          "run": "run-2",
+          "version": "new",
+          "stream": "trace",
+          "query": "recibo_nan",
+          "total_lines": 76,
+          "match_count": 5,
+          "truncated": false,
+          "matches": [
+            {
+              "line": 1,
+              "text": "579        0.000000 execve(\"/home/patchlens/jobs/target.elf\", [\"/home/patchlens/jobs/target.elf\", \"pedido_nan.txt\", \"--recibo\", \"recibo_nan.txt\"], 0x7ffe13fa1600 /* 3 vars */) = 0"
+            },
+            {
+              "line": 48,
+              "text": "579        0.000268 openat(AT_FDCWD</home/patchlens/jobs>, \"recibo_nan.txt\", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3</home/patchlens/jobs/recibo_nan.txt>"
+            },
+            {
+              "line": 49,
+              "text": "579        0.000171 fstat(3</home/patchlens/jobs/recibo_nan.txt>, {st_mode=S_IFREG|0644, st_size=0, ...}) = 0"
+            },
+            {
+              "line": 50,
+              "text": "579        0.000108 write(3</home/patchlens/jobs/recibo_nan.txt>, \"RECIBO TIENDA v2\\nLineas: 1\\nSubtotal: nan EUR\\nDescuento: 0.00 EUR\\nEnvio: 6.50 EUR\\nTotal: nan EUR\\nSello-Verificacion: 0x5B3C\\n\", 123) = 123"
+            },
+            {
+              "line": 51,
+              "text": "579        0.000136 close(3</home/patchlens/jobs/recibo_nan.txt>) = 0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "call_717fca2128ad461d839cf1dea0579681",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_717fca2128ad461d839cf1dea0579681",
+        "name": "evaluate_expression",
+        "target": null,
+        "status": "ok",
+        "args": {
+          "expression": "(650-499)"
+        },
+        "result": {
+          "call_result": "success",
+          "expression": "(650-499)",
+          "result": 151,
+          "hex": "0x97"
+        }
+      }
+    },
+    {
+      "id": "call_631a079c9a79431f84bcf6b1b4c97d9d",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_631a079c9a79431f84bcf6b1b4c97d9d",
+        "name": "evaluate_expression",
+        "target": null,
+        "status": "ok",
+        "args": {
+          "expression": "((7400 + 65536) * 0x1021 ^ (2 << 8) ^ 0x5a3c) & 0xffff"
+        },
+        "result": {
+          "call_result": "success",
+          "expression": "((7400 + 65536) * 0x1021 ^ (2 << 8) ^ 0x5a3c) & 0xffff",
+          "result": 25044,
+          "hex": "0x61d4"
+        }
+      }
+    },
+    {
+      "id": "call_f9bbcb3b319346c1920a0cde0d52490d",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_f9bbcb3b319346c1920a0cde0d52490d",
+        "name": "set_assessment_metrics",
+        "target": null,
+        "status": "ok",
+        "args": {
+          "metrics": [
+            {
+              "id": "security",
+              "label": "Integridad de datos",
+              "score": 55,
+              "level": "Mejora incompleta",
+              "tone": "warning",
+              "headline": "Se restringen pedidos y cupones, pero NaN supera la validación",
+              "summary": "La nueva versión limita cantidades y precios y rechaza cupones inválidos. Se comprobó que un precio NaN produce un recibo «verificado» con total NaN y salida 0; el sello no es autenticación criptográfica.",
+              "evidence": "change_0003/0004/0008; run-2 new stdout y trace, línea 50"
+            },
+            {
+              "id": "compatibility",
+              "label": "Compatibilidad",
+              "score": 50,
+              "level": "Cambios relevantes",
+              "tone": "warning",
+              "headline": "Cambian tarifas, cupones, recibos y códigos de salida",
+              "summary": "El escenario aportado pasa de 67,50 a 74,00 EUR. Un cupón con sufijo antes aceptado ahora termina con código 2; los consumidores del recibo deben admitir una línea adicional.",
+              "evidence": "run-1 old/new; run-3 old/new; calcular_envio 00101336 → 001013df"
+            },
+            {
+              "id": "performance",
+              "label": "Rendimiento",
+              "score": null,
+              "level": "Pendiente de medir",
+              "tone": "neutral",
+              "headline": "No hay una medición comparativa representativa",
+              "summary": "La nueva versión carga libm para llround. Los tiempos de estas ejecuciones bajo strace no permiten atribuir una regresión de rendimiento.",
+              "evidence": "run-1 new trace: apertura de libm.so.6; change_0000/0007"
+            }
+          ]
+        },
+        "result": {
+          "call_result": "success",
+          "saved": 3,
+          "metrics": [
+            {
+              "id": "security",
+              "label": "Integridad de datos",
+              "score": 55,
+              "level": "Mejora incompleta",
+              "tone": "warning",
+              "headline": "Se restringen pedidos y cupones, pero NaN supera la validación",
+              "summary": "La nueva versión limita cantidades y precios y rechaza cupones inválidos. Se comprobó que un precio NaN produce un recibo «verificado» con total NaN y salida 0; el sello no es autenticación criptográfica.",
+              "evidence": "change_0003/0004/0008; run-2 new stdout y trace, línea 50"
+            },
+            {
+              "id": "compatibility",
+              "label": "Compatibilidad",
+              "score": 50,
+              "level": "Cambios relevantes",
+              "tone": "warning",
+              "headline": "Cambian tarifas, cupones, recibos y códigos de salida",
+              "summary": "El escenario aportado pasa de 67,50 a 74,00 EUR. Un cupón con sufijo antes aceptado ahora termina con código 2; los consumidores del recibo deben admitir una línea adicional.",
+              "evidence": "run-1 old/new; run-3 old/new; calcular_envio 00101336 → 001013df"
+            },
+            {
+              "id": "performance",
+              "label": "Rendimiento",
+              "score": null,
+              "level": "Pendiente de medir",
+              "tone": "neutral",
+              "headline": "No hay una medición comparativa representativa",
+              "summary": "La nueva versión carga libm para llround. Los tiempos de estas ejecuciones bajo strace no permiten atribuir una regresión de rendimiento.",
+              "evidence": "run-1 new trace: apertura de libm.so.6; change_0000/0007"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "msg_01c1c0f6500f3344016b072d17162c87d28e6dab8ea783f26e",
+      "role": "agent",
+      "kind": "text",
+      "phase": "final_answer",
+      "text": "# Comparación semántica: tienda-v1 → tienda-v2\n\n## 1. Identificación y alcance\n\nSe comparan dos ejecutables ELF x86-64, analizados con Ghidra 12.0.4:\n\n| Versión | Binario | SHA-256 |\n|---|---|---|\n| **old** | `tienda-v1` | `03f4aaaa72b18eaef3ce8f9bb5503ebb9e6fd9961238f63696bdeba2ac67446b` |\n| **new** | `tienda-v2` | `68a9c4789e1fd5a86bc43cfd7bb5ba360171650362c01eb9e390603d0b7c568e` |\n\nLas consultas confirman ambos hashes, base de imagen `00100000` y especificación de compilador `gcc`. [E-001]\n\nEl alcance comprende carga y validación del pedido, cupones, cálculo económico, salida del programa y recibos. Se contrastaron los informes de **VersionTrackingDiff**, **SimpleDiff** y **StructualGraphDiff** con pseudocódigo, ensamblador e importaciones. También se utilizó la ejecución aportada (`run-1`) y se ejecutaron dos escenarios adicionales (`run-2` y `run-3`).\n\n**No es una auditoría exhaustiva del binario.** Sí incluye contexto fuera del inventario de cambios: esa comprobación descubre una modificación de envío decisiva para explicar el resultado observado.\n\n## 2. Resumen y valoración\n\n**La nueva versión endurece la aceptación de pedidos y cupones, cambia las tarifas de envío y añade un sello al recibo. La mejora de integridad es incompleta: un precio `NaN` supera la validación y genera un recibo presentado como “verificado”, con total `nan` y salida exitosa. El sello es un cálculo público de 16 bits, no una garantía de autenticidad.**\n\nAdemás, **el cambio de envío no figura en `changes`**: para el pedido de 75,00 EUR de la ejecución aportada, explica que el total pase de **67,50 a 74,00 EUR**. [E-004, E-007, E-008]\n\n```mermaid\nflowchart TD\n    P[\"Archivo de pedido y cupón\"] --> V{\"Versión\"}\n    V --> O[\"old: parseo sin validación de rangos\"]\n    O --> OC[\"Cupón desconocido: continuar sin descuento\"]\n    OC --> OT[\"Envío: 4,99 EUR si subtotal menor que 50\"]\n    OT --> OR[\"Resumen y recibo v1\"]\n    V --> N[\"new: validar artículos y pedido no vacío\"]\n    N --> NC[\"Cupón inválido: rechazar con salida 2\"]\n    NC --> NT[\"Si válido: envío 6,50 EUR si subtotal menor que 80\"]\n    NT --> NR[\"Resumen y recibo v2 con sello\"]\n    N -.-> X[\"Brecha comprobada: NaN pasa y llega al recibo\"]\n```\n\nEl recorrido está sustentado por **C-001 a C-004**; la rama `NaN`, por **C-005**. [E-002–E-008]\n\n| ID | Antes | Después | Impacto |\n|---|---|---|---|\n| **C-001** | Sin restricciones comerciales por artículo; pedido vacío aceptado | Unidades y precios acotados; rechazo del pedido vacío | Mayor control de entrada y nuevos estados de error |\n| **C-002** | Cupón por prefijo, `STAFF50`, desconocidos ignorados | Coincidencia exacta, tope, `VIP20` y rechazo | Cambian descuentos y aceptación |\n| **C-003** | Envío 4,99 EUR; gratis desde 50 EUR | Envío 6,50 EUR; gratis desde 80 EUR | Incremento del coste para determinados pedidos |\n| **C-004** | Recibo v1 sin sello | Recibo v2 con sello de 16 bits | Cambio de formato, sin autenticación criptográfica |\n| **C-005** | `NaN` llegaba al total | Sigue llegando, ahora con etiqueta de verificación y sello | Validación incompleta, confirmada por ejecución |\n\nLa evidencia respalda un cambio de reglas comerciales y validación; no demuestra intención maliciosa. Quedan pendientes pruebas sistemáticas de límites y de errores de E/S.\n\n## 3. Análisis detallado\n\n### C-001 — Validación de artículos, rechazo del pedido vacío y estados diferenciados\n\n**Registros:** `change_0003`, `change_0008` y parte de `change_0005`; correspondencias `match_0012` y `match_0033`.\n\nEn **old**, `cargar_pedido` comprueba apertura, capacidad y tres conversiones de `sscanf`, pero copia después el artículo sin validar unidades ni precio. Un archivo vacío —o compuesto solo por las líneas que el programa ignora— devuelve éxito.\n\nEn **new**, la función añadida `validar_linea_pedido` exige:\n\n- Unidades entre **1 y 100**, ambos incluidos.\n- Precio entre **0 y 10.000 EUR**, ambos incluidos, con la excepción `NaN` descrita en C-005.\n- Al menos un artículo en el pedido.\n\nEl fallo de cualquier artículo rechaza el pedido completo; no se produce un resumen parcial. El máximo de 64 artículos se conserva. [E-002]\n\nTambién cambia el contrato de retorno:\n\n| Situación | `cargar_pedido` old | `cargar_pedido` new | Salida de `main` new |\n|---|---:|---:|---:|\n| Éxito | 1 | 1 | 0 si termina el resto del proceso |\n| Apertura, formato o capacidad | 0 | −1 | 1 |\n| Artículo rechazado o pedido vacío | No distinguido | −2 | 2 |\n\nEl llamador se actualiza junto con el cargador, por lo que los retornos negativos no se interpretan accidentalmente como éxito en el recorrido consultado. [E-002, E-003]\n\nLos diagnósticos de formato pasan de contar artículos aceptados a contar lecturas de `fgets`, incluyendo comentarios y líneas vacías. Esto mejora la localización en archivos con líneas cortas. No equivale siempre a un número de línea física: una línea demasiado larga puede ocupar varias lecturas.\n\n### C-002 — Cupones exactos, tope de descuento y rechazo obligatorio\n\n**Registros:** `change_0004`, parte de `change_0005`; `match_0028`, `match_0033`. La desaparición de `strncmp` aparece como símbolo externo en `change_0001` y como thunk en `change_0010`.\n\n| Cupón | old | new |\n|---|---|---|\n| Ausente o vacío | Sin descuento; continuar | Igual |\n| `DESCUENTO10` | 10 % sin tope | 10 %, máximo **25 EUR** |\n| `DESCUENTO10` con sufijo | Aceptado por comparación de prefijo | Rechazado |\n| `STAFF50` | 50 % | Rechazado |\n| `VIP20` | Ignorado con aviso | 20 % si subtotal ≥ **100 EUR**; si no, rechazo |\n| Otro código | Aviso en stdout y continuación | Error en stderr y salida **2** |\n\nEn old, `verificar_cupon` devuelve siempre éxito y `main` no utiliza su retorno. En new, el retorno controla una salida anticipada: un cupón inválido impide calcular el envío, imprimir el resumen y llamar a la escritura del recibo. [E-003, E-005]\n\n**Comprobación ejecutada:** con `Articulo 1 300.00` y `DESCUENTO10extra`:\n\n- **old:** descuento 30,00 EUR, total 270,00 EUR, salida 0.\n- **new:** stdout vacío, error «no valido o revocado», salida 2.\n\nLas dos capturas finalizaron completas y sin error de captura. Esto confirma el cierre de la aceptación por prefijo; el resto de las reglas de la tabla está sustentado estáticamente. [E-009]\n\n### C-003 — Cambio de envío fuera del inventario de modificaciones\n\n**Registro relacionado:** `match_0031`; no hay un `change_id` para esta modificación.\n\nLa consulta directa de ambas versiones de `calcular_envio` muestra:\n\n```text\nold: si subtotal < 50,00 EUR → 4,99 EUR; en otro caso → 0\nnew: si subtotal < 80,00 EUR → 6,50 EUR; en otro caso → 0\n```\n\nPara subtotales finitos no negativos:\n\n| Subtotal | Envío old | Envío new | Diferencia |\n|---|---:|---:|---:|\n| Menor que 50 EUR | 4,99 EUR | 6,50 EUR | +1,51 EUR |\n| Desde 50 hasta menos de 80 EUR | 0 EUR | 6,50 EUR | +6,50 EUR |\n| Desde 80 EUR | 0 EUR | 0 EUR | Sin cambio |\n\nLa diferencia de 151 céntimos se verificó mediante `650 - 499 = 151`. [E-004, E-011]\n\n**La base del envío sigue siendo el subtotal anterior al descuento.** El cálculo conservado del subtotal suma `precio_unitario × unidades`, y `main` sigue pasando ese subtotal a `calcular_envio`. Por tanto, un cupón no cambia directamente el umbral de envío gratis. [E-003, E-004]\n\nLa ejecución aportada utiliza dos artículos con subtotal de 75,00 EUR y `DESCUENTO10`. Ambas versiones aplican 7,50 EUR de descuento, pero old cobra envío cero y new cobra 6,50 EUR. stdout y las escrituras del recibo confirman los totales **67,50 y 74,00 EUR**, respectivamente. [E-007]\n\nEsta modificación demuestra por qué una correspondencia sin entrada en `changes` no acredita equivalencia de comportamiento.\n\n### C-004 — Recibo v2 y sello determinista, no criptográfico\n\n**Registros:** `change_0002`, `change_0005`, `change_0006`, `change_0009`, `change_0011`; `match_0004`, `match_0037`; conflictos `conflict_0000` y `conflict_0001`.\n\nNew calcula un sello, lo imprime en stdout y lo pasa como parámetro adicional a `escribir_recibo`. El archivo cambia de cabecera a `RECIBO TIENDA v2` y añade:\n\n```text\nSello-Verificacion: 0x%04X\n```\n\nLa fórmula efectiva para el valor de 16 bits devuelto, confirmada con ensamblador, es:\n\n```text\nc = llround(total × 100)\nsello = ((c × 0x1021) XOR (cantidad << 8) XOR 0x5A3C) AND 0xFFFF\n```\n\nPara total 74,00 EUR y dos líneas, el cálculo da **`0x61D4`**, coincidente con la ejecución. [E-006, E-007, E-011]\n\n**No es una firma ni un MAC:**\n\n- No usa una clave secreta.\n- Solo incorpora el total redondeado a céntimos y el número de líneas.\n- No vincula nombres de artículos ni el desglose completo.\n- Tiene colisiones. Por ejemplo, manteniendo dos líneas, los valores de 7.400 y 72.936 céntimos producen ambos `0x61D4`; es una deducción calculada, no una prueba ejecutada. [E-011]\n\nPuede servir como comprobación limitada si otro componente lo recalcula, pero **no demuestra autenticidad ni validez comercial**.\n\n#### Resolución de correspondencias\n\n- **`conflict_0000`:** se interpreta `escribir_recibo` como **modificada**, no eliminada. Se conserva el recorrido de apertura, escritura y cierre, con cabecera y parámetro nuevos; `main` sigue llamándola. `change_0017` no describe adecuadamente el resultado funcional.\n- **`conflict_0001`:** la evidencia favorece **eliminación de `imprimir_cabecera_legacy` y adición de `calcular_sello_recibo`**, no un simple renombrado. Una imprimía una cadena fija; la otra recibe datos, llama a `llround` y devuelve un valor. La propuesta `change_0006`/`match_0037` expresa una correspondencia del motor, no continuidad semántica.\n\nLa nueva importación `llround` y su thunk (`change_0000`, `change_0007`) son dos representaciones de la misma dependencia, no dos funcionalidades independientes. La traza de new confirma la carga de `libm.so.6`. [E-006, E-007, E-010]\n\n### C-005 — `NaN` elude la nueva validación y recibe sello\n\n**Relacionado con:** C-001 y C-004; `change_0008`, `change_0003`, `change_0005`.\n\nLa validación compara el precio con los límites inferior y superior, pero no exige que sea finito. El ensamblador confirma que las comparaciones no rechazan `NaN`. [E-006]\n\nSe ejecutó en ambas versiones:\n\n```sh\nprintf 'Articulo 1 nan\\n' > pedido_nan.txt\n# argumentos:\npedido_nan.txt --recibo recibo_nan.txt\n```\n\n**Resultado de new, con captura completa y salida 0:**\n\n```text\nResumen verificado del pedido (v2)\nLineas procesadas: 1\nSubtotal: nan EUR\nDescuento: 0.00 EUR\nEnvio: 6.50 EUR\nTotal: nan EUR\nSello-Verificacion: 0x5B3C\n```\n\nLa traza confirma que esos valores se escriben en `recibo_nan.txt`; no es solo una anomalía de presentación en consola. [E-008]\n\n**Clasificación temporal:** old ya aceptaba este precio y generaba total `nan`; la aceptación es un problema conservado, no introducido por completo en v2. Lo nuevo es que el dato supera una validación explícita y recibe la presentación de “verificado” y un sello.\n\nEl resultado observado de `llround(NaN)` no debe tratarse como un contrato portable. La conclusión sólida es que la entrada no finita alcanza el cálculo y la escritura exitosa. La corrección pertinente sería rechazar precios no finitos y comprobar que los agregados económicos son finitos antes de generar el sello.\n\n## 4. Relaciones y efecto conjunto\n\nLos cambios forman un nuevo recorrido de aceptación:\n\n1. **C-001** decide si el pedido puede cargarse.\n2. **C-002** decide si el cupón permite continuar.\n3. **C-003** determina el envío sobre el subtotal.\n4. **C-004** presenta y escribe el resultado con sello.\n\nEsto tiene tres consecuencias conjuntas:\n\n- **El total puede aumentar sin cambiar ni artículos ni cupón.** En `run-1`, toda la diferencia procede del envío, no del descuento.\n- **Un cupón inválido deja de ser una advertencia recuperable.** Ahora aborta la operación con salida 2. Las automatizaciones que interpreten códigos de salida o esperen siempre un recibo deben adaptarse.\n- **El sello hereda las carencias de la validación.** C-005 atraviesa las barreras nuevas y llega a un recibo exitoso; el sello no añade una validación independiente.\n\nTambién se conserva una limitación de E/S: `escribir_recibo` decide su éxito por la apertura del archivo, sin comprobar los retornos de las escrituras ni de `fclose`. Por análisis estático, un fallo posterior a una apertura exitosa podría no reflejarse en el estado final. No se ensayó ese escenario. [E-003, E-006]\n\nLos cambios de referencias y direcciones en los thunks de `fclose`, `fprintf`, `fwrite`, `puts` y `strcmp` (`change_0012`–`change_0016`) encajan con estas nuevas llamadas; sus cuerpos aportados no muestran por sí mismos nueva lógica de biblioteca.\n\n## 5. Limitaciones y cuestiones abiertas\n\n- **Cobertura dinámica concreta:** se probaron un pedido ordinario, un precio `NaN` y un cupón con sufijo. Todos terminaron con `status: completed`, `capture_complete: true` y `error: null`. No se ejecutaron todas las fronteras de unidades, precios, capacidad o cupones.\n- **Parser conservado:** usa `fgets` y exige tres conversiones de `sscanf`, pero no verifica el consumo de toda la línea ni detecta explícitamente líneas truncadas. Esos casos requieren pruebas dedicadas.\n- **E/S pendiente:** no se ensayaron errores de lectura a mitad de archivo, disco lleno ni fallos de cierre.\n- **Correspondencias externas:** se revisaron importaciones de ambas versiones. Por ejemplo, old `strncmp` y new `strcmp` tienen identidades distintas aunque `match_0038` los relacione. Los conflictos `conflict_0002`–`conflict_0016` no se utilizan como prueba de sustituciones funcionales; no se reconstruyó individualmente toda esa matriz.\n- **Integraciones desconocidas:** no se dispone de consumidores del recibo ni de una especificación que indique qué garantía pretendía ofrecer el sello. Puede afirmarse que no autentica el contenido, no que haya comprometido un verificador externo concreto.\n- **Rendimiento:** las trazas bajo instrumentación no son un benchmark representativo. No se atribuye una regresión temporal al cambio.\n\n## 6. Evidencias y datos para repetir el análisis\n\n### Índice de evidencias\n\n| Referencia | Localización y procedencia |\n|---|---|\n| **E-001** | `get_binary_info(version=\"old\"/\"new\")`: nombres, hashes, ELF, lenguaje `x86:LE:64:default`, base `00100000`, especificación `gcc`. |\n| **E-002** | JSON: `change_0003`, `change_0008`. Procedencia principal: `VersionTrackingDiff: $.functions.modified[1]`; `SimpleDiff: $.functions.added[1]`; `StructualGraphDiff: $.functions.added[0]`. `cargar_pedido`: old `0010143e`, new `001015a2`; validador new `00101289`. |\n| **E-003** | JSON: `change_0005`, `main` old `00101827`, new `00101a29`. Fuentes: `VersionTrackingDiff: $.functions.modified[3]`, `SimpleDiff: $.functions.modified[5]`, `StructualGraphDiff: $.functions.modified[2]`. Sustenta retornos, orden de llamadas y salidas anticipadas. |\n| **E-004** | `get_function_by_name` para `calcular_envio` y `calcular_subtotal`, en ambas versiones. Envío: `00101336` → `001013df`; subtotal: `001012a3` → `0010134c`. Relacionados con `match_0031` y `match_0003`. |\n| **E-005** | JSON: `change_0004`, cupones old `00101362`, new `0010140b`. Fuentes: `VersionTrackingDiff: $.functions.modified[2]`, `SimpleDiff: $.functions.modified[8]`, `StructualGraphDiff: $.functions.modified[3]`. |\n| **E-006** | JSON: recibo `change_0002`, sello `change_0009`, cabecera `change_0011`, alternativa `change_0006`. Fuentes principales: `VersionTrackingDiff: $.functions.modified[0]` y `[4]`; `SimpleDiff: $.functions.added[2]`, `$.functions.deleted[1]`. Ensamblador consultado con `get_disassembly(new,\"0010154b\",30)` y `get_disassembly(new,\"00101289\",65)`: fórmula y ramas del validador. Las consultas avanzan a la función siguiente; solo se usan las instrucciones pertinentes. |\n| **E-007** | JSON `analyses.dynamic_analysis.old/new`, **run-1**. `exit_code: 0`, capturas completas y sin error. Argumentos: `pedido.txt --cupon DESCUENTO10 --recibo recibo.txt`. stdout y trace: total old `67.50`, new `74.00`; escritura new con sello `0x61D4`; carga de `libm.so.6`. |\n| **E-008** | `run_dynamic_analysis`, **run-2**, preparación y argumentos descritos en C-005. Ambas salidas 0, capturas completas. `search_dynamic_output(new,\"trace\",\"recibo_nan\",run=\"run-2\")`: línea 50 confirma escritura de total `nan` y sello `0x5B3C`, sin recorte de las coincidencias. |\n| **E-009** | `run_dynamic_analysis`, **run-3**: preparación `printf 'Articulo 1 300.00\\n' > pedido_cupon.txt`; argumentos `pedido_cupon.txt --cupon DESCUENTO10extra --recibo recibo_cupon.txt`. old salida 0 y descuento 30; new salida 2 y error de cupón. Capturas completas. |\n| **E-010** | `list_imports(old/new)`: desaparece `strncmp`, aparece `llround`, new registra `libm.so.6`. Permite contrastar identidades externas sin asumir equivalencia por dirección. |\n| **E-011** | `evaluate_expression`: `650-499 = 151`; `((7400*0x1021)^(2<<8)^0x5a3c)&0xffff = 25044 = 0x61d4`; sustituyendo `7400` por `(7400+65536)` se obtiene el mismo resultado. `0x10000 = 65536`. Son cálculos, no ejecuciones del programa. |\n\n### Artefactos y condiciones registradas\n\nLos informes originales están bajo:\n\n```text\n@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/json/ghidriff/\n```\n\ncon nombres:\n\n- `VersionTrackingDiff.ghidriff.json`\n- `SimpleDiff.ghidriff.json`\n- `StructualGraphDiff.ghidriff.json`\n\nLos resultados dinámicos están bajo:\n\n```text\n@@PATCHLENS_ROOT@@/proyectos/demo_01_tienda/dynamic/runs/\n```\n\nEn `run-1`, `run-2` y `run-3`, cada variante tiene los artefactos registrados `run_result.json`, `trace.log`, `stdout.log` y `stderr.log`. Las trazas completas de los nuevos runs no se volcaron en la respuesta de ejecución; para C-005 se recuperó el fragmento pertinente mediante búsqueda.\n\nLas ejecuciones adicionales se solicitaron en VM QEMU bajo `strace`, con límite de **30 segundos** cada una. No consta la línea original de compilación, el modelo de generación de los informes históricos ni una configuración adicional que permita reproducirlos íntegramente."
+    },
+    {
+      "id": "user_44",
+      "role": "user",
+      "kind": "text",
+      "text": "Si tuvieras que resumirme en una linea que seria lo mas importante"
+    },
+    {
+      "id": "msg_01c1c0f6500f3344016b072e48b09487d2bf081b0160b9faa6",
+      "role": "agent",
+      "kind": "text",
+      "phase": "final_answer",
+      "text": "La v2 endurece las validaciones y encarece el envío, pero aún acepta precios `NaN` y genera recibos “verificados” con un sello que no garantiza su autenticidad."
+    },
+    {
+      "id": "user_46",
+      "role": "user",
+      "kind": "text",
+      "text": "Cuales son las cadenas de la aplicacion"
+    },
+    {
+      "id": "call_432f8169e1e947b4933158f446f06685",
+      "role": "agent",
+      "kind": "tool",
+      "tool": {
+        "id": "call_432f8169e1e947b4933158f446f06685",
+        "name": "search_strings",
+        "target": " · new",
+        "status": "ok",
+        "args": {
+          "version": "new",
+          "query": ""
+        },
+        "result": {
+          "call_result": "success",
+          "result": [
+            {
+              "string": "/lib64/ld-linux-x86-64.so.2",
+              "address": "00100318",
+              "length": 28
+            },
+            {
+              "string": "_ITM_deregisterTMCloneTable",
+              "address": "00100589",
+              "length": 28
+            },
+            {
+              "string": "__gmon_start__",
+              "address": "001005a5",
+              "length": 15
+            },
+            {
+              "string": "_ITM_registerTMCloneTable",
+              "address": "001005b4",
+              "length": 26
+            },
+            {
+              "string": "llround",
+              "address": "001005ce",
+              "length": 8
+            },
+            {
+              "string": "fgets",
+              "address": "001005d6",
+              "length": 6
+            },
+            {
+              "string": "puts",
+              "address": "001005dc",
+              "length": 5
+            },
+            {
+              "string": "__stack_chk_fail",
+              "address": "001005e1",
+              "length": 17
+            },
+            {
+              "string": "fopen",
+              "address": "001005f2",
+              "length": 6
+            },
+            {
+              "string": "__libc_start_main",
+              "address": "001005f8",
+              "length": 18
+            },
+            {
+              "string": "stderr",
+              "address": "0010060a",
+              "length": 7
+            },
+            {
+              "string": "fprintf",
+              "address": "00100611",
+              "length": 8
+            },
+            {
+              "string": "__cxa_finalize",
+              "address": "00100619",
+              "length": 15
+            },
+            {
+              "string": "fclose",
+              "address": "00100628",
+              "length": 7
+            },
+            {
+              "string": "__isoc99_sscanf",
+              "address": "0010062f",
+              "length": 16
+            },
+            {
+              "string": "fwrite",
+              "address": "0010063f",
+              "length": 7
+            },
+            {
+              "string": "strcmp",
+              "address": "00100646",
+              "length": 7
+            },
+            {
+              "string": "libm.so.6",
+              "address": "0010064d",
+              "length": 10
+            },
+            {
+              "string": "libc.so.6",
+              "address": "00100657",
+              "length": 10
+            },
+            {
+              "string": "GLIBC_2.2.5",
+              "address": "00100661",
+              "length": 12
+            },
+            {
+              "string": "GLIBC_2.7",
+              "address": "0010066d",
+              "length": 10
+            },
+            {
+              "string": "GLIBC_2.4",
+              "address": "00100677",
+              "length": 10
+            },
+            {
+              "string": "GLIBC_2.34",
+              "address": "00100681",
+              "length": 11
+            },
+            {
+              "string": "Pedido rechazado (linea %zu '%s'): unidades fuera de rango (%d)\n",
+              "address": "00102008",
+              "length": 65
+            },
+            {
+              "string": "Pedido rechazado (linea %zu '%s'): precio unitario invalido (%.2f)\n",
+              "address": "00102050",
+              "length": 68
+            },
+            {
+              "string": "DESCUENTO10",
+              "address": "00102094",
+              "length": 12
+            },
+            {
+              "string": "VIP20",
+              "address": "001020a0",
+              "length": 6
+            },
+            {
+              "string": "Error de verificacion: el cupon VIP20 exige un subtotal minimo de 100.00 EUR\n",
+              "address": "001020a8",
+              "length": 78
+            },
+            {
+              "string": "Error de verificacion: cupon '%s' no valido o revocado\n",
+              "address": "001020f8",
+              "length": 56
+            },
+            {
+              "string": "Error: no se pudo abrir el archivo de pedido '%s'\n",
+              "address": "00102138",
+              "length": 51
+            },
+            {
+              "string": "Error: maximo de lineas superado (%d)\n",
+              "address": "00102170",
+              "length": 39
+            },
+            {
+              "string": "%63s %d %lf",
+              "address": "00102197",
+              "length": 12
+            },
+            {
+              "string": "Error de formato en linea %zu\n",
+              "address": "001021a8",
+              "length": 31
+            },
+            {
+              "string": "Pedido rechazado: el archivo no contiene articulos\n",
+              "address": "001021c8",
+              "length": 52
+            },
+            {
+              "string": "Error: no se pudo escribir el recibo en '%s'\n",
+              "address": "00102200",
+              "length": 46
+            },
+            {
+              "string": "RECIBO TIENDA v2\n",
+              "address": "0010222e",
+              "length": 18
+            },
+            {
+              "string": "Lineas: %zu\n",
+              "address": "00102240",
+              "length": 13
+            },
+            {
+              "string": "Subtotal: %.2f EUR\n",
+              "address": "0010224d",
+              "length": 20
+            },
+            {
+              "string": "Descuento: %.2f EUR\n",
+              "address": "00102261",
+              "length": 21
+            },
+            {
+              "string": "Envio: %.2f EUR\n",
+              "address": "00102276",
+              "length": 17
+            },
+            {
+              "string": "Total: %.2f EUR\n",
+              "address": "00102287",
+              "length": 17
+            },
+            {
+              "string": "Sello-Verificacion: 0x%04X\n",
+              "address": "00102298",
+              "length": 28
+            },
+            {
+              "string": "Uso: %s <pedido.txt> [--cupon CODIGO] [--recibo salida.txt]\n",
+              "address": "001022b8",
+              "length": 61
+            },
+            {
+              "string": "--cupon",
+              "address": "001022f5",
+              "length": 8
+            },
+            {
+              "string": "--recibo",
+              "address": "001022fd",
+              "length": 9
+            },
+            {
+              "string": "Error: argumento no reconocido '%s'\n",
+              "address": "00102308",
+              "length": 37
+            },
+            {
+              "string": "Resumen verificado del pedido (v2)",
+              "address": "00102330",
+              "length": 35
+            },
+            {
+              "string": "Lineas procesadas: %zu\n",
+              "address": "00102353",
+              "length": 24
+            },
+            {
+              "string": "zR",
+              "address": "00102421",
+              "length": 3
+            },
+            {
+              "string": "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+              "address": ".comment::00000000",
+              "length": 45
+            },
+            {
+              "string": "/home/usuario/PatchLens/casos/01-tienda",
+              "address": ".debug_line_str::00000000",
+              "length": 38
+            },
+            {
+              "string": "__off_t",
+              "address": ".debug_str::00000000",
+              "length": 8
+            },
+            {
+              "string": ".symtab",
+              "address": ".shstrtab::00000001",
+              "length": 8
+            },
+            {
+              "string": ".strtab",
+              "address": ".shstrtab::00000009",
+              "length": 8
+            },
+            {
+              "string": ".shstrtab",
+              "address": ".shstrtab::00000011",
+              "length": 10
+            },
+            {
+              "string": ".interp",
+              "address": ".shstrtab::0000001b",
+              "length": 8
+            },
+            {
+              "string": ".note.gnu.property",
+              "address": ".shstrtab::00000023",
+              "length": 19
+            },
+            {
+              "string": ".note.gnu.build-id",
+              "address": ".shstrtab::00000036",
+              "length": 19
+            },
+            {
+              "string": ".note.ABI-tag",
+              "address": ".shstrtab::00000049",
+              "length": 14
+            },
+            {
+              "string": ".gnu.hash",
+              "address": ".shstrtab::00000057",
+              "length": 10
+            },
+            {
+              "string": ".dynsym",
+              "address": ".shstrtab::00000061",
+              "length": 8
+            },
+            {
+              "string": ".dynstr",
+              "address": ".shstrtab::00000069",
+              "length": 8
+            },
+            {
+              "string": ".gnu.version",
+              "address": ".shstrtab::00000071",
+              "length": 13
+            },
+            {
+              "string": ".gnu.version_r",
+              "address": ".shstrtab::0000007e",
+              "length": 15
+            },
+            {
+              "string": ".rela.dyn",
+              "address": ".shstrtab::0000008d",
+              "length": 10
+            },
+            {
+              "string": ".rela.plt",
+              "address": ".shstrtab::00000097",
+              "length": 10
+            },
+            {
+              "string": ".init",
+              "address": ".shstrtab::000000a1",
+              "length": 6
+            },
+            {
+              "string": ".plt.got",
+              "address": ".shstrtab::000000a7",
+              "length": 9
+            },
+            {
+              "string": ".plt.sec",
+              "address": ".shstrtab::000000b0",
+              "length": 9
+            },
+            {
+              "string": ".text",
+              "address": ".shstrtab::000000b9",
+              "length": 6
+            },
+            {
+              "string": ".fini",
+              "address": ".shstrtab::000000bf",
+              "length": 6
+            },
+            {
+              "string": ".rodata",
+              "address": ".shstrtab::000000c5",
+              "length": 8
+            },
+            {
+              "string": ".eh_frame_hdr",
+              "address": ".shstrtab::000000cd",
+              "length": 14
+            },
+            {
+              "string": ".eh_frame",
+              "address": ".shstrtab::000000db",
+              "length": 10
+            },
+            {
+              "string": ".init_array",
+              "address": ".shstrtab::000000e5",
+              "length": 12
+            },
+            {
+              "string": ".fini_array",
+              "address": ".shstrtab::000000f1",
+              "length": 12
+            },
+            {
+              "string": ".dynamic",
+              "address": ".shstrtab::000000fd",
+              "length": 9
+            },
+            {
+              "string": ".data",
+              "address": ".shstrtab::00000106",
+              "length": 6
+            },
+            {
+              "string": ".bss",
+              "address": ".shstrtab::0000010c",
+              "length": 5
+            },
+            {
+              "string": ".comment",
+              "address": ".shstrtab::00000111",
+              "length": 9
+            },
+            {
+              "string": ".debug_aranges",
+              "address": ".shstrtab::0000011a",
+              "length": 15
+            },
+            {
+              "string": ".debug_info",
+              "address": ".shstrtab::00000129",
+              "length": 12
+            },
+            {
+              "string": ".debug_abbrev",
+              "address": ".shstrtab::00000135",
+              "length": 14
+            },
+            {
+              "string": ".debug_line",
+              "address": ".shstrtab::00000143",
+              "length": 12
+            },
+            {
+              "string": ".debug_str",
+              "address": ".shstrtab::0000014f",
+              "length": 11
+            },
+            {
+              "string": ".debug_line_str",
+              "address": ".shstrtab::0000015a",
+              "length": 16
+            },
+            {
+              "string": "Scrt1.o",
+              "address": ".strtab::00000001",
+              "length": 8
+            },
+            {
+              "string": "__abi_tag",
+              "address": ".strtab::00000009",
+              "length": 10
+            },
+            {
+              "string": "crtstuff.c",
+              "address": ".strtab::00000013",
+              "length": 11
+            },
+            {
+              "string": "deregister_tm_clones",
+              "address": ".strtab::0000001e",
+              "length": 21
+            },
+            {
+              "string": "__do_global_dtors_aux",
+              "address": ".strtab::00000033",
+              "length": 22
+            },
+            {
+              "string": "completed.0",
+              "address": ".strtab::00000049",
+              "length": 12
+            },
+            {
+              "string": "__do_global_dtors_aux_fini_array_entry",
+              "address": ".strtab::00000055",
+              "length": 39
+            },
+            {
+              "string": "frame_dummy",
+              "address": ".strtab::0000007c",
+              "length": 12
+            },
+            {
+              "string": "__frame_dummy_init_array_entry",
+              "address": ".strtab::00000088",
+              "length": 31
+            },
+            {
+              "string": "tienda-v2.c",
+              "address": ".strtab::000000a7",
+              "length": 12
+            },
+            {
+              "string": "__FRAME_END__",
+              "address": ".strtab::000000b3",
+              "length": 14
+            },
+            {
+              "string": "_DYNAMIC",
+              "address": ".strtab::000000c1",
+              "length": 9
+            },
+            {
+              "string": "__GNU_EH_FRAME_HDR",
+              "address": ".strtab::000000ca",
+              "length": 19
+            },
+            {
+              "string": "_GLOBAL_OFFSET_TABLE_",
+              "address": ".strtab::000000dd",
+              "length": 22
+            },
+            {
+              "string": "__libc_start_main@GLIBC_2.34",
+              "address": ".strtab::000000f3",
+              "length": 29
+            },
+            {
+              "string": "_ITM_deregisterTMCloneTable",
+              "address": ".strtab::00000110",
+              "length": 28
+            },
+            {
+              "string": "puts@GLIBC_2.2.5",
+              "address": ".strtab::0000012c",
+              "length": 17
+            },
+            {
+              "string": "cargar_pedido",
+              "address": ".strtab::0000013d",
+              "length": 14
+            },
+            {
+              "string": "verificar_cupon",
+              "address": ".strtab::0000014b",
+              "length": 16
+            },
+            {
+              "string": "_edata",
+              "address": ".strtab::0000015b",
+              "length": 7
+            },
+            {
+              "string": "fclose@GLIBC_2.2.5",
+              "address": ".strtab::00000162",
+              "length": 19
+            },
+            {
+              "string": "_fini",
+              "address": ".strtab::00000175",
+              "length": 6
+            },
+            {
+              "string": "__stack_chk_fail@GLIBC_2.4",
+              "address": ".strtab::0000017b",
+              "length": 27
+            },
+            {
+              "string": "escribir_recibo",
+              "address": ".strtab::00000196",
+              "length": 16
+            },
+            {
+              "string": "validar_linea_pedido",
+              "address": ".strtab::000001a6",
+              "length": 21
+            },
+            {
+              "string": "fgets@GLIBC_2.2.5",
+              "address": ".strtab::000001bb",
+              "length": 18
+            },
+            {
+              "string": "__data_start",
+              "address": ".strtab::000001cd",
+              "length": 13
+            },
+            {
+              "string": "calcular_envio",
+              "address": ".strtab::000001da",
+              "length": 15
+            },
+            {
+              "string": "strcmp@GLIBC_2.2.5",
+              "address": ".strtab::000001e9",
+              "length": 19
+            },
+            {
+              "string": "fprintf@GLIBC_2.2.5",
+              "address": ".strtab::000001fc",
+              "length": 20
+            },
+            {
+              "string": "__gmon_start__",
+              "address": ".strtab::00000210",
+              "length": 15
+            },
+            {
+              "string": "__dso_handle",
+              "address": ".strtab::0000021f",
+              "length": 13
+            },
+            {
+              "string": "_IO_stdin_used",
+              "address": ".strtab::0000022c",
+              "length": 15
+            },
+            {
+              "string": "__isoc99_sscanf@GLIBC_2.7",
+              "address": ".strtab::0000023b",
+              "length": 26
+            },
+            {
+              "string": "_end",
+              "address": ".strtab::00000255",
+              "length": 5
+            },
+            {
+              "string": "calcular_sello_recibo",
+              "address": ".strtab::0000025a",
+              "length": 22
+            },
+            {
+              "string": "calcular_subtotal",
+              "address": ".strtab::00000270",
+              "length": 18
+            },
+            {
+              "string": "__bss_start",
+              "address": ".strtab::00000282",
+              "length": 12
+            },
+            {
+              "string": "main",
+              "address": ".strtab::0000028e",
+              "length": 5
+            },
+            {
+              "string": "fopen@GLIBC_2.2.5",
+              "address": ".strtab::00000293",
+              "length": 18
+            },
+            {
+              "string": "llround@GLIBC_2.2.5",
+              "address": ".strtab::000002a5",
+              "length": 20
+            },
+            {
+              "string": "fwrite@GLIBC_2.2.5",
+              "address": ".strtab::000002b9",
+              "length": 19
+            },
+            {
+              "string": "__TMC_END__",
+              "address": ".strtab::000002cc",
+              "length": 12
+            },
+            {
+              "string": "_ITM_registerTMCloneTable",
+              "address": ".strtab::000002d8",
+              "length": 26
+            },
+            {
+              "string": "__cxa_finalize@GLIBC_2.2.5",
+              "address": ".strtab::000002f2",
+              "length": 27
+            },
+            {
+              "string": "_init",
+              "address": ".strtab::0000030d",
+              "length": 6
+            },
+            {
+              "string": "stderr@GLIBC_2.2.5",
+              "address": ".strtab::00000313",
+              "length": 19
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "msg_01c1c0f6500f3344016b072e5eef5087d29204259b871d9b54",
+      "role": "agent",
+      "kind": "text",
+      "phase": "final_answer",
+      "text": "Si te refieres a las **cadenas de texto incrustadas en la aplicación**, estas son las funcionales de **tienda-v2**, recuperadas del binario. Se omiten símbolos internos, nombres de secciones y metadatos del compilador.\n\n### Uso y opciones\n```text\nUso: %s <pedido.txt> [--cupon CODIGO] [--recibo salida.txt]\n--cupon\n--recibo\nError: argumento no reconocido '%s'\n```\n\n### Cupones\n```text\nDESCUENTO10\nVIP20\nError de verificacion: el cupon VIP20 exige un subtotal minimo de 100.00 EUR\nError de verificacion: cupon '%s' no valido o revocado\n```\n\n### Carga y validación del pedido\n```text\nPedido rechazado (linea %zu '%s'): unidades fuera de rango (%d)\nPedido rechazado (linea %zu '%s'): precio unitario invalido (%.2f)\nError: no se pudo abrir el archivo de pedido '%s'\nError: maximo de lineas superado (%d)\nError de formato en linea %zu\nPedido rechazado: el archivo no contiene articulos\n```\n\nFormato utilizado para leer los artículos:\n```text\n%63s %d %lf\n```\n\n### Resumen y recibo\n```text\nResumen verificado del pedido (v2)\nRECIBO TIENDA v2\nLineas procesadas: %zu\nLineas: %zu\nSubtotal: %.2f EUR\nDescuento: %.2f EUR\nEnvio: %.2f EUR\nTotal: %.2f EUR\nSello-Verificacion: 0x%04X\nError: no se pudo escribir el recibo en '%s'\n```\n\n**En la versión anterior también aparecían estas cadenas, sustituidas o retiradas en v2:**\n```text\n=== TIENDA PATCHLENS v1.0 (MODO LEGACY) ===\nRECIBO TIENDA v1\nSTAFF50\nAviso: cupon '%s' ignorado (descuento 0.00 EUR)\n```\n\nLos marcadores como `%s`, `%zu` y `%.2f` se sustituyen al ejecutar por textos, cantidades e importes. Se han omitido los saltos de línea finales para facilitar la lectura."
+    }
+  ]
+}

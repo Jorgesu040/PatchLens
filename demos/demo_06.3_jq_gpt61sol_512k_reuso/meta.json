@@ -1,0 +1,72 @@
+{
+  "id": "demo_06.3_jq_gpt61sol_512k_reuso",
+  "name": "demo_06.3_jq_gpt61sol_512k_reuso",
+  "status": "complete",
+  "stage": 4,
+  "stopReason": "completed",
+  "createdAt": 1795965621510,
+  "startedAt": 1795965621510,
+  "endedAt": 1795974305080,
+  "paths": {
+    "dir": "@@PATCHLENS_ROOT@@/proyectos/demo_06.3_jq_gpt61sol_512k_reuso",
+    "old": "@@PATCHLENS_ROOT@@/proyectos/demo_06.3_jq_gpt61sol_512k_reuso/binaries/old/jq-1.7",
+    "new": "@@PATCHLENS_ROOT@@/proyectos/demo_06.3_jq_gpt61sol_512k_reuso/binaries/new/jq-1.7.1",
+    "ghidraGpr": "@@PATCHLENS_ROOT@@/proyectos/demo_06.3_jq_gpt61sol_512k_reuso/ghidra/ghidra.gpr",
+    "normalizedJson": "@@PATCHLENS_ROOT@@/proyectos/demo_06.3_jq_gpt61sol_512k_reuso/json/patchlens/normalized.json",
+    "reportMd": "@@PATCHLENS_ROOT@@/proyectos/demo_06.3_jq_gpt61sol_512k_reuso/agent/report.md",
+    "agentJson": "@@PATCHLENS_ROOT@@/proyectos/demo_06.3_jq_gpt61sol_512k_reuso/agent/history/agent_run.json"
+  },
+  "config": {
+    "projectName": "demo_06.3_jq_gpt61sol_512k_reuso",
+    "oldFile": {
+      "name": "jq-1.7",
+      "size": 2319424
+    },
+    "newFile": {
+      "name": "jq-1.7.1",
+      "size": 2319424
+    },
+    "engines": [
+      "VersionTrackingDiff",
+      "SimpleDiff"
+    ],
+    "provider": "chatgpt",
+    "model": "gpt-6.1-sol",
+    "maxIterations": 60,
+    "decompilerTimeout": 90,
+    "bsim": true,
+    "bsimFull": true,
+    "forceDiff": false,
+    "minFuncLen": 15,
+    "noSymbols": false,
+    "contextThreshold": 512000,
+    "dynamicAnalysis": {
+      "enabled": false,
+      "allow_internet_access": false,
+      "keep_disk": false,
+      "scenario": {
+        "prepare": "echo '{\"usuario\":\"jorge\",\"valores\":[10, 20.5, -999999999999999999999999999999]}' > data.json",
+        "args": [
+          ".valores[]",
+          "data.json"
+        ],
+        "timeout": 60
+      },
+      "model_enabled": false,
+      "model_allow_internet": false,
+      "model_max_runs": 1
+    }
+  },
+  "summary": {
+    "changes": 724,
+    "matches": 2843,
+    "conflicts": 1099
+  },
+  "logs": [
+    {
+      "at": 1795974305080,
+      "text": "meta.json reconstruido para la demo: la ejecución se lanzó reutilizando el análisis de Ghidriff fuera de la interfaz web. Fechas aproximadas (fecha de los ficheros)."
+    }
+  ],
+  "messages": []
+}

@@ -1,0 +1,143 @@
+576        0.000000 execve("/home/patchlens/jobs/target.elf", ["/home/patchlens/jobs/target.elf", "-n", "[9007199254740993 + 0, (\"nan123\" | fromjson), ([10,20][-1]), ([10,20][1e30]), (try setpath([\"a\"];1) catch .)]"], 0x7ffd180b0b48 /* 3 vars */) = 0
+576        0.001134 arch_prctl(0x3001 /* ARCH_??? */, 0x7ffe9bec6940) = -1 EINVAL (Invalid argument)
+576        0.001062 brk(NULL)           = 0x111a0000
+576        0.000201 brk(0x111a0dc0)     = 0x111a0dc0
+576        0.000086 arch_prctl(ARCH_SET_FS, 0x111a03c0) = 0
+576        0.000060 set_tid_address(0x111a0690) = 576
+576        0.000059 set_robust_list(0x111a06a0, 24) = 0
+576        0.000058 rseq(0x111a0d60, 0x20, 0, 0x53053053) = 0
+576        0.000059 uname({sysname="Linux", nodename="patchlens", ...}) = 0
+576        0.000072 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+576        0.000076 readlink("/proc/self/exe", "/home/patchlens/jobs/target.elf", 4096) = 31
+576        0.000099 getrandom("\xc9\x19\x78\x82\x89\x0b\x75\xf8", 8, GRND_NONBLOCK) = 8
+576        0.000167 brk(0x111c1dc0)     = 0x111c1dc0
+576        0.000064 brk(0x111c2000)     = 0x111c2000
+576        0.000093 mprotect(0x627000, 28672, PROT_READ) = 0
+576        0.000093 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/locale-archive>
+576        0.000443 newfstatat(3</usr/lib/locale/locale-archive>, "", {st_mode=S_IFREG|0644, st_size=3062944, ...}, AT_EMPTY_PATH) = 0
+576        0.001193 mmap(NULL, 3062944, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/locale-archive>, 0) = 0x7f709b600000
+576        0.000542 close(3</usr/lib/locale/locale-archive>) = 0
+576        0.000140 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = 3</etc/locale.alias>
+576        0.000105 newfstatat(3</etc/locale.alias>, "", {st_mode=S_IFREG|0644, st_size=2996, ...}, AT_EMPTY_PATH) = 0
+576        0.000087 read(3</etc/locale.alias>, "# Locale name alias data base.\n# Copyright (C) 1996-2025 Free Software Foundation, Inc.\n#\n# This program is free software; you can redistribute it and/or modify\n# it under the terms of the GNU General Public License as published by\n# the Free Software Foundation; either version 2, or (at your option)\n# any later version.\n#\n# This program is distributed in the hope that it will be useful,\n# but WITHOUT ANY WARRANTY; without even the implied warranty of\n# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n# GNU General Public License for more details.\n#\n# You should have received a copy of the GNU General Public License\n# along with this program; if not, see <https://www.gnu.org/licenses/>.\n\n# The format of this file is the same as for the corresponding file of\n# the X Window System, which normally can be found in\n#\t/usr/lib/X11/locale/locale.alias\n# A single line contains two fields: an alias and a substitution value.\n# All entries are case independent.\n\n# Note: This file is obsolete and is kept aro"..., 4096) = 2996
+576        0.000094 read(3</etc/locale.alias>, "", 4096) = 0
+576        0.000231 close(3</etc/locale.alias>) = 0
+576        0.000089 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+576        0.000079 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.utf8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_IDENTIFICATION>
+576        0.000084 newfstatat(3</usr/lib/locale/C.utf8/LC_IDENTIFICATION>, "", {st_mode=S_IFREG|0644, st_size=258, ...}, AT_EMPTY_PATH) = 0
+576        0.000076 mmap(NULL, 258, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_IDENTIFICATION>, 0) = 0x7f709b934000
+576        0.000083 close(3</usr/lib/locale/C.utf8/LC_IDENTIFICATION>) = 0
+576        0.000073 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY) = 3</usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache>
+576        0.000080 newfstatat(3</usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache>, "", {st_mode=S_IFREG|0644, st_size=27028, ...}, AT_EMPTY_PATH) = 0
+576        0.000088 mmap(NULL, 27028, PROT_READ, MAP_SHARED, 3</usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache>, 0) = 0x7f709b92d000
+576        0.000070 close(3</usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache>) = 0
+576        0.000070 futex(0x63b094, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+576        0.000068 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+576        0.000070 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.utf8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_MEASUREMENT>
+576        0.000077 newfstatat(3</usr/lib/locale/C.utf8/LC_MEASUREMENT>, "", {st_mode=S_IFREG|0644, st_size=23, ...}, AT_EMPTY_PATH) = 0
+576        0.000084 mmap(NULL, 23, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_MEASUREMENT>, 0) = 0x7f709b92c000
+576        0.000071 close(3</usr/lib/locale/C.utf8/LC_MEASUREMENT>) = 0
+576        0.000073 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+576        0.000125 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.utf8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_TELEPHONE>
+576        0.000089 newfstatat(3</usr/lib/locale/C.utf8/LC_TELEPHONE>, "", {st_mode=S_IFREG|0644, st_size=47, ...}, AT_EMPTY_PATH) = 0
+576        0.000074 mmap(NULL, 47, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_TELEPHONE>, 0) = 0x7f709b92b000
+576        0.000070 close(3</usr/lib/locale/C.utf8/LC_TELEPHONE>) = 0
+576        0.000091 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+576        0.000070 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.utf8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_ADDRESS>
+576        0.000076 newfstatat(3</usr/lib/locale/C.utf8/LC_ADDRESS>, "", {st_mode=S_IFREG|0644, st_size=127, ...}, AT_EMPTY_PATH) = 0
+576        0.000074 mmap(NULL, 127, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_ADDRESS>, 0) = 0x7f709b92a000
+576        0.000070 close(3</usr/lib/locale/C.utf8/LC_ADDRESS>) = 0
+576        0.000071 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+576        0.000098 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.utf8/LC_NAME", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_NAME>
+576        0.000480 newfstatat(3</usr/lib/locale/C.utf8/LC_NAME>, "", {st_mode=S_IFREG|0644, st_size=62, ...}, AT_EMPTY_PATH) = 0
+576        0.000156 mmap(NULL, 62, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_NAME>, 0) = 0x7f709b929000
+576        0.000093 close(3</usr/lib/locale/C.utf8/LC_NAME>) = 0
+576        0.000080 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+576        0.000078 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.utf8/LC_PAPER", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_PAPER>
+576        0.000080 newfstatat(3</usr/lib/locale/C.utf8/LC_PAPER>, "", {st_mode=S_IFREG|0644, st_size=34, ...}, AT_EMPTY_PATH) = 0
+576        0.000074 mmap(NULL, 34, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_PAPER>, 0) = 0x7f709b928000
+576        0.000072 close(3</usr/lib/locale/C.utf8/LC_PAPER>) = 0
+576        0.000077 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+576        0.000069 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.utf8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_MESSAGES>
+576        0.000077 newfstatat(3</usr/lib/locale/C.utf8/LC_MESSAGES>, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+576        0.000075 close(3</usr/lib/locale/C.utf8/LC_MESSAGES>) = 0
+576        0.000070 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES>
+576        0.000093 newfstatat(3</usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES>, "", {st_mode=S_IFREG|0644, st_size=48, ...}, AT_EMPTY_PATH) = 0
+576        0.000073 mmap(NULL, 48, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES>, 0) = 0x7f709b927000
+576        0.000179 close(3</usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES>) = 0
+576        0.000085 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+576        0.000072 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.utf8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_MONETARY>
+576        0.000078 newfstatat(3</usr/lib/locale/C.utf8/LC_MONETARY>, "", {st_mode=S_IFREG|0644, st_size=270, ...}, AT_EMPTY_PATH) = 0
+576        0.000074 mmap(NULL, 270, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_MONETARY>, 0) = 0x7f709b926000
+576        0.000078 close(3</usr/lib/locale/C.utf8/LC_MONETARY>) = 0
+576        0.000096 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+576        0.000072 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.utf8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_COLLATE>
+576        0.000078 newfstatat(3</usr/lib/locale/C.utf8/LC_COLLATE>, "", {st_mode=S_IFREG|0644, st_size=1406, ...}, AT_EMPTY_PATH) = 0
+576        0.000075 mmap(NULL, 1406, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_COLLATE>, 0) = 0x7f709b925000
+576        0.000073 close(3</usr/lib/locale/C.utf8/LC_COLLATE>) = 0
+576        0.000073 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+576        0.000070 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.utf8/LC_TIME", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_TIME>
+576        0.000077 newfstatat(3</usr/lib/locale/C.utf8/LC_TIME>, "", {st_mode=S_IFREG|0644, st_size=3360, ...}, AT_EMPTY_PATH) = 0
+576        0.000074 mmap(NULL, 3360, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_TIME>, 0) = 0x7f709b924000
+576        0.000074 close(3</usr/lib/locale/C.utf8/LC_TIME>) = 0
+576        0.000074 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+576        0.000069 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.utf8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_NUMERIC>
+576        0.000140 newfstatat(3</usr/lib/locale/C.utf8/LC_NUMERIC>, "", {st_mode=S_IFREG|0644, st_size=50, ...}, AT_EMPTY_PATH) = 0
+576        0.000074 mmap(NULL, 50, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_NUMERIC>, 0) = 0x7f709b923000
+576        0.000072 close(3</usr/lib/locale/C.utf8/LC_NUMERIC>) = 0
+576        0.000077 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+576        0.000072 openat(AT_FDCWD</home/patchlens/jobs>, "/usr/lib/locale/C.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_CTYPE>
+576        0.000079 newfstatat(3</usr/lib/locale/C.utf8/LC_CTYPE>, "", {st_mode=S_IFREG|0644, st_size=367708, ...}, AT_EMPTY_PATH) = 0
+576        0.000095 mmap(NULL, 367708, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_CTYPE>, 0) = 0x7f709b5a6000
+576        0.000075 close(3</usr/lib/locale/C.utf8/LC_CTYPE>) = 0
+576        0.000093 ioctl(1</var/log/patchlens-capture/stdout.log>, TCGETS, 0x7ffe9bec6610) = -1 ENOTTY (Inappropriate ioctl for device)
+576        0.000103 getcwd("/home/patchlens/jobs", 1024) = 21
+576        0.000074 futex(0x635360, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+576        0.000083 futex(0x635358, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+576        0.000071 futex(0x635444, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+576        0.000127 readlink("/home", 0x7ffe9bec59c0, 1023) = -1 EINVAL (Invalid argument)
+576        0.000080 readlink("/home/patchlens", 0x7ffe9bec59c0, 1023) = -1 EINVAL (Invalid argument)
+576        0.000066 readlink("/home/patchlens/.jq", 0x7ffe9bec59c0, 1023) = -1 ENOENT (No such file or directory)
+576        0.000079 newfstatat(AT_FDCWD</home/patchlens/jobs>, "/home/patchlens/.jq", 0x7ffe9bec6330, 0) = -1 ENOENT (No such file or directory)
+576        0.000078 readlink("/home", 0x7ffe9bec59c0, 1023) = -1 EINVAL (Invalid argument)
+576        0.000065 readlink("/home/patchlens", 0x7ffe9bec59c0, 1023) = -1 EINVAL (Invalid argument)
+576        0.000064 readlink("/home/patchlens/jq", 0x7ffe9bec59c0, 1023) = -1 ENOENT (No such file or directory)
+576        0.000068 newfstatat(AT_FDCWD</home/patchlens/jobs>, "/home/patchlens//jq/main.jq", 0x7ffe9bec6330, 0) = -1 ENOENT (No such file or directory)
+576        0.000075 readlink("/home", 0x7ffe9bec59c0, 1023) = -1 EINVAL (Invalid argument)
+576        0.000163 readlink("/home/patchlens", 0x7ffe9bec59c0, 1023) = -1 EINVAL (Invalid argument)
+576        0.000066 readlink("/home/patchlens/.jq", 0x7ffe9bec59c0, 1023) = -1 ENOENT (No such file or directory)
+576        0.000065 newfstatat(AT_FDCWD</home/patchlens/jobs>, "/home/patchlens//.jq", 0x7ffe9bec6330, 0) = -1 ENOENT (No such file or directory)
+576        0.000385 brk(0x111e3000)     = 0x111e3000
+576        0.000522 brk(0x11204000)     = 0x11204000
+576        0.000579 brk(0x11225000)     = 0x11225000
+576        0.000523 brk(0x11246000)     = 0x11246000
+576        0.000546 brk(0x11267000)     = 0x11267000
+576        0.000717 newfstatat(1</var/log/patchlens-capture/stdout.log>, "", {st_mode=S_IFREG|0644, st_size=0, ...}, AT_EMPTY_PATH) = 0
+576        0.000632 write(1</var/log/patchlens-capture/stdout.log>, "[\n  9007199254740992,\n  null,\n  20,\n  null,\n  {\n    \"a\": 1\n  }\n]\n", 65) = 65
+576        0.000692 close(1</var/log/patchlens-capture/stdout.log>) = 0
+576        0.000379 exit_group(0)       = ?
+576        0.000325 +++ exited with 0 +++
+% time     seconds  usecs/call     calls    errors syscall
+------ ----------- ----------- --------- --------- ----------------
+ 32.33    0.000075          75         1           write
+ 31.90    0.000074           3        20         3 newfstatat
+ 20.69    0.000048           2        17           close
+ 15.09    0.000035           3         9           brk
+  0.00    0.000000           0         2           read
+  0.00    0.000000           0        14           mmap
+  0.00    0.000000           0         1           mprotect
+  0.00    0.000000           0         1         1 ioctl
+  0.00    0.000000           0         1           execve
+  0.00    0.000000           0         1           uname
+  0.00    0.000000           0         1           getcwd
+  0.00    0.000000           0        10         9 readlink
+  0.00    0.000000           0         2         1 arch_prctl
+  0.00    0.000000           0         4           futex
+  0.00    0.000000           0         1           set_tid_address
+  0.00    0.000000           0        28        12 openat
+  0.00    0.000000           0         1           set_robust_list
+  0.00    0.000000           0         1           prlimit64
+  0.00    0.000000           0         1           getrandom
+  0.00    0.000000           0         1           rseq
+------ ----------- ----------- --------- --------- ----------------
+100.00    0.000232           1       117        26 total

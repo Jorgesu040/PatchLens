@@ -1,0 +1,1800 @@
+2026-11-25 20:47:35,615 ghidriff INFO     Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/logs/SimpleDiff.log 20
+2026-11-25 20:47:35,618 ghidriff INFO     Starting Ghidra...
+2026-11-25 20:47:35,620 ghidriff INFO     GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC
+2026-11-25 20:47:35,622 ghidriff INFO     GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC
+2026-11-25 20:47:35,626 ghidriff INFO     Engine Args:
+2026-11-25 20:47:35,628 ghidriff INFO     	old:                ['@@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/old/zip-3.0-15']
+2026-11-25 20:47:35,631 ghidriff INFO     	new:                [['@@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/new/zip-3.0-15+deb13u1']]
+2026-11-25 20:47:35,633 ghidriff INFO     	engine:             SimpleDiff
+2026-11-25 20:47:35,635 ghidriff INFO     	output_path:        ghidriffs
+2026-11-25 20:47:35,639 ghidriff INFO     	summary:            False
+2026-11-25 20:47:35,642 ghidriff INFO     	project_location:   ghidra_projects
+2026-11-25 20:47:35,649 ghidriff INFO     	project_name:       ghidriff
+2026-11-25 20:47:35,651 ghidriff INFO     	symbols_path:       symbols
+2026-11-25 20:47:35,655 ghidriff INFO     	gzfs_path:          gzfs
+2026-11-25 20:47:35,657 ghidriff INFO     	base_address:       None
+2026-11-25 20:47:35,661 ghidriff INFO     	program_options:    None
+2026-11-25 20:47:35,663 ghidriff INFO     	threaded:           True
+2026-11-25 20:47:35,665 ghidriff INFO     	force_analysis:     False
+2026-11-25 20:47:35,666 ghidriff INFO     	force_diff:         False
+2026-11-25 20:47:35,668 ghidriff INFO     	no_symbols:         False
+2026-11-25 20:47:35,671 ghidriff INFO     	log_level:          INFO
+2026-11-25 20:47:35,675 ghidriff INFO     	file_log_level:     INFO
+2026-11-25 20:47:35,678 ghidriff INFO     	log_path:           ghidriff.log
+2026-11-25 20:47:35,681 ghidriff INFO     	va:                 False
+2026-11-25 20:47:35,684 ghidriff INFO     	min_func_len:       10
+2026-11-25 20:47:35,686 ghidriff INFO     	use_calling_counts: False
+2026-11-25 20:47:35,689 ghidriff INFO     	gdt:                []
+2026-11-25 20:47:35,692 ghidriff INFO     	bsim:               True
+2026-11-25 20:47:35,695 ghidriff INFO     	bsim_full:          True
+2026-11-25 20:47:35,700 ghidriff INFO     	max_ram_percent:    60.0
+2026-11-25 20:47:35,703 ghidriff INFO     	print_flags:        False
+2026-11-25 20:47:35,706 ghidriff INFO     	jvm_args:           []
+2026-11-25 20:47:35,710 ghidriff INFO     	decompiler_timeout: 60
+2026-11-25 20:47:35,713 ghidriff INFO     	side_by_side:       False
+2026-11-25 20:47:35,716 ghidriff INFO     	max_section_funcs:  200
+2026-11-25 20:47:35,719 ghidriff INFO     	md_title:           None
+2026-11-25 20:47:35,722 ghidriff INFO     Setting Up Ghidra Project...
+2026-11-25 20:47:35,781 ghidriff INFO     Opened project: ghidra
+2026-11-25 20:47:35,783 ghidriff INFO     Project Location: @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/ghidra/
+2026-11-25 20:47:35,788 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/old/zip-3.0-15
+2026-11-25 20:47:36,010 ghidriff INFO     Loaded zip-3.0-15 - .ProgramDB
+2026-11-25 20:47:36,012 ghidriff INFO     Image base address: 0x00100000
+2026-11-25 20:47:36,016 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/new/zip-3.0-15+deb13u1
+2026-11-25 20:47:36,207 ghidriff INFO     Loaded zip-3.0-15+deb13u1 - .ProgramDB
+2026-11-25 20:47:36,210 ghidriff INFO     Image base address: 0x00100000
+2026-11-25 20:47:36,211 ghidriff INFO     Project Files:
+2026-11-25 20:47:36,216 ghidriff INFO     ghidra:/zip-3.0-15-10198d
+2026-11-25 20:47:36,218 ghidriff INFO     ghidra:/zip-3.0-15+deb13u1-748779
+2026-11-25 20:47:36,232 ghidriff INFO     Setting up Symbol Server for symbols...
+2026-11-25 20:47:36,235 ghidriff INFO     path: @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/ghidra/symbols level: 0
+2026-11-25 20:47:36,240 ghidriff INFO     Symbol Server Configured path: SymbolServerService:
+	symbolStore: LocalSymbolStore: [ rootDir: @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/ghidra/symbols, storageLevel: -1],
+	symbolServers:
+		HttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]
+2026-11-25 20:47:36,244 ghidriff WARNING  PDB not found for zip-3.0-15!
+2026-11-25 20:47:36,251 ghidriff WARNING  PDB not found for zip-3.0-15+deb13u1!
+2026-11-25 20:47:36,260 ghidriff INFO     Program: zip-3.0-15-10198d imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-25 20:47:36,263 ghidriff INFO     Program: zip-3.0-15+deb13u1-748779 imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-25 20:47:36,268 ghidriff INFO     Starting analysis for 2 binaries
+2026-11-25 20:47:36,458 ghidriff INFO     Analyzing: zip-3.0-15+deb13u1 - .ProgramDB
+2026-11-25 20:47:37,368 ghidriff INFO     Analysis already complete.. skipping zip-3.0-15+deb13u1 - .ProgramDB!
+2026-11-25 20:47:37,370 ghidriff INFO     Analyzing: zip-3.0-15 - .ProgramDB
+2026-11-25 20:47:37,377 ghidriff INFO     Analysis already complete.. skipping zip-3.0-15 - .ProgramDB!
+2026-11-25 20:47:37,617 ghidriff INFO     Analysis for ghidra:/zip-3.0-15+deb13u1-748779 complete
+2026-11-25 20:47:37,621 ghidriff INFO     Analyis % complete: 50.0
+2026-11-25 20:47:37,652 ghidriff INFO     Analysis for ghidra:/zip-3.0-15-10198d complete
+2026-11-25 20:47:37,655 ghidriff INFO     Analyis % complete: 100.0
+2026-11-25 20:47:37,661 ghidriff INFO     Diffing bins: @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/old/zip-3.0-15 - @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/new/zip-3.0-15+deb13u1
+2026-11-25 20:48:07,859 ghidriff INFO     Setup 64 decompliers
+2026-11-25 20:48:07,862 ghidriff INFO     Loaded old program: zip-3.0-15
+2026-11-25 20:48:07,864 ghidriff INFO     Loaded new program: zip-3.0-15+deb13u1
+2026-11-25 20:48:08,142 ghidriff INFO     p1 sym count: reported: 1448 analyzed: 1054
+2026-11-25 20:48:08,424 ghidriff INFO     p2 sym count: reported: 1452 analyzed: 1055
+2026-11-25 20:48:08,427 ghidriff INFO     Found unmatched: 1 matched: 1054 symbols
+2026-11-25 20:48:08,478 ghidriff INFO     
+deleted symbols
+
+2026-11-25 20:48:08,480 ghidriff INFO     fde_00130aac
+2026-11-25 20:48:08,481 ghidriff INFO     fde_001309c0
+2026-11-25 20:48:08,483 ghidriff INFO     fde_001305ac
+2026-11-25 20:48:08,487 ghidriff INFO     fde_00130e4c
+2026-11-25 20:48:08,488 ghidriff INFO     fde_001306dc
+2026-11-25 20:48:08,490 ghidriff INFO     fde_0013194c
+2026-11-25 20:48:08,491 ghidriff INFO     fde_00130a84
+2026-11-25 20:48:08,493 ghidriff INFO     fde_00131474
+2026-11-25 20:48:08,495 ghidriff INFO     fde_001323dc
+2026-11-25 20:48:08,498 ghidriff INFO     fde_00130d90
+2026-11-25 20:48:08,502 ghidriff INFO     fde_00130548
+2026-11-25 20:48:08,506 ghidriff INFO     fde_00131900
+2026-11-25 20:48:08,509 ghidriff INFO     fde_00131e38
+2026-11-25 20:48:08,512 ghidriff INFO     fde_00130ee4
+2026-11-25 20:48:08,514 ghidriff INFO     fde_00130754
+2026-11-25 20:48:08,516 ghidriff INFO     fde_00131128
+2026-11-25 20:48:08,517 ghidriff INFO     fde_00132798
+2026-11-25 20:48:08,519 ghidriff INFO     fde_00132700
+2026-11-25 20:48:08,523 ghidriff INFO     fde_001320a8
+2026-11-25 20:48:08,525 ghidriff INFO     fde_00130fec
+2026-11-25 20:48:08,526 ghidriff INFO     fde_00131258
+2026-11-25 20:48:08,528 ghidriff INFO     fde_001315d0
+2026-11-25 20:48:08,530 ghidriff INFO     fde_00132430
+2026-11-25 20:48:08,532 ghidriff INFO     fde_00131404
+2026-11-25 20:48:08,534 ghidriff INFO     fde_00131288
+2026-11-25 20:48:08,536 ghidriff INFO     fde_00131348
+2026-11-25 20:48:08,537 ghidriff INFO     fde_00130644
+2026-11-25 20:48:08,539 ghidriff INFO     fde_001318d4
+2026-11-25 20:48:08,541 ghidriff INFO     fde_00132130
+2026-11-25 20:48:08,543 ghidriff INFO     fde_00130e84
+2026-11-25 20:48:08,545 ghidriff INFO     fde_0013217c
+2026-11-25 20:48:08,548 ghidriff INFO     fde_001320e4
+2026-11-25 20:48:08,550 ghidriff INFO     fde_001307c0
+2026-11-25 20:48:08,553 ghidriff INFO     fde_00132618
+2026-11-25 20:48:08,558 ghidriff INFO     fde_001316a0
+2026-11-25 20:48:08,561 ghidriff INFO     fde_001308c0
+2026-11-25 20:48:08,563 ghidriff INFO     fde_00130af8
+2026-11-25 20:48:08,567 ghidriff INFO     fde_001313a4
+2026-11-25 20:48:08,571 ghidriff INFO     fde_00131668
+2026-11-25 20:48:08,575 ghidriff INFO     fde_00130ce8
+2026-11-25 20:48:08,577 ghidriff INFO     fde_00131808
+2026-11-25 20:48:08,580 ghidriff INFO     fde_00130670
+2026-11-25 20:48:08,583 ghidriff INFO     fde_0013239c
+2026-11-25 20:48:08,587 ghidriff INFO     fde_0013103c
+2026-11-25 20:48:08,590 ghidriff INFO     fde_00131430
+2026-11-25 20:48:08,592 ghidriff INFO     fde_001324cc
+2026-11-25 20:48:08,594 ghidriff INFO     fde_00130c94
+2026-11-25 20:48:08,596 ghidriff INFO     fde_00131b00
+2026-11-25 20:48:08,598 ghidriff INFO     fde_00130e28
+2026-11-25 20:48:08,600 ghidriff INFO     fde_00131a94
+2026-11-25 20:48:08,605 ghidriff INFO     fde_00130620
+2026-11-25 20:48:08,609 ghidriff INFO     fde_001322e8
+2026-11-25 20:48:08,611 ghidriff INFO     fde_00131c60
+2026-11-25 20:48:08,614 ghidriff INFO     fde_00132048
+2026-11-25 20:48:08,617 ghidriff INFO     fde_00130908
+2026-11-25 20:48:08,620 ghidriff INFO     fde_00130728
+2026-11-25 20:48:08,623 ghidriff INFO     fde_001309d4
+2026-11-25 20:48:08,627 ghidriff INFO     fde_00131b28
+2026-11-25 20:48:08,630 ghidriff INFO     fde_0013274c
+2026-11-25 20:48:08,633 ghidriff INFO     fde_00131f7c
+2026-11-25 20:48:08,636 ghidriff INFO     fde_001316d0
+2026-11-25 20:48:08,639 ghidriff INFO     fde_00130814
+2026-11-25 20:48:08,643 ghidriff INFO     fde_00131da0
+2026-11-25 20:48:08,647 ghidriff INFO     fde_00130c0c
+2026-11-25 20:48:08,651 ghidriff INFO     fde_001308f0
+2026-11-25 20:48:08,655 ghidriff INFO     fde_00130570
+2026-11-25 20:48:08,660 ghidriff INFO     fde_00131560
+2026-11-25 20:48:08,663 ghidriff INFO     fde_00131208
+2026-11-25 20:48:08,667 ghidriff INFO     fde_00132480
+2026-11-25 20:48:08,669 ghidriff INFO     fde_001320d0
+2026-11-25 20:48:08,672 ghidriff INFO     fde_00131898
+2026-11-25 20:48:08,674 ghidriff INFO     fde_001314b8
+2026-11-25 20:48:08,677 ghidriff INFO     fde_001325c8
+2026-11-25 20:48:08,680 ghidriff INFO     fde_00132238
+2026-11-25 20:48:08,684 ghidriff INFO     fde_0013201c
+2026-11-25 20:48:08,687 ghidriff INFO     fde_0013230c
+2026-11-25 20:48:08,690 ghidriff INFO     fde_00131f2c
+2026-11-25 20:48:08,695 ghidriff INFO     fde_00132640
+2026-11-25 20:48:08,697 ghidriff INFO     fde_001319b4
+2026-11-25 20:48:08,700 ghidriff INFO     fde_00131b88
+2026-11-25 20:48:08,704 ghidriff INFO     fde_00130c5c
+2026-11-25 20:48:08,706 ghidriff INFO     fde_00131174
+2026-11-25 20:48:08,709 ghidriff INFO     fde_001306f8
+2026-11-25 20:48:08,712 ghidriff INFO     fde_00131d4c
+2026-11-25 20:48:08,715 ghidriff INFO     fde_00131bd8
+2026-11-25 20:48:08,718 ghidriff INFO     fde_00132000
+2026-11-25 20:48:08,721 ghidriff INFO     fde_00130518
+2026-11-25 20:48:08,725 ghidriff INFO     fde_001310d8
+2026-11-25 20:48:08,729 ghidriff INFO     fde_00131518
+2026-11-25 20:48:08,732 ghidriff INFO     fde_00130bd4
+2026-11-25 20:48:08,737 ghidriff INFO     fde_00131cac
+2026-11-25 20:48:08,739 ghidriff INFO     fde_00131de8
+2026-11-25 20:48:08,742 ghidriff INFO     fde_0013285c
+2026-11-25 20:48:08,744 ghidriff INFO     fde_00131e4c
+2026-11-25 20:48:08,752 ghidriff INFO     fde_001326cc
+2026-11-25 20:48:08,756 ghidriff INFO     fde_001313b8
+2026-11-25 20:48:08,760 ghidriff INFO     fde_00130f60
+2026-11-25 20:48:08,763 ghidriff INFO     fde_00131088
+2026-11-25 20:48:08,767 ghidriff INFO     cie_00130530
+2026-11-25 20:48:08,771 ghidriff INFO     fde_00132848
+2026-11-25 20:48:08,776 ghidriff INFO     fde_001324b8
+2026-11-25 20:48:08,780 ghidriff INFO     fde_001311b8
+2026-11-25 20:48:08,785 ghidriff INFO     fde_00130a98
+2026-11-25 20:48:08,789 ghidriff INFO     fde_001321f8
+2026-11-25 20:48:08,793 ghidriff INFO     fde_001317b8
+2026-11-25 20:48:08,796 ghidriff INFO     fde_0013149c
+2026-11-25 20:48:08,798 ghidriff INFO     fde_001306c0
+2026-11-25 20:48:08,801 ghidriff INFO     fde_00130988
+2026-11-25 20:48:08,806 ghidriff INFO     fde_001306a4
+2026-11-25 20:48:08,810 ghidriff INFO     fde_00132564
+2026-11-25 20:48:08,814 ghidriff INFO     fde_0013241c
+2026-11-25 20:48:08,819 ghidriff INFO     fde_00130b4c
+2026-11-25 20:48:08,822 ghidriff INFO     fde_00130ad4
+2026-11-25 20:48:08,826 ghidriff INFO     fde_00131a50
+2026-11-25 20:48:08,830 ghidriff INFO     fde_00130f10
+2026-11-25 20:48:08,834 ghidriff INFO     fde_00131310
+2026-11-25 20:48:08,838 ghidriff INFO     cie_00130500
+2026-11-25 20:48:08,841 ghidriff INFO     fde_00130cfc
+2026-11-25 20:48:08,844 ghidriff INFO     fde_00131f18
+2026-11-25 20:48:08,846 ghidriff INFO     fde_001321a8
+2026-11-25 20:48:08,849 ghidriff INFO     fde_00130cb0
+2026-11-25 20:48:08,853 ghidriff INFO     fde_00131274
+2026-11-25 20:48:08,858 ghidriff INFO     fde_00131eb0
+2026-11-25 20:48:08,861 ghidriff INFO     fde_00131dd4
+2026-11-25 20:48:08,864 ghidriff INFO     fde_001322c0
+2026-11-25 20:48:08,868 ghidriff INFO     fde_00130ac0
+2026-11-25 20:48:08,872 ghidriff INFO     fde_0013096c
+2026-11-25 20:48:08,876 ghidriff INFO     fde_00131a0c
+2026-11-25 20:48:08,880 ghidriff INFO     fde_00131e24
+2026-11-25 20:48:08,884 ghidriff INFO     fde_00131630
+2026-11-25 20:48:08,889 ghidriff INFO     fde_00130a70
+2026-11-25 20:48:08,893 ghidriff INFO     fde_00132550
+2026-11-25 20:48:08,896 ghidriff INFO     fde_00130fb0
+2026-11-25 20:48:08,900 ghidriff INFO     fde_0013235c
+2026-11-25 20:48:08,907 ghidriff INFO     fde_00131844
+2026-11-25 20:48:08,910 ghidriff INFO     fde_00131390
+2026-11-25 20:48:08,914 ghidriff INFO     fde_00131f40
+2026-11-25 20:48:08,919 ghidriff INFO     fde_00131fb8
+2026-11-25 20:48:08,923 ghidriff INFO     fde_001305e4
+2026-11-25 20:48:08,926 ghidriff INFO     fde_001314cc
+2026-11-25 20:48:08,929 ghidriff INFO     fde_00131b60
+2026-11-25 20:48:08,933 ghidriff INFO     fde_00131324
+2026-11-25 20:48:08,937 ghidriff INFO     fde_0013168c
+2026-11-25 20:48:08,940 ghidriff INFO     fde_0013265c
+2026-11-25 20:48:08,943 ghidriff INFO     fde_001327fc
+2026-11-25 20:48:08,945 ghidriff INFO     fde_001319c8
+2026-11-25 20:48:08,950 ghidriff INFO     fde_0013084c
+2026-11-25 20:48:08,953 ghidriff INFO     fde_00132504
+2026-11-25 20:48:08,956 ghidriff INFO     fde_00131ce4
+2026-11-25 20:48:08,959 ghidriff INFO     fde_00131c10
+2026-11-25 20:48:08,964 ghidriff INFO     fde_00130588
+2026-11-25 20:48:08,968 ghidriff INFO     fde_00131770
+2026-11-25 20:48:08,974 ghidriff INFO     fde_00131e98
+2026-11-25 20:48:08,979 ghidriff INFO     fde_00131ac4
+2026-11-25 20:48:08,984 ghidriff INFO     fde_00130a4c
+2026-11-25 20:48:08,989 ghidriff INFO     fde_00132408
+2026-11-25 20:48:08,994 ghidriff INFO     fde_00131c38
+2026-11-25 20:48:08,997 ghidriff INFO     fde_00130b9c
+2026-11-25 20:48:09,004 ghidriff INFO     fde_0013161c
+2026-11-25 20:48:09,009 ghidriff INFO     fde_001323f0
+2026-11-25 20:48:09,012 ghidriff INFO     fde_00130884
+2026-11-25 20:48:09,015 ghidriff INFO     fde_00130e98
+2026-11-25 20:48:09,018 ghidriff INFO     fde_0013170c
+2026-11-25 20:48:09,022 ghidriff INFO     fde_001312d8
+2026-11-25 20:48:09,027 ghidriff INFO     fde_001307a4
+2026-11-25 20:48:09,030 ghidriff INFO     fde_00130b70
+2026-11-25 20:48:09,033 ghidriff INFO     fde_001320bc
+2026-11-25 20:48:09,037 ghidriff INFO     fde_00131654
+2026-11-25 20:48:09,043 ghidriff INFO     fde_001316bc
+2026-11-25 20:48:09,047 ghidriff INFO     
+added symbols
+
+2026-11-25 20:48:09,053 ghidriff INFO     fde_001320dc
+2026-11-25 20:48:09,055 ghidriff INFO     fde_00130db0
+2026-11-25 20:48:09,059 ghidriff INFO     fde_001313b0
+2026-11-25 20:48:09,063 ghidriff INFO     fde_00131f4c
+2026-11-25 20:48:09,067 ghidriff INFO     fde_00131920
+2026-11-25 20:48:09,070 ghidriff INFO     fde_00131e58
+2026-11-25 20:48:09,075 ghidriff INFO     fde_001314ec
+2026-11-25 20:48:09,081 ghidriff INFO     fde_00131ccc
+2026-11-25 20:48:09,086 ghidriff INFO     fde_00131b20
+2026-11-25 20:48:09,091 ghidriff INFO     fde_00131e08
+2026-11-25 20:48:09,095 ghidriff INFO     fde_00132410
+2026-11-25 20:48:09,102 ghidriff INFO     fde_00130590
+2026-11-25 20:48:09,110 ghidriff INFO     fde_001308a4
+2026-11-25 20:48:09,114 ghidriff INFO     fde_0013243c
+2026-11-25 20:48:09,118 ghidriff INFO     fde_001307e0
+2026-11-25 20:48:09,125 ghidriff INFO     strdup
+2026-11-25 20:48:09,128 ghidriff INFO     fde_00130a90
+2026-11-25 20:48:09,133 ghidriff INFO     fde_00131194
+2026-11-25 20:48:09,136 ghidriff INFO     fde_00131f60
+2026-11-25 20:48:09,140 ghidriff INFO     fde_00132218
+2026-11-25 20:48:09,144 ghidriff INFO     fde_00132470
+2026-11-25 20:48:09,147 ghidriff INFO     fde_00131650
+2026-11-25 20:48:09,151 ghidriff INFO     fde_001310f8
+2026-11-25 20:48:09,154 ghidriff INFO     fde_00131dc0
+2026-11-25 20:48:09,157 ghidriff INFO     fde_00131148
+2026-11-25 20:48:09,159 ghidriff INFO     fde_00130690
+2026-11-25 20:48:09,162 ghidriff INFO     fde_00130568
+2026-11-25 20:48:09,166 ghidriff INFO     fde_00131df4
+2026-11-25 20:48:09,169 ghidriff INFO     fde_001324d8
+2026-11-25 20:48:09,172 ghidriff INFO     fde_00131424
+2026-11-25 20:48:09,177 ghidriff INFO     fde_0013232c
+2026-11-25 20:48:09,179 ghidriff INFO     fde_001305cc
+2026-11-25 20:48:09,182 ghidriff INFO     fde_00131ab4
+2026-11-25 20:48:09,188 ghidriff INFO     fde_00130bf4
+2026-11-25 20:48:09,191 ghidriff INFO     fde_00130ea4
+2026-11-25 20:48:09,194 ghidriff INFO     fde_00130e6c
+2026-11-25 20:48:09,196 ghidriff INFO     fde_00131538
+2026-11-25 20:48:09,201 ghidriff INFO     cie_00130550
+2026-11-25 20:48:09,204 ghidriff INFO     fde_001324ec
+2026-11-25 20:48:09,210 ghidriff INFO     fde_00131b48
+2026-11-25 20:48:09,216 ghidriff INFO     fde_00131c30
+2026-11-25 20:48:09,219 ghidriff INFO     fde_00131b80
+2026-11-25 20:48:09,222 ghidriff INFO     fde_00130eb8
+2026-11-25 20:48:09,227 ghidriff INFO     fde_001316c0
+2026-11-25 20:48:09,230 ghidriff INFO     fde_00130834
+2026-11-25 20:48:09,232 ghidriff INFO     fde_001316ac
+2026-11-25 20:48:09,235 ghidriff INFO     fde_00130cd0
+2026-11-25 20:48:09,238 ghidriff INFO     fde_00131368
+2026-11-25 20:48:09,241 ghidriff INFO     fde_00131494
+2026-11-25 20:48:09,245 ghidriff INFO     fde_001325e8
+2026-11-25 20:48:09,248 ghidriff INFO     fde_001322e0
+2026-11-25 20:48:09,252 ghidriff INFO     fde_00130538
+2026-11-25 20:48:09,256 ghidriff INFO     fde_00131c58
+2026-11-25 20:48:09,262 ghidriff INFO     fde_0013219c
+2026-11-25 20:48:09,266 ghidriff INFO     fde_001313d8
+2026-11-25 20:48:09,270 ghidriff INFO     fde_001316dc
+2026-11-25 20:48:09,272 ghidriff INFO     fde_00131344
+2026-11-25 20:48:09,275 ghidriff INFO     fde_00130c2c
+2026-11-25 20:48:09,280 ghidriff INFO     fde_0013086c
+2026-11-25 20:48:09,284 ghidriff INFO     fde_00132720
+2026-11-25 20:48:09,287 ghidriff INFO     fde_001308e0
+2026-11-25 20:48:09,290 ghidriff INFO     fde_00131a2c
+2026-11-25 20:48:09,294 ghidriff INFO     fde_001313c4
+2026-11-25 20:48:09,303 ghidriff INFO     fde_00130aa4
+2026-11-25 20:48:09,307 ghidriff INFO     fde_001321c8
+2026-11-25 20:48:09,312 ghidriff INFO     fde_00130b90
+2026-11-25 20:48:09,317 ghidriff INFO     fde_00130604
+2026-11-25 20:48:09,323 ghidriff INFO     fde_001306e0
+2026-11-25 20:48:09,328 ghidriff INFO     fde_00131c80
+2026-11-25 20:48:09,333 ghidriff INFO     fde_00132868
+2026-11-25 20:48:09,338 ghidriff INFO     fde_0013172c
+2026-11-25 20:48:09,344 ghidriff INFO     fde_00132428
+2026-11-25 20:48:09,352 ghidriff INFO     fde_001314bc
+2026-11-25 20:48:09,356 ghidriff INFO     fde_00130a6c
+2026-11-25 20:48:09,364 ghidriff INFO     fde_001318b8
+2026-11-25 20:48:09,370 ghidriff INFO     fde_00131d04
+2026-11-25 20:48:09,373 ghidriff INFO     fde_00132570
+2026-11-25 20:48:09,378 ghidriff INFO     fde_00131a70
+2026-11-25 20:48:09,381 ghidriff INFO     fde_00130f04
+2026-11-25 20:48:09,386 ghidriff INFO     fde_00131828
+2026-11-25 20:48:09,392 ghidriff INFO     fde_00130718
+2026-11-25 20:48:09,400 ghidriff INFO     fde_001306fc
+2026-11-25 20:48:09,404 ghidriff INFO     fde_00131e44
+2026-11-25 20:48:09,407 ghidriff INFO     fde_001315f0
+2026-11-25 20:48:09,411 ghidriff INFO     fde_00132104
+2026-11-25 20:48:09,414 ghidriff INFO     fde_00130d08
+2026-11-25 20:48:09,418 ghidriff INFO     fde_001323fc
+2026-11-25 20:48:09,421 ghidriff INFO     fde_00131d6c
+2026-11-25 20:48:09,424 ghidriff INFO     fde_00131580
+2026-11-25 20:48:09,428 ghidriff INFO     fde_001309e0
+2026-11-25 20:48:09,433 ghidriff INFO     fde_00130ae0
+2026-11-25 20:48:09,437 ghidriff INFO     fde_00131e6c
+2026-11-25 20:48:09,441 ghidriff INFO     fde_001307c4
+2026-11-25 20:48:09,446 ghidriff INFO     fde_00131278
+2026-11-25 20:48:09,451 ghidriff INFO     fde_00131688
+2026-11-25 20:48:09,455 ghidriff INFO     fde_00132584
+2026-11-25 20:48:09,458 ghidriff INFO     fde_001320c8
+2026-11-25 20:48:09,462 ghidriff INFO     fde_00131864
+2026-11-25 20:48:09,467 ghidriff INFO     fde_00131ed0
+2026-11-25 20:48:09,471 ghidriff INFO     fde_0013163c
+2026-11-25 20:48:09,474 ghidriff INFO     fde_00131bf8
+2026-11-25 20:48:09,478 ghidriff INFO     fde_0013203c
+2026-11-25 20:48:09,482 ghidriff INFO     fde_001311d8
+2026-11-25 20:48:09,488 ghidriff INFO     fde_001318f4
+2026-11-25 20:48:09,494 ghidriff INFO     fde_00130cb4
+2026-11-25 20:48:09,498 ghidriff INFO     fde_0013105c
+2026-11-25 20:48:09,503 ghidriff INFO     fde_00130bbc
+2026-11-25 20:48:09,507 ghidriff INFO     fde_001316f0
+2026-11-25 20:48:09,510 ghidriff INFO     fde_00131674
+2026-11-25 20:48:09,515 ghidriff INFO     fde_00130b6c
+2026-11-25 20:48:09,518 ghidriff INFO     fde_00131294
+2026-11-25 20:48:09,520 ghidriff INFO     fde_00130b18
+2026-11-25 20:48:09,523 ghidriff INFO     cie_00130520
+2026-11-25 20:48:09,526 ghidriff INFO     fde_00132638
+2026-11-25 20:48:09,531 ghidriff INFO     fde_00130910
+2026-11-25 20:48:09,534 ghidriff INFO     fde_00131fd8
+2026-11-25 20:48:09,538 ghidriff INFO     fde_00130f80
+2026-11-25 20:48:09,541 ghidriff INFO     fde_001309a8
+2026-11-25 20:48:09,544 ghidriff INFO     fde_00130d1c
+2026-11-25 20:48:10,267 ghidriff INFO     fde_001319d4
+2026-11-25 20:48:10,270 ghidriff INFO     fde_00132170
+2026-11-25 20:48:10,274 ghidriff INFO     fde_00130acc
+2026-11-25 20:48:10,279 ghidriff INFO     fde_00130af4
+2026-11-25 20:48:10,282 ghidriff INFO     fde_00130928
+2026-11-25 20:48:10,285 ghidriff INFO     fde_00130ab8
+2026-11-25 20:48:10,288 ghidriff INFO     fde_00131228
+2026-11-25 20:48:10,292 ghidriff INFO     fde_00131ae4
+2026-11-25 20:48:10,295 ghidriff INFO     fde_00130e48
+2026-11-25 20:48:10,298 ghidriff INFO     fde_001306c4
+2026-11-25 20:48:10,304 ghidriff INFO     fde_001310a8
+2026-11-25 20:48:10,308 ghidriff INFO     fde_00132660
+2026-11-25 20:48:10,312 ghidriff INFO     fde_00130774
+2026-11-25 20:48:10,316 ghidriff INFO     fde_0013276c
+2026-11-25 20:48:10,319 ghidriff INFO     fde_001305a8
+2026-11-25 20:48:10,323 ghidriff INFO     fde_0013100c
+2026-11-25 20:48:10,327 ghidriff INFO     fde_00131790
+2026-11-25 20:48:10,333 ghidriff INFO     fde_00130f30
+2026-11-25 20:48:10,338 ghidriff INFO     fde_001312a8
+2026-11-25 20:48:10,341 ghidriff INFO     fde_00132020
+2026-11-25 20:48:10,345 ghidriff INFO     fde_001324a0
+2026-11-25 20:48:10,351 ghidriff INFO     fde_0013287c
+2026-11-25 20:48:10,355 ghidriff INFO     fde_00132524
+2026-11-25 20:48:10,359 ghidriff INFO     fde_00131eb8
+2026-11-25 20:48:10,363 ghidriff INFO     fde_001314d8
+2026-11-25 20:48:10,366 ghidriff INFO     fde_001326ec
+2026-11-25 20:48:10,369 ghidriff INFO     fde_001320f0
+2026-11-25 20:48:10,373 ghidriff INFO     fde_0013098c
+2026-11-25 20:48:10,376 ghidriff INFO     fde_00130640
+2026-11-25 20:48:10,379 ghidriff INFO     fde_001319e8
+2026-11-25 20:48:10,382 ghidriff INFO     fde_00132278
+2026-11-25 20:48:10,387 ghidriff INFO     fde_00131ba8
+2026-11-25 20:48:10,391 ghidriff INFO     fde_00132308
+2026-11-25 20:48:10,396 ghidriff INFO     fde_0013267c
+2026-11-25 20:48:10,399 ghidriff INFO     fde_0013237c
+2026-11-25 20:48:10,405 ghidriff INFO     fde_00130748
+2026-11-25 20:48:10,410 ghidriff INFO     fde_00130664
+2026-11-25 20:48:10,414 ghidriff INFO     fde_00131450
+2026-11-25 20:48:10,417 ghidriff INFO     fde_0013196c
+2026-11-25 20:48:10,420 ghidriff INFO     fde_001327b8
+2026-11-25 20:48:10,427 ghidriff INFO     fde_0013281c
+2026-11-25 20:48:10,432 ghidriff INFO     fde_00131f9c
+2026-11-25 20:48:10,438 ghidriff INFO     fde_001309f4
+2026-11-25 20:48:10,444 ghidriff INFO     fde_001312f8
+2026-11-25 20:48:10,451 ghidriff INFO     fde_001317d8
+2026-11-25 20:48:10,459 ghidriff INFO     fde_00131330
+2026-11-25 20:48:10,465 ghidriff INFO     fde_00130c7c
+2026-11-25 20:48:10,472 ghidriff INFO     fde_00130fd0
+2026-11-25 20:48:10,479 ghidriff INFO     fde_00132068
+2026-11-25 20:48:10,489 ghidriff INFO     fde_001323bc
+2026-11-25 20:48:10,492 ghidriff INFO     fde_00131f38
+2026-11-25 20:48:10,531 ghidriff INFO     cie_00130500 00130500 Global
+2026-11-25 20:48:10,539 ghidriff INFO     fde_00130518 00130518 Global
+2026-11-25 20:48:10,546 ghidriff INFO     cie_00130530 00130530 Global
+2026-11-25 20:48:10,552 ghidriff INFO     fde_00130548 00130548 Global
+2026-11-25 20:48:10,558 ghidriff INFO     fde_00130570 00130570 Global
+2026-11-25 20:48:10,564 ghidriff INFO     fde_00130588 00130588 Global
+2026-11-25 20:48:10,573 ghidriff INFO     fde_001305ac 001305ac Global
+2026-11-25 20:48:10,579 ghidriff INFO     fde_001305e4 001305e4 Global
+2026-11-25 20:48:10,586 ghidriff INFO     fde_00130620 00130620 Global
+2026-11-25 20:48:10,594 ghidriff INFO     fde_00130644 00130644 Global
+2026-11-25 20:48:10,601 ghidriff INFO     fde_00130670 00130670 Global
+2026-11-25 20:48:10,607 ghidriff INFO     fde_001306a4 001306a4 Global
+2026-11-25 20:48:10,614 ghidriff INFO     fde_001306c0 001306c0 Global
+2026-11-25 20:48:10,618 ghidriff INFO     fde_001306dc 001306dc Global
+2026-11-25 20:48:10,622 ghidriff INFO     fde_001306f8 001306f8 Global
+2026-11-25 20:48:10,630 ghidriff INFO     fde_00130728 00130728 Global
+2026-11-25 20:48:10,638 ghidriff INFO     fde_00130754 00130754 Global
+2026-11-25 20:48:10,642 ghidriff INFO     fde_001307a4 001307a4 Global
+2026-11-25 20:48:10,649 ghidriff INFO     fde_001307c0 001307c0 Global
+2026-11-25 20:48:10,654 ghidriff INFO     fde_00130814 00130814 Global
+2026-11-25 20:48:10,661 ghidriff INFO     fde_0013084c 0013084c Global
+2026-11-25 20:48:10,672 ghidriff INFO     fde_00130884 00130884 Global
+2026-11-25 20:48:10,678 ghidriff INFO     fde_001308c0 001308c0 Global
+2026-11-25 20:48:10,684 ghidriff INFO     fde_001308f0 001308f0 Global
+2026-11-25 20:48:10,693 ghidriff INFO     fde_00130908 00130908 Global
+2026-11-25 20:48:10,700 ghidriff INFO     fde_0013096c 0013096c Global
+2026-11-25 20:48:10,709 ghidriff INFO     fde_00130988 00130988 Global
+2026-11-25 20:48:10,713 ghidriff INFO     fde_001309c0 001309c0 Global
+2026-11-25 20:48:10,783 ghidriff INFO     fde_001309d4 001309d4 Global
+2026-11-25 20:48:10,788 ghidriff INFO     fde_00130a4c 00130a4c Global
+2026-11-25 20:48:10,794 ghidriff INFO     fde_00130a70 00130a70 Global
+2026-11-25 20:48:10,798 ghidriff INFO     fde_00130a84 00130a84 Global
+2026-11-25 20:48:10,805 ghidriff INFO     fde_00130a98 00130a98 Global
+2026-11-25 20:48:10,810 ghidriff INFO     fde_00130aac 00130aac Global
+2026-11-25 20:48:10,816 ghidriff INFO     fde_00130ac0 00130ac0 Global
+2026-11-25 20:48:10,822 ghidriff INFO     fde_00130ad4 00130ad4 Global
+2026-11-25 20:48:10,834 ghidriff INFO     fde_00130af8 00130af8 Global
+2026-11-25 20:48:10,840 ghidriff INFO     fde_00130b4c 00130b4c Global
+2026-11-25 20:48:10,845 ghidriff INFO     fde_00130b70 00130b70 Global
+2026-11-25 20:48:10,852 ghidriff INFO     fde_00130b9c 00130b9c Global
+2026-11-25 20:48:10,862 ghidriff INFO     fde_00130bd4 00130bd4 Global
+2026-11-25 20:48:10,871 ghidriff INFO     fde_00130c0c 00130c0c Global
+2026-11-25 20:48:10,880 ghidriff INFO     fde_00130c5c 00130c5c Global
+2026-11-25 20:48:10,886 ghidriff INFO     fde_00130c94 00130c94 Global
+2026-11-25 20:48:10,894 ghidriff INFO     fde_00130cb0 00130cb0 Global
+2026-11-25 20:48:10,899 ghidriff INFO     fde_00130ce8 00130ce8 Global
+2026-11-25 20:48:10,908 ghidriff INFO     fde_00130cfc 00130cfc Global
+2026-11-25 20:48:10,916 ghidriff INFO     fde_00130d90 00130d90 Global
+2026-11-25 20:48:10,924 ghidriff INFO     fde_00130e28 00130e28 Global
+2026-11-25 20:48:10,930 ghidriff INFO     fde_00130e4c 00130e4c Global
+2026-11-25 20:48:10,937 ghidriff INFO     fde_00130e84 00130e84 Global
+2026-11-25 20:48:10,943 ghidriff INFO     fde_00130e98 00130e98 Global
+2026-11-25 20:48:10,950 ghidriff INFO     fde_00130ee4 00130ee4 Global
+2026-11-25 20:48:10,957 ghidriff INFO     fde_00130f10 00130f10 Global
+2026-11-25 20:48:10,968 ghidriff INFO     fde_00130f60 00130f60 Global
+2026-11-25 20:48:10,973 ghidriff INFO     fde_00130fb0 00130fb0 Global
+2026-11-25 20:48:10,990 ghidriff INFO     fde_00130fec 00130fec Global
+2026-11-25 20:48:11,002 ghidriff INFO     fde_0013103c 0013103c Global
+2026-11-25 20:48:11,020 ghidriff INFO     fde_00131088 00131088 Global
+2026-11-25 20:48:11,049 ghidriff INFO     fde_001310d8 001310d8 Global
+2026-11-25 20:48:11,088 ghidriff INFO     fde_00131128 00131128 Global
+2026-11-25 20:48:11,094 ghidriff INFO     fde_00131174 00131174 Global
+2026-11-25 20:48:11,107 ghidriff INFO     fde_001311b8 001311b8 Global
+2026-11-25 20:48:11,121 ghidriff INFO     fde_00131208 00131208 Global
+2026-11-25 20:48:11,127 ghidriff INFO     fde_00131258 00131258 Global
+2026-11-25 20:48:11,134 ghidriff INFO     fde_00131274 00131274 Global
+2026-11-25 20:48:11,169 ghidriff INFO     fde_00131288 00131288 Global
+2026-11-25 20:48:11,177 ghidriff INFO     fde_001312d8 001312d8 Global
+2026-11-25 20:48:11,183 ghidriff INFO     fde_00131310 00131310 Global
+2026-11-25 20:48:11,192 ghidriff INFO     fde_00131324 00131324 Global
+2026-11-25 20:48:11,207 ghidriff INFO     fde_00131348 00131348 Global
+2026-11-25 20:48:11,216 ghidriff INFO     fde_00131390 00131390 Global
+2026-11-25 20:48:11,225 ghidriff INFO     fde_001313a4 001313a4 Global
+2026-11-25 20:48:11,232 ghidriff INFO     fde_001313b8 001313b8 Global
+2026-11-25 20:48:11,239 ghidriff INFO     fde_00131404 00131404 Global
+2026-11-25 20:48:11,247 ghidriff INFO     fde_00131430 00131430 Global
+2026-11-25 20:48:11,252 ghidriff INFO     fde_00131474 00131474 Global
+2026-11-25 20:48:11,258 ghidriff INFO     fde_0013149c 0013149c Global
+2026-11-25 20:48:11,266 ghidriff INFO     fde_001314b8 001314b8 Global
+2026-11-25 20:48:11,273 ghidriff INFO     fde_001314cc 001314cc Global
+2026-11-25 20:48:11,282 ghidriff INFO     fde_00131518 00131518 Global
+2026-11-25 20:48:11,294 ghidriff INFO     fde_00131560 00131560 Global
+2026-11-25 20:48:11,301 ghidriff INFO     fde_001315d0 001315d0 Global
+2026-11-25 20:48:11,306 ghidriff INFO     fde_0013161c 0013161c Global
+2026-11-25 20:48:11,312 ghidriff INFO     fde_00131630 00131630 Global
+2026-11-25 20:48:11,318 ghidriff INFO     fde_00131654 00131654 Global
+2026-11-25 20:48:11,324 ghidriff INFO     fde_00131668 00131668 Global
+2026-11-25 20:48:11,333 ghidriff INFO     fde_0013168c 0013168c Global
+2026-11-25 20:48:11,340 ghidriff INFO     fde_001316a0 001316a0 Global
+2026-11-25 20:48:11,347 ghidriff INFO     fde_001316bc 001316bc Global
+2026-11-25 20:48:11,356 ghidriff INFO     fde_001316d0 001316d0 Global
+2026-11-25 20:48:11,363 ghidriff INFO     fde_0013170c 0013170c Global
+2026-11-25 20:48:11,370 ghidriff INFO     fde_00131770 00131770 Global
+2026-11-25 20:48:11,382 ghidriff INFO     fde_001317b8 001317b8 Global
+2026-11-25 20:48:11,387 ghidriff INFO     fde_00131808 00131808 Global
+2026-11-25 20:48:11,399 ghidriff INFO     fde_00131844 00131844 Global
+2026-11-25 20:48:11,408 ghidriff INFO     fde_00131898 00131898 Global
+2026-11-25 20:48:11,413 ghidriff INFO     fde_001318d4 001318d4 Global
+2026-11-25 20:48:11,429 ghidriff INFO     fde_00131900 00131900 Global
+2026-11-25 20:48:11,437 ghidriff INFO     fde_0013194c 0013194c Global
+2026-11-25 20:48:11,447 ghidriff INFO     fde_001319b4 001319b4 Global
+2026-11-25 20:48:11,454 ghidriff INFO     fde_001319c8 001319c8 Global
+2026-11-25 20:48:11,465 ghidriff INFO     fde_00131a0c 00131a0c Global
+2026-11-25 20:48:11,472 ghidriff INFO     fde_00131a50 00131a50 Global
+2026-11-25 20:48:11,480 ghidriff INFO     fde_00131a94 00131a94 Global
+2026-11-25 20:48:11,486 ghidriff INFO     fde_00131ac4 00131ac4 Global
+2026-11-25 20:48:11,492 ghidriff INFO     fde_00131b00 00131b00 Global
+2026-11-25 20:48:11,497 ghidriff INFO     fde_00131b28 00131b28 Global
+2026-11-25 20:48:11,506 ghidriff INFO     fde_00131b60 00131b60 Global
+2026-11-25 20:48:11,518 ghidriff INFO     fde_00131b88 00131b88 Global
+2026-11-25 20:48:11,524 ghidriff INFO     fde_00131bd8 00131bd8 Global
+2026-11-25 20:48:11,529 ghidriff INFO     fde_00131c10 00131c10 Global
+2026-11-25 20:48:11,535 ghidriff INFO     fde_00131c38 00131c38 Global
+2026-11-25 20:48:11,543 ghidriff INFO     fde_00131c60 00131c60 Global
+2026-11-25 20:48:11,552 ghidriff INFO     fde_00131cac 00131cac Global
+2026-11-25 20:48:11,561 ghidriff INFO     fde_00131ce4 00131ce4 Global
+2026-11-25 20:48:11,582 ghidriff INFO     fde_00131d4c 00131d4c Global
+2026-11-25 20:48:11,587 ghidriff INFO     fde_00131da0 00131da0 Global
+2026-11-25 20:48:11,593 ghidriff INFO     fde_00131dd4 00131dd4 Global
+2026-11-25 20:48:11,598 ghidriff INFO     fde_00131de8 00131de8 Global
+2026-11-25 20:48:11,607 ghidriff INFO     fde_00131e24 00131e24 Global
+2026-11-25 20:48:11,612 ghidriff INFO     fde_00131e38 00131e38 Global
+2026-11-25 20:48:11,620 ghidriff INFO     fde_00131e4c 00131e4c Global
+2026-11-25 20:48:11,626 ghidriff INFO     fde_00131e98 00131e98 Global
+2026-11-25 20:48:11,644 ghidriff INFO     fde_00131eb0 00131eb0 Global
+2026-11-25 20:48:11,651 ghidriff INFO     fde_00131f18 00131f18 Global
+2026-11-25 20:48:11,659 ghidriff INFO     fde_00131f2c 00131f2c Global
+2026-11-25 20:48:11,664 ghidriff INFO     fde_00131f40 00131f40 Global
+2026-11-25 20:48:11,673 ghidriff INFO     fde_00131f7c 00131f7c Global
+2026-11-25 20:48:11,680 ghidriff INFO     fde_00131fb8 00131fb8 Global
+2026-11-25 20:48:11,688 ghidriff INFO     fde_00132000 00132000 Global
+2026-11-25 20:48:11,694 ghidriff INFO     fde_0013201c 0013201c Global
+2026-11-25 20:48:11,701 ghidriff INFO     fde_00132048 00132048 Global
+2026-11-25 20:48:11,709 ghidriff INFO     fde_001320a8 001320a8 Global
+2026-11-25 20:48:11,717 ghidriff INFO     fde_001320bc 001320bc Global
+2026-11-25 20:48:11,723 ghidriff INFO     fde_001320d0 001320d0 Global
+2026-11-25 20:48:11,732 ghidriff INFO     fde_001320e4 001320e4 Global
+2026-11-25 20:48:11,742 ghidriff INFO     fde_00132130 00132130 Global
+2026-11-25 20:48:11,755 ghidriff INFO     fde_0013217c 0013217c Global
+2026-11-25 20:48:11,782 ghidriff INFO     fde_001321a8 001321a8 Global
+2026-11-25 20:48:11,790 ghidriff INFO     fde_001321f8 001321f8 Global
+2026-11-25 20:48:11,797 ghidriff INFO     fde_00132238 00132238 Global
+2026-11-25 20:48:11,808 ghidriff INFO     fde_001322c0 001322c0 Global
+2026-11-25 20:48:11,815 ghidriff INFO     fde_001322e8 001322e8 Global
+2026-11-25 20:48:11,825 ghidriff INFO     fde_0013230c 0013230c Global
+2026-11-25 20:48:11,834 ghidriff INFO     fde_0013235c 0013235c Global
+2026-11-25 20:48:11,844 ghidriff INFO     fde_0013239c 0013239c Global
+2026-11-25 20:48:11,852 ghidriff INFO     fde_001323dc 001323dc Global
+2026-11-25 20:48:11,859 ghidriff INFO     fde_001323f0 001323f0 Global
+2026-11-25 20:48:11,867 ghidriff INFO     fde_00132408 00132408 Global
+2026-11-25 20:48:11,878 ghidriff INFO     fde_0013241c 0013241c Global
+2026-11-25 20:48:11,885 ghidriff INFO     fde_00132430 00132430 Global
+2026-11-25 20:48:11,896 ghidriff INFO     fde_00132480 00132480 Global
+2026-11-25 20:48:11,904 ghidriff INFO     fde_001324b8 001324b8 Global
+2026-11-25 20:48:11,911 ghidriff INFO     fde_001324cc 001324cc Global
+2026-11-25 20:48:11,921 ghidriff INFO     fde_00132504 00132504 Global
+2026-11-25 20:48:11,930 ghidriff INFO     fde_00132550 00132550 Global
+2026-11-25 20:48:11,938 ghidriff INFO     fde_00132564 00132564 Global
+2026-11-25 20:48:11,949 ghidriff INFO     fde_001325c8 001325c8 Global
+2026-11-25 20:48:11,959 ghidriff INFO     fde_00132618 00132618 Global
+2026-11-25 20:48:11,969 ghidriff INFO     fde_00132640 00132640 Global
+2026-11-25 20:48:11,976 ghidriff INFO     fde_0013265c 0013265c Global
+2026-11-25 20:48:11,983 ghidriff INFO     fde_001326cc 001326cc Global
+2026-11-25 20:48:11,995 ghidriff INFO     fde_00132700 00132700 Global
+2026-11-25 20:48:12,002 ghidriff INFO     fde_0013274c 0013274c Global
+2026-11-25 20:48:12,011 ghidriff INFO     fde_00132798 00132798 Global
+2026-11-25 20:48:12,020 ghidriff INFO     fde_001327fc 001327fc Global
+2026-11-25 20:48:12,030 ghidriff INFO     fde_00132848 00132848 Global
+2026-11-25 20:48:12,036 ghidriff INFO     fde_0013285c 0013285c Global
+2026-11-25 20:48:12,077 ghidriff INFO     strdup 00185308
+2026-11-25 20:48:12,085 ghidriff INFO     strdup EXTERNAL:0000005f
+2026-11-25 20:48:12,094 ghidriff INFO     cie_00130520 00130520
+2026-11-25 20:48:12,100 ghidriff INFO     fde_00130538 00130538
+2026-11-25 20:48:12,106 ghidriff INFO     cie_00130550 00130550
+2026-11-25 20:48:12,114 ghidriff INFO     fde_00130568 00130568
+2026-11-25 20:48:12,123 ghidriff INFO     fde_00130590 00130590
+2026-11-25 20:48:12,133 ghidriff INFO     fde_001305a8 001305a8
+2026-11-25 20:48:12,143 ghidriff INFO     fde_001305cc 001305cc
+2026-11-25 20:48:12,154 ghidriff INFO     fde_00130604 00130604
+2026-11-25 20:48:12,167 ghidriff INFO     fde_00130640 00130640
+2026-11-25 20:48:12,176 ghidriff INFO     fde_00130664 00130664
+2026-11-25 20:48:12,187 ghidriff INFO     fde_00130690 00130690
+2026-11-25 20:48:12,198 ghidriff INFO     fde_001306c4 001306c4
+2026-11-25 20:48:12,209 ghidriff INFO     fde_001306e0 001306e0
+2026-11-25 20:48:12,215 ghidriff INFO     fde_001306fc 001306fc
+2026-11-25 20:48:12,222 ghidriff INFO     fde_00130718 00130718
+2026-11-25 20:48:12,230 ghidriff INFO     fde_00130748 00130748
+2026-11-25 20:48:12,242 ghidriff INFO     fde_00130774 00130774
+2026-11-25 20:48:12,252 ghidriff INFO     fde_001307c4 001307c4
+2026-11-25 20:48:12,260 ghidriff INFO     fde_001307e0 001307e0
+2026-11-25 20:48:12,268 ghidriff INFO     fde_00130834 00130834
+2026-11-25 20:48:12,278 ghidriff INFO     fde_0013086c 0013086c
+2026-11-25 20:48:12,290 ghidriff INFO     fde_001308a4 001308a4
+2026-11-25 20:48:12,302 ghidriff INFO     fde_001308e0 001308e0
+2026-11-25 20:48:12,312 ghidriff INFO     fde_00130910 00130910
+2026-11-25 20:48:12,324 ghidriff INFO     fde_00130928 00130928
+2026-11-25 20:48:12,341 ghidriff INFO     fde_0013098c 0013098c
+2026-11-25 20:48:12,353 ghidriff INFO     fde_001309a8 001309a8
+2026-11-25 20:48:12,361 ghidriff INFO     fde_001309e0 001309e0
+2026-11-25 20:48:12,486 ghidriff INFO     fde_001309f4 001309f4
+2026-11-25 20:48:12,494 ghidriff INFO     fde_00130a6c 00130a6c
+2026-11-25 20:48:12,500 ghidriff INFO     fde_00130a90 00130a90
+2026-11-25 20:48:12,508 ghidriff INFO     fde_00130aa4 00130aa4
+2026-11-25 20:48:12,515 ghidriff INFO     fde_00130ab8 00130ab8
+2026-11-25 20:48:12,525 ghidriff INFO     fde_00130acc 00130acc
+2026-11-25 20:48:12,537 ghidriff INFO     fde_00130ae0 00130ae0
+2026-11-25 20:48:12,548 ghidriff INFO     fde_00130af4 00130af4
+2026-11-25 20:48:12,559 ghidriff INFO     fde_00130b18 00130b18
+2026-11-25 20:48:12,571 ghidriff INFO     fde_00130b6c 00130b6c
+2026-11-25 20:48:12,578 ghidriff INFO     fde_00130b90 00130b90
+2026-11-25 20:48:12,586 ghidriff INFO     fde_00130bbc 00130bbc
+2026-11-25 20:48:12,597 ghidriff INFO     fde_00130bf4 00130bf4
+2026-11-25 20:48:12,606 ghidriff INFO     fde_00130c2c 00130c2c
+2026-11-25 20:48:12,617 ghidriff INFO     fde_00130c7c 00130c7c
+2026-11-25 20:48:12,626 ghidriff INFO     fde_00130cb4 00130cb4
+2026-11-25 20:48:12,635 ghidriff INFO     fde_00130cd0 00130cd0
+2026-11-25 20:48:12,644 ghidriff INFO     fde_00130d08 00130d08
+2026-11-25 20:48:12,653 ghidriff INFO     fde_00130d1c 00130d1c
+2026-11-25 20:48:12,662 ghidriff INFO     fde_00130db0 00130db0
+2026-11-25 20:48:12,672 ghidriff INFO     fde_00130e48 00130e48
+2026-11-25 20:48:12,679 ghidriff INFO     fde_00130e6c 00130e6c
+2026-11-25 20:48:12,687 ghidriff INFO     fde_00130ea4 00130ea4
+2026-11-25 20:48:12,697 ghidriff INFO     fde_00130eb8 00130eb8
+2026-11-25 20:48:12,704 ghidriff INFO     fde_00130f04 00130f04
+2026-11-25 20:48:12,716 ghidriff INFO     fde_00130f30 00130f30
+2026-11-25 20:48:12,734 ghidriff INFO     fde_00130f80 00130f80
+2026-11-25 20:48:12,742 ghidriff INFO     fde_00130fd0 00130fd0
+2026-11-25 20:48:12,753 ghidriff INFO     fde_0013100c 0013100c
+2026-11-25 20:48:12,768 ghidriff INFO     fde_0013105c 0013105c
+2026-11-25 20:48:12,783 ghidriff INFO     fde_001310a8 001310a8
+2026-11-25 20:48:12,806 ghidriff INFO     fde_001310f8 001310f8
+2026-11-25 20:48:12,832 ghidriff INFO     fde_00131148 00131148
+2026-11-25 20:48:12,840 ghidriff INFO     fde_00131194 00131194
+2026-11-25 20:48:12,848 ghidriff INFO     fde_001311d8 001311d8
+2026-11-25 20:48:12,857 ghidriff INFO     fde_00131228 00131228
+2026-11-25 20:48:12,864 ghidriff INFO     fde_00131278 00131278
+2026-11-25 20:48:12,873 ghidriff INFO     fde_00131294 00131294
+2026-11-25 20:48:12,894 ghidriff INFO     fde_001312a8 001312a8
+2026-11-25 20:48:12,901 ghidriff INFO     fde_001312f8 001312f8
+2026-11-25 20:48:12,908 ghidriff INFO     fde_00131330 00131330
+2026-11-25 20:48:12,914 ghidriff INFO     fde_00131344 00131344
+2026-11-25 20:48:12,923 ghidriff INFO     fde_00131368 00131368
+2026-11-25 20:48:12,931 ghidriff INFO     fde_001313b0 001313b0
+2026-11-25 20:48:12,938 ghidriff INFO     fde_001313c4 001313c4
+2026-11-25 20:48:12,950 ghidriff INFO     fde_001313d8 001313d8
+2026-11-25 20:48:12,959 ghidriff INFO     fde_00131424 00131424
+2026-11-25 20:48:12,969 ghidriff INFO     fde_00131450 00131450
+2026-11-25 20:48:12,977 ghidriff INFO     fde_00131494 00131494
+2026-11-25 20:48:12,985 ghidriff INFO     fde_001314bc 001314bc
+2026-11-25 20:48:12,994 ghidriff INFO     fde_001314d8 001314d8
+2026-11-25 20:48:13,002 ghidriff INFO     fde_001314ec 001314ec
+2026-11-25 20:48:13,015 ghidriff INFO     fde_00131538 00131538
+2026-11-25 20:48:13,027 ghidriff INFO     fde_00131580 00131580
+2026-11-25 20:48:13,038 ghidriff INFO     fde_001315f0 001315f0
+2026-11-25 20:48:13,046 ghidriff INFO     fde_0013163c 0013163c
+2026-11-25 20:48:13,053 ghidriff INFO     fde_00131650 00131650
+2026-11-25 20:48:13,062 ghidriff INFO     fde_00131674 00131674
+2026-11-25 20:48:13,076 ghidriff INFO     fde_00131688 00131688
+2026-11-25 20:48:13,087 ghidriff INFO     fde_001316ac 001316ac
+2026-11-25 20:48:13,096 ghidriff INFO     fde_001316c0 001316c0
+2026-11-25 20:48:13,105 ghidriff INFO     fde_001316dc 001316dc
+2026-11-25 20:48:13,114 ghidriff INFO     fde_001316f0 001316f0
+2026-11-25 20:48:13,124 ghidriff INFO     fde_0013172c 0013172c
+2026-11-25 20:48:13,135 ghidriff INFO     fde_00131790 00131790
+2026-11-25 20:48:13,147 ghidriff INFO     fde_001317d8 001317d8
+2026-11-25 20:48:13,156 ghidriff INFO     fde_00131828 00131828
+2026-11-25 20:48:13,167 ghidriff INFO     fde_00131864 00131864
+2026-11-25 20:48:13,174 ghidriff INFO     fde_001318b8 001318b8
+2026-11-25 20:48:13,182 ghidriff INFO     fde_001318f4 001318f4
+2026-11-25 20:48:13,193 ghidriff INFO     fde_00131920 00131920
+2026-11-25 20:48:13,204 ghidriff INFO     fde_0013196c 0013196c
+2026-11-25 20:48:13,215 ghidriff INFO     fde_001319d4 001319d4
+2026-11-25 20:48:13,223 ghidriff INFO     fde_001319e8 001319e8
+2026-11-25 20:48:13,231 ghidriff INFO     fde_00131a2c 00131a2c
+2026-11-25 20:48:13,239 ghidriff INFO     fde_00131a70 00131a70
+2026-11-25 20:48:13,246 ghidriff INFO     fde_00131ab4 00131ab4
+2026-11-25 20:48:13,256 ghidriff INFO     fde_00131ae4 00131ae4
+2026-11-25 20:48:13,263 ghidriff INFO     fde_00131b20 00131b20
+2026-11-25 20:48:13,271 ghidriff INFO     fde_00131b48 00131b48
+2026-11-25 20:48:13,282 ghidriff INFO     fde_00131b80 00131b80
+2026-11-25 20:48:13,294 ghidriff INFO     fde_00131ba8 00131ba8
+2026-11-25 20:48:13,301 ghidriff INFO     fde_00131bf8 00131bf8
+2026-11-25 20:48:13,308 ghidriff INFO     fde_00131c30 00131c30
+2026-11-25 20:48:13,315 ghidriff INFO     fde_00131c58 00131c58
+2026-11-25 20:48:13,323 ghidriff INFO     fde_00131c80 00131c80
+2026-11-25 20:48:13,330 ghidriff INFO     fde_00131ccc 00131ccc
+2026-11-25 20:48:13,339 ghidriff INFO     fde_00131d04 00131d04
+2026-11-25 20:48:13,358 ghidriff INFO     fde_00131d6c 00131d6c
+2026-11-25 20:48:13,367 ghidriff INFO     fde_00131dc0 00131dc0
+2026-11-25 20:48:13,375 ghidriff INFO     fde_00131df4 00131df4
+2026-11-25 20:48:13,382 ghidriff INFO     fde_00131e08 00131e08
+2026-11-25 20:48:13,394 ghidriff INFO     fde_00131e44 00131e44
+2026-11-25 20:48:13,403 ghidriff INFO     fde_00131e58 00131e58
+2026-11-25 20:48:13,412 ghidriff INFO     fde_00131e6c 00131e6c
+2026-11-25 20:48:13,419 ghidriff INFO     fde_00131eb8 00131eb8
+2026-11-25 20:48:13,431 ghidriff INFO     fde_00131ed0 00131ed0
+2026-11-25 20:48:13,438 ghidriff INFO     fde_00131f38 00131f38
+2026-11-25 20:48:13,445 ghidriff INFO     fde_00131f4c 00131f4c
+2026-11-25 20:48:13,452 ghidriff INFO     fde_00131f60 00131f60
+2026-11-25 20:48:13,460 ghidriff INFO     fde_00131f9c 00131f9c
+2026-11-25 20:48:13,467 ghidriff INFO     fde_00131fd8 00131fd8
+2026-11-25 20:48:13,476 ghidriff INFO     fde_00132020 00132020
+2026-11-25 20:48:13,484 ghidriff INFO     fde_0013203c 0013203c
+2026-11-25 20:48:13,495 ghidriff INFO     fde_00132068 00132068
+2026-11-25 20:48:13,506 ghidriff INFO     fde_001320c8 001320c8
+2026-11-25 20:48:13,515 ghidriff INFO     fde_001320dc 001320dc
+2026-11-25 20:48:13,526 ghidriff INFO     fde_001320f0 001320f0
+2026-11-25 20:48:13,537 ghidriff INFO     fde_00132104 00132104
+2026-11-25 20:48:13,550 ghidriff INFO     fde_00132170 00132170
+2026-11-25 20:48:13,558 ghidriff INFO     fde_0013219c 0013219c
+2026-11-25 20:48:13,570 ghidriff INFO     fde_001321c8 001321c8
+2026-11-25 20:48:13,578 ghidriff INFO     fde_00132218 00132218
+2026-11-25 20:48:13,594 ghidriff INFO     fde_00132278 00132278
+2026-11-25 20:48:13,603 ghidriff INFO     fde_001322e0 001322e0
+2026-11-25 20:48:13,616 ghidriff INFO     fde_00132308 00132308
+2026-11-25 20:48:13,630 ghidriff INFO     fde_0013232c 0013232c
+2026-11-25 20:48:13,643 ghidriff INFO     fde_0013237c 0013237c
+2026-11-25 20:48:13,656 ghidriff INFO     fde_001323bc 001323bc
+2026-11-25 20:48:13,666 ghidriff INFO     fde_001323fc 001323fc
+2026-11-25 20:48:13,675 ghidriff INFO     fde_00132410 00132410
+2026-11-25 20:48:13,683 ghidriff INFO     fde_00132428 00132428
+2026-11-25 20:48:13,691 ghidriff INFO     fde_0013243c 0013243c
+2026-11-25 20:48:13,701 ghidriff INFO     fde_00132470 00132470
+2026-11-25 20:48:13,709 ghidriff INFO     fde_001324a0 001324a0
+2026-11-25 20:48:13,717 ghidriff INFO     fde_001324d8 001324d8
+2026-11-25 20:48:13,729 ghidriff INFO     fde_001324ec 001324ec
+2026-11-25 20:48:13,745 ghidriff INFO     fde_00132524 00132524
+2026-11-25 20:48:13,755 ghidriff INFO     fde_00132570 00132570
+2026-11-25 20:48:13,765 ghidriff INFO     fde_00132584 00132584
+2026-11-25 20:48:13,778 ghidriff INFO     fde_001325e8 001325e8
+2026-11-25 20:48:13,787 ghidriff INFO     fde_00132638 00132638
+2026-11-25 20:48:13,798 ghidriff INFO     fde_00132660 00132660
+2026-11-25 20:48:13,809 ghidriff INFO     fde_0013267c 0013267c
+2026-11-25 20:48:13,819 ghidriff INFO     fde_001326ec 001326ec
+2026-11-25 20:48:13,830 ghidriff INFO     fde_00132720 00132720
+2026-11-25 20:48:13,843 ghidriff INFO     fde_0013276c 0013276c
+2026-11-25 20:48:13,859 ghidriff INFO     fde_001327b8 001327b8
+2026-11-25 20:48:13,875 ghidriff INFO     fde_0013281c 0013281c
+2026-11-25 20:48:13,886 ghidriff INFO     fde_00132868 00132868
+2026-11-25 20:48:13,893 ghidriff INFO     fde_0013287c 0013287c
+2026-11-25 20:48:13,912 ghidriff INFO     strdup 00107600
+2026-11-25 20:48:13,931 ghidriff INFO     
+modified_old_modified
+2026-11-25 20:48:13,937 ghidriff INFO     ('<EXTERNAL>', '<EXTERNAL>::free', 254, 6, 1, '')
+2026-11-25 20:48:13,943 ghidriff INFO     ('<EXTERNAL>', '<EXTERNAL>::malloc', 175, 6, 1, '')
+2026-11-25 20:48:13,949 ghidriff INFO     ('<EXTERNAL>', '<EXTERNAL>::stpcpy', 11, 6, 2, '')
+2026-11-25 20:48:13,956 ghidriff INFO     ('<EXTERNAL>', '<EXTERNAL>::strcat', 11, 6, 2, '')
+2026-11-25 20:48:13,963 ghidriff INFO     ('Global', 'FUN_00107020', 102, 12, 0, '056891270b8abfb939ab162221bfd84b6f41512a29fa461a1ffe087e7df6a299')
+2026-11-25 20:48:13,972 ghidriff INFO     ('Global', 'FUN_0010e360', 205, 862, 0, '766731e2ac79dfab43c930966d447c76a76b60c95be2845ecaf0e4b461f42ef6')
+2026-11-25 20:48:13,979 ghidriff INFO     ('Global', 'FUN_0010f2d0', 4, 634, 0, '9e9d1d4d407cc2010fcf0b818d8ef538d21e2ff9b28e215130d72ab0ee788a19')
+2026-11-25 20:48:13,985 ghidriff INFO     ('Global', 'FUN_0010f550', 2, 64, 0, '2de6692f9f2f9e75106361aa7493cfa8b8ad8be4a5e57fcc795d89c09d088c95')
+2026-11-25 20:48:13,994 ghidriff INFO     ('Global', 'FUN_0010f590', 5, 123, 0, '0d6f2c5299ba3399301c48e4fc4d2cdb0b96aa3945daf393de6adee6dd0b6fdb')
+2026-11-25 20:48:14,000 ghidriff INFO     ('Global', 'FUN_0010f620', 5, 7, 0, '')
+2026-11-25 20:48:14,007 ghidriff INFO     ('Global', 'FUN_0010f640', 3, 36, 0, 'd00c0908425cf354e691f62309153e8dcd44ce853e7f57d1d3a79beb70d9d525')
+2026-11-25 20:48:14,013 ghidriff INFO     ('Global', 'FUN_0010f670', 3, 13, 0, '4c7a3f3087944458f9c98fe0fa2ce6bb5b3d08494832b98ac1e08287a25bbbd3')
+2026-11-25 20:48:14,020 ghidriff INFO     ('Global', 'FUN_0010f680', 3, 64, 0, 'bcebc22b1d46a4df7d5045826ca3357bd737075d7498afb4f0d1bc3f59f9b0a2')
+2026-11-25 20:48:14,027 ghidriff INFO     ('Global', 'FUN_0010f6d0', 4, 23, 0, 'e64c72bbbf99e9bfdf10c1c7fe56f4cba15e740541861af5a57ceed01a37b4b2')
+2026-11-25 20:48:14,035 ghidriff INFO     ('Global', 'FUN_0010f6f0', 4, 26, 0, 'a84b286c36e9f5330ab12ca8c6245d7f3793e658dd91fd5082a410b109a6c16b')
+2026-11-25 20:48:14,041 ghidriff INFO     ('Global', 'FUN_0010f710', 10, 121, 0, '8821871928eaeb5ce60838c93b9e72111be36081272e32c3434c6224dc27367e')
+2026-11-25 20:48:14,049 ghidriff INFO     ('Global', 'FUN_0010f790', 4, 659, 0, '9826b8285084f4eb1707777d3c865f08897c7608a95494cdfaec2edba7b0de5d')
+2026-11-25 20:48:14,060 ghidriff INFO     ('Global', 'FUN_0010fa30', 9, 188, 0, 'fafc729d77f938f5eaf5e6cfb60e8fa86d719b734245c30c84017d04920ff662')
+2026-11-25 20:48:14,068 ghidriff INFO     ('Global', 'FUN_0010fb00', 7, 116, 0, '0d90a25701401a6ac1b520cd118d58f823d83ee963377572e3ed28b3df45edb2')
+2026-11-25 20:48:14,080 ghidriff INFO     ('Global', 'FUN_0010fb80', 28, 138, 0, 'b6ffd4d53f564175aa26df97ffd715ddf7e135947af26fe35d6d9b12a0af5aa4')
+2026-11-25 20:48:14,091 ghidriff INFO     ('Global', 'FUN_0010fc20', 25, 140, 0, 'b6ffd4d53f564175aa26df97ffd715ddf7e135947af26fe35d6d9b12a0af5aa4')
+2026-11-25 20:48:14,102 ghidriff INFO     ('Global', 'FUN_0010fcc0', 10, 203, 0, 'cc7854a313fffa79c95a1320b77d6140b27b566f419d2d5a71a3083f96238426')
+2026-11-25 20:48:14,113 ghidriff INFO     ('Global', 'FUN_0010fda0', 4, 549, 0, 'c0706c533e5ba3730b215de98cd367735fb5297504d17cbf93099e9edfc656c2')
+2026-11-25 20:48:14,123 ghidriff INFO     ('Global', 'FUN_0010fff0', 17, 98, 0, 'eeb2f5b93afbd666596ed770555aa38255496c652d102bd4c137570513610de9')
+2026-11-25 20:48:14,131 ghidriff INFO     ('Global', 'FUN_00110060', 10, 138, 0, 'b6ffd4d53f564175aa26df97ffd715ddf7e135947af26fe35d6d9b12a0af5aa4')
+2026-11-25 20:48:14,139 ghidriff INFO     ('Global', 'FUN_00110100', 4, 121, 0, '60ac9986b567a35666d51ba698341a328401bf6f01130ec84fe3179e8ee2d3fc')
+2026-11-25 20:48:14,147 ghidriff INFO     ('Global', 'FUN_001101a0', 4, 599, 0, '718b845c4686aae4f7672a63efd1d15560cb41575beadf4c3382020a400e8838')
+2026-11-25 20:48:14,154 ghidriff INFO     ('Global', 'FUN_00110430', 4, 627, 0, 'cac508e52266f93b6ef0ceff6f367e3080df0e3172ebf8ba0fe5b83ada38f20b')
+2026-11-25 20:48:14,161 ghidriff INFO     ('Global', 'FUN_001106f0', 4, 108, 0, '03d0d5601680773fc2ddd7c183671deab1bf253d43fac3c3acfb7bf3ca58f6ed')
+2026-11-25 20:48:14,170 ghidriff INFO     ('Global', 'FUN_00110770', 4, 130, 0, '3a8f84f065f717f5298d29e9c1faa9a08038d3cb393573c9c1327374793b177a')
+2026-11-25 20:48:14,181 ghidriff INFO     ('Global', 'FUN_00110800', 2, 49, 0, '6a03b2e4a0fd3c571945d2175ee9d171099104d3a08a52240bd7fa5babd898b2')
+2026-11-25 20:48:14,191 ghidriff INFO     ('Global', 'FUN_00110850', 4, 457, 0, 'bd9965ab9dfd6fa5ed47db123df52edd03e149d223a13846f464a252d81d4cea')
+2026-11-25 20:48:14,202 ghidriff INFO     ('Global', 'FUN_00110a30', 2, 159, 0, '8db94753dd5bde180e7ab4bc0c0564843100bb303387a7c2cf94c39dc37c32e3')
+2026-11-25 20:48:14,211 ghidriff INFO     ('Global', 'FUN_00110ae0', 3, 1052, 0, '5eb9653a94854dc83ea3a12a48715415cbd25f2fd5e843a86307a5e2537665ce')
+2026-11-25 20:48:14,222 ghidriff INFO     ('Global', 'FUN_00110f10', 6, 2470, 0, '8b73eda427b2982f8c59866858f8deeb69d03aecc77c5fe8a32f66bea24280a0')
+2026-11-25 20:48:14,228 ghidriff INFO     ('Global', 'FUN_001119d0', 5, 295, 0, '7c5c47a7e2c1f4a1d0ac5373a7c27f384929353af5e698fc166bf81aa02cbcda')
+2026-11-25 20:48:14,235 ghidriff INFO     ('Global', 'FUN_00111b20', 5, 2429, 0, 'f80cec65e953690c5d305dd14d92156ea505509c42d27e384ba360bef3502409')
+2026-11-25 20:48:14,242 ghidriff INFO     ('Global', 'FUN_00112550', 5, 941, 0, 'b5196b9e57c8f35338064e9b1903a9195cb8beda3e80fdbcef7237967fb9af3f')
+2026-11-25 20:48:14,253 ghidriff INFO     ('Global', 'FUN_00112920', 7, 3506, 0, '4f472a60ef64466d1c2220e5d5c745c46b50bb2b8a8a6fa2eeb544a6ea43da05')
+2026-11-25 20:48:14,262 ghidriff INFO     ('Global', 'FUN_00113770', 5, 5396, 0, '654d462422d0bf874d56577dc48ad3787db39352f65e79cec587aeb53251dcbf')
+2026-11-25 20:48:14,269 ghidriff INFO     ('Global', 'FUN_00114d00', 4, 7238, 0, '19e3ca18b117ea51350947aa2e1909b5a68bb05047464beef7bcc03057f17650')
+2026-11-25 20:48:14,279 ghidriff INFO     ('Global', 'FUN_001169c0', 5, 101, 0, '606bd21ce38330402fef77de0f57233f93c4537b83fb11587bc4116d520a8e36')
+2026-11-25 20:48:14,287 ghidriff INFO     ('Global', 'FUN_00116a40', 3, 771, 0, 'dd8f06f9c58c85eb3b9a40d8b90056ad94523bfc49db01def8d1915cac325bfe')
+2026-11-25 20:48:14,293 ghidriff INFO     ('Global', 'FUN_00116d80', 10, 537, 0, '684f1b08a18b5ba157fb8bca23f89e1cf0c6814ff06928fab347128ef20dff15')
+2026-11-25 20:48:14,301 ghidriff INFO     ('Global', 'FUN_00116fe0', 3, 36, 0, 'e46252f09a45250763fa4c6ba26e25415bbb426cb8cbe15b807e138db7b80ca0')
+2026-11-25 20:48:14,308 ghidriff INFO     ('Global', 'FUN_00117010', 4, 52, 0, '83b0d49dff9c7cfeddea94aaf0aef7da8a45fd2401378567d4b7daa87fd50f11')
+2026-11-25 20:48:14,315 ghidriff INFO     ('Global', 'FUN_00117050', 4, 6196, 0, '88b37d95cc354bee4f1d4e1715a349ba0567456bf1d487af37cc517642574c81')
+2026-11-25 20:48:14,325 ghidriff INFO     ('Global', 'FUN_001189a0', 11, 105, 0, '55d6567caf2ea576311d36e31cdfa6005c6db5ea6726ac07a8125604c7757658')
+2026-11-25 20:48:14,332 ghidriff INFO     ('Global', 'FUN_00118a20', 3, 16, 0, '4c7a3f3087944458f9c98fe0fa2ce6bb5b3d08494832b98ac1e08287a25bbbd3')
+2026-11-25 20:48:14,339 ghidriff INFO     ('Global', 'FUN_00118a30', 3, 131, 0, 'def908be2b5e240fd05128f74ef15ca6735f7224d68f476a4963db7294d11a76')
+2026-11-25 20:48:14,345 ghidriff INFO     ('Global', 'FUN_00118ac0', 4, 339, 0, 'd93c21e4fd45eb7c9da6bcd09aa4bdd2e9a579ce966ae4660baf22c0b543bac3')
+2026-11-25 20:48:14,351 ghidriff INFO     ('Global', 'FUN_00118c30', 3, 23, 0, 'e64c72bbbf99e9bfdf10c1c7fe56f4cba15e740541861af5a57ceed01a37b4b2')
+2026-11-25 20:48:14,357 ghidriff INFO     ('Global', 'FUN_00118c50', 3, 21, 0, 'e64c72bbbf99e9bfdf10c1c7fe56f4cba15e740541861af5a57ceed01a37b4b2')
+2026-11-25 20:48:14,369 ghidriff INFO     ('Global', 'FUN_00118c70', 4, 410, 0, '92fc4f55f835655d237027c3d35ca19e262ac289394c60e2c0bb54f56bd9f1d0')
+2026-11-25 20:48:14,380 ghidriff INFO     ('Global', 'FUN_00118e20', 8, 215, 0, '8cb129bc6fe00fa3123e6edd35b832f051132dd04e47310275ee9a2caa9fe2a0')
+2026-11-25 20:48:14,389 ghidriff INFO     ('Global', 'FUN_00118f10', 4, 248, 0, 'bee4716c885070c6f02f323799c2cd86e4caa9a82bedf601d999090fd96a6d85')
+2026-11-25 20:48:14,397 ghidriff INFO     ('Global', 'FUN_00119010', 6, 114, 0, '80239a504d7b18c4e610982ab271e4611770bd3a5ac7f13e9e88252249bc648d')
+2026-11-25 20:48:14,413 ghidriff INFO     ('Global', 'FUN_00119090', 3, 29, 0, '7fafe1fb8d7b1ff5ff83f1b67b3750c8ec27fe751770e930f16dc9179b84f86b')
+2026-11-25 20:48:14,425 ghidriff INFO     ('Global', 'FUN_001190b0', 3, 306, 0, '882592c40d4625e29d51d58f6627a2da59979afaca2d7b93951446476b65d900')
+2026-11-25 20:48:14,434 ghidriff INFO     ('Global', 'FUN_001191f0', 2, 336, 0, 'e655db12519bd73008966ab926a0428ae3d49e65cd441462913428023697f3c2')
+2026-11-25 20:48:14,441 ghidriff INFO     ('Global', 'FUN_00119360', 3, 696, 0, '15587e34cb53e00ff5c8fac08ef0c3943d8b4a97236f449a717984458376da3f')
+2026-11-25 20:48:14,448 ghidriff INFO     ('Global', 'FUN_00119640', 9, 427, 0, '51fdbc4ce7d4eeefd7d36a5c177a7350d09f0989b064484fc4869b9408f3a4d8')
+2026-11-25 20:48:14,454 ghidriff INFO     ('Global', 'FUN_00119820', 3, 546, 0, 'f5565a626c2db78387e2aab1727eda1f9d5b5c8e1d9b468730131fc170725976')
+2026-11-25 20:48:14,460 ghidriff INFO     ('Global', 'FUN_00119a60', 4, 81, 0, '616f71754943601f0ece1cc6045e89dc2d67a72603c1158017c8a73c79a23a7c')
+2026-11-25 20:48:14,467 ghidriff INFO     ('Global', 'FUN_00119ac0', 5, 210, 0, '3cba5c4761f24f22baddefb87cfcc22b027059a2a14ea3c26107426833b60e06')
+2026-11-25 20:48:14,473 ghidriff INFO     ('Global', 'FUN_00119ba0', 3, 25, 0, 'ce299c7803b869c7ff401340135acd86a673bd0a2b8ad6cb02b01c52980c940b')
+2026-11-25 20:48:14,484 ghidriff INFO     ('Global', 'FUN_00119bc0', 3, 171, 0, 'd101ea633f705f5994c9c81c1238e2fb5bc5c3fa472f867a6e6a7994fcd300ef')
+2026-11-25 20:48:14,493 ghidriff INFO     ('Global', 'FUN_00119c80', 3, 80, 0, '0fad73e1a010cad4c08f89762c588e9f63e257967d20a017ad1111e0fda183d5')
+2026-11-25 20:48:14,500 ghidriff INFO     ('Global', 'FUN_00119ce0', 2, 163, 0, '336ff53bae335b190048991ad74e6317e46e0f98d74be104bfe3bc630292ddd0')
+2026-11-25 20:48:14,508 ghidriff INFO     ('Global', 'FUN_00119d90', 3, 288, 0, 'ca1b17f3768917681914901c044d5defce74891749dfe4d724fd0e4b61d7a314')
+2026-11-25 20:48:14,515 ghidriff INFO     ('Global', 'FUN_00119ec0', 5, 377, 0, '3c5351e0d0d17974b5cf286b86187d48d7ce952392fbaa595395bcd9c2d3811a')
+2026-11-25 20:48:14,522 ghidriff INFO     ('Global', 'FUN_0011a050', 3, 1219, 0, '0d57c0878d15869915bed4ffc3e28511d93214d83e417c8dcf1da58c899d0638')
+2026-11-25 20:48:14,530 ghidriff INFO     ('Global', 'FUN_0011a5b0', 20, 294, 0, '953d3048b75ee4b1d4250db4587743206151ee15d75746806830828fca1db83e')
+2026-11-25 20:48:14,539 ghidriff INFO     ('Global', 'FUN_0011a700', 9, 2146, 0, 'a714b16a7a6bc0e39152b947bc7ce894318502a883f6331f826823d971411db3')
+2026-11-25 20:48:14,550 ghidriff INFO     ('Global', 'FUN_0011b030', 5, 222, 0, 'ffb2076c8a54d160e12912689d6c65e0e7d33f401210469499ef7f62ceac6659')
+2026-11-25 20:48:14,558 ghidriff INFO     ('Global', 'FUN_0011b120', 4, 93, 0, '4655713fd233fe6b7346cebac979d39a29d75725e9f9ecb68ae50ce633e0d696')
+2026-11-25 20:48:14,567 ghidriff INFO     ('Global', 'FUN_0011b190', 11, 2067, 0, '69872b9f35499a9f46b43c754cdfd8347fb3384427a42741cb4dc7e99f9c0c08')
+2026-11-25 20:48:14,575 ghidriff INFO     ('Global', 'FUN_0011ba70', 5, 2190, 0, 'd1f9915ff44b4ad9097fa65ca5029a055305b34d07d0df76e930f43ce448da63')
+2026-11-25 20:48:14,584 ghidriff INFO     ('Global', 'FUN_0011c330', 3, 35, 0, '7d0c46f04a027a9bc7c4d523dc18898557be4ff87b1399eb38870e12973eaeff')
+2026-11-25 20:48:14,591 ghidriff INFO     ('Global', 'FUN_0011c360', 4, 333, 0, '93d3d3edfab40e59aedf7e8ca832975bc3828968ecf788f58357f76aa77aa448')
+2026-11-25 20:48:14,601 ghidriff INFO     ('Global', 'FUN_0011c4d0', 3, 510, 0, '919b33df32590489797897d15fa08b812d3991dab286d9b2fd1b448e1cf2d271')
+2026-11-25 20:48:14,611 ghidriff INFO     ('Global', 'FUN_0011c710', 4, 383, 0, 'a1146a3644a813dbbdc37908a9087955cfcbbbde99811a637d18ec6edc34f7e9')
+2026-11-25 20:48:14,621 ghidriff INFO     ('Global', 'FUN_0011c8b0', 5, 193, 0, 'e5d1fadb95a6e87a1162af386967d6b5f71fe4156b65fd0a17412ec1c72a8e0a')
+2026-11-25 20:48:14,629 ghidriff INFO     ('Global', 'FUN_0011c9a0', 5, 255, 0, '34640238339c19338e63c0983322f437d50c5b28b2695568ad78c47ec69efb9c')
+2026-11-25 20:48:14,639 ghidriff INFO     ('Global', 'FUN_0011cac0', 3, 47, 0, '8e72344c50dc6ecabf62186ec8b6adc66ba6077ffd695cda407589141d6db737')
+2026-11-25 20:48:14,648 ghidriff INFO     ('Global', 'FUN_0011caf0', 4, 97, 0, '33599478f86db6d9aa1c8e084147cc9eb34b59a6c3049c54b4728fcf4ceb03fc')
+2026-11-25 20:48:14,656 ghidriff INFO     ('Global', 'FUN_0011cb60', 2, 47, 0, '8e72344c50dc6ecabf62186ec8b6adc66ba6077ffd695cda407589141d6db737')
+2026-11-25 20:48:14,664 ghidriff INFO     ('Global', 'FUN_0011cb90', 5, 1724, 0, '77ea75b7a5163369cb2f4a1135d68f8e8d2189b33422e87c18c2ed2c58f21a04')
+2026-11-25 20:48:14,671 ghidriff INFO     ('Global', 'FUN_0011d2a0', 4, 99, 0, 'c710607c029cf3d0766158f8b1bbbc26dd9239751dba9434c1431e4f14109abb')
+2026-11-25 20:48:14,678 ghidriff INFO     ('Global', 'FUN_0011d310', 5, 52, 0, 'fb2b81c8a299aa3c842dd7f125b5f576a24d23b196555eb11ff15730cb995de9')
+2026-11-25 20:48:14,686 ghidriff INFO     ('Global', 'FUN_0011d350', 3, 47, 0, '8e72344c50dc6ecabf62186ec8b6adc66ba6077ffd695cda407589141d6db737')
+2026-11-25 20:48:14,694 ghidriff INFO     ('Global', 'FUN_0011d380', 3, 371, 0, '66b5e838b8518519adffa8df7fbace9a23ccb4d1a782cb65c6e722bcf24507cc')
+2026-11-25 20:48:14,701 ghidriff INFO     ('Global', 'FUN_0011d530', 2, 88, 0, 'e39d82a3a120a84216695ce0242d2c199338b6de64c553894ccd476011e5c97d')
+2026-11-25 20:48:14,711 ghidriff INFO     ('Global', 'FUN_0011d5a0', 3, 598, 0, '4286b75fe2e106d78b38f405903027d622ac3d67d28a68fd0cb8c236965fc02e')
+2026-11-25 20:48:14,719 ghidriff INFO     ('Global', 'FUN_0011d850', 3, 5465, 0, '31e75262b74d52f04ffd8ac8eaf061c08d9485295f0c549c988cff3fe6a212c5')
+2026-11-25 20:48:14,727 ghidriff INFO     ('Global', 'FUN_0011ef20', 4, 116, 0, 'c1da7b949c510bafe6766ce82225ee9ef4e9073340c34892f338a9f5613e883f')
+2026-11-25 20:48:14,735 ghidriff INFO     ('Global', 'FUN_0011efa0', 3, 86, 0, '3aad1ba4b8f087b81a733ad83dce12ab7f083fc28c108be77c07f281062b0870')
+2026-11-25 20:48:14,741 ghidriff INFO     ('Global', 'FUN_0011f010', 4, 99, 0, 'c613a66d1e1324eef8a08f23ce4b69b86737d81885595d85d2aec8c11fd8d73f')
+2026-11-25 20:48:14,748 ghidriff INFO     ('Global', 'FUN_0011f080', 3, 336, 0, '987a8d35bf7af3f2f1e331e67e8c93dc7accf67e678c477f811c257b43aeb24f')
+2026-11-25 20:48:14,756 ghidriff INFO     ('Global', 'FUN_0011f1d0', 12, 66, 0, '8bb8e89512bc1dda8e31538e7a407afa3a4a0bcfb126ca819633e3b34adf9de5')
+2026-11-25 20:48:14,765 ghidriff INFO     ('Global', 'FUN_0011f230', 5, 977, 0, '6c663b8ed3ca0e639452e23927323aa1b6d794f879e6ff15e7053c402d9b8d6b')
+2026-11-25 20:48:14,775 ghidriff INFO     ('Global', 'FUN_0011f630', 6, 27, 0, '4fc59e2ab51ea4d265108e3c1012bb225ae7d94b59110c3794b630cb0e351a32')
+2026-11-25 20:48:14,782 ghidriff INFO     ('Global', 'FUN_0011f650', 3, 916, 0, '127386da7c333c31b18002f5fe321cf5998c8fe5bf40420fd4fec14388680024')
+2026-11-25 20:48:14,788 ghidriff INFO     ('Global', 'FUN_0011fa50', 3, 5, 0, '')
+2026-11-25 20:48:14,794 ghidriff INFO     ('Global', 'FUN_0011fa60', 6, 67, 0, '91096463aea7aa51ae03dd840414c9ee05b9114978959a1838e00fb755bff113')
+2026-11-25 20:48:14,802 ghidriff INFO     ('Global', 'FUN_0011fac0', 29, 332, 0, '2d684e575eb8be33ce5fee435d3826b3c387a7ce0dd5a564e8760adff32db411')
+2026-11-25 20:48:14,810 ghidriff INFO     ('Global', 'FUN_0011fc20', 7, 332, 0, '2d684e575eb8be33ce5fee435d3826b3c387a7ce0dd5a564e8760adff32db411')
+2026-11-25 20:48:14,818 ghidriff INFO     ('Global', 'FUN_0011fd80', 4, 265, 0, 'af6da5d89532e69da0c84b38ee1796077c2a33b11067208cbbb0ee1ed5c6bf81')
+2026-11-25 20:48:14,824 ghidriff INFO     ('Global', 'FUN_0011feb0', 10, 458, 0, '3a80c69c4b46afc0b935515d78cdc9bdd08eac98946eca6664fcd7dcb2164552')
+2026-11-25 20:48:14,833 ghidriff INFO     ('Global', 'FUN_00120090', 13, 98, 0, 'c55667b21f97aa7adf53df15d63ec354dd3ed0391dd1c4930613f53f94a52845')
+2026-11-25 20:48:14,840 ghidriff INFO     ('Global', 'FUN_00120100', 11, 152, 0, 'dc9262dd641883d50af34799085f555cf914e06f2f32a100291b83ce2f29b2b2')
+2026-11-25 20:48:14,849 ghidriff INFO     ('Global', 'FUN_001201b0', 2, 26, 0, 'fd23eca83b34f7e8b86fa9bf25a9d8c2869980d0e2046862fa0d83f4d5682514')
+2026-11-25 20:48:14,855 ghidriff INFO     ('Global', 'FUN_001201d0', 10, 102, 0, '49e849cfcfe7fbe6a3758a85f43b8216cf075ee52d6f1f27a254806677b80ceb')
+2026-11-25 20:48:14,862 ghidriff INFO     ('Global', 'FUN_00120240', 2, 67, 0, '235442b4fe596e7c14d86298c0bd4e70566a191bbea272d442c6579913d65fa5')
+2026-11-25 20:48:14,869 ghidriff INFO     ('Global', 'FUN_00120290', 3, 539, 0, 'f73d501d8962521bd8cb901e07d181064ad70991da154983b7c3480a22250d9b')
+2026-11-25 20:48:14,876 ghidriff INFO     ('Global', 'FUN_001204b0', 8, 107, 0, 'a77593a58dad219dc3748c828f8451b4985b1293db4dc7a02fb2bac8bfe5d69f')
+2026-11-25 20:48:14,882 ghidriff INFO     ('Global', 'FUN_00120520', 2, 88, 0, 'f3a4c8830e1aab3507963961fb68ff77ed33938007cfd61031a6c86c03fc951a')
+2026-11-25 20:48:14,888 ghidriff INFO     ('Global', 'FUN_00120580', 3, 103, 0, '086a3544ef83b093b2ab5c3f1b8fa430ce3ddf42b9c616c0900eafd78b8df51b')
+2026-11-25 20:48:14,895 ghidriff INFO     ('Global', 'FUN_001205f0', 5, 378, 0, '559498156f3e7586a89a7f55ea9e4db3ae1a8f28440c7aa096a3d8f11162d511')
+2026-11-25 20:48:14,902 ghidriff INFO     ('Global', 'FUN_00120780', 8, 288, 0, '4422f150866a553d6760ac8421af6fb9d4995f6f80b8b7b8930083f5612ceb55')
+2026-11-25 20:48:14,909 ghidriff INFO     ('Global', 'FUN_001208f0', 6, 1038, 0, '4b9256a522907061d1e3c7eb052b47c5d580048eefdeb55480bf670ce8b2dc85')
+2026-11-25 20:48:14,915 ghidriff INFO     ('Global', 'FUN_00120d40', 9, 65, 0, '0cef2bcb7eec18262ca9aa8736a7cd5b8a432342b3d520532fd3c4879200b91d')
+2026-11-25 20:48:14,922 ghidriff INFO     ('Global', 'FUN_00120d90', 3, 85, 0, '3dadc2e66421724b2a42c1f93d668a19f9ec3f20075e52960f5df3ae2ee0bca1')
+2026-11-25 20:48:14,929 ghidriff INFO     ('Global', 'FUN_00120df0', 6, 550, 0, '64413165ff10cd61dae1cdf5f259db1bd28b98489a3f2a7227b58754240bbf2e')
+2026-11-25 20:48:14,939 ghidriff INFO     ('Global', 'FUN_00121040', 3, 452, 0, 'c2d02b838be7319150f57bb54071a5f41382791a1a1d71668f2dab09cfed9f8c')
+2026-11-25 20:48:14,948 ghidriff INFO     ('Global', 'FUN_00121210', 3, 474, 0, 'e92d5ccbbb6fcdf8bb422ec56cbda17fef9c6b78dce6e28b93cd4f1483bfd209')
+2026-11-25 20:48:14,957 ghidriff INFO     ('Global', 'FUN_00121410', 3, 44, 0, 'ab1190c85484612f98c3ccc2c3dbb07963d849c3b92f5ee4b4a252441ef7304d')
+2026-11-25 20:48:14,966 ghidriff INFO     ('Global', 'FUN_00121440', 3, 12, 0, '5e0908aca03ea6dce592309eaab5fa0d9c5dd47be17b436d0e6e165c0634c5e5')
+2026-11-25 20:48:14,974 ghidriff INFO     ('Global', 'FUN_00121450', 8, 309, 0, '2ea6d54bae310da1be99151ad56a91caa11c3b3bb0b63848feca1bbb69266f78')
+2026-11-25 20:48:14,981 ghidriff INFO     ('Global', 'FUN_00121590', 2, 56, 0, '6b3af86828ec4e9e283f4bc9183189a48ccb1fdc3182c57fced444c0c98ff2c4')
+2026-11-25 20:48:14,988 ghidriff INFO     ('Global', 'FUN_00121600', 5, 623, 0, '9dc9619dccfe4506fde7c3b62d1eaff682a2b6fc807ffe9652bf2789dc1045ce')
+2026-11-25 20:48:14,994 ghidriff INFO     ('Global', 'FUN_00121880', 3, 324, 0, '46662d49af4d42811e148765b88c572b5cef83ce95044bc891c0e302d861af22')
+2026-11-25 20:48:15,001 ghidriff INFO     ('Global', 'FUN_001219e0', 3, 5, 0, '')
+2026-11-25 20:48:15,008 ghidriff INFO     ('Global', 'FUN_001219f0', 4, 426, 0, 'a27ba6146b4539bffb2cff87ae620000af704fd074b375e0e7d660eafee9e11b')
+2026-11-25 20:48:15,017 ghidriff INFO     ('Global', 'FUN_00121bb0', 3, 1513, 0, 'c38e3f11d5e432439bf02911bf034c7b3a1fa3396e181712c944b3727d47c3df')
+2026-11-25 20:48:15,025 ghidriff INFO     ('Global', 'FUN_00122200', 6, 260, 0, '638ac6471e2dd823a7c52fcd13fc17bdf246f3c5692176515fc1cf8fcf29f80a')
+2026-11-25 20:48:15,033 ghidriff INFO     ('Global', 'FUN_00122310', 5, 259, 0, 'f2ff7ec7b56e903c1502a10f82c43ba195af58a81a66565007a72dd5a6449736')
+2026-11-25 20:48:15,040 ghidriff INFO     ('Global', 'FUN_00122430', 5, 1604, 0, 'a478ca97abcb91f2c46afea2f323fef50a81e6afa36bb6881f9c85c3f502516b')
+2026-11-25 20:48:15,048 ghidriff INFO     ('Global', 'FUN_00122ac0', 4, 498, 0, 'da9972977c5ea486a6af88b16e5c2fd4b06db5b8046d82a2af8d59226b1335f6')
+2026-11-25 20:48:15,055 ghidriff INFO     ('Global', 'FUN_00122ce0', 4, 250, 0, 'c9ce9c65a75fe94007f1e4e7dcc53c8fc0ff740a3c38b3dda87b34c439b849d0')
+2026-11-25 20:48:15,062 ghidriff INFO     ('Global', 'FUN_00122df0', 4, 444, 0, 'fb207448bec487d11e082770f615f9a6401a61a327008e021a2f7134b6cb71d2')
+2026-11-25 20:48:15,069 ghidriff INFO     ('Global', 'FUN_00122fd0', 23, 170, 0, '2364b132c0a2e74590731f01ad2766eaf43c5710b1476725ac1d480da159dcd0')
+2026-11-25 20:48:15,077 ghidriff INFO     ('Global', 'FUN_00123090', 4, 888, 0, '4126cabb268ae8cbf9abf2ea3a04e4ce8e03d812cc26a1fef7f86a04e3cc5187')
+2026-11-25 20:48:15,083 ghidriff INFO     ('Global', 'FUN_00123430', 4, 410, 0, '24d34097bfd06cbe2dc62fd4f409b45e3bc6f7ba08bd4a8987d140625bd9d344')
+2026-11-25 20:48:15,095 ghidriff INFO     ('Global', 'FUN_001235e0', 3, 967, 0, 'ac2fe52f9e473ce028c80b5cd3468085e0a972697ab1c12873fbc63a1f9e4517')
+2026-11-25 20:48:15,103 ghidriff INFO     ('Global', 'FUN_001239b0', 6, 1035, 0, 'd5e1ad5b6c5457befc389a89d21950e58ead11aaac2763a6410a977c0645fdd8')
+2026-11-25 20:48:15,113 ghidriff INFO     ('Global', 'FUN_00123de0', 7, 467, 0, '45961339f7d55e86ce47df9c1c0838cacccae0308e6628277b5281f9297fb3a4')
+2026-11-25 20:48:15,121 ghidriff INFO     ('Global', 'FUN_00123fd0', 3, 54, 0, 'a47837981d2b557afc8f369e866b6ef4ba2bae10b306e998e13110990cc669a3')
+2026-11-25 20:48:15,131 ghidriff INFO     
+modified_new_modified
+2026-11-25 20:48:15,141 ghidriff INFO     ('<EXTERNAL>', '<EXTERNAL>::free', 256, 6, 1, '')
+2026-11-25 20:48:15,150 ghidriff INFO     ('<EXTERNAL>', '<EXTERNAL>::malloc', 176, 6, 1, '')
+2026-11-25 20:48:15,159 ghidriff INFO     ('<EXTERNAL>', '<EXTERNAL>::stpcpy', 10, 6, 2, '')
+2026-11-25 20:48:15,166 ghidriff INFO     ('<EXTERNAL>', '<EXTERNAL>::strcat', 12, 6, 2, '')
+2026-11-25 20:48:15,174 ghidriff INFO     ('<EXTERNAL>', '<EXTERNAL>::strdup', 1, 0, 1, '')
+2026-11-25 20:48:15,185 ghidriff INFO     ('<EXTERNAL>', '<EXTERNAL>::strdup', 1, 6, 1, '')
+2026-11-25 20:48:15,194 ghidriff INFO     ('<EXTERNAL>', '<EXTERNAL>::strdup', 3, 1, 1, '')
+2026-11-25 20:48:15,201 ghidriff INFO     ('Global', 'FUN_00107020', 103, 12, 0, '056891270b8abfb939ab162221bfd84b6f41512a29fa461a1ffe087e7df6a299')
+2026-11-25 20:48:15,208 ghidriff INFO     ('Global', 'FUN_0010e360', 206, 862, 0, '766731e2ac79dfab43c930966d447c76a76b60c95be2845ecaf0e4b461f42ef6')
+2026-11-25 20:48:15,217 ghidriff INFO     ('Global', 'FUN_0010f2d0', 4, 805, 0, '1e1ab00e662c78a6eb6b612cf6a1bdd46fd1274a8f0a030efcefd0c2a2fd0520')
+2026-11-25 20:48:15,224 ghidriff INFO     ('Global', 'FUN_0010f600', 2, 64, 0, '2de6692f9f2f9e75106361aa7493cfa8b8ad8be4a5e57fcc795d89c09d088c95')
+2026-11-25 20:48:15,230 ghidriff INFO     ('Global', 'FUN_0010f640', 5, 123, 0, '0d6f2c5299ba3399301c48e4fc4d2cdb0b96aa3945daf393de6adee6dd0b6fdb')
+2026-11-25 20:48:15,237 ghidriff INFO     ('Global', 'FUN_0010f6d0', 5, 7, 0, '')
+2026-11-25 20:48:15,244 ghidriff INFO     ('Global', 'FUN_0010f6e0', 3, 36, 0, 'd00c0908425cf354e691f62309153e8dcd44ce853e7f57d1d3a79beb70d9d525')
+2026-11-25 20:48:15,250 ghidriff INFO     ('Global', 'FUN_0010f710', 3, 13, 0, '4c7a3f3087944458f9c98fe0fa2ce6bb5b3d08494832b98ac1e08287a25bbbd3')
+2026-11-25 20:48:15,258 ghidriff INFO     ('Global', 'FUN_0010f720', 3, 64, 0, 'bcebc22b1d46a4df7d5045826ca3357bd737075d7498afb4f0d1bc3f59f9b0a2')
+2026-11-25 20:48:15,265 ghidriff INFO     ('Global', 'FUN_0010f770', 4, 23, 0, 'e64c72bbbf99e9bfdf10c1c7fe56f4cba15e740541861af5a57ceed01a37b4b2')
+2026-11-25 20:48:15,272 ghidriff INFO     ('Global', 'FUN_0010f790', 4, 26, 0, 'a84b286c36e9f5330ab12ca8c6245d7f3793e658dd91fd5082a410b109a6c16b')
+2026-11-25 20:48:15,279 ghidriff INFO     ('Global', 'FUN_0010f7b0', 10, 121, 0, '8821871928eaeb5ce60838c93b9e72111be36081272e32c3434c6224dc27367e')
+2026-11-25 20:48:15,286 ghidriff INFO     ('Global', 'FUN_0010f830', 4, 659, 0, '9826b8285084f4eb1707777d3c865f08897c7608a95494cdfaec2edba7b0de5d')
+2026-11-25 20:48:15,293 ghidriff INFO     ('Global', 'FUN_0010fad0', 9, 188, 0, 'fafc729d77f938f5eaf5e6cfb60e8fa86d719b734245c30c84017d04920ff662')
+2026-11-25 20:48:15,300 ghidriff INFO     ('Global', 'FUN_0010fba0', 7, 116, 0, '0d90a25701401a6ac1b520cd118d58f823d83ee963377572e3ed28b3df45edb2')
+2026-11-25 20:48:15,308 ghidriff INFO     ('Global', 'FUN_0010fc20', 28, 138, 0, 'b6ffd4d53f564175aa26df97ffd715ddf7e135947af26fe35d6d9b12a0af5aa4')
+2026-11-25 20:48:15,317 ghidriff INFO     ('Global', 'FUN_0010fcc0', 25, 140, 0, 'b6ffd4d53f564175aa26df97ffd715ddf7e135947af26fe35d6d9b12a0af5aa4')
+2026-11-25 20:48:15,325 ghidriff INFO     ('Global', 'FUN_0010fd60', 10, 203, 0, 'cc7854a313fffa79c95a1320b77d6140b27b566f419d2d5a71a3083f96238426')
+2026-11-25 20:48:15,331 ghidriff INFO     ('Global', 'FUN_0010fe40', 4, 549, 0, 'c0706c533e5ba3730b215de98cd367735fb5297504d17cbf93099e9edfc656c2')
+2026-11-25 20:48:15,340 ghidriff INFO     ('Global', 'FUN_00110090', 17, 98, 0, 'eeb2f5b93afbd666596ed770555aa38255496c652d102bd4c137570513610de9')
+2026-11-25 20:48:15,346 ghidriff INFO     ('Global', 'FUN_00110100', 10, 138, 0, 'b6ffd4d53f564175aa26df97ffd715ddf7e135947af26fe35d6d9b12a0af5aa4')
+2026-11-25 20:48:15,353 ghidriff INFO     ('Global', 'FUN_001101a0', 4, 121, 0, '60ac9986b567a35666d51ba698341a328401bf6f01130ec84fe3179e8ee2d3fc')
+2026-11-25 20:48:15,361 ghidriff INFO     ('Global', 'FUN_00110240', 4, 599, 0, '718b845c4686aae4f7672a63efd1d15560cb41575beadf4c3382020a400e8838')
+2026-11-25 20:48:15,367 ghidriff INFO     ('Global', 'FUN_001104d0', 4, 627, 0, 'cac508e52266f93b6ef0ceff6f367e3080df0e3172ebf8ba0fe5b83ada38f20b')
+2026-11-25 20:48:15,374 ghidriff INFO     ('Global', 'FUN_00110790', 4, 108, 0, '03d0d5601680773fc2ddd7c183671deab1bf253d43fac3c3acfb7bf3ca58f6ed')
+2026-11-25 20:48:15,383 ghidriff INFO     ('Global', 'FUN_00110810', 4, 130, 0, '3a8f84f065f717f5298d29e9c1faa9a08038d3cb393573c9c1327374793b177a')
+2026-11-25 20:48:15,391 ghidriff INFO     ('Global', 'FUN_001108a0', 2, 49, 0, '6a03b2e4a0fd3c571945d2175ee9d171099104d3a08a52240bd7fa5babd898b2')
+2026-11-25 20:48:15,400 ghidriff INFO     ('Global', 'FUN_001108f0', 4, 457, 0, 'bd9965ab9dfd6fa5ed47db123df52edd03e149d223a13846f464a252d81d4cea')
+2026-11-25 20:48:15,408 ghidriff INFO     ('Global', 'FUN_00110ad0', 2, 159, 0, '8db94753dd5bde180e7ab4bc0c0564843100bb303387a7c2cf94c39dc37c32e3')
+2026-11-25 20:48:15,415 ghidriff INFO     ('Global', 'FUN_00110b80', 3, 1052, 0, '5eb9653a94854dc83ea3a12a48715415cbd25f2fd5e843a86307a5e2537665ce')
+2026-11-25 20:48:15,422 ghidriff INFO     ('Global', 'FUN_00110fb0', 6, 2470, 0, '8b73eda427b2982f8c59866858f8deeb69d03aecc77c5fe8a32f66bea24280a0')
+2026-11-25 20:48:15,429 ghidriff INFO     ('Global', 'FUN_00111a70', 5, 295, 0, '7c5c47a7e2c1f4a1d0ac5373a7c27f384929353af5e698fc166bf81aa02cbcda')
+2026-11-25 20:48:15,436 ghidriff INFO     ('Global', 'FUN_00111bc0', 5, 2429, 0, 'f80cec65e953690c5d305dd14d92156ea505509c42d27e384ba360bef3502409')
+2026-11-25 20:48:15,442 ghidriff INFO     ('Global', 'FUN_001125f0', 5, 941, 0, 'b5196b9e57c8f35338064e9b1903a9195cb8beda3e80fdbcef7237967fb9af3f')
+2026-11-25 20:48:15,449 ghidriff INFO     ('Global', 'FUN_001129c0', 7, 3506, 0, '4f472a60ef64466d1c2220e5d5c745c46b50bb2b8a8a6fa2eeb544a6ea43da05')
+2026-11-25 20:48:15,455 ghidriff INFO     ('Global', 'FUN_00113810', 5, 5396, 0, '654d462422d0bf874d56577dc48ad3787db39352f65e79cec587aeb53251dcbf')
+2026-11-25 20:48:15,461 ghidriff INFO     ('Global', 'FUN_00114da0', 4, 7238, 0, '19e3ca18b117ea51350947aa2e1909b5a68bb05047464beef7bcc03057f17650')
+2026-11-25 20:48:15,468 ghidriff INFO     ('Global', 'FUN_00116a60', 5, 101, 0, '606bd21ce38330402fef77de0f57233f93c4537b83fb11587bc4116d520a8e36')
+2026-11-25 20:48:15,474 ghidriff INFO     ('Global', 'FUN_00116ae0', 3, 771, 0, 'dd8f06f9c58c85eb3b9a40d8b90056ad94523bfc49db01def8d1915cac325bfe')
+2026-11-25 20:48:15,482 ghidriff INFO     ('Global', 'FUN_00116e40', 10, 537, 0, '684f1b08a18b5ba157fb8bca23f89e1cf0c6814ff06928fab347128ef20dff15')
+2026-11-25 20:48:15,488 ghidriff INFO     ('Global', 'FUN_001170a0', 3, 36, 0, 'e46252f09a45250763fa4c6ba26e25415bbb426cb8cbe15b807e138db7b80ca0')
+2026-11-25 20:48:15,495 ghidriff INFO     ('Global', 'FUN_001170d0', 4, 52, 0, '83b0d49dff9c7cfeddea94aaf0aef7da8a45fd2401378567d4b7daa87fd50f11')
+2026-11-25 20:48:15,502 ghidriff INFO     ('Global', 'FUN_00117110', 4, 6196, 0, '88b37d95cc354bee4f1d4e1715a349ba0567456bf1d487af37cc517642574c81')
+2026-11-25 20:48:15,508 ghidriff INFO     ('Global', 'FUN_00118a60', 11, 105, 0, '55d6567caf2ea576311d36e31cdfa6005c6db5ea6726ac07a8125604c7757658')
+2026-11-25 20:48:15,515 ghidriff INFO     ('Global', 'FUN_00118ae0', 3, 16, 0, '4c7a3f3087944458f9c98fe0fa2ce6bb5b3d08494832b98ac1e08287a25bbbd3')
+2026-11-25 20:48:15,521 ghidriff INFO     ('Global', 'FUN_00118af0', 3, 131, 0, 'def908be2b5e240fd05128f74ef15ca6735f7224d68f476a4963db7294d11a76')
+2026-11-25 20:48:15,532 ghidriff INFO     ('Global', 'FUN_00118b80', 4, 339, 0, 'd93c21e4fd45eb7c9da6bcd09aa4bdd2e9a579ce966ae4660baf22c0b543bac3')
+2026-11-25 20:48:15,542 ghidriff INFO     ('Global', 'FUN_00118cf0', 3, 23, 0, 'e64c72bbbf99e9bfdf10c1c7fe56f4cba15e740541861af5a57ceed01a37b4b2')
+2026-11-25 20:48:15,548 ghidriff INFO     ('Global', 'FUN_00118d10', 3, 21, 0, 'e64c72bbbf99e9bfdf10c1c7fe56f4cba15e740541861af5a57ceed01a37b4b2')
+2026-11-25 20:48:15,555 ghidriff INFO     ('Global', 'FUN_00118d30', 4, 410, 0, '92fc4f55f835655d237027c3d35ca19e262ac289394c60e2c0bb54f56bd9f1d0')
+2026-11-25 20:48:15,562 ghidriff INFO     ('Global', 'FUN_00118ee0', 8, 215, 0, '8cb129bc6fe00fa3123e6edd35b832f051132dd04e47310275ee9a2caa9fe2a0')
+2026-11-25 20:48:15,568 ghidriff INFO     ('Global', 'FUN_00118fd0', 4, 248, 0, 'bee4716c885070c6f02f323799c2cd86e4caa9a82bedf601d999090fd96a6d85')
+2026-11-25 20:48:15,575 ghidriff INFO     ('Global', 'FUN_001190d0', 6, 114, 0, '80239a504d7b18c4e610982ab271e4611770bd3a5ac7f13e9e88252249bc648d')
+2026-11-25 20:48:15,582 ghidriff INFO     ('Global', 'FUN_00119150', 3, 29, 0, '7fafe1fb8d7b1ff5ff83f1b67b3750c8ec27fe751770e930f16dc9179b84f86b')
+2026-11-25 20:48:15,591 ghidriff INFO     ('Global', 'FUN_00119170', 3, 306, 0, '882592c40d4625e29d51d58f6627a2da59979afaca2d7b93951446476b65d900')
+2026-11-25 20:48:15,601 ghidriff INFO     ('Global', 'FUN_001192b0', 2, 336, 0, 'e655db12519bd73008966ab926a0428ae3d49e65cd441462913428023697f3c2')
+2026-11-25 20:48:15,611 ghidriff INFO     ('Global', 'FUN_00119420', 3, 696, 0, '15587e34cb53e00ff5c8fac08ef0c3943d8b4a97236f449a717984458376da3f')
+2026-11-25 20:48:15,618 ghidriff INFO     ('Global', 'FUN_00119700', 9, 427, 0, '51fdbc4ce7d4eeefd7d36a5c177a7350d09f0989b064484fc4869b9408f3a4d8')
+2026-11-25 20:48:15,625 ghidriff INFO     ('Global', 'FUN_001198e0', 3, 546, 0, 'f5565a626c2db78387e2aab1727eda1f9d5b5c8e1d9b468730131fc170725976')
+2026-11-25 20:48:15,631 ghidriff INFO     ('Global', 'FUN_00119b20', 4, 81, 0, '616f71754943601f0ece1cc6045e89dc2d67a72603c1158017c8a73c79a23a7c')
+2026-11-25 20:48:15,638 ghidriff INFO     ('Global', 'FUN_00119b80', 5, 210, 0, '3cba5c4761f24f22baddefb87cfcc22b027059a2a14ea3c26107426833b60e06')
+2026-11-25 20:48:15,644 ghidriff INFO     ('Global', 'FUN_00119c60', 3, 25, 0, 'ce299c7803b869c7ff401340135acd86a673bd0a2b8ad6cb02b01c52980c940b')
+2026-11-25 20:48:15,651 ghidriff INFO     ('Global', 'FUN_00119c80', 3, 171, 0, 'd101ea633f705f5994c9c81c1238e2fb5bc5c3fa472f867a6e6a7994fcd300ef')
+2026-11-25 20:48:15,658 ghidriff INFO     ('Global', 'FUN_00119d40', 3, 80, 0, '0fad73e1a010cad4c08f89762c588e9f63e257967d20a017ad1111e0fda183d5')
+2026-11-25 20:48:15,669 ghidriff INFO     ('Global', 'FUN_00119da0', 2, 163, 0, '336ff53bae335b190048991ad74e6317e46e0f98d74be104bfe3bc630292ddd0')
+2026-11-25 20:48:15,676 ghidriff INFO     ('Global', 'FUN_00119e50', 3, 288, 0, 'ca1b17f3768917681914901c044d5defce74891749dfe4d724fd0e4b61d7a314')
+2026-11-25 20:48:15,686 ghidriff INFO     ('Global', 'FUN_00119f80', 5, 377, 0, '3c5351e0d0d17974b5cf286b86187d48d7ce952392fbaa595395bcd9c2d3811a')
+2026-11-25 20:48:15,696 ghidriff INFO     ('Global', 'FUN_0011a110', 3, 1219, 0, '0d57c0878d15869915bed4ffc3e28511d93214d83e417c8dcf1da58c899d0638')
+2026-11-25 20:48:15,709 ghidriff INFO     ('Global', 'FUN_0011a670', 20, 294, 0, '953d3048b75ee4b1d4250db4587743206151ee15d75746806830828fca1db83e')
+2026-11-25 20:48:15,718 ghidriff INFO     ('Global', 'FUN_0011a7c0', 9, 2146, 0, 'a714b16a7a6bc0e39152b947bc7ce894318502a883f6331f826823d971411db3')
+2026-11-25 20:48:15,731 ghidriff INFO     ('Global', 'FUN_0011b0f0', 5, 222, 0, 'ffb2076c8a54d160e12912689d6c65e0e7d33f401210469499ef7f62ceac6659')
+2026-11-25 20:48:15,743 ghidriff INFO     ('Global', 'FUN_0011b1e0', 4, 93, 0, '4655713fd233fe6b7346cebac979d39a29d75725e9f9ecb68ae50ce633e0d696')
+2026-11-25 20:48:15,753 ghidriff INFO     ('Global', 'FUN_0011b250', 11, 2067, 0, '69872b9f35499a9f46b43c754cdfd8347fb3384427a42741cb4dc7e99f9c0c08')
+2026-11-25 20:48:15,764 ghidriff INFO     ('Global', 'FUN_0011bb30', 5, 2190, 0, 'd1f9915ff44b4ad9097fa65ca5029a055305b34d07d0df76e930f43ce448da63')
+2026-11-25 20:48:15,775 ghidriff INFO     ('Global', 'FUN_0011c3f0', 3, 35, 0, '7d0c46f04a027a9bc7c4d523dc18898557be4ff87b1399eb38870e12973eaeff')
+2026-11-25 20:48:15,786 ghidriff INFO     ('Global', 'FUN_0011c420', 4, 333, 0, '93d3d3edfab40e59aedf7e8ca832975bc3828968ecf788f58357f76aa77aa448')
+2026-11-25 20:48:15,796 ghidriff INFO     ('Global', 'FUN_0011c590', 3, 510, 0, '919b33df32590489797897d15fa08b812d3991dab286d9b2fd1b448e1cf2d271')
+2026-11-25 20:48:15,803 ghidriff INFO     ('Global', 'FUN_0011c7d0', 4, 383, 0, 'a1146a3644a813dbbdc37908a9087955cfcbbbde99811a637d18ec6edc34f7e9')
+2026-11-25 20:48:15,813 ghidriff INFO     ('Global', 'FUN_0011c970', 5, 193, 0, 'e5d1fadb95a6e87a1162af386967d6b5f71fe4156b65fd0a17412ec1c72a8e0a')
+2026-11-25 20:48:15,825 ghidriff INFO     ('Global', 'FUN_0011ca60', 5, 255, 0, '34640238339c19338e63c0983322f437d50c5b28b2695568ad78c47ec69efb9c')
+2026-11-25 20:48:15,836 ghidriff INFO     ('Global', 'FUN_0011cb80', 3, 47, 0, '8e72344c50dc6ecabf62186ec8b6adc66ba6077ffd695cda407589141d6db737')
+2026-11-25 20:48:15,847 ghidriff INFO     ('Global', 'FUN_0011cbb0', 4, 97, 0, '33599478f86db6d9aa1c8e084147cc9eb34b59a6c3049c54b4728fcf4ceb03fc')
+2026-11-25 20:48:15,859 ghidriff INFO     ('Global', 'FUN_0011cc20', 2, 47, 0, '8e72344c50dc6ecabf62186ec8b6adc66ba6077ffd695cda407589141d6db737')
+2026-11-25 20:48:15,870 ghidriff INFO     ('Global', 'FUN_0011cc50', 5, 1724, 0, '77ea75b7a5163369cb2f4a1135d68f8e8d2189b33422e87c18c2ed2c58f21a04')
+2026-11-25 20:48:15,882 ghidriff INFO     ('Global', 'FUN_0011d360', 4, 99, 0, 'c710607c029cf3d0766158f8b1bbbc26dd9239751dba9434c1431e4f14109abb')
+2026-11-25 20:48:15,890 ghidriff INFO     ('Global', 'FUN_0011d3d0', 5, 52, 0, 'fb2b81c8a299aa3c842dd7f125b5f576a24d23b196555eb11ff15730cb995de9')
+2026-11-25 20:48:15,900 ghidriff INFO     ('Global', 'FUN_0011d410', 3, 47, 0, '8e72344c50dc6ecabf62186ec8b6adc66ba6077ffd695cda407589141d6db737')
+2026-11-25 20:48:15,909 ghidriff INFO     ('Global', 'FUN_0011d440', 3, 371, 0, '66b5e838b8518519adffa8df7fbace9a23ccb4d1a782cb65c6e722bcf24507cc')
+2026-11-25 20:48:15,920 ghidriff INFO     ('Global', 'FUN_0011d5f0', 2, 88, 0, 'e39d82a3a120a84216695ce0242d2c199338b6de64c553894ccd476011e5c97d')
+2026-11-25 20:48:15,929 ghidriff INFO     ('Global', 'FUN_0011d660', 3, 598, 0, '4286b75fe2e106d78b38f405903027d622ac3d67d28a68fd0cb8c236965fc02e')
+2026-11-25 20:48:15,942 ghidriff INFO     ('Global', 'FUN_0011d910', 3, 5465, 0, '31e75262b74d52f04ffd8ac8eaf061c08d9485295f0c549c988cff3fe6a212c5')
+2026-11-25 20:48:15,953 ghidriff INFO     ('Global', 'FUN_0011efe0', 4, 116, 0, 'c1da7b949c510bafe6766ce82225ee9ef4e9073340c34892f338a9f5613e883f')
+2026-11-25 20:48:15,962 ghidriff INFO     ('Global', 'FUN_0011f060', 3, 86, 0, '3aad1ba4b8f087b81a733ad83dce12ab7f083fc28c108be77c07f281062b0870')
+2026-11-25 20:48:15,974 ghidriff INFO     ('Global', 'FUN_0011f0d0', 4, 99, 0, 'c613a66d1e1324eef8a08f23ce4b69b86737d81885595d85d2aec8c11fd8d73f')
+2026-11-25 20:48:15,986 ghidriff INFO     ('Global', 'FUN_0011f140', 3, 336, 0, '987a8d35bf7af3f2f1e331e67e8c93dc7accf67e678c477f811c257b43aeb24f')
+2026-11-25 20:48:15,996 ghidriff INFO     ('Global', 'FUN_0011f290', 12, 66, 0, '8bb8e89512bc1dda8e31538e7a407afa3a4a0bcfb126ca819633e3b34adf9de5')
+2026-11-25 20:48:16,004 ghidriff INFO     ('Global', 'FUN_0011f2f0', 5, 977, 0, '6c663b8ed3ca0e639452e23927323aa1b6d794f879e6ff15e7053c402d9b8d6b')
+2026-11-25 20:48:16,014 ghidriff INFO     ('Global', 'FUN_0011f6f0', 6, 27, 0, '4fc59e2ab51ea4d265108e3c1012bb225ae7d94b59110c3794b630cb0e351a32')
+2026-11-25 20:48:16,022 ghidriff INFO     ('Global', 'FUN_0011f710', 3, 916, 0, '127386da7c333c31b18002f5fe321cf5998c8fe5bf40420fd4fec14388680024')
+2026-11-25 20:48:16,034 ghidriff INFO     ('Global', 'FUN_0011fb10', 3, 5, 0, '')
+2026-11-25 20:48:16,045 ghidriff INFO     ('Global', 'FUN_0011fb20', 6, 67, 0, '91096463aea7aa51ae03dd840414c9ee05b9114978959a1838e00fb755bff113')
+2026-11-25 20:48:16,057 ghidriff INFO     ('Global', 'FUN_0011fb80', 29, 332, 0, '2d684e575eb8be33ce5fee435d3826b3c387a7ce0dd5a564e8760adff32db411')
+2026-11-25 20:48:16,065 ghidriff INFO     ('Global', 'FUN_0011fce0', 7, 332, 0, '2d684e575eb8be33ce5fee435d3826b3c387a7ce0dd5a564e8760adff32db411')
+2026-11-25 20:48:16,075 ghidriff INFO     ('Global', 'FUN_0011fe40', 4, 265, 0, 'af6da5d89532e69da0c84b38ee1796077c2a33b11067208cbbb0ee1ed5c6bf81')
+2026-11-25 20:48:16,083 ghidriff INFO     ('Global', 'FUN_0011ff70', 10, 458, 0, '3a80c69c4b46afc0b935515d78cdc9bdd08eac98946eca6664fcd7dcb2164552')
+2026-11-25 20:48:16,090 ghidriff INFO     ('Global', 'FUN_00120150', 13, 98, 0, 'c55667b21f97aa7adf53df15d63ec354dd3ed0391dd1c4930613f53f94a52845')
+2026-11-25 20:48:16,097 ghidriff INFO     ('Global', 'FUN_001201c0', 11, 152, 0, 'dc9262dd641883d50af34799085f555cf914e06f2f32a100291b83ce2f29b2b2')
+2026-11-25 20:48:16,104 ghidriff INFO     ('Global', 'FUN_00120270', 2, 26, 0, 'fd23eca83b34f7e8b86fa9bf25a9d8c2869980d0e2046862fa0d83f4d5682514')
+2026-11-25 20:48:16,113 ghidriff INFO     ('Global', 'FUN_00120290', 10, 102, 0, '49e849cfcfe7fbe6a3758a85f43b8216cf075ee52d6f1f27a254806677b80ceb')
+2026-11-25 20:48:16,125 ghidriff INFO     ('Global', 'FUN_00120300', 2, 67, 0, '235442b4fe596e7c14d86298c0bd4e70566a191bbea272d442c6579913d65fa5')
+2026-11-25 20:48:16,136 ghidriff INFO     ('Global', 'FUN_00120350', 3, 539, 0, 'f73d501d8962521bd8cb901e07d181064ad70991da154983b7c3480a22250d9b')
+2026-11-25 20:48:16,146 ghidriff INFO     ('Global', 'FUN_00120570', 8, 107, 0, 'a77593a58dad219dc3748c828f8451b4985b1293db4dc7a02fb2bac8bfe5d69f')
+2026-11-25 20:48:16,154 ghidriff INFO     ('Global', 'FUN_001205e0', 2, 88, 0, 'f3a4c8830e1aab3507963961fb68ff77ed33938007cfd61031a6c86c03fc951a')
+2026-11-25 20:48:16,162 ghidriff INFO     ('Global', 'FUN_00120640', 3, 103, 0, '086a3544ef83b093b2ab5c3f1b8fa430ce3ddf42b9c616c0900eafd78b8df51b')
+2026-11-25 20:48:16,172 ghidriff INFO     ('Global', 'FUN_001206b0', 5, 378, 0, '559498156f3e7586a89a7f55ea9e4db3ae1a8f28440c7aa096a3d8f11162d511')
+2026-11-25 20:48:16,181 ghidriff INFO     ('Global', 'FUN_00120840', 8, 288, 0, '4422f150866a553d6760ac8421af6fb9d4995f6f80b8b7b8930083f5612ceb55')
+2026-11-25 20:48:16,189 ghidriff INFO     ('Global', 'FUN_001209b0', 6, 1038, 0, '4b9256a522907061d1e3c7eb052b47c5d580048eefdeb55480bf670ce8b2dc85')
+2026-11-25 20:48:16,198 ghidriff INFO     ('Global', 'FUN_00120e00', 9, 65, 0, '0cef2bcb7eec18262ca9aa8736a7cd5b8a432342b3d520532fd3c4879200b91d')
+2026-11-25 20:48:16,206 ghidriff INFO     ('Global', 'FUN_00120e50', 3, 85, 0, '3dadc2e66421724b2a42c1f93d668a19f9ec3f20075e52960f5df3ae2ee0bca1')
+2026-11-25 20:48:16,213 ghidriff INFO     ('Global', 'FUN_00120eb0', 6, 550, 0, '64413165ff10cd61dae1cdf5f259db1bd28b98489a3f2a7227b58754240bbf2e')
+2026-11-25 20:48:16,222 ghidriff INFO     ('Global', 'FUN_00121100', 3, 452, 0, 'c2d02b838be7319150f57bb54071a5f41382791a1a1d71668f2dab09cfed9f8c')
+2026-11-25 20:48:16,229 ghidriff INFO     ('Global', 'FUN_001212d0', 3, 474, 0, 'e92d5ccbbb6fcdf8bb422ec56cbda17fef9c6b78dce6e28b93cd4f1483bfd209')
+2026-11-25 20:48:16,237 ghidriff INFO     ('Global', 'FUN_001214d0', 3, 44, 0, 'ab1190c85484612f98c3ccc2c3dbb07963d849c3b92f5ee4b4a252441ef7304d')
+2026-11-25 20:48:16,245 ghidriff INFO     ('Global', 'FUN_00121500', 3, 12, 0, '5e0908aca03ea6dce592309eaab5fa0d9c5dd47be17b436d0e6e165c0634c5e5')
+2026-11-25 20:48:16,255 ghidriff INFO     ('Global', 'FUN_00121510', 8, 309, 0, '2ea6d54bae310da1be99151ad56a91caa11c3b3bb0b63848feca1bbb69266f78')
+2026-11-25 20:48:16,267 ghidriff INFO     ('Global', 'FUN_00121650', 2, 56, 0, '6b3af86828ec4e9e283f4bc9183189a48ccb1fdc3182c57fced444c0c98ff2c4')
+2026-11-25 20:48:16,276 ghidriff INFO     ('Global', 'FUN_001216c0', 5, 623, 0, '9dc9619dccfe4506fde7c3b62d1eaff682a2b6fc807ffe9652bf2789dc1045ce')
+2026-11-25 20:48:16,283 ghidriff INFO     ('Global', 'FUN_00121940', 3, 324, 0, '46662d49af4d42811e148765b88c572b5cef83ce95044bc891c0e302d861af22')
+2026-11-25 20:48:16,291 ghidriff INFO     ('Global', 'FUN_00121aa0', 3, 5, 0, '')
+2026-11-25 20:48:16,298 ghidriff INFO     ('Global', 'FUN_00121ab0', 4, 426, 0, 'a27ba6146b4539bffb2cff87ae620000af704fd074b375e0e7d660eafee9e11b')
+2026-11-25 20:48:16,305 ghidriff INFO     ('Global', 'FUN_00121c70', 3, 1513, 0, 'c38e3f11d5e432439bf02911bf034c7b3a1fa3396e181712c944b3727d47c3df')
+2026-11-25 20:48:16,317 ghidriff INFO     ('Global', 'FUN_001222c0', 6, 260, 0, '638ac6471e2dd823a7c52fcd13fc17bdf246f3c5692176515fc1cf8fcf29f80a')
+2026-11-25 20:48:16,328 ghidriff INFO     ('Global', 'FUN_001223d0', 5, 259, 0, 'f2ff7ec7b56e903c1502a10f82c43ba195af58a81a66565007a72dd5a6449736')
+2026-11-25 20:48:16,336 ghidriff INFO     ('Global', 'FUN_001224f0', 5, 1604, 0, 'a478ca97abcb91f2c46afea2f323fef50a81e6afa36bb6881f9c85c3f502516b')
+2026-11-25 20:48:16,343 ghidriff INFO     ('Global', 'FUN_00122b80', 4, 498, 0, 'da9972977c5ea486a6af88b16e5c2fd4b06db5b8046d82a2af8d59226b1335f6')
+2026-11-25 20:48:16,354 ghidriff INFO     ('Global', 'FUN_00122da0', 4, 250, 0, 'c9ce9c65a75fe94007f1e4e7dcc53c8fc0ff740a3c38b3dda87b34c439b849d0')
+2026-11-25 20:48:16,362 ghidriff INFO     ('Global', 'FUN_00122eb0', 4, 444, 0, 'fb207448bec487d11e082770f615f9a6401a61a327008e021a2f7134b6cb71d2')
+2026-11-25 20:48:16,375 ghidriff INFO     ('Global', 'FUN_00123090', 23, 170, 0, '2364b132c0a2e74590731f01ad2766eaf43c5710b1476725ac1d480da159dcd0')
+2026-11-25 20:48:16,383 ghidriff INFO     ('Global', 'FUN_00123150', 4, 888, 0, '4126cabb268ae8cbf9abf2ea3a04e4ce8e03d812cc26a1fef7f86a04e3cc5187')
+2026-11-25 20:48:16,390 ghidriff INFO     ('Global', 'FUN_001234f0', 4, 410, 0, '24d34097bfd06cbe2dc62fd4f409b45e3bc6f7ba08bd4a8987d140625bd9d344')
+2026-11-25 20:48:16,400 ghidriff INFO     ('Global', 'FUN_001236a0', 3, 967, 0, 'ac2fe52f9e473ce028c80b5cd3468085e0a972697ab1c12873fbc63a1f9e4517')
+2026-11-25 20:48:16,411 ghidriff INFO     ('Global', 'FUN_00123a70', 6, 1035, 0, 'd5e1ad5b6c5457befc389a89d21950e58ead11aaac2763a6410a977c0645fdd8')
+2026-11-25 20:48:16,421 ghidriff INFO     ('Global', 'FUN_00123ea0', 7, 467, 0, '45961339f7d55e86ce47df9c1c0838cacccae0308e6628277b5281f9297fb3a4')
+2026-11-25 20:48:16,432 ghidriff INFO     ('Global', 'FUN_00124090', 3, 54, 0, 'a47837981d2b557afc8f369e866b6ef4ba2bae10b306e998e13110990cc669a3')
+2026-11-25 20:48:17,000 ghidriff INFO     
+modified_old_modified
+2026-11-25 20:48:17,009 ghidriff INFO     ('FUN_00107020', 0)
+2026-11-25 20:48:17,015 ghidriff INFO     ('FUN_0010e360', 0)
+2026-11-25 20:48:17,025 ghidriff INFO     ('FUN_0010f2d0', 0)
+2026-11-25 20:48:17,033 ghidriff INFO     ('FUN_0010f550', 0)
+2026-11-25 20:48:17,040 ghidriff INFO     ('FUN_0010f590', 0)
+2026-11-25 20:48:17,048 ghidriff INFO     ('FUN_0010f620', 0)
+2026-11-25 20:48:17,058 ghidriff INFO     ('FUN_0010f640', 0)
+2026-11-25 20:48:17,067 ghidriff INFO     ('FUN_0010f670', 0)
+2026-11-25 20:48:17,076 ghidriff INFO     ('FUN_0010f680', 0)
+2026-11-25 20:48:17,086 ghidriff INFO     ('FUN_0010f6d0', 0)
+2026-11-25 20:48:17,093 ghidriff INFO     ('FUN_0010f6f0', 0)
+2026-11-25 20:48:17,103 ghidriff INFO     ('FUN_0010f710', 0)
+2026-11-25 20:48:17,114 ghidriff INFO     ('FUN_0010f790', 0)
+2026-11-25 20:48:17,126 ghidriff INFO     ('FUN_0010fa30', 0)
+2026-11-25 20:48:17,135 ghidriff INFO     ('FUN_0010fb00', 0)
+2026-11-25 20:48:17,142 ghidriff INFO     ('FUN_0010fb80', 0)
+2026-11-25 20:48:17,151 ghidriff INFO     ('FUN_0010fc20', 0)
+2026-11-25 20:48:17,161 ghidriff INFO     ('FUN_0010fcc0', 0)
+2026-11-25 20:48:17,174 ghidriff INFO     ('FUN_0010fda0', 0)
+2026-11-25 20:48:17,185 ghidriff INFO     ('FUN_0010fff0', 0)
+2026-11-25 20:48:17,196 ghidriff INFO     ('FUN_00110060', 0)
+2026-11-25 20:48:17,206 ghidriff INFO     ('FUN_00110100', 0)
+2026-11-25 20:48:17,214 ghidriff INFO     ('FUN_001101a0', 0)
+2026-11-25 20:48:17,221 ghidriff INFO     ('FUN_00110430', 0)
+2026-11-25 20:48:17,231 ghidriff INFO     ('FUN_001106f0', 0)
+2026-11-25 20:48:17,238 ghidriff INFO     ('FUN_00110770', 0)
+2026-11-25 20:48:17,247 ghidriff INFO     ('FUN_00110800', 0)
+2026-11-25 20:48:17,255 ghidriff INFO     ('FUN_00110850', 0)
+2026-11-25 20:48:17,262 ghidriff INFO     ('FUN_00110a30', 0)
+2026-11-25 20:48:17,272 ghidriff INFO     ('FUN_00110ae0', 0)
+2026-11-25 20:48:17,281 ghidriff INFO     ('FUN_00110f10', 0)
+2026-11-25 20:48:17,291 ghidriff INFO     ('FUN_001119d0', 0)
+2026-11-25 20:48:17,302 ghidriff INFO     ('FUN_00111b20', 0)
+2026-11-25 20:48:17,315 ghidriff INFO     ('FUN_00112550', 0)
+2026-11-25 20:48:17,325 ghidriff INFO     ('FUN_00112920', 0)
+2026-11-25 20:48:17,335 ghidriff INFO     ('FUN_00113770', 0)
+2026-11-25 20:48:17,344 ghidriff INFO     ('FUN_00114d00', 0)
+2026-11-25 20:48:17,355 ghidriff INFO     ('FUN_001169c0', 0)
+2026-11-25 20:48:17,366 ghidriff INFO     ('FUN_00116a40', 0)
+2026-11-25 20:48:17,375 ghidriff INFO     ('FUN_00116d80', 0)
+2026-11-25 20:48:17,385 ghidriff INFO     ('FUN_00116fe0', 0)
+2026-11-25 20:48:17,397 ghidriff INFO     ('FUN_00117010', 0)
+2026-11-25 20:48:17,408 ghidriff INFO     ('FUN_00117050', 0)
+2026-11-25 20:48:17,419 ghidriff INFO     ('FUN_001189a0', 0)
+2026-11-25 20:48:17,428 ghidriff INFO     ('FUN_00118a20', 0)
+2026-11-25 20:48:17,439 ghidriff INFO     ('FUN_00118a30', 0)
+2026-11-25 20:48:17,449 ghidriff INFO     ('FUN_00118ac0', 0)
+2026-11-25 20:48:17,458 ghidriff INFO     ('FUN_00118c30', 0)
+2026-11-25 20:48:17,470 ghidriff INFO     ('FUN_00118c50', 0)
+2026-11-25 20:48:17,478 ghidriff INFO     ('FUN_00118c70', 0)
+2026-11-25 20:48:17,488 ghidriff INFO     ('FUN_00118e20', 0)
+2026-11-25 20:48:17,495 ghidriff INFO     ('FUN_00118f10', 0)
+2026-11-25 20:48:17,506 ghidriff INFO     ('FUN_00119010', 0)
+2026-11-25 20:48:17,517 ghidriff INFO     ('FUN_00119090', 0)
+2026-11-25 20:48:17,526 ghidriff INFO     ('FUN_001190b0', 0)
+2026-11-25 20:48:17,538 ghidriff INFO     ('FUN_001191f0', 0)
+2026-11-25 20:48:17,547 ghidriff INFO     ('FUN_00119360', 0)
+2026-11-25 20:48:17,557 ghidriff INFO     ('FUN_00119640', 0)
+2026-11-25 20:48:17,568 ghidriff INFO     ('FUN_00119820', 0)
+2026-11-25 20:48:17,578 ghidriff INFO     ('FUN_00119a60', 0)
+2026-11-25 20:48:17,588 ghidriff INFO     ('FUN_00119ac0', 0)
+2026-11-25 20:48:17,595 ghidriff INFO     ('FUN_00119ba0', 0)
+2026-11-25 20:48:17,604 ghidriff INFO     ('FUN_00119bc0', 0)
+2026-11-25 20:48:17,616 ghidriff INFO     ('FUN_00119c80', 0)
+2026-11-25 20:48:17,628 ghidriff INFO     ('FUN_00119ce0', 0)
+2026-11-25 20:48:17,638 ghidriff INFO     ('FUN_00119d90', 0)
+2026-11-25 20:48:17,647 ghidriff INFO     ('FUN_00119ec0', 0)
+2026-11-25 20:48:17,655 ghidriff INFO     ('FUN_0011a050', 0)
+2026-11-25 20:48:17,664 ghidriff INFO     ('FUN_0011a5b0', 0)
+2026-11-25 20:48:17,675 ghidriff INFO     ('FUN_0011a700', 0)
+2026-11-25 20:48:17,687 ghidriff INFO     ('FUN_0011b030', 0)
+2026-11-25 20:48:17,712 ghidriff INFO     ('FUN_0011b120', 0)
+2026-11-25 20:48:17,724 ghidriff INFO     ('FUN_0011b190', 0)
+2026-11-25 20:48:17,736 ghidriff INFO     ('FUN_0011ba70', 0)
+2026-11-25 20:48:17,747 ghidriff INFO     ('FUN_0011c330', 0)
+2026-11-25 20:48:17,757 ghidriff INFO     ('FUN_0011c360', 0)
+2026-11-25 20:48:17,766 ghidriff INFO     ('FUN_0011c4d0', 0)
+2026-11-25 20:48:17,776 ghidriff INFO     ('FUN_0011c710', 0)
+2026-11-25 20:48:17,787 ghidriff INFO     ('FUN_0011c8b0', 0)
+2026-11-25 20:48:17,795 ghidriff INFO     ('FUN_0011c9a0', 0)
+2026-11-25 20:48:17,801 ghidriff INFO     ('FUN_0011cac0', 0)
+2026-11-25 20:48:17,808 ghidriff INFO     ('FUN_0011caf0', 0)
+2026-11-25 20:48:17,815 ghidriff INFO     ('FUN_0011cb60', 0)
+2026-11-25 20:48:17,822 ghidriff INFO     ('FUN_0011cb90', 0)
+2026-11-25 20:48:17,828 ghidriff INFO     ('FUN_0011d2a0', 0)
+2026-11-25 20:48:17,835 ghidriff INFO     ('FUN_0011d310', 0)
+2026-11-25 20:48:17,842 ghidriff INFO     ('FUN_0011d350', 0)
+2026-11-25 20:48:17,854 ghidriff INFO     ('FUN_0011d380', 0)
+2026-11-25 20:48:17,865 ghidriff INFO     ('FUN_0011d530', 0)
+2026-11-25 20:48:17,877 ghidriff INFO     ('FUN_0011d5a0', 0)
+2026-11-25 20:48:17,888 ghidriff INFO     ('FUN_0011d850', 0)
+2026-11-25 20:48:17,900 ghidriff INFO     ('FUN_0011ef20', 0)
+2026-11-25 20:48:17,907 ghidriff INFO     ('FUN_0011efa0', 0)
+2026-11-25 20:48:17,915 ghidriff INFO     ('FUN_0011f010', 0)
+2026-11-25 20:48:17,924 ghidriff INFO     ('FUN_0011f080', 0)
+2026-11-25 20:48:17,936 ghidriff INFO     ('FUN_0011f1d0', 0)
+2026-11-25 20:48:17,946 ghidriff INFO     ('FUN_0011f230', 0)
+2026-11-25 20:48:17,957 ghidriff INFO     ('FUN_0011f630', 0)
+2026-11-25 20:48:17,966 ghidriff INFO     ('FUN_0011f650', 0)
+2026-11-25 20:48:17,973 ghidriff INFO     ('FUN_0011fa50', 0)
+2026-11-25 20:48:17,983 ghidriff INFO     ('FUN_0011fa60', 0)
+2026-11-25 20:48:17,990 ghidriff INFO     ('FUN_0011fac0', 0)
+2026-11-25 20:48:17,998 ghidriff INFO     ('FUN_0011fc20', 0)
+2026-11-25 20:48:18,007 ghidriff INFO     ('FUN_0011fd80', 0)
+2026-11-25 20:48:18,016 ghidriff INFO     ('FUN_0011feb0', 0)
+2026-11-25 20:48:18,025 ghidriff INFO     ('FUN_00120090', 0)
+2026-11-25 20:48:18,034 ghidriff INFO     ('FUN_00120100', 0)
+2026-11-25 20:48:18,042 ghidriff INFO     ('FUN_001201b0', 0)
+2026-11-25 20:48:18,048 ghidriff INFO     ('FUN_001201d0', 0)
+2026-11-25 20:48:18,060 ghidriff INFO     ('FUN_00120240', 0)
+2026-11-25 20:48:18,070 ghidriff INFO     ('FUN_00120290', 0)
+2026-11-25 20:48:18,081 ghidriff INFO     ('FUN_001204b0', 0)
+2026-11-25 20:48:18,091 ghidriff INFO     ('FUN_00120520', 0)
+2026-11-25 20:48:18,101 ghidriff INFO     ('FUN_00120580', 0)
+2026-11-25 20:48:18,111 ghidriff INFO     ('FUN_001205f0', 0)
+2026-11-25 20:48:18,118 ghidriff INFO     ('FUN_00120780', 0)
+2026-11-25 20:48:18,124 ghidriff INFO     ('FUN_001208f0', 0)
+2026-11-25 20:48:18,132 ghidriff INFO     ('FUN_00120d40', 0)
+2026-11-25 20:48:18,139 ghidriff INFO     ('FUN_00120d90', 0)
+2026-11-25 20:48:18,147 ghidriff INFO     ('FUN_00120df0', 0)
+2026-11-25 20:48:18,155 ghidriff INFO     ('FUN_00121040', 0)
+2026-11-25 20:48:18,163 ghidriff INFO     ('FUN_00121210', 0)
+2026-11-25 20:48:18,173 ghidriff INFO     ('FUN_00121410', 0)
+2026-11-25 20:48:18,180 ghidriff INFO     ('FUN_00121440', 0)
+2026-11-25 20:48:18,189 ghidriff INFO     ('FUN_00121450', 0)
+2026-11-25 20:48:18,199 ghidriff INFO     ('FUN_00121590', 0)
+2026-11-25 20:48:18,209 ghidriff INFO     ('FUN_00121600', 0)
+2026-11-25 20:48:18,217 ghidriff INFO     ('FUN_00121880', 0)
+2026-11-25 20:48:18,224 ghidriff INFO     ('FUN_001219e0', 0)
+2026-11-25 20:48:18,232 ghidriff INFO     ('FUN_001219f0', 0)
+2026-11-25 20:48:18,241 ghidriff INFO     ('FUN_00121bb0', 0)
+2026-11-25 20:48:18,247 ghidriff INFO     ('FUN_00122200', 0)
+2026-11-25 20:48:18,254 ghidriff INFO     ('FUN_00122310', 0)
+2026-11-25 20:48:18,267 ghidriff INFO     ('FUN_00122430', 0)
+2026-11-25 20:48:18,277 ghidriff INFO     ('FUN_00122ac0', 0)
+2026-11-25 20:48:18,283 ghidriff INFO     ('FUN_00122ce0', 0)
+2026-11-25 20:48:18,289 ghidriff INFO     ('FUN_00122df0', 0)
+2026-11-25 20:48:18,297 ghidriff INFO     ('FUN_00122fd0', 0)
+2026-11-25 20:48:18,304 ghidriff INFO     ('FUN_00123090', 0)
+2026-11-25 20:48:18,314 ghidriff INFO     ('FUN_00123430', 0)
+2026-11-25 20:48:18,320 ghidriff INFO     ('FUN_001235e0', 0)
+2026-11-25 20:48:18,327 ghidriff INFO     ('FUN_001239b0', 0)
+2026-11-25 20:48:18,333 ghidriff INFO     ('FUN_00123de0', 0)
+2026-11-25 20:48:18,340 ghidriff INFO     ('FUN_00123fd0', 0)
+2026-11-25 20:48:18,348 ghidriff INFO     ('<EXTERNAL>::free', 1)
+2026-11-25 20:48:18,358 ghidriff INFO     ('<EXTERNAL>::stpcpy', 2)
+2026-11-25 20:48:18,367 ghidriff INFO     ('<EXTERNAL>::malloc', 1)
+2026-11-25 20:48:18,377 ghidriff INFO     ('<EXTERNAL>::strcat', 2)
+2026-11-25 20:48:18,385 ghidriff INFO     
+modified_new_modified
+2026-11-25 20:48:18,392 ghidriff INFO     ('<EXTERNAL>::strdup', 1)
+2026-11-25 20:48:18,398 ghidriff INFO     ('FUN_00107020', 0)
+2026-11-25 20:48:18,405 ghidriff INFO     ('FUN_0010e360', 0)
+2026-11-25 20:48:18,414 ghidriff INFO     ('FUN_0010f2d0', 0)
+2026-11-25 20:48:18,424 ghidriff INFO     ('FUN_0010f600', 0)
+2026-11-25 20:48:18,430 ghidriff INFO     ('FUN_0010f640', 0)
+2026-11-25 20:48:18,440 ghidriff INFO     ('FUN_0010f6d0', 0)
+2026-11-25 20:48:18,449 ghidriff INFO     ('FUN_0010f6e0', 0)
+2026-11-25 20:48:18,458 ghidriff INFO     ('FUN_0010f710', 0)
+2026-11-25 20:48:18,467 ghidriff INFO     ('FUN_0010f720', 0)
+2026-11-25 20:48:18,475 ghidriff INFO     ('FUN_0010f770', 0)
+2026-11-25 20:48:18,482 ghidriff INFO     ('FUN_0010f790', 0)
+2026-11-25 20:48:18,488 ghidriff INFO     ('FUN_0010f7b0', 0)
+2026-11-25 20:48:18,495 ghidriff INFO     ('FUN_0010f830', 0)
+2026-11-25 20:48:18,507 ghidriff INFO     ('FUN_0010fad0', 0)
+2026-11-25 20:48:18,518 ghidriff INFO     ('FUN_0010fba0', 0)
+2026-11-25 20:48:18,528 ghidriff INFO     ('FUN_0010fc20', 0)
+2026-11-25 20:48:18,541 ghidriff INFO     ('FUN_0010fcc0', 0)
+2026-11-25 20:48:18,548 ghidriff INFO     ('FUN_0010fd60', 0)
+2026-11-25 20:48:18,555 ghidriff INFO     ('FUN_0010fe40', 0)
+2026-11-25 20:48:18,566 ghidriff INFO     ('FUN_00110090', 0)
+2026-11-25 20:48:18,577 ghidriff INFO     ('FUN_00110100', 0)
+2026-11-25 20:48:18,585 ghidriff INFO     ('FUN_001101a0', 0)
+2026-11-25 20:48:18,593 ghidriff INFO     ('FUN_00110240', 0)
+2026-11-25 20:48:18,601 ghidriff INFO     ('FUN_001104d0', 0)
+2026-11-25 20:48:18,607 ghidriff INFO     ('FUN_00110790', 0)
+2026-11-25 20:48:18,614 ghidriff INFO     ('FUN_00110810', 0)
+2026-11-25 20:48:18,622 ghidriff INFO     ('FUN_001108a0', 0)
+2026-11-25 20:48:18,628 ghidriff INFO     ('FUN_001108f0', 0)
+2026-11-25 20:48:18,635 ghidriff INFO     ('FUN_00110ad0', 0)
+2026-11-25 20:48:18,641 ghidriff INFO     ('FUN_00110b80', 0)
+2026-11-25 20:48:18,647 ghidriff INFO     ('FUN_00110fb0', 0)
+2026-11-25 20:48:18,654 ghidriff INFO     ('FUN_00111a70', 0)
+2026-11-25 20:48:18,662 ghidriff INFO     ('FUN_00111bc0', 0)
+2026-11-25 20:48:18,672 ghidriff INFO     ('FUN_001125f0', 0)
+2026-11-25 20:48:18,682 ghidriff INFO     ('FUN_001129c0', 0)
+2026-11-25 20:48:18,692 ghidriff INFO     ('FUN_00113810', 0)
+2026-11-25 20:48:18,699 ghidriff INFO     ('FUN_00114da0', 0)
+2026-11-25 20:48:18,705 ghidriff INFO     ('FUN_00116a60', 0)
+2026-11-25 20:48:18,712 ghidriff INFO     ('FUN_00116ae0', 0)
+2026-11-25 20:48:18,720 ghidriff INFO     ('FUN_00116e40', 0)
+2026-11-25 20:48:18,729 ghidriff INFO     ('FUN_001170a0', 0)
+2026-11-25 20:48:18,735 ghidriff INFO     ('FUN_001170d0', 0)
+2026-11-25 20:48:18,741 ghidriff INFO     ('FUN_00117110', 0)
+2026-11-25 20:48:18,749 ghidriff INFO     ('FUN_00118a60', 0)
+2026-11-25 20:48:18,756 ghidriff INFO     ('FUN_00118ae0', 0)
+2026-11-25 20:48:18,762 ghidriff INFO     ('FUN_00118af0', 0)
+2026-11-25 20:48:18,772 ghidriff INFO     ('FUN_00118b80', 0)
+2026-11-25 20:48:18,779 ghidriff INFO     ('FUN_00118cf0', 0)
+2026-11-25 20:48:18,786 ghidriff INFO     ('FUN_00118d10', 0)
+2026-11-25 20:48:18,792 ghidriff INFO     ('FUN_00118d30', 0)
+2026-11-25 20:48:18,798 ghidriff INFO     ('FUN_00118ee0', 0)
+2026-11-25 20:48:18,806 ghidriff INFO     ('FUN_00118fd0', 0)
+2026-11-25 20:48:18,814 ghidriff INFO     ('FUN_001190d0', 0)
+2026-11-25 20:48:18,821 ghidriff INFO     ('FUN_00119150', 0)
+2026-11-25 20:48:18,830 ghidriff INFO     ('FUN_00119170', 0)
+2026-11-25 20:48:18,838 ghidriff INFO     ('FUN_001192b0', 0)
+2026-11-25 20:48:18,847 ghidriff INFO     ('FUN_00119420', 0)
+2026-11-25 20:48:18,854 ghidriff INFO     ('FUN_00119700', 0)
+2026-11-25 20:48:18,860 ghidriff INFO     ('FUN_001198e0', 0)
+2026-11-25 20:48:18,866 ghidriff INFO     ('FUN_00119b20', 0)
+2026-11-25 20:48:18,874 ghidriff INFO     ('FUN_00119b80', 0)
+2026-11-25 20:48:18,881 ghidriff INFO     ('FUN_00119c60', 0)
+2026-11-25 20:48:18,887 ghidriff INFO     ('FUN_00119c80', 0)
+2026-11-25 20:48:18,896 ghidriff INFO     ('FUN_00119d40', 0)
+2026-11-25 20:48:18,904 ghidriff INFO     ('FUN_00119da0', 0)
+2026-11-25 20:48:18,917 ghidriff INFO     ('FUN_00119e50', 0)
+2026-11-25 20:48:18,925 ghidriff INFO     ('FUN_00119f80', 0)
+2026-11-25 20:48:18,936 ghidriff INFO     ('FUN_0011a110', 0)
+2026-11-25 20:48:18,944 ghidriff INFO     ('FUN_0011a670', 0)
+2026-11-25 20:48:18,953 ghidriff INFO     ('FUN_0011a7c0', 0)
+2026-11-25 20:48:18,961 ghidriff INFO     ('FUN_0011b0f0', 0)
+2026-11-25 20:48:18,967 ghidriff INFO     ('FUN_0011b1e0', 0)
+2026-11-25 20:48:18,974 ghidriff INFO     ('FUN_0011b250', 0)
+2026-11-25 20:48:18,984 ghidriff INFO     ('FUN_0011bb30', 0)
+2026-11-25 20:48:18,995 ghidriff INFO     ('FUN_0011c3f0', 0)
+2026-11-25 20:48:19,005 ghidriff INFO     ('FUN_0011c420', 0)
+2026-11-25 20:48:19,016 ghidriff INFO     ('FUN_0011c590', 0)
+2026-11-25 20:48:19,024 ghidriff INFO     ('FUN_0011c7d0', 0)
+2026-11-25 20:48:19,034 ghidriff INFO     ('FUN_0011c970', 0)
+2026-11-25 20:48:19,043 ghidriff INFO     ('FUN_0011ca60', 0)
+2026-11-25 20:48:19,053 ghidriff INFO     ('FUN_0011cb80', 0)
+2026-11-25 20:48:19,062 ghidriff INFO     ('FUN_0011cbb0', 0)
+2026-11-25 20:48:19,072 ghidriff INFO     ('FUN_0011cc20', 0)
+2026-11-25 20:48:19,085 ghidriff INFO     ('FUN_0011cc50', 0)
+2026-11-25 20:48:19,095 ghidriff INFO     ('FUN_0011d360', 0)
+2026-11-25 20:48:19,105 ghidriff INFO     ('FUN_0011d3d0', 0)
+2026-11-25 20:48:19,117 ghidriff INFO     ('FUN_0011d410', 0)
+2026-11-25 20:48:19,126 ghidriff INFO     ('FUN_0011d440', 0)
+2026-11-25 20:48:19,139 ghidriff INFO     ('FUN_0011d5f0', 0)
+2026-11-25 20:48:19,152 ghidriff INFO     ('FUN_0011d660', 0)
+2026-11-25 20:48:19,161 ghidriff INFO     ('FUN_0011d910', 0)
+2026-11-25 20:48:19,171 ghidriff INFO     ('FUN_0011efe0', 0)
+2026-11-25 20:48:19,182 ghidriff INFO     ('FUN_0011f060', 0)
+2026-11-25 20:48:19,191 ghidriff INFO     ('FUN_0011f0d0', 0)
+2026-11-25 20:48:19,199 ghidriff INFO     ('FUN_0011f140', 0)
+2026-11-25 20:48:19,206 ghidriff INFO     ('FUN_0011f290', 0)
+2026-11-25 20:48:19,217 ghidriff INFO     ('FUN_0011f2f0', 0)
+2026-11-25 20:48:19,223 ghidriff INFO     ('FUN_0011f6f0', 0)
+2026-11-25 20:48:19,229 ghidriff INFO     ('FUN_0011f710', 0)
+2026-11-25 20:48:19,235 ghidriff INFO     ('FUN_0011fb10', 0)
+2026-11-25 20:48:19,241 ghidriff INFO     ('FUN_0011fb20', 0)
+2026-11-25 20:48:19,247 ghidriff INFO     ('FUN_0011fb80', 0)
+2026-11-25 20:48:19,257 ghidriff INFO     ('FUN_0011fce0', 0)
+2026-11-25 20:48:19,267 ghidriff INFO     ('FUN_0011fe40', 0)
+2026-11-25 20:48:19,275 ghidriff INFO     ('FUN_0011ff70', 0)
+2026-11-25 20:48:19,283 ghidriff INFO     ('FUN_00120150', 0)
+2026-11-25 20:48:19,289 ghidriff INFO     ('FUN_001201c0', 0)
+2026-11-25 20:48:19,296 ghidriff INFO     ('FUN_00120270', 0)
+2026-11-25 20:48:19,304 ghidriff INFO     ('FUN_00120290', 0)
+2026-11-25 20:48:19,313 ghidriff INFO     ('FUN_00120300', 0)
+2026-11-25 20:48:19,320 ghidriff INFO     ('FUN_00120350', 0)
+2026-11-25 20:48:19,330 ghidriff INFO     ('FUN_00120570', 0)
+2026-11-25 20:48:19,342 ghidriff INFO     ('FUN_001205e0', 0)
+2026-11-25 20:48:19,350 ghidriff INFO     ('FUN_00120640', 0)
+2026-11-25 20:48:19,358 ghidriff INFO     ('FUN_001206b0', 0)
+2026-11-25 20:48:19,366 ghidriff INFO     ('FUN_00120840', 0)
+2026-11-25 20:48:19,376 ghidriff INFO     ('FUN_001209b0', 0)
+2026-11-25 20:48:19,385 ghidriff INFO     ('FUN_00120e00', 0)
+2026-11-25 20:48:19,394 ghidriff INFO     ('FUN_00120e50', 0)
+2026-11-25 20:48:19,400 ghidriff INFO     ('FUN_00120eb0', 0)
+2026-11-25 20:48:19,406 ghidriff INFO     ('FUN_00121100', 0)
+2026-11-25 20:48:19,416 ghidriff INFO     ('FUN_001212d0', 0)
+2026-11-25 20:48:19,425 ghidriff INFO     ('FUN_001214d0', 0)
+2026-11-25 20:48:19,432 ghidriff INFO     ('FUN_00121500', 0)
+2026-11-25 20:48:19,440 ghidriff INFO     ('FUN_00121510', 0)
+2026-11-25 20:48:19,447 ghidriff INFO     ('FUN_00121650', 0)
+2026-11-25 20:48:19,456 ghidriff INFO     ('FUN_001216c0', 0)
+2026-11-25 20:48:19,465 ghidriff INFO     ('FUN_00121940', 0)
+2026-11-25 20:48:19,474 ghidriff INFO     ('FUN_00121aa0', 0)
+2026-11-25 20:48:19,482 ghidriff INFO     ('FUN_00121ab0', 0)
+2026-11-25 20:48:19,491 ghidriff INFO     ('FUN_00121c70', 0)
+2026-11-25 20:48:19,499 ghidriff INFO     ('FUN_001222c0', 0)
+2026-11-25 20:48:19,505 ghidriff INFO     ('FUN_001223d0', 0)
+2026-11-25 20:48:19,514 ghidriff INFO     ('FUN_001224f0', 0)
+2026-11-25 20:48:19,520 ghidriff INFO     ('FUN_00122b80', 0)
+2026-11-25 20:48:19,530 ghidriff INFO     ('FUN_00122da0', 0)
+2026-11-25 20:48:19,538 ghidriff INFO     ('FUN_00122eb0', 0)
+2026-11-25 20:48:19,545 ghidriff INFO     ('FUN_00123090', 0)
+2026-11-25 20:48:19,554 ghidriff INFO     ('FUN_00123150', 0)
+2026-11-25 20:48:19,564 ghidriff INFO     ('FUN_001234f0', 0)
+2026-11-25 20:48:19,574 ghidriff INFO     ('FUN_001236a0', 0)
+2026-11-25 20:48:19,583 ghidriff INFO     ('FUN_00123a70', 0)
+2026-11-25 20:48:19,592 ghidriff INFO     ('FUN_00123ea0', 0)
+2026-11-25 20:48:19,602 ghidriff INFO     ('FUN_00124090', 0)
+2026-11-25 20:48:19,613 ghidriff INFO     ('<EXTERNAL>::free', 1)
+2026-11-25 20:48:19,622 ghidriff INFO     ('<EXTERNAL>::stpcpy', 2)
+2026-11-25 20:48:19,636 ghidriff INFO     ('<EXTERNAL>::malloc', 1)
+2026-11-25 20:48:19,647 ghidriff INFO     ('<EXTERNAL>::strcat', 2)
+2026-11-25 20:48:19,657 ghidriff INFO     
+Matching functions...
+2026-11-25 20:48:19,668 ghidriff INFO     FullName + Paramcount FUN_00107020 FUN_00107020
+2026-11-25 20:48:19,676 ghidriff INFO     FullName + Paramcount FUN_0010e360 FUN_0010e360
+2026-11-25 20:48:19,683 ghidriff INFO     FullName + Paramcount FUN_0010f2d0 FUN_0010f2d0
+2026-11-25 20:48:19,690 ghidriff INFO     FullName + Paramcount FUN_0010f640 FUN_0010f640
+2026-11-25 20:48:19,697 ghidriff INFO     FullName + Paramcount FUN_0010f6d0 FUN_0010f6d0
+2026-11-25 20:48:19,704 ghidriff INFO     FullName + Paramcount FUN_0010f710 FUN_0010f710
+2026-11-25 20:48:19,712 ghidriff INFO     FullName + Paramcount FUN_0010f790 FUN_0010f790
+2026-11-25 20:48:19,722 ghidriff INFO     FullName + Paramcount FUN_0010fc20 FUN_0010fc20
+2026-11-25 20:48:19,731 ghidriff INFO     FullName + Paramcount FUN_0010fcc0 FUN_0010fcc0
+2026-11-25 20:48:19,739 ghidriff INFO     FullName + Paramcount FUN_00110100 FUN_00110100
+2026-11-25 20:48:19,749 ghidriff INFO     FullName + Paramcount FUN_001101a0 FUN_001101a0
+2026-11-25 20:48:19,760 ghidriff INFO     FullName + Paramcount FUN_00119c80 FUN_00119c80
+2026-11-25 20:48:19,769 ghidriff INFO     FullName + Paramcount FUN_00120290 FUN_00120290
+2026-11-25 20:48:19,778 ghidriff INFO     FullName + Paramcount FUN_00123090 FUN_00123090
+2026-11-25 20:48:19,788 ghidriff INFO     FullName + Paramcount <EXTERNAL>::free <EXTERNAL>::free
+2026-11-25 20:48:19,798 ghidriff INFO     FullName + Paramcount <EXTERNAL>::stpcpy <EXTERNAL>::stpcpy
+2026-11-25 20:48:19,809 ghidriff INFO     FullName + Paramcount <EXTERNAL>::malloc <EXTERNAL>::malloc
+2026-11-25 20:48:19,822 ghidriff INFO     FullName + Paramcount <EXTERNAL>::strcat <EXTERNAL>::strcat
+2026-11-25 20:48:19,831 ghidriff INFO     Address + Length FUN_0010f550 FUN_0010f600
+2026-11-25 20:48:19,928 ghidriff INFO     Deleted func found: FUN_0010f590
+2026-11-25 20:48:19,944 ghidriff INFO     Deleted func found: FUN_0010f620
+2026-11-25 20:48:19,961 ghidriff INFO     Deleted func found: FUN_0010f670
+2026-11-25 20:48:19,973 ghidriff INFO     Address + Length FUN_0010f680 FUN_0010f720
+2026-11-25 20:48:19,982 ghidriff INFO     Address + Length FUN_0010f6f0 FUN_00120270
+2026-11-25 20:48:19,990 ghidriff INFO     Address + Length FUN_0010fa30 FUN_0010fad0
+2026-11-25 20:48:19,998 ghidriff INFO     Address + Length FUN_0010fb00 FUN_0010fba0
+2026-11-25 20:48:20,008 ghidriff INFO     Deleted func found: FUN_0010fb80
+2026-11-25 20:48:20,017 ghidriff INFO     Address + Length FUN_0010fda0 FUN_0010fe40
+2026-11-25 20:48:20,028 ghidriff INFO     Address + Length FUN_0010fff0 FUN_00110090
+2026-11-25 20:48:20,044 ghidriff INFO     Deleted func found: FUN_00110060
+2026-11-25 20:48:20,054 ghidriff INFO     Address + Length FUN_00110430 FUN_001104d0
+2026-11-25 20:48:20,067 ghidriff INFO     Address + Length FUN_001106f0 FUN_00110790
+2026-11-25 20:48:20,080 ghidriff INFO     Address + Length FUN_00110770 FUN_00110810
+2026-11-25 20:48:20,091 ghidriff INFO     Address + Length FUN_00110800 FUN_001108a0
+2026-11-25 20:48:20,102 ghidriff INFO     Address + Length FUN_00110850 FUN_001108f0
+2026-11-25 20:48:20,113 ghidriff INFO     Address + Length FUN_00110a30 FUN_00110ad0
+2026-11-25 20:48:20,124 ghidriff INFO     Address + Length FUN_00110ae0 FUN_00110b80
+2026-11-25 20:48:20,133 ghidriff INFO     Address + Length FUN_00110f10 FUN_00110fb0
+2026-11-25 20:48:20,146 ghidriff INFO     Address + Length FUN_001119d0 FUN_00111a70
+2026-11-25 20:48:20,156 ghidriff INFO     Address + Length FUN_00111b20 FUN_00111bc0
+2026-11-25 20:48:20,166 ghidriff INFO     Address + Length FUN_00112550 FUN_001125f0
+2026-11-25 20:48:20,177 ghidriff INFO     Address + Length FUN_00112920 FUN_001129c0
+2026-11-25 20:48:20,189 ghidriff INFO     Address + Length FUN_00113770 FUN_00113810
+2026-11-25 20:48:20,200 ghidriff INFO     Address + Length FUN_00114d00 FUN_00114da0
+2026-11-25 20:48:20,210 ghidriff INFO     Address + Length FUN_001169c0 FUN_00116a60
+2026-11-25 20:48:20,222 ghidriff INFO     Address + Length FUN_00116a40 FUN_00116ae0
+2026-11-25 20:48:20,233 ghidriff INFO     Address + Length FUN_00116d80 FUN_00116e40
+2026-11-25 20:48:20,244 ghidriff INFO     Address + Length FUN_00116fe0 FUN_0010f6e0
+2026-11-25 20:48:20,252 ghidriff INFO     Address + Length FUN_00117010 FUN_001170d0
+2026-11-25 20:48:20,265 ghidriff INFO     Address + Length FUN_00117050 FUN_00117110
+2026-11-25 20:48:20,273 ghidriff INFO     Address + Length FUN_001189a0 FUN_00118a60
+2026-11-25 20:48:20,282 ghidriff INFO     Address + Length FUN_00118a20 FUN_00118ae0
+2026-11-25 20:48:20,290 ghidriff INFO     Address + Length FUN_00118a30 FUN_00118af0
+2026-11-25 20:48:20,301 ghidriff INFO     Address + Length FUN_00118ac0 FUN_00118b80
+2026-11-25 20:48:20,313 ghidriff INFO     Address + Length FUN_00118c30 FUN_0010f770
+2026-11-25 20:48:20,324 ghidriff INFO     Address + Length FUN_00118c50 FUN_00118d10
+2026-11-25 20:48:20,334 ghidriff INFO     Address + Length FUN_00118c70 FUN_00118d30
+2026-11-25 20:48:20,343 ghidriff INFO     Address + Length FUN_00118e20 FUN_00118ee0
+2026-11-25 20:48:20,352 ghidriff INFO     Address + Length FUN_00118f10 FUN_00118fd0
+2026-11-25 20:48:20,360 ghidriff INFO     Address + Length FUN_00119010 FUN_001190d0
+2026-11-25 20:48:20,367 ghidriff INFO     Address + Length FUN_00119090 FUN_00119150
+2026-11-25 20:48:20,377 ghidriff INFO     Address + Length FUN_001190b0 FUN_00119170
+2026-11-25 20:48:20,385 ghidriff INFO     Address + Length FUN_001191f0 FUN_001192b0
+2026-11-25 20:48:20,395 ghidriff INFO     Address + Length FUN_00119360 FUN_00119420
+2026-11-25 20:48:20,405 ghidriff INFO     Address + Length FUN_00119640 FUN_00119700
+2026-11-25 20:48:20,414 ghidriff INFO     Address + Length FUN_00119820 FUN_001198e0
+2026-11-25 20:48:20,422 ghidriff INFO     Address + Length FUN_00119a60 FUN_00119b20
+2026-11-25 20:48:20,431 ghidriff INFO     Address + Length FUN_00119ac0 FUN_00119b80
+2026-11-25 20:48:20,442 ghidriff INFO     Address + Length FUN_00119ba0 FUN_00119c60
+2026-11-25 20:48:20,457 ghidriff INFO     Deleted func found: FUN_00119bc0
+2026-11-25 20:48:20,470 ghidriff INFO     Address + Length FUN_00119ce0 FUN_00119da0
+2026-11-25 20:48:20,481 ghidriff INFO     Address + Length FUN_00119d90 FUN_00119e50
+2026-11-25 20:48:20,492 ghidriff INFO     Address + Length FUN_00119ec0 FUN_00119f80
+2026-11-25 20:48:20,502 ghidriff INFO     Address + Length FUN_0011a050 FUN_0011a110
+2026-11-25 20:48:20,515 ghidriff INFO     Address + Length FUN_0011a5b0 FUN_0011a670
+2026-11-25 20:48:20,530 ghidriff INFO     Address + Length FUN_0011a700 FUN_0011a7c0
+2026-11-25 20:48:20,543 ghidriff INFO     Address + Length FUN_0011b030 FUN_0011b0f0
+2026-11-25 20:48:20,557 ghidriff INFO     Address + Length FUN_0011b120 FUN_0011b1e0
+2026-11-25 20:48:20,573 ghidriff INFO     Address + Length FUN_0011b190 FUN_0011b250
+2026-11-25 20:48:20,591 ghidriff INFO     Address + Length FUN_0011ba70 FUN_0011bb30
+2026-11-25 20:48:20,603 ghidriff INFO     Address + Length FUN_0011c330 FUN_0011c3f0
+2026-11-25 20:48:20,613 ghidriff INFO     Address + Length FUN_0011c360 FUN_0011c420
+2026-11-25 20:48:20,622 ghidriff INFO     Address + Length FUN_0011c4d0 FUN_0011c590
+2026-11-25 20:48:20,631 ghidriff INFO     Address + Length FUN_0011c710 FUN_0011c7d0
+2026-11-25 20:48:20,647 ghidriff INFO     Address + Length FUN_0011c8b0 FUN_0011c970
+2026-11-25 20:48:20,656 ghidriff INFO     Address + Length FUN_0011c9a0 FUN_0011ca60
+2026-11-25 20:48:20,666 ghidriff INFO     Address + Length FUN_0011cac0 FUN_0011cb80
+2026-11-25 20:48:20,675 ghidriff INFO     Address + Length FUN_0011caf0 FUN_0011cbb0
+2026-11-25 20:48:20,689 ghidriff INFO     Address + Length FUN_0011cb60 FUN_0011cc20
+2026-11-25 20:48:20,699 ghidriff INFO     Address + Length FUN_0011cb90 FUN_0011cc50
+2026-11-25 20:48:20,709 ghidriff INFO     Address + Length FUN_0011d2a0 FUN_0011d360
+2026-11-25 20:48:20,718 ghidriff INFO     Address + Length FUN_0011d310 FUN_0011d3d0
+2026-11-25 20:48:20,733 ghidriff INFO     Address + Length FUN_0011d350 FUN_0011d410
+2026-11-25 20:48:20,748 ghidriff INFO     Address + Length FUN_0011d380 FUN_0011d440
+2026-11-25 20:48:20,757 ghidriff INFO     Address + Length FUN_0011d530 FUN_0011d5f0
+2026-11-25 20:48:20,769 ghidriff INFO     Address + Length FUN_0011d5a0 FUN_0011d660
+2026-11-25 20:48:20,788 ghidriff INFO     Address + Length FUN_0011d850 FUN_0011d910
+2026-11-25 20:48:20,801 ghidriff INFO     Address + Length FUN_0011ef20 FUN_0011efe0
+2026-11-25 20:48:20,813 ghidriff INFO     Address + Length FUN_0011efa0 FUN_0011f060
+2026-11-25 20:48:20,822 ghidriff INFO     Address + Length FUN_0011f010 FUN_0011f0d0
+2026-11-25 20:48:20,832 ghidriff INFO     Address + Length FUN_0011f080 FUN_0011f140
+2026-11-25 20:48:20,841 ghidriff INFO     Address + Length FUN_0011f1d0 FUN_0011f290
+2026-11-25 20:48:20,854 ghidriff INFO     Address + Length FUN_0011f230 FUN_0011f2f0
+2026-11-25 20:48:20,870 ghidriff INFO     Address + Length FUN_0011f630 FUN_0011f6f0
+2026-11-25 20:48:20,881 ghidriff INFO     Address + Length FUN_0011f650 FUN_0011f710
+2026-11-25 20:48:20,893 ghidriff INFO     param count + func len FUN_0011fa50 FUN_0011fb10
+2026-11-25 20:48:20,903 ghidriff INFO     Address + Length FUN_0011fa60 FUN_0011fb20
+2026-11-25 20:48:20,916 ghidriff INFO     Address + Length FUN_0011fac0 FUN_0011fb80
+2026-11-25 20:48:20,927 ghidriff INFO     Address + Length FUN_0011fc20 FUN_0011fce0
+2026-11-25 20:48:20,938 ghidriff INFO     Address + Length FUN_0011fd80 FUN_0011fe40
+2026-11-25 20:48:20,951 ghidriff INFO     Address + Length FUN_0011feb0 FUN_0011ff70
+2026-11-25 20:48:20,963 ghidriff INFO     Address + Length FUN_00120090 FUN_00120150
+2026-11-25 20:48:20,974 ghidriff INFO     Address + Length FUN_00120100 FUN_001201c0
+2026-11-25 20:48:20,991 ghidriff INFO     Deleted func found: FUN_001201b0
+2026-11-25 20:48:21,007 ghidriff INFO     Deleted func found: FUN_001201d0
+2026-11-25 20:48:21,020 ghidriff INFO     Address + Length FUN_00120240 FUN_00120300
+2026-11-25 20:48:21,032 ghidriff INFO     Address + Length FUN_001204b0 FUN_00120570
+2026-11-25 20:48:21,049 ghidriff INFO     Address + Length FUN_00120520 FUN_001205e0
+2026-11-25 20:48:21,061 ghidriff INFO     Address + Length FUN_00120580 FUN_00120640
+2026-11-25 20:48:21,074 ghidriff INFO     Address + Length FUN_001205f0 FUN_001206b0
+2026-11-25 20:48:21,087 ghidriff INFO     Address + Length FUN_00120780 FUN_00120840
+2026-11-25 20:48:21,103 ghidriff INFO     Address + Length FUN_001208f0 FUN_001209b0
+2026-11-25 20:48:21,123 ghidriff INFO     Address + Length FUN_00120d40 FUN_00120e00
+2026-11-25 20:48:21,142 ghidriff INFO     Address + Length FUN_00120d90 FUN_00120e50
+2026-11-25 20:48:21,160 ghidriff INFO     Address + Length FUN_00120df0 FUN_00120eb0
+2026-11-25 20:48:21,174 ghidriff INFO     Address + Length FUN_00121040 FUN_00121100
+2026-11-25 20:48:21,186 ghidriff INFO     Address + Length FUN_00121210 FUN_001212d0
+2026-11-25 20:48:21,202 ghidriff INFO     Address + Length FUN_00121410 FUN_001214d0
+2026-11-25 20:48:21,224 ghidriff INFO     param count + func len FUN_00121440 FUN_00121500
+2026-11-25 20:48:21,247 ghidriff INFO     Address + Length FUN_00121450 FUN_00121510
+2026-11-25 20:48:21,267 ghidriff INFO     Address + Length FUN_00121590 FUN_00121650
+2026-11-25 20:48:21,289 ghidriff INFO     Address + Length FUN_00121600 FUN_001216c0
+2026-11-25 20:48:21,307 ghidriff INFO     Address + Length FUN_00121880 FUN_00121940
+2026-11-25 20:48:21,320 ghidriff INFO     param count + func len FUN_001219e0 FUN_00121aa0
+2026-11-25 20:48:21,333 ghidriff INFO     Address + Length FUN_001219f0 FUN_00121ab0
+2026-11-25 20:48:21,345 ghidriff INFO     Address + Length FUN_00121bb0 FUN_00121c70
+2026-11-25 20:48:21,357 ghidriff INFO     Address + Length FUN_00122200 FUN_001222c0
+2026-11-25 20:48:21,370 ghidriff INFO     Address + Length FUN_00122310 FUN_001223d0
+2026-11-25 20:48:21,386 ghidriff INFO     Address + Length FUN_00122430 FUN_001224f0
+2026-11-25 20:48:21,400 ghidriff INFO     Address + Length FUN_00122ac0 FUN_00122b80
+2026-11-25 20:48:21,416 ghidriff INFO     Address + Length FUN_00122ce0 FUN_00122da0
+2026-11-25 20:48:21,431 ghidriff INFO     Address + Length FUN_00122df0 FUN_00122eb0
+2026-11-25 20:48:21,451 ghidriff INFO     Deleted func found: FUN_00122fd0
+2026-11-25 20:48:21,465 ghidriff INFO     Address + Length FUN_00123430 FUN_001234f0
+2026-11-25 20:48:21,482 ghidriff INFO     Address + Length FUN_001235e0 FUN_001236a0
+2026-11-25 20:48:21,499 ghidriff INFO     Address + Length FUN_001239b0 FUN_00123a70
+2026-11-25 20:48:21,515 ghidriff INFO     Address + Length FUN_00123de0 FUN_00123ea0
+2026-11-25 20:48:21,531 ghidriff INFO     Address + Length FUN_00123fd0 FUN_00124090
+2026-11-25 20:48:21,546 ghidriff INFO     Added func found: strdup
+2026-11-25 20:48:21,558 ghidriff INFO     Added func found: FUN_0010f7b0
+2026-11-25 20:48:21,572 ghidriff INFO     Added func found: FUN_0010f830
+2026-11-25 20:48:21,590 ghidriff INFO     Added func found: FUN_0010fd60
+2026-11-25 20:48:21,607 ghidriff INFO     Added func found: FUN_00110240
+2026-11-25 20:48:21,624 ghidriff INFO     Added func found: FUN_001170a0
+2026-11-25 20:48:21,639 ghidriff INFO     Added func found: FUN_00118cf0
+2026-11-25 20:48:21,651 ghidriff INFO     Added func found: FUN_00119d40
+2026-11-25 20:48:21,673 ghidriff INFO     Added func found: FUN_00120350
+2026-11-25 20:48:21,690 ghidriff INFO     Added func found: FUN_00123150
+2026-11-25 20:48:21,704 ghidriff INFO     148
+2026-11-25 20:48:21,721 ghidriff INFO     149
+2026-11-25 20:48:21,739 ghidriff INFO     FUN_00107020 FUN_00107020 ['FullName:Param']
+2026-11-25 20:48:21,751 ghidriff INFO     FUN_0010e360 FUN_0010e360 ['FullName:Param']
+2026-11-25 20:48:21,770 ghidriff INFO     FUN_0010f2d0 FUN_0010f2d0 ['FullName:Param']
+2026-11-25 20:48:21,782 ghidriff INFO     FUN_0010f550 FUN_0010f600 ['Address:Length']
+2026-11-25 20:48:21,793 ghidriff INFO     FUN_0010f640 FUN_0010f640 ['FullName:Param']
+2026-11-25 20:48:21,801 ghidriff INFO     FUN_0010f680 FUN_0010f720 ['Address:Length']
+2026-11-25 20:48:21,814 ghidriff INFO     FUN_0010f6d0 FUN_0010f6d0 ['FullName:Param']
+2026-11-25 20:48:21,825 ghidriff INFO     FUN_0010f6f0 FUN_00120270 ['Address:Length']
+2026-11-25 20:48:21,833 ghidriff INFO     FUN_0010f710 FUN_0010f710 ['FullName:Param']
+2026-11-25 20:48:21,854 ghidriff INFO     FUN_0010f790 FUN_0010f790 ['FullName:Param']
+2026-11-25 20:48:21,866 ghidriff INFO     FUN_0010fa30 FUN_0010fad0 ['Address:Length']
+2026-11-25 20:48:21,891 ghidriff INFO     FUN_0010fb00 FUN_0010fba0 ['Address:Length']
+2026-11-25 20:48:21,908 ghidriff INFO     FUN_0010fc20 FUN_0010fc20 ['FullName:Param']
+2026-11-25 20:48:21,921 ghidriff INFO     FUN_0010fcc0 FUN_0010fcc0 ['FullName:Param']
+2026-11-25 20:48:21,936 ghidriff INFO     FUN_0010fda0 FUN_0010fe40 ['Address:Length']
+2026-11-25 20:48:21,948 ghidriff INFO     FUN_0010fff0 FUN_00110090 ['Address:Length']
+2026-11-25 20:48:21,965 ghidriff INFO     FUN_00110100 FUN_00110100 ['FullName:Param']
+2026-11-25 20:48:21,986 ghidriff INFO     FUN_001101a0 FUN_001101a0 ['FullName:Param']
+2026-11-25 20:48:22,005 ghidriff INFO     FUN_00110430 FUN_001104d0 ['Address:Length']
+2026-11-25 20:48:22,020 ghidriff INFO     FUN_001106f0 FUN_00110790 ['Address:Length']
+2026-11-25 20:48:22,035 ghidriff INFO     FUN_00110770 FUN_00110810 ['Address:Length']
+2026-11-25 20:48:22,049 ghidriff INFO     FUN_00110800 FUN_001108a0 ['Address:Length']
+2026-11-25 20:48:22,059 ghidriff INFO     FUN_00110850 FUN_001108f0 ['Address:Length']
+2026-11-25 20:48:22,071 ghidriff INFO     FUN_00110a30 FUN_00110ad0 ['Address:Length']
+2026-11-25 20:48:22,083 ghidriff INFO     FUN_00110ae0 FUN_00110b80 ['Address:Length']
+2026-11-25 20:48:22,096 ghidriff INFO     FUN_00110f10 FUN_00110fb0 ['Address:Length']
+2026-11-25 20:48:22,111 ghidriff INFO     FUN_001119d0 FUN_00111a70 ['Address:Length']
+2026-11-25 20:48:22,125 ghidriff INFO     FUN_00111b20 FUN_00111bc0 ['Address:Length']
+2026-11-25 20:48:22,138 ghidriff INFO     FUN_00112550 FUN_001125f0 ['Address:Length']
+2026-11-25 20:48:22,147 ghidriff INFO     FUN_00112920 FUN_001129c0 ['Address:Length']
+2026-11-25 20:48:22,157 ghidriff INFO     FUN_00113770 FUN_00113810 ['Address:Length']
+2026-11-25 20:48:22,164 ghidriff INFO     FUN_00114d00 FUN_00114da0 ['Address:Length']
+2026-11-25 20:48:22,172 ghidriff INFO     FUN_001169c0 FUN_00116a60 ['Address:Length']
+2026-11-25 20:48:22,181 ghidriff INFO     FUN_00116a40 FUN_00116ae0 ['Address:Length']
+2026-11-25 20:48:22,193 ghidriff INFO     FUN_00116d80 FUN_00116e40 ['Address:Length']
+2026-11-25 20:48:22,201 ghidriff INFO     FUN_00116fe0 FUN_0010f6e0 ['Address:Length']
+2026-11-25 20:48:22,208 ghidriff INFO     FUN_00117010 FUN_001170d0 ['Address:Length']
+2026-11-25 20:48:22,217 ghidriff INFO     FUN_00117050 FUN_00117110 ['Address:Length']
+2026-11-25 20:48:22,223 ghidriff INFO     FUN_001189a0 FUN_00118a60 ['Address:Length']
+2026-11-25 20:48:22,232 ghidriff INFO     FUN_00118a20 FUN_00118ae0 ['Address:Length']
+2026-11-25 20:48:22,244 ghidriff INFO     FUN_00118a30 FUN_00118af0 ['Address:Length']
+2026-11-25 20:48:22,257 ghidriff INFO     FUN_00118ac0 FUN_00118b80 ['Address:Length']
+2026-11-25 20:48:22,268 ghidriff INFO     FUN_00118c30 FUN_0010f770 ['Address:Length']
+2026-11-25 20:48:22,280 ghidriff INFO     FUN_00118c50 FUN_00118d10 ['Address:Length']
+2026-11-25 20:48:22,291 ghidriff INFO     FUN_00118c70 FUN_00118d30 ['Address:Length']
+2026-11-25 20:48:22,301 ghidriff INFO     FUN_00118e20 FUN_00118ee0 ['Address:Length']
+2026-11-25 20:48:22,309 ghidriff INFO     FUN_00118f10 FUN_00118fd0 ['Address:Length']
+2026-11-25 20:48:22,317 ghidriff INFO     FUN_00119010 FUN_001190d0 ['Address:Length']
+2026-11-25 20:48:22,328 ghidriff INFO     FUN_00119090 FUN_00119150 ['Address:Length']
+2026-11-25 20:48:22,337 ghidriff INFO     FUN_001190b0 FUN_00119170 ['Address:Length']
+2026-11-25 20:48:22,345 ghidriff INFO     FUN_001191f0 FUN_001192b0 ['Address:Length']
+2026-11-25 20:48:22,352 ghidriff INFO     FUN_00119360 FUN_00119420 ['Address:Length']
+2026-11-25 20:48:22,360 ghidriff INFO     FUN_00119640 FUN_00119700 ['Address:Length']
+2026-11-25 20:48:22,369 ghidriff INFO     FUN_00119820 FUN_001198e0 ['Address:Length']
+2026-11-25 20:48:22,378 ghidriff INFO     FUN_00119a60 FUN_00119b20 ['Address:Length']
+2026-11-25 20:48:22,386 ghidriff INFO     FUN_00119ac0 FUN_00119b80 ['Address:Length']
+2026-11-25 20:48:22,394 ghidriff INFO     FUN_00119ba0 FUN_00119c60 ['Address:Length']
+2026-11-25 20:48:22,401 ghidriff INFO     FUN_00119c80 FUN_00119c80 ['FullName:Param']
+2026-11-25 20:48:22,409 ghidriff INFO     FUN_00119ce0 FUN_00119da0 ['Address:Length']
+2026-11-25 20:48:22,418 ghidriff INFO     FUN_00119d90 FUN_00119e50 ['Address:Length']
+2026-11-25 20:48:22,425 ghidriff INFO     FUN_00119ec0 FUN_00119f80 ['Address:Length']
+2026-11-25 20:48:22,435 ghidriff INFO     FUN_0011a050 FUN_0011a110 ['Address:Length']
+2026-11-25 20:48:22,443 ghidriff INFO     FUN_0011a5b0 FUN_0011a670 ['Address:Length']
+2026-11-25 20:48:22,452 ghidriff INFO     FUN_0011a700 FUN_0011a7c0 ['Address:Length']
+2026-11-25 20:48:22,461 ghidriff INFO     FUN_0011b030 FUN_0011b0f0 ['Address:Length']
+2026-11-25 20:48:22,471 ghidriff INFO     FUN_0011b120 FUN_0011b1e0 ['Address:Length']
+2026-11-25 20:48:22,482 ghidriff INFO     FUN_0011b190 FUN_0011b250 ['Address:Length']
+2026-11-25 20:48:22,497 ghidriff INFO     FUN_0011ba70 FUN_0011bb30 ['Address:Length']
+2026-11-25 20:48:22,508 ghidriff INFO     FUN_0011c330 FUN_0011c3f0 ['Address:Length']
+2026-11-25 20:48:22,518 ghidriff INFO     FUN_0011c360 FUN_0011c420 ['Address:Length']
+2026-11-25 20:48:22,525 ghidriff INFO     FUN_0011c4d0 FUN_0011c590 ['Address:Length']
+2026-11-25 20:48:22,536 ghidriff INFO     FUN_0011c710 FUN_0011c7d0 ['Address:Length']
+2026-11-25 20:48:22,547 ghidriff INFO     FUN_0011c8b0 FUN_0011c970 ['Address:Length']
+2026-11-25 20:48:22,556 ghidriff INFO     FUN_0011c9a0 FUN_0011ca60 ['Address:Length']
+2026-11-25 20:48:22,563 ghidriff INFO     FUN_0011cac0 FUN_0011cb80 ['Address:Length']
+2026-11-25 20:48:22,572 ghidriff INFO     FUN_0011caf0 FUN_0011cbb0 ['Address:Length']
+2026-11-25 20:48:22,582 ghidriff INFO     FUN_0011cb60 FUN_0011cc20 ['Address:Length']
+2026-11-25 20:48:22,593 ghidriff INFO     FUN_0011cb90 FUN_0011cc50 ['Address:Length']
+2026-11-25 20:48:22,603 ghidriff INFO     FUN_0011d2a0 FUN_0011d360 ['Address:Length']
+2026-11-25 20:48:22,614 ghidriff INFO     FUN_0011d310 FUN_0011d3d0 ['Address:Length']
+2026-11-25 20:48:22,625 ghidriff INFO     FUN_0011d350 FUN_0011d410 ['Address:Length']
+2026-11-25 20:48:22,635 ghidriff INFO     FUN_0011d380 FUN_0011d440 ['Address:Length']
+2026-11-25 20:48:22,647 ghidriff INFO     FUN_0011d530 FUN_0011d5f0 ['Address:Length']
+2026-11-25 20:48:22,654 ghidriff INFO     FUN_0011d5a0 FUN_0011d660 ['Address:Length']
+2026-11-25 20:48:22,664 ghidriff INFO     FUN_0011d850 FUN_0011d910 ['Address:Length']
+2026-11-25 20:48:22,675 ghidriff INFO     FUN_0011ef20 FUN_0011efe0 ['Address:Length']
+2026-11-25 20:48:22,686 ghidriff INFO     FUN_0011efa0 FUN_0011f060 ['Address:Length']
+2026-11-25 20:48:22,698 ghidriff INFO     FUN_0011f010 FUN_0011f0d0 ['Address:Length']
+2026-11-25 20:48:22,710 ghidriff INFO     FUN_0011f080 FUN_0011f140 ['Address:Length']
+2026-11-25 20:48:22,721 ghidriff INFO     FUN_0011f1d0 FUN_0011f290 ['Address:Length']
+2026-11-25 20:48:22,732 ghidriff INFO     FUN_0011f230 FUN_0011f2f0 ['Address:Length']
+2026-11-25 20:48:22,743 ghidriff INFO     FUN_0011f630 FUN_0011f6f0 ['Address:Length']
+2026-11-25 20:48:22,752 ghidriff INFO     FUN_0011f650 FUN_0011f710 ['Address:Length']
+2026-11-25 20:48:22,763 ghidriff INFO     FUN_0011fa50 FUN_0011fb10 ['Param:Length']
+2026-11-25 20:48:22,774 ghidriff INFO     FUN_0011fa60 FUN_0011fb20 ['Address:Length']
+2026-11-25 20:48:22,782 ghidriff INFO     FUN_0011fac0 FUN_0011fb80 ['Address:Length']
+2026-11-25 20:48:22,789 ghidriff INFO     FUN_0011fc20 FUN_0011fce0 ['Address:Length']
+2026-11-25 20:48:22,801 ghidriff INFO     FUN_0011fd80 FUN_0011fe40 ['Address:Length']
+2026-11-25 20:48:22,813 ghidriff INFO     FUN_0011feb0 FUN_0011ff70 ['Address:Length']
+2026-11-25 20:48:22,823 ghidriff INFO     FUN_00120090 FUN_00120150 ['Address:Length']
+2026-11-25 20:48:22,834 ghidriff INFO     FUN_00120100 FUN_001201c0 ['Address:Length']
+2026-11-25 20:48:22,844 ghidriff INFO     FUN_00120240 FUN_00120300 ['Address:Length']
+2026-11-25 20:48:22,853 ghidriff INFO     FUN_00120290 FUN_00120290 ['FullName:Param']
+2026-11-25 20:48:22,862 ghidriff INFO     FUN_001204b0 FUN_00120570 ['Address:Length']
+2026-11-25 20:48:22,871 ghidriff INFO     FUN_00120520 FUN_001205e0 ['Address:Length']
+2026-11-25 20:48:22,882 ghidriff INFO     FUN_00120580 FUN_00120640 ['Address:Length']
+2026-11-25 20:48:22,895 ghidriff INFO     FUN_001205f0 FUN_001206b0 ['Address:Length']
+2026-11-25 20:48:22,907 ghidriff INFO     FUN_00120780 FUN_00120840 ['Address:Length']
+2026-11-25 20:48:22,916 ghidriff INFO     FUN_001208f0 FUN_001209b0 ['Address:Length']
+2026-11-25 20:48:22,928 ghidriff INFO     FUN_00120d40 FUN_00120e00 ['Address:Length']
+2026-11-25 20:48:22,937 ghidriff INFO     FUN_00120d90 FUN_00120e50 ['Address:Length']
+2026-11-25 20:48:22,947 ghidriff INFO     FUN_00120df0 FUN_00120eb0 ['Address:Length']
+2026-11-25 20:48:22,958 ghidriff INFO     FUN_00121040 FUN_00121100 ['Address:Length']
+2026-11-25 20:48:22,967 ghidriff INFO     FUN_00121210 FUN_001212d0 ['Address:Length']
+2026-11-25 20:48:22,979 ghidriff INFO     FUN_00121410 FUN_001214d0 ['Address:Length']
+2026-11-25 20:48:22,990 ghidriff INFO     FUN_00121440 FUN_00121500 ['Param:Length']
+2026-11-25 20:48:22,997 ghidriff INFO     FUN_00121450 FUN_00121510 ['Address:Length']
+2026-11-25 20:48:23,007 ghidriff INFO     FUN_00121590 FUN_00121650 ['Address:Length']
+2026-11-25 20:48:23,018 ghidriff INFO     FUN_00121600 FUN_001216c0 ['Address:Length']
+2026-11-25 20:48:23,030 ghidriff INFO     FUN_00121880 FUN_00121940 ['Address:Length']
+2026-11-25 20:48:23,040 ghidriff INFO     FUN_001219e0 FUN_00121aa0 ['Param:Length']
+2026-11-25 20:48:23,050 ghidriff INFO     FUN_001219f0 FUN_00121ab0 ['Address:Length']
+2026-11-25 20:48:23,060 ghidriff INFO     FUN_00121bb0 FUN_00121c70 ['Address:Length']
+2026-11-25 20:48:23,069 ghidriff INFO     FUN_00122200 FUN_001222c0 ['Address:Length']
+2026-11-25 20:48:23,081 ghidriff INFO     FUN_00122310 FUN_001223d0 ['Address:Length']
+2026-11-25 20:48:23,088 ghidriff INFO     FUN_00122430 FUN_001224f0 ['Address:Length']
+2026-11-25 20:48:23,096 ghidriff INFO     FUN_00122ac0 FUN_00122b80 ['Address:Length']
+2026-11-25 20:48:23,105 ghidriff INFO     FUN_00122ce0 FUN_00122da0 ['Address:Length']
+2026-11-25 20:48:23,113 ghidriff INFO     FUN_00122df0 FUN_00122eb0 ['Address:Length']
+2026-11-25 20:48:23,122 ghidriff INFO     FUN_00123090 FUN_00123090 ['FullName:Param']
+2026-11-25 20:48:23,136 ghidriff INFO     FUN_00123430 FUN_001234f0 ['Address:Length']
+2026-11-25 20:48:23,145 ghidriff INFO     FUN_001235e0 FUN_001236a0 ['Address:Length']
+2026-11-25 20:48:23,152 ghidriff INFO     FUN_001239b0 FUN_00123a70 ['Address:Length']
+2026-11-25 20:48:23,159 ghidriff INFO     FUN_00123de0 FUN_00123ea0 ['Address:Length']
+2026-11-25 20:48:23,168 ghidriff INFO     FUN_00123fd0 FUN_00124090 ['Address:Length']
+2026-11-25 20:48:23,177 ghidriff INFO     <EXTERNAL>::free <EXTERNAL>::free ['FullName:Param']
+2026-11-25 20:48:23,185 ghidriff INFO     <EXTERNAL>::malloc <EXTERNAL>::malloc ['FullName:Param']
+2026-11-25 20:48:23,197 ghidriff INFO     <EXTERNAL>::stpcpy <EXTERNAL>::stpcpy ['FullName:Param']
+2026-11-25 20:48:23,208 ghidriff INFO     <EXTERNAL>::strcat <EXTERNAL>::strcat ['FullName:Param']
+2026-11-25 20:48:23,219 ghidriff INFO     Generating matches json...
+2026-11-25 20:48:23,237 ghidriff INFO     Deduping symbols and functions...
+2026-11-25 20:48:23,246 ghidriff INFO     Sorting symbols and strings...
+2026-11-25 20:48:23,255 ghidriff INFO     Sorting functions...
+2026-11-25 20:48:23,284 ghidriff INFO     Starting esym lookups for 79 symbols using 32 threads
+2026-11-25 20:48:23,472 ghidriff INFO     Completed 4 at 5%
+2026-11-25 20:48:23,522 ghidriff INFO     Completed 8 at 10%
+2026-11-25 20:48:23,567 ghidriff INFO     Completed 12 at 15%
+2026-11-25 20:48:23,650 ghidriff INFO     Completed 16 at 20%
+2026-11-25 20:48:23,779 ghidriff INFO     Completed 20 at 25%
+2026-11-25 20:48:23,879 ghidriff INFO     Completed 24 at 30%
+2026-11-25 20:48:23,961 ghidriff INFO     Completed 28 at 35%
+2026-11-25 20:48:24,079 ghidriff INFO     Completed 32 at 40%
+2026-11-25 20:48:24,162 ghidriff INFO     Completed 36 at 45%
+2026-11-25 20:48:24,235 ghidriff INFO     Completed 40 at 50%
+2026-11-25 20:48:24,503 ghidriff INFO     Completed 44 at 55%
+2026-11-25 20:48:24,638 ghidriff INFO     Completed 48 at 60%
+2026-11-25 20:48:24,691 ghidriff INFO     Completed 52 at 65%
+2026-11-25 20:48:24,780 ghidriff INFO     Completed 56 at 70%
+2026-11-25 20:48:24,867 ghidriff INFO     Completed 60 at 75%
+2026-11-25 20:48:25,129 ghidriff INFO     Completed 64 at 81%
+2026-11-25 20:48:25,304 ghidriff INFO     Completed 68 at 86%
+2026-11-25 20:48:25,403 ghidriff INFO     Completed 72 at 91%
+2026-11-25 20:48:25,579 ghidriff INFO     Completed 76 at 96%
+2026-11-25 20:48:25,753 ghidriff INFO     Finished diffing old program: zip-3.0-15
+2026-11-25 20:48:25,765 ghidriff INFO     Finished diffing program: zip-3.0-15+deb13u1
+2026-11-25 20:48:25,807 ghidriff INFO     Init Ghidra Diff Engine...
+2026-11-25 20:48:25,815 ghidriff INFO     Engine Console Log: 20
+2026-11-25 20:48:25,824 ghidriff INFO     Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/logs/StructualGraphDiff.log 20
+2026-11-25 20:48:25,831 ghidriff INFO     Starting Ghidra...
+2026-11-25 20:48:25,842 ghidriff INFO     GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC
+2026-11-25 20:48:25,855 ghidriff INFO     GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC
+2026-11-25 20:48:25,871 ghidriff INFO     Engine Args:
+2026-11-25 20:48:25,878 ghidriff INFO     	old:                ['@@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/old/zip-3.0-15']
+2026-11-25 20:48:25,889 ghidriff INFO     	new:                [['@@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/new/zip-3.0-15+deb13u1']]
+2026-11-25 20:48:25,897 ghidriff INFO     	engine:             StructualGraphDiff
+2026-11-25 20:48:25,908 ghidriff INFO     	output_path:        ghidriffs
+2026-11-25 20:48:25,915 ghidriff INFO     	summary:            False
+2026-11-25 20:48:25,923 ghidriff INFO     	project_location:   ghidra_projects
+2026-11-25 20:48:25,933 ghidriff INFO     	project_name:       ghidriff
+2026-11-25 20:48:25,943 ghidriff INFO     	symbols_path:       symbols
+2026-11-25 20:48:25,950 ghidriff INFO     	gzfs_path:          gzfs
+2026-11-25 20:48:25,958 ghidriff INFO     	base_address:       None
+2026-11-25 20:48:25,969 ghidriff INFO     	program_options:    None
+2026-11-25 20:48:25,979 ghidriff INFO     	threaded:           True
+2026-11-25 20:48:25,990 ghidriff INFO     	force_analysis:     False
+2026-11-25 20:48:26,000 ghidriff INFO     	force_diff:         False
+2026-11-25 20:48:26,009 ghidriff INFO     	no_symbols:         False
+2026-11-25 20:48:26,019 ghidriff INFO     	log_level:          INFO
+2026-11-25 20:48:26,027 ghidriff INFO     	file_log_level:     INFO
+2026-11-25 20:48:26,037 ghidriff INFO     	log_path:           ghidriff.log
+2026-11-25 20:48:26,045 ghidriff INFO     	va:                 False
+2026-11-25 20:48:26,056 ghidriff INFO     	min_func_len:       10
+2026-11-25 20:48:26,067 ghidriff INFO     	use_calling_counts: False
+2026-11-25 20:48:26,076 ghidriff INFO     	gdt:                []
+2026-11-25 20:48:26,084 ghidriff INFO     	bsim:               True
+2026-11-25 20:48:26,092 ghidriff INFO     	bsim_full:          True
+2026-11-25 20:48:26,102 ghidriff INFO     	max_ram_percent:    60.0
+2026-11-25 20:48:26,110 ghidriff INFO     	print_flags:        False
+2026-11-25 20:48:26,121 ghidriff INFO     	jvm_args:           []
+2026-11-25 20:48:26,130 ghidriff INFO     	decompiler_timeout: 60
+2026-11-25 20:48:26,138 ghidriff INFO     	side_by_side:       False
+2026-11-25 20:48:26,150 ghidriff INFO     	max_section_funcs:  200
+2026-11-25 20:48:26,164 ghidriff INFO     	md_title:           None
+2026-11-25 20:48:26,175 ghidriff INFO     Setting Up Ghidra Project...
+2026-11-25 20:48:26,208 ghidriff INFO     Opened project: ghidra
+2026-11-25 20:48:26,219 ghidriff INFO     Project Location: @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/ghidra/
+2026-11-25 20:48:26,231 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/old/zip-3.0-15
+2026-11-25 20:48:26,419 ghidriff INFO     Loaded zip-3.0-15 - .ProgramDB
+2026-11-25 20:48:26,428 ghidriff INFO     Image base address: 0x00100000
+2026-11-25 20:48:26,437 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/new/zip-3.0-15+deb13u1
+2026-11-25 20:48:26,628 ghidriff INFO     Loaded zip-3.0-15+deb13u1 - .ProgramDB
+2026-11-25 20:48:26,636 ghidriff INFO     Image base address: 0x00100000
+2026-11-25 20:48:26,643 ghidriff INFO     Project Files:
+2026-11-25 20:48:26,658 ghidriff INFO     ghidra:/zip-3.0-15-10198d
+2026-11-25 20:48:26,672 ghidriff INFO     ghidra:/zip-3.0-15+deb13u1-748779
+2026-11-25 20:48:26,694 ghidriff INFO     Setting up Symbol Server for symbols...
+2026-11-25 20:48:26,704 ghidriff INFO     path: @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/ghidra/symbols level: 0
+2026-11-25 20:48:26,714 ghidriff INFO     Symbol Server Configured path: SymbolServerService:
+	symbolStore: LocalSymbolStore: [ rootDir: @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/ghidra/symbols, storageLevel: -1],
+	symbolServers:
+		HttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]
+2026-11-25 20:48:26,724 ghidriff WARNING  PDB not found for zip-3.0-15!
+2026-11-25 20:48:26,742 ghidriff WARNING  PDB not found for zip-3.0-15+deb13u1!
+2026-11-25 20:48:26,753 ghidriff INFO     Program: zip-3.0-15-10198d imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-25 20:48:26,761 ghidriff INFO     Program: zip-3.0-15+deb13u1-748779 imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-25 20:48:26,770 ghidriff INFO     Starting analysis for 2 binaries
+2026-11-25 20:48:27,039 ghidriff INFO     Analyzing: zip-3.0-15 - .ProgramDB
+2026-11-25 20:48:27,215 ghidriff INFO     Analyzing: zip-3.0-15+deb13u1 - .ProgramDB
+2026-11-25 20:48:27,216 ghidriff INFO     Analysis already complete.. skipping zip-3.0-15 - .ProgramDB!
+2026-11-25 20:48:27,235 ghidriff INFO     Analysis already complete.. skipping zip-3.0-15+deb13u1 - .ProgramDB!
+2026-11-25 20:48:27,537 ghidriff INFO     Analysis for ghidra:/zip-3.0-15+deb13u1-748779 complete
+2026-11-25 20:48:27,547 ghidriff INFO     Analyis % complete: 50.0
+2026-11-25 20:48:27,555 ghidriff INFO     Analysis for ghidra:/zip-3.0-15-10198d complete
+2026-11-25 20:48:27,574 ghidriff INFO     Analyis % complete: 100.0
+2026-11-25 20:48:27,586 ghidriff INFO     Diffing bins: @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/old/zip-3.0-15 - @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/new/zip-3.0-15+deb13u1
+2026-11-25 20:48:58,805 ghidriff INFO     Setup 64 decompliers
+2026-11-25 20:48:58,815 ghidriff INFO     Loaded old program: zip-3.0-15
+2026-11-25 20:48:58,824 ghidriff INFO     Loaded new program: zip-3.0-15+deb13u1
+2026-11-25 20:48:59,039 ghidriff INFO     p1 sym count: reported: 1448 analyzed: 1054
+2026-11-25 20:48:59,373 ghidriff INFO     p2 sym count: reported: 1452 analyzed: 1055
+2026-11-25 20:48:59,382 ghidriff INFO     Found unmatched: 1 matched: 1054 symbols
+2026-11-25 20:48:59,388 ghidriff INFO     Calculating initial structural signature for all 
+2026-11-25 20:49:01,229 ghidriff INFO     p1 structural signature time: 0.759183406829834
+2026-11-25 20:49:01,237 ghidriff INFO     p2 structural signature time: 1.071669340133667
+2026-11-25 20:49:01,244 ghidriff INFO     non-unique p1: 22
+2026-11-25 20:49:01,251 ghidriff INFO     non-unique p2: 22
+2026-11-25 20:49:01,262 ghidriff INFO     modified_old: 1
+2026-11-25 20:49:01,273 ghidriff INFO     modified_new: 1
+2026-11-25 20:49:01,280 ghidriff INFO     matching_compare_keys: 181
+2026-11-25 20:49:01,289 ghidriff INFO     
+modified_old_modified
+2026-11-25 20:49:01,299 ghidriff INFO     FUN_0010f2d0
+2026-11-25 20:49:01,308 ghidriff INFO     
+modified_new_modified
+2026-11-25 20:49:01,315 ghidriff INFO     FUN_0010f2d0
+2026-11-25 20:49:01,323 ghidriff INFO     
+Matching functions...
+2026-11-25 20:49:01,332 ghidriff INFO     FullName + Paramcount FUN_0010f2d0 FUN_0010f2d0
+2026-11-25 20:49:01,339 ghidriff INFO     1
+2026-11-25 20:49:01,351 ghidriff INFO     1
+2026-11-25 20:49:01,363 ghidriff INFO     Generating matches json...
+2026-11-25 20:49:01,376 ghidriff INFO     Deduping symbols and functions...
+2026-11-25 20:49:01,386 ghidriff INFO     Sorting symbols and strings...
+2026-11-25 20:49:01,397 ghidriff INFO     Sorting functions...
+2026-11-25 20:49:01,410 ghidriff INFO     Starting esym lookups for 3 symbols using 32 threads
+2026-11-25 20:49:01,429 ghidriff INFO     Completed 1 at 33%
+2026-11-25 20:49:01,547 ghidriff INFO     Completed 2 at 66%
+2026-11-25 20:49:01,570 ghidriff INFO     Completed 3 at 100%
+2026-11-25 20:49:01,646 ghidriff INFO     Finished diffing old program: zip-3.0-15
+2026-11-25 20:49:01,659 ghidriff INFO     Finished diffing program: zip-3.0-15+deb13u1

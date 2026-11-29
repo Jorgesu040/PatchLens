@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Instalación de PatchLens en Linux/WSL (x86-64). Se puede repetir sin efectos acumulados.
 # No modifica ficheros versionados: crea .venv/, descarga a tools/ y patchlens-vm/base.qcow2
-# (ignorados por Git) y guarda GHIDRA_INSTALL_DIR en .env.
+# (ignorados por Git), guarda GHIDRA_INSTALL_DIR en .env y, si se pide, copia las demos a proyectos/.
 set -euo pipefail
 
 ROOT=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
@@ -145,6 +145,20 @@ case "$answer" in
         fi
         ;;
     *) info "Análisis dinámico omitido (el estático funciona igual). Puedes repetir ./install.sh más tarde." ;;
+esac
+
+# --- 6. Demos (opcional) ------------------------------------------------------------------
+answer=${PATCHLENS_DEMOS:-}
+if [ -z "$answer" ]; then
+    if [ -t 0 ]; then
+        read -r -p "¿Cargar en proyectos/ las demos de la evaluación (demos/)? [s/N] " answer
+    else
+        answer=n
+    fi
+fi
+case "$answer" in
+    [sSyY]*) "$ROOT/load_demos.sh" ;;
+    *) info "Demos omitidas. Puedes cargarlas más tarde con ./load_demos.sh" ;;
 esac
 
 info "Instalación completa. Arranca con ./start.sh"

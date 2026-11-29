@@ -1,0 +1,105 @@
+2026-11-25 20:48:25,824 ghidriff INFO     Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/logs/StructualGraphDiff.log 20
+2026-11-25 20:48:25,831 ghidriff INFO     Starting Ghidra...
+2026-11-25 20:48:25,842 ghidriff INFO     GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC
+2026-11-25 20:48:25,855 ghidriff INFO     GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC
+2026-11-25 20:48:25,871 ghidriff INFO     Engine Args:
+2026-11-25 20:48:25,878 ghidriff INFO     	old:                ['@@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/old/zip-3.0-15']
+2026-11-25 20:48:25,889 ghidriff INFO     	new:                [['@@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/new/zip-3.0-15+deb13u1']]
+2026-11-25 20:48:25,897 ghidriff INFO     	engine:             StructualGraphDiff
+2026-11-25 20:48:25,908 ghidriff INFO     	output_path:        ghidriffs
+2026-11-25 20:48:25,915 ghidriff INFO     	summary:            False
+2026-11-25 20:48:25,923 ghidriff INFO     	project_location:   ghidra_projects
+2026-11-25 20:48:25,933 ghidriff INFO     	project_name:       ghidriff
+2026-11-25 20:48:25,943 ghidriff INFO     	symbols_path:       symbols
+2026-11-25 20:48:25,950 ghidriff INFO     	gzfs_path:          gzfs
+2026-11-25 20:48:25,958 ghidriff INFO     	base_address:       None
+2026-11-25 20:48:25,969 ghidriff INFO     	program_options:    None
+2026-11-25 20:48:25,979 ghidriff INFO     	threaded:           True
+2026-11-25 20:48:25,990 ghidriff INFO     	force_analysis:     False
+2026-11-25 20:48:26,000 ghidriff INFO     	force_diff:         False
+2026-11-25 20:48:26,009 ghidriff INFO     	no_symbols:         False
+2026-11-25 20:48:26,019 ghidriff INFO     	log_level:          INFO
+2026-11-25 20:48:26,027 ghidriff INFO     	file_log_level:     INFO
+2026-11-25 20:48:26,037 ghidriff INFO     	log_path:           ghidriff.log
+2026-11-25 20:48:26,045 ghidriff INFO     	va:                 False
+2026-11-25 20:48:26,056 ghidriff INFO     	min_func_len:       10
+2026-11-25 20:48:26,067 ghidriff INFO     	use_calling_counts: False
+2026-11-25 20:48:26,076 ghidriff INFO     	gdt:                []
+2026-11-25 20:48:26,084 ghidriff INFO     	bsim:               True
+2026-11-25 20:48:26,092 ghidriff INFO     	bsim_full:          True
+2026-11-25 20:48:26,102 ghidriff INFO     	max_ram_percent:    60.0
+2026-11-25 20:48:26,110 ghidriff INFO     	print_flags:        False
+2026-11-25 20:48:26,121 ghidriff INFO     	jvm_args:           []
+2026-11-25 20:48:26,130 ghidriff INFO     	decompiler_timeout: 60
+2026-11-25 20:48:26,138 ghidriff INFO     	side_by_side:       False
+2026-11-25 20:48:26,150 ghidriff INFO     	max_section_funcs:  200
+2026-11-25 20:48:26,164 ghidriff INFO     	md_title:           None
+2026-11-25 20:48:26,175 ghidriff INFO     Setting Up Ghidra Project...
+2026-11-25 20:48:26,208 ghidriff INFO     Opened project: ghidra
+2026-11-25 20:48:26,219 ghidriff INFO     Project Location: @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/ghidra/
+2026-11-25 20:48:26,231 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/old/zip-3.0-15
+2026-11-25 20:48:26,419 ghidriff INFO     Loaded zip-3.0-15 - .ProgramDB
+2026-11-25 20:48:26,428 ghidriff INFO     Image base address: 0x00100000
+2026-11-25 20:48:26,437 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/new/zip-3.0-15+deb13u1
+2026-11-25 20:48:26,628 ghidriff INFO     Loaded zip-3.0-15+deb13u1 - .ProgramDB
+2026-11-25 20:48:26,636 ghidriff INFO     Image base address: 0x00100000
+2026-11-25 20:48:26,643 ghidriff INFO     Project Files:
+2026-11-25 20:48:26,658 ghidriff INFO     ghidra:/zip-3.0-15-10198d
+2026-11-25 20:48:26,672 ghidriff INFO     ghidra:/zip-3.0-15+deb13u1-748779
+2026-11-25 20:48:26,694 ghidriff INFO     Setting up Symbol Server for symbols...
+2026-11-25 20:48:26,704 ghidriff INFO     path: @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/ghidra/symbols level: 0
+2026-11-25 20:48:26,714 ghidriff INFO     Symbol Server Configured path: SymbolServerService:
+	symbolStore: LocalSymbolStore: [ rootDir: @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/ghidra/symbols, storageLevel: -1],
+	symbolServers:
+		HttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]
+		HttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]
+2026-11-25 20:48:26,724 ghidriff WARNING  PDB not found for zip-3.0-15!
+2026-11-25 20:48:26,742 ghidriff WARNING  PDB not found for zip-3.0-15+deb13u1!
+2026-11-25 20:48:26,753 ghidriff INFO     Program: zip-3.0-15-10198d imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-25 20:48:26,761 ghidriff INFO     Program: zip-3.0-15+deb13u1-748779 imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-25 20:48:26,770 ghidriff INFO     Starting analysis for 2 binaries
+2026-11-25 20:48:27,039 ghidriff INFO     Analyzing: zip-3.0-15 - .ProgramDB
+2026-11-25 20:48:27,215 ghidriff INFO     Analyzing: zip-3.0-15+deb13u1 - .ProgramDB
+2026-11-25 20:48:27,216 ghidriff INFO     Analysis already complete.. skipping zip-3.0-15 - .ProgramDB!
+2026-11-25 20:48:27,235 ghidriff INFO     Analysis already complete.. skipping zip-3.0-15+deb13u1 - .ProgramDB!
+2026-11-25 20:48:27,537 ghidriff INFO     Analysis for ghidra:/zip-3.0-15+deb13u1-748779 complete
+2026-11-25 20:48:27,547 ghidriff INFO     Analyis % complete: 50.0
+2026-11-25 20:48:27,555 ghidriff INFO     Analysis for ghidra:/zip-3.0-15-10198d complete
+2026-11-25 20:48:27,574 ghidriff INFO     Analyis % complete: 100.0
+2026-11-25 20:48:27,586 ghidriff INFO     Diffing bins: @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/old/zip-3.0-15 - @@PATCHLENS_ROOT@@/proyectos/zip-3.0-15-vs-zip-3.0-15+deb13u1/binaries/new/zip-3.0-15+deb13u1
+2026-11-25 20:48:58,805 ghidriff INFO     Setup 64 decompliers
+2026-11-25 20:48:58,815 ghidriff INFO     Loaded old program: zip-3.0-15
+2026-11-25 20:48:58,824 ghidriff INFO     Loaded new program: zip-3.0-15+deb13u1
+2026-11-25 20:48:59,039 ghidriff INFO     p1 sym count: reported: 1448 analyzed: 1054
+2026-11-25 20:48:59,373 ghidriff INFO     p2 sym count: reported: 1452 analyzed: 1055
+2026-11-25 20:48:59,382 ghidriff INFO     Found unmatched: 1 matched: 1054 symbols
+2026-11-25 20:48:59,388 ghidriff INFO     Calculating initial structural signature for all 
+2026-11-25 20:49:01,229 ghidriff INFO     p1 structural signature time: 0.759183406829834
+2026-11-25 20:49:01,237 ghidriff INFO     p2 structural signature time: 1.071669340133667
+2026-11-25 20:49:01,244 ghidriff INFO     non-unique p1: 22
+2026-11-25 20:49:01,251 ghidriff INFO     non-unique p2: 22
+2026-11-25 20:49:01,262 ghidriff INFO     modified_old: 1
+2026-11-25 20:49:01,273 ghidriff INFO     modified_new: 1
+2026-11-25 20:49:01,280 ghidriff INFO     matching_compare_keys: 181
+2026-11-25 20:49:01,289 ghidriff INFO     
+modified_old_modified
+2026-11-25 20:49:01,299 ghidriff INFO     FUN_0010f2d0
+2026-11-25 20:49:01,308 ghidriff INFO     
+modified_new_modified
+2026-11-25 20:49:01,315 ghidriff INFO     FUN_0010f2d0
+2026-11-25 20:49:01,323 ghidriff INFO     
+Matching functions...
+2026-11-25 20:49:01,332 ghidriff INFO     FullName + Paramcount FUN_0010f2d0 FUN_0010f2d0
+2026-11-25 20:49:01,339 ghidriff INFO     1
+2026-11-25 20:49:01,351 ghidriff INFO     1
+2026-11-25 20:49:01,363 ghidriff INFO     Generating matches json...
+2026-11-25 20:49:01,376 ghidriff INFO     Deduping symbols and functions...
+2026-11-25 20:49:01,386 ghidriff INFO     Sorting symbols and strings...
+2026-11-25 20:49:01,397 ghidriff INFO     Sorting functions...
+2026-11-25 20:49:01,410 ghidriff INFO     Starting esym lookups for 3 symbols using 32 threads
+2026-11-25 20:49:01,429 ghidriff INFO     Completed 1 at 33%
+2026-11-25 20:49:01,547 ghidriff INFO     Completed 2 at 66%
+2026-11-25 20:49:01,570 ghidriff INFO     Completed 3 at 100%
+2026-11-25 20:49:01,646 ghidriff INFO     Finished diffing old program: zip-3.0-15
+2026-11-25 20:49:01,659 ghidriff INFO     Finished diffing program: zip-3.0-15+deb13u1
