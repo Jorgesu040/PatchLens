@@ -1,10 +1,10 @@
 # Entorno de referencia: Linux x86-64 / WSL Ubuntu, Python 3.12.
-# Requisitos externos: Ghidra 12.0.4, JDK 21, git y patch; ver README.md.
+# Requisitos externos: Ghidra 12.0.4, JDK 21 y git; ./install.sh los comprueba (ver README.md).
 -r requirements-ai.txt
 -r requirements-web.txt
 
-# Fijar el código original; después aplicar patches/ghidriff/ghidriff-local.patch.
-ghidriff @ git+https://github.com/clearbluejar/ghidriff.git@4f5d895fcbb1eacd65efd81145922c15bb7e741d
+# Fork con las cuatro correcciones de PatchLens sobre el commit 4f5d895 de clearbluejar/ghidriff (GPL-3.0).
+ghidriff @ git+https://github.com/Jorgesu040/ghidriff@v1.0.0-patchlens
 pyghidra==3.1.0
 JPype1==1.5.2
 rapidfuzz==3.14.6

@@ -60,7 +60,7 @@ flowchart LR
 | `dynamic/`, `patchlens-vm/` | Controlador QEMU y capturador que se ejecuta dentro de la VM. |
 | `backend/` | API FastAPI con estructura rutas → controladores → modelos. |
 | `frontend/` | Interfaz React/Vite. |
-| `patches/ghidriff/` | Parche de las correcciones locales sobre un commit fijado de Ghidriff. |
+| `install.sh`, `start.sh` | Instalación idempotente y arranque conjunto de backend y frontend. |
 
 ## Capturas
 
@@ -76,41 +76,43 @@ flowchart LR
 
 Entorno de referencia: Ubuntu 24.04 (también en WSL 2), Linux x86-64 y Python 3.12.
 
-- **Ghidra 12.0.4** desde sus [releases oficiales](https://github.com/NationalSecurityAgency/ghidra/releases) y **JDK 21**.
-- Git, `patch` y, para recompilar el ejemplo, GCC.
-- **Node.js `^20.19` o `>=22.12`** para la interfaz web (lo exige Vite 7).
-- Solo para análisis dinámico: **QEMU** (`qemu-system-x86_64`, `qemu-img`),
-  preferiblemente con acceso a `/dev/kvm`, y una imagen base preparada (ver abajo).
+- **Python ≥ 3.10** (referencia 3.12) con `venv`, **JDK 21**, Git, `curl` y `unzip`.
+- **Node.js `^20.19` o `>=22.12`** para la interfaz web (lo exige Vite 7); por ejemplo con `nvm install --lts`.
+- Opcional, para recompilar el ejemplo: GCC.
 
 ```bash
 sudo apt update
-sudo apt install python3.12 python3.12-venv openjdk-21-jdk git patch build-essential unzip
-# Opcional, análisis dinámico:
-sudo apt install qemu-system-x86 qemu-utils
+sudo apt install python3.12 python3.12-venv openjdk-21-jdk git curl unzip
 ```
+
+Ghidra y, si se pide, QEMU y la imagen de la VM los instala `install.sh`.
 
 ## Instalación
 
 ```bash
 git clone https://github.com/Jorgesu040/PatchLens.git
 cd PatchLens
-
-/usr/bin/python3.12 -m venv .venv
-source .venv/bin/activate
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt   # incluye IA, web y análisis dinámico
-
-export GHIDRA_INSTALL_DIR="/ruta/absoluta/ghidra_12.0.4_PUBLIC"
-python patches/ghidriff/apply.py          # aplica las correcciones locales a Ghidriff
-python patches/ghidriff/apply.py --check
-python -m pip check
-
-cd frontend && npm install && cd ..
+./install.sh
 ```
 
-Ghidriff se instala desde el commit `4f5d895fcbb1eacd65efd81145922c15bb7e741d` y
-el script aplica cuatro correcciones después de comprobar los hashes. Si ya están
-aplicadas, solo las verifica. Detalles en [patches/ghidriff/README.md](patches/ghidriff/README.md).
+`install.sh` se puede repetir sin efectos acumulados y no modifica ficheros versionados:
+
+1. Comprueba Python, JDK 21 y Node.
+2. Crea `.venv/` e instala `requirements.txt`. Ghidriff se instala desde el fork
+   [Jorgesu040/ghidriff](https://github.com/Jorgesu040/ghidriff) (tag `v1.0.0-patchlens`),
+   que añade cuatro correcciones, una por commit, sobre el commit `4f5d895` del
+   proyecto original. Detalle en su [PATCHLENS.md](https://github.com/Jorgesu040/ghidriff/blob/v1.0.0-patchlens/PATCHLENS.md).
+3. Descarga Ghidra 12.0.4 de la [release oficial](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.0.4_build),
+   verifica su SHA-256, lo descomprime en `tools/` y guarda `GHIDRA_INSTALL_DIR` en `.env`.
+4. Ejecuta `npm ci` en `frontend/`.
+5. Pregunta `[s/N]` por el análisis dinámico. Si se acepta, instala con `sudo apt`
+   `qemu-system-x86` y `qemu-utils`, añade el usuario al grupo `kvm` y descarga
+   la imagen base de la release [`vm-base-1`](https://github.com/Jorgesu040/PatchLens/releases/tag/vm-base-1)
+   en `patchlens-vm/base.qcow2`, comprobando su SHA-256.
+
+Variables opcionales: `PYTHON=/usr/bin/python3.12` para elegir el intérprete y
+`PATCHLENS_DYNAMIC=s|n` para responder sin preguntar. Si `GHIDRA_INSTALL_DIR` ya
+está definida en el entorno, tiene prioridad sobre `.env`.
 
 ## Credenciales del modelo
 
@@ -130,15 +132,15 @@ scripts ni en el repositorio.
 
 ### Interfaz web
 
-En dos terminales, desde la raíz del repositorio y con el entorno activado:
-
 ```bash
-uvicorn backend.app:app --port 8000          # API; documentación en http://127.0.0.1:8000/docs
+./start.sh     # interfaz en http://localhost:5173 · API en http://127.0.0.1:8000/docs
 ```
 
-```bash
-cd frontend && npm run dev                   # http://localhost:5173 (redirige /api al puerto 8000)
-```
+`start.sh` lanza el backend (uvicorn) y el frontend (Vite). **Ctrl+C** envía
+SIGTERM a ambos, y SIGKILL si no han parado en unos segundos; un análisis en
+curso se interrumpe. También se pueden lanzar por separado con el entorno
+activado (`source .venv/bin/activate`): `uvicorn backend.app:app --port 8000` y
+`cd frontend && npm run dev`.
 
 1. En **Nuevo análisis**, carga la versión anterior y la nueva.
 2. Elige motores, opciones de Ghidriff, proveedor, modelo y límites. Sin modelo,
@@ -193,8 +195,9 @@ bajo `strace`, y devuelve traza, stdout, stderr y estado por puertos virtio-seri
 - El agente puede pedir nuevas ejecuciones con otros argumentos (`run_dynamic_analysis`).
 
 La imagen base (Debian 13 con `strace`, Python 3, el usuario `patchlens` y el
-capturador en `/usr/local/libexec/`) no se incluye en el repositorio por su
-tamaño. Se prepara una vez con QEMU y se guarda apagada en `patchlens-vm/base.qcow2`.
+capturador en `/usr/local/libexec/`) no se versiona por su tamaño: `install.sh`
+la descarga de la release `vm-base-1` y verifica su SHA-256. También se puede
+preparar desde cero siguiendo [patchlens-vm/README.md](patchlens-vm/README.md).
 Sin esa imagen, el análisis estático funciona igual.
 
 ## Pruebas
@@ -215,7 +218,7 @@ llamadas al modelo.
 
 ## Limitaciones
 
-- El análisis dinámico solo admite ELF Linux x86-64 y requiere preparar la imagen base.
+- El análisis dinámico solo admite ELF Linux x86-64 y requiere la imagen base (descargada por `install.sh`).
 - No se distribuye una imagen Docker. QEMU/KVM y Ghidra hacen que el despliegue
   en contenedores necesite privilegios adicionales.
 - La calidad del informe depende del modelo, del límite de iteraciones y de que
@@ -224,5 +227,7 @@ llamadas al modelo.
 
 ## Licencia
 
-MIT, ver [LICENSE](LICENSE). Ghidriff conserva su licencia original
-([patches/ghidriff/LICENSE.upstream](patches/ghidriff/LICENSE.upstream)).
+MIT, ver [LICENSE](LICENSE). Ghidriff no se incluye en este repositorio: se
+instala como dependencia desde el fork [Jorgesu040/ghidriff](https://github.com/Jorgesu040/ghidriff),
+que conserva la licencia GPL-3.0 y la autoría del proyecto original
+[clearbluejar/ghidriff](https://github.com/clearbluejar/ghidriff).

@@ -230,3 +230,6 @@ proyectos/
 patchlens-vm/*.qcow2
 patchlens-vm/*.iso
 /docs/
+# Descargas de install.sh (Ghidra)
+/tools/
+patchlens-vm/*.part
