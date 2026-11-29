@@ -7,7 +7,8 @@ cd "$ROOT"
 
 [ -x .venv/bin/uvicorn ] || { echo "Falta .venv: ejecuta primero ./install.sh" >&2; exit 1; }
 [ -d frontend/node_modules ] || { echo "Falta frontend/node_modules: ejecuta primero ./install.sh" >&2; exit 1; }
-if ! command -v npm >/dev/null 2>&1 && [ -s "${NVM_DIR:-$HOME/.nvm}/nvm.sh" ]; then
+# Se comprueba node (no npm): en WSL el PATH de Windows puede exponer un script npm ajeno.
+if ! command -v node >/dev/null 2>&1 && [ -s "${NVM_DIR:-$HOME/.nvm}/nvm.sh" ]; then
     # shellcheck disable=SC1091
     . "${NVM_DIR:-$HOME/.nvm}/nvm.sh" >/dev/null
 fi
