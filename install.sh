@@ -15,7 +15,7 @@ GHIDRA_DIR="$ROOT/tools/ghidra_${GHIDRA_VERSION}_PUBLIC"
 
 VM_RELEASE_URL="https://github.com/Jorgesu040/PatchLens/releases/download/vm-base-1"
 VM_IMAGE="$ROOT/patchlens-vm/base.qcow2"
-VM_SHA256=efebfc27b1a0e17b824b851d0e39c7716f5c49f5f7803954f1ebb990ff544106
+VM_SHA256=d59327531daeff51d8dd3112ce337f33d0a5a1a42d1aec22600b52577f480c0a
 
 PYTHON=${PYTHON:-python3}
 
@@ -109,7 +109,7 @@ info "Instalando el frontend (npm ci)"
 answer=${PATCHLENS_DYNAMIC:-}
 if [ -z "$answer" ]; then
     if [ -t 0 ]; then
-        read -r -p "¿Instalar el análisis dinámico (QEMU/KVM y una imagen de ~1,7 GB)? [s/N] " answer
+        read -r -p "¿Instalar el análisis dinámico (QEMU/KVM y una imagen de ~480 MB)? [s/N] " answer
     else
         answer=n
     fi

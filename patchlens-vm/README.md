@@ -25,6 +25,23 @@ desechable. `dynamic/dynamic_controller.py` usa estos archivos desde el anfitri�
 6. El anfitrión lee los ficheros de los puertos virtio y borra la capa, salvo que se
    haya marcado *Conservar discos*.
 
+## Imagen publicada
+
+`./install.sh` descarga `base.qcow2` de la release
+[`vm-base-1`](https://github.com/Jorgesu040/PatchLens/releases/tag/vm-base-1) y comprueba
+su SHA-256 (`d59327531daeff51d8dd3112ce337f33d0a5a1a42d1aec22600b52577f480c0a`).
+Es la misma imagen preparada con los pasos de abajo, con la cuenta interactiva de la
+instalación eliminada, los historiales vacíos y los bloques libres puestos a cero.
+Sus únicas cuentas con contraseña o capaces de iniciar sesión son:
+
+- `patchlens` (UID 1001): sin contraseña ni shell; la usa el capturador para ejecutar el binario.
+- `root`: tiene una contraseña de mantenimiento pensada para que se conozca, de modo que
+  cualquiera pueda modificar la imagen arrancándola sin la ISO `PLINPUT`.
+  **Si usas la VM fuera de PatchLens, cámbiala** (`passwd` como root) antes de darle red.
+
+La VM no tiene servidor SSH y arranca sin red salvo que se marque
+*Permitir acceso a Internet en la VM*.
+
 ## Preparar la imagen base
 
 Se hace una sola vez en el anfitrión Linux. La guía detallada está en las notas del
