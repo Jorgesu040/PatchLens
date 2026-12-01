@@ -1,6 +1,6 @@
 {
   "program_options": {
-    "DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe": {
+    "DiscSoftBusServiceLite-v12.6.0.2470.exe": {
       "Decompiler": {
         "Prototype Evaluation": "__fastcall"
       },
@@ -143,10 +143,10 @@
         "Created With Ghidra Version": "12.0.4",
         "Date Created": "Fri Nov 27 14:13:23 CET 2026",
         "Executable Format": "Portable Executable (PE)",
-        "Executable Location": "@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe",
+        "Executable Location": "@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470.exe",
         "Executable MD5": "5fb1f1f21f7216859d226b6d34a5a972",
         "Executable SHA256": "d5b9802112eba886bc25a3f51cc08e90b49a5e3942ef5d2d66f322ab634e8eee",
-        "FSRL": "file://@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe?MD5=5fb1f1f21f7216859d226b6d34a5a972",
+        "FSRL": "file://@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470.exe?MD5=5fb1f1f21f7216859d226b6d34a5a972",
         "PDB Age": "1",
         "PDB File": "DiscSoftBusService.pdb",
         "PDB GUID": "e8c236cf-ef3f-4c65-8363-4a2045cc93f0",
@@ -167,7 +167,7 @@
         "Should Ask To Analyze": "false"
       }
     },
-    "DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe": {
+    "DiscSoftBusServiceLite-v12.5.0.2421.exe": {
       "Decompiler": {
         "Prototype Evaluation": "__fastcall"
       },
@@ -310,10 +310,10 @@
         "Created With Ghidra Version": "12.0.4",
         "Date Created": "Fri Nov 27 14:13:33 CET 2026",
         "Executable Format": "Portable Executable (PE)",
-        "Executable Location": "@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe",
+        "Executable Location": "@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421.exe",
         "Executable MD5": "d2c4c61684c26bee09782227f81b1c16",
         "Executable SHA256": "da1a51b7022d8e726de981fcdb364096e90a8134dd380f9d76c4c20fea701836",
-        "FSRL": "file://@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe?MD5=d2c4c61684c26bee09782227f81b1c16",
+        "FSRL": "file://@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421.exe?MD5=d2c4c61684c26bee09782227f81b1c16",
         "PE Property[CompanyName]": "Disc Soft Limited",
         "PE Property[FileDescription]": "Disc Soft Bus Service Lite",
         "PE Property[FileVersion]": "12.5.0.2421",
@@ -18755,7 +18755,7 @@
     ]
   },
   "old_meta": {
-    "Program Name": "DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe",
+    "Program Name": "DiscSoftBusServiceLite-v12.6.0.2470.exe",
     "Language ID": "x86:LE:64:default (4.6)",
     "Compiler ID": "windows",
     "Processor": "x86",
@@ -18776,10 +18776,10 @@
     "Created With Ghidra Version": "12.0.4",
     "Date Created": "Fri Nov 27 14:13:23 CET 2026",
     "Executable Format": "Portable Executable (PE)",
-    "Executable Location": "@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe",
+    "Executable Location": "@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470.exe",
     "Executable MD5": "5fb1f1f21f7216859d226b6d34a5a972",
     "Executable SHA256": "d5b9802112eba886bc25a3f51cc08e90b49a5e3942ef5d2d66f322ab634e8eee",
-    "FSRL": "file://@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe?MD5=5fb1f1f21f7216859d226b6d34a5a972",
+    "FSRL": "file://@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470.exe?MD5=5fb1f1f21f7216859d226b6d34a5a972",
     "PDB Age": "1",
     "PDB File": "DiscSoftBusService.pdb",
     "PDB GUID": "e8c236cf-ef3f-4c65-8363-4a2045cc93f0",
@@ -18800,7 +18800,7 @@
     "Should Ask To Analyze": "false"
   },
   "new_meta": {
-    "Program Name": "DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe",
+    "Program Name": "DiscSoftBusServiceLite-v12.5.0.2421.exe",
     "Language ID": "x86:LE:64:default (4.6)",
     "Compiler ID": "windows",
     "Processor": "x86",
@@ -18821,10 +18821,10 @@
     "Created With Ghidra Version": "12.0.4",
     "Date Created": "Fri Nov 27 14:13:33 CET 2026",
     "Executable Format": "Portable Executable (PE)",
-    "Executable Location": "@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe",
+    "Executable Location": "@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421.exe",
     "Executable MD5": "d2c4c61684c26bee09782227f81b1c16",
     "Executable SHA256": "da1a51b7022d8e726de981fcdb364096e90a8134dd380f9d76c4c20fea701836",
-    "FSRL": "file://@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe?MD5=d2c4c61684c26bee09782227f81b1c16",
+    "FSRL": "file://@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421.exe?MD5=d2c4c61684c26bee09782227f81b1c16",
     "PE Property[CompanyName]": "Disc Soft Limited",
     "PE Property[FileDescription]": "Disc Soft Bus Service Lite",
     "PE Property[FileVersion]": "12.5.0.2421",

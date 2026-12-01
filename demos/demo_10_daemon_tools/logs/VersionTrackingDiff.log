@@ -3,8 +3,8 @@
 2026-11-27 14:13:17,944 ghidriff INFO     GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC
 2026-11-27 14:13:17,946 ghidriff INFO     GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC
 2026-11-27 14:13:17,977 ghidriff INFO     Engine Args:
-2026-11-27 14:13:17,978 ghidriff INFO     	old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe']
-2026-11-27 14:13:17,983 ghidriff INFO     	new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe']]
+2026-11-27 14:13:17,978 ghidriff INFO     	old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470.exe']
+2026-11-27 14:13:17,983 ghidriff INFO     	new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421.exe']]
 2026-11-27 14:13:17,985 ghidriff INFO     	engine:             VersionTrackingDiff
 2026-11-27 14:13:17,986 ghidriff INFO     	output_path:        ghidriffs
 2026-11-27 14:13:17,988 ghidriff INFO     	summary:            False
@@ -37,15 +37,15 @@
 2026-11-27 14:13:19,156 ghidriff INFO     Setting Up Ghidra Project...
 2026-11-27 14:13:21,345 ghidriff INFO     Created project: ghidra
 2026-11-27 14:13:21,348 ghidriff INFO     Project Location: @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/ghidra/
-2026-11-27 14:13:21,392 ghidriff INFO     Importing @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe as DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe-a91ebc
-2026-11-27 14:13:33,228 ghidriff INFO     Loaded DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe - .ProgramDB
+2026-11-27 14:13:21,392 ghidriff INFO     Importing @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470.exe as DiscSoftBusServiceLite-v12.6.0.2470.exe-a91ebc
+2026-11-27 14:13:33,228 ghidriff INFO     Loaded DiscSoftBusServiceLite-v12.6.0.2470.exe - .ProgramDB
 2026-11-27 14:13:33,242 ghidriff INFO     Image base address: 0x140000000
-2026-11-27 14:13:33,245 ghidriff INFO     Importing @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe as DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe-524d2d
-2026-11-27 14:13:38,172 ghidriff INFO     Loaded DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe - .ProgramDB
+2026-11-27 14:13:33,245 ghidriff INFO     Importing @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421.exe as DiscSoftBusServiceLite-v12.5.0.2421.exe-524d2d
+2026-11-27 14:13:38,172 ghidriff INFO     Loaded DiscSoftBusServiceLite-v12.5.0.2421.exe - .ProgramDB
 2026-11-27 14:13:38,174 ghidriff INFO     Image base address: 0x140000000
 2026-11-27 14:13:38,175 ghidriff INFO     Project Files:
-2026-11-27 14:13:38,177 ghidriff INFO     ghidra:/DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe-524d2d
-2026-11-27 14:13:38,179 ghidriff INFO     ghidra:/DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe-a91ebc
+2026-11-27 14:13:38,177 ghidriff INFO     ghidra:/DiscSoftBusServiceLite-v12.5.0.2421.exe-524d2d
+2026-11-27 14:13:38,179 ghidriff INFO     ghidra:/DiscSoftBusServiceLite-v12.6.0.2470.exe-a91ebc
 2026-11-27 14:13:38,212 ghidriff INFO     Setting up Symbol Server for symbols...
 2026-11-27 14:13:38,214 ghidriff INFO     path: @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/ghidra/symbols level: 1
 2026-11-27 14:13:38,323 ghidriff INFO     Symbol Server Configured path: SymbolServerService:
@@ -54,23 +54,23 @@
 		HttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]
 		HttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]
 		HttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]
-2026-11-27 14:13:41,075 ghidriff WARNING  PDB not found for DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe!
-2026-11-27 14:13:41,134 ghidriff WARNING  PDB not found for DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe!
-2026-11-27 14:13:41,147 ghidriff INFO     Program: DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe-a91ebc imported: True has_pdb: False pdb_loaded: False analyzed False
-2026-11-27 14:13:41,148 ghidriff INFO     Program: DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe-524d2d imported: True has_pdb: False pdb_loaded: False analyzed False
+2026-11-27 14:13:41,075 ghidriff WARNING  PDB not found for DiscSoftBusServiceLite-v12.6.0.2470.exe!
+2026-11-27 14:13:41,134 ghidriff WARNING  PDB not found for DiscSoftBusServiceLite-v12.5.0.2421.exe!
+2026-11-27 14:13:41,147 ghidriff INFO     Program: DiscSoftBusServiceLite-v12.6.0.2470.exe-a91ebc imported: True has_pdb: False pdb_loaded: False analyzed False
+2026-11-27 14:13:41,148 ghidriff INFO     Program: DiscSoftBusServiceLite-v12.5.0.2421.exe-524d2d imported: True has_pdb: False pdb_loaded: False analyzed False
 2026-11-27 14:13:41,149 ghidriff INFO     Starting analysis for 2 binaries
-2026-11-27 14:13:41,203 ghidriff INFO     Analyzing: DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe - .ProgramDB
-2026-11-27 14:13:41,222 ghidriff INFO     Analyzing: DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe - .ProgramDB
-2026-11-27 14:13:41,258 ghidriff INFO     Starting Ghidra analysis of DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe - .ProgramDB...
-2026-11-27 14:13:42,098 ghidriff INFO     Starting Ghidra analysis of DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe - .ProgramDB...
-2026-11-27 14:22:26,064 ghidriff INFO     Analysis for ghidra:/DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe-524d2d complete
+2026-11-27 14:13:41,203 ghidriff INFO     Analyzing: DiscSoftBusServiceLite-v12.6.0.2470.exe - .ProgramDB
+2026-11-27 14:13:41,222 ghidriff INFO     Analyzing: DiscSoftBusServiceLite-v12.5.0.2421.exe - .ProgramDB
+2026-11-27 14:13:41,258 ghidriff INFO     Starting Ghidra analysis of DiscSoftBusServiceLite-v12.5.0.2421.exe - .ProgramDB...
+2026-11-27 14:13:42,098 ghidriff INFO     Starting Ghidra analysis of DiscSoftBusServiceLite-v12.6.0.2470.exe - .ProgramDB...
+2026-11-27 14:22:26,064 ghidriff INFO     Analysis for ghidra:/DiscSoftBusServiceLite-v12.5.0.2421.exe-524d2d complete
 2026-11-27 14:22:26,077 ghidriff INFO     Analyis % complete: 50.0
-2026-11-27 14:30:30,725 ghidriff INFO     Analysis for ghidra:/DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe-a91ebc complete
+2026-11-27 14:30:30,725 ghidriff INFO     Analysis for ghidra:/DiscSoftBusServiceLite-v12.6.0.2470.exe-a91ebc complete
 2026-11-27 14:30:30,728 ghidriff INFO     Analyis % complete: 100.0
-2026-11-27 14:30:30,733 ghidriff INFO     Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe - @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe
+2026-11-27 14:30:30,733 ghidriff INFO     Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470.exe - @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421.exe
 2026-11-27 14:31:03,952 ghidriff INFO     Setup 64 decompliers
-2026-11-27 14:31:03,956 ghidriff INFO     Loaded old program: DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe
-2026-11-27 14:31:03,957 ghidriff INFO     Loaded new program: DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe
+2026-11-27 14:31:03,956 ghidriff INFO     Loaded old program: DiscSoftBusServiceLite-v12.6.0.2470.exe
+2026-11-27 14:31:03,957 ghidriff INFO     Loaded new program: DiscSoftBusServiceLite-v12.5.0.2421.exe
 2026-11-27 14:31:09,532 ghidriff INFO     p1 sym count: reported: 99912 analyzed: 2157
 2026-11-27 14:31:14,079 ghidriff INFO     p2 sym count: reported: 100012 analyzed: 2173
 2026-11-27 14:31:14,090 ghidriff INFO     Found unmatched: 62 matched: 2134 symbols
@@ -180,8 +180,8 @@
 2026-11-27 15:38:24,093 ghidriff INFO     Skipping match: FUN_14046b905 -  WinVerifyTrust with match_types: ['BSIM']! Ratio 0.0 B Ratio: 0.0
 2026-11-27 15:38:24,100 ghidriff INFO     Skipping match: GetDeviceInfo -  FUN_1401a15f0 with match_types: ['BSIM']! Ratio 0.0 B Ratio: 0.0
 2026-11-27 15:38:24,201 ghidriff INFO     Skipping match: FUN_14046b936 -  GdipFree with match_types: ['BSIM']! Ratio 0.0 B Ratio: 0.0
-2026-11-27 15:43:18,591 ghidriff INFO     Finished diffing old program: DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe
-2026-11-27 15:43:18,597 ghidriff INFO     Finished diffing program: DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe
+2026-11-27 15:43:18,591 ghidriff INFO     Finished diffing old program: DiscSoftBusServiceLite-v12.6.0.2470.exe
+2026-11-27 15:43:18,597 ghidriff INFO     Finished diffing program: DiscSoftBusServiceLite-v12.5.0.2421.exe
 2026-11-27 15:43:42,339 ghidriff INFO     Init Ghidra Diff Engine...
 2026-11-27 15:43:42,341 ghidriff INFO     Engine Console Log: 20
 2026-11-27 15:43:42,343 ghidriff INFO     Engine File Log:  @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/logs/SimpleDiff.log 20
@@ -189,8 +189,8 @@
 2026-11-27 15:43:42,351 ghidriff INFO     GHIDRA_INSTALL_DIR: /home/usuario/PatchLens/ghidra_12.0.4_PUBLIC
 2026-11-27 15:43:42,353 ghidriff INFO     GHIDRA 12.0.4  Build Date: 2026-Mar-03 1410 EST Release: PUBLIC
 2026-11-27 15:43:42,357 ghidriff INFO     Engine Args:
-2026-11-27 15:43:42,358 ghidriff INFO     	old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe']
-2026-11-27 15:43:42,360 ghidriff INFO     	new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe']]
+2026-11-27 15:43:42,358 ghidriff INFO     	old:                ['@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470.exe']
+2026-11-27 15:43:42,360 ghidriff INFO     	new:                [['@@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421.exe']]
 2026-11-27 15:43:42,361 ghidriff INFO     	engine:             SimpleDiff
 2026-11-27 15:43:42,363 ghidriff INFO     	output_path:        ghidriffs
 2026-11-27 15:43:42,364 ghidriff INFO     	summary:            False
@@ -223,15 +223,15 @@
 2026-11-27 15:43:42,413 ghidriff INFO     Setting Up Ghidra Project...
 2026-11-27 15:43:42,573 ghidriff INFO     Opened project: ghidra
 2026-11-27 15:43:42,577 ghidriff INFO     Project Location: @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/ghidra/
-2026-11-27 15:43:42,586 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe
-2026-11-27 15:43:42,820 ghidriff INFO     Loaded DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe - .ProgramDB
+2026-11-27 15:43:42,586 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470.exe
+2026-11-27 15:43:42,820 ghidriff INFO     Loaded DiscSoftBusServiceLite-v12.6.0.2470.exe - .ProgramDB
 2026-11-27 15:43:42,824 ghidriff INFO     Image base address: 0x140000000
-2026-11-27 15:43:42,830 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe
-2026-11-27 15:43:42,938 ghidriff INFO     Loaded DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe - .ProgramDB
+2026-11-27 15:43:42,830 ghidriff INFO     Opening @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421.exe
+2026-11-27 15:43:42,938 ghidriff INFO     Loaded DiscSoftBusServiceLite-v12.5.0.2421.exe - .ProgramDB
 2026-11-27 15:43:42,940 ghidriff INFO     Image base address: 0x140000000
 2026-11-27 15:43:42,946 ghidriff INFO     Project Files:
-2026-11-27 15:43:42,953 ghidriff INFO     ghidra:/DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe-524d2d
-2026-11-27 15:43:42,955 ghidriff INFO     ghidra:/DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe-a91ebc
+2026-11-27 15:43:42,953 ghidriff INFO     ghidra:/DiscSoftBusServiceLite-v12.5.0.2421.exe-524d2d
+2026-11-27 15:43:42,955 ghidriff INFO     ghidra:/DiscSoftBusServiceLite-v12.6.0.2470.exe-a91ebc
 2026-11-27 15:43:43,047 ghidriff INFO     Setting up Symbol Server for symbols...
 2026-11-27 15:43:43,049 ghidriff INFO     path: @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/ghidra/symbols level: 1
 2026-11-27 15:43:43,056 ghidriff INFO     Symbol Server Configured path: SymbolServerService:
@@ -240,23 +240,23 @@
 		HttpSymbolServer: [ url: https://msdl.microsoft.com/download/symbols/, trusted: false, storageLevel: -1]
 		HttpSymbolServer: [ url: https://chromium-browser-symsrv.commondatastorage.googleapis.com/, trusted: false, storageLevel: -1]
 		HttpSymbolServer: [ url: https://symbols.mozilla.org/, trusted: false, storageLevel: -1]
-2026-11-27 15:43:45,155 ghidriff WARNING  PDB not found for DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe!
-2026-11-27 15:43:45,178 ghidriff WARNING  PDB not found for DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe!
-2026-11-27 15:43:45,199 ghidriff INFO     Program: DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe-a91ebc imported: True has_pdb: False pdb_loaded: False analyzed True
-2026-11-27 15:43:45,202 ghidriff INFO     Program: DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe-524d2d imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-27 15:43:45,155 ghidriff WARNING  PDB not found for DiscSoftBusServiceLite-v12.6.0.2470.exe!
+2026-11-27 15:43:45,178 ghidriff WARNING  PDB not found for DiscSoftBusServiceLite-v12.5.0.2421.exe!
+2026-11-27 15:43:45,199 ghidriff INFO     Program: DiscSoftBusServiceLite-v12.6.0.2470.exe-a91ebc imported: True has_pdb: False pdb_loaded: False analyzed True
+2026-11-27 15:43:45,202 ghidriff INFO     Program: DiscSoftBusServiceLite-v12.5.0.2421.exe-524d2d imported: True has_pdb: False pdb_loaded: False analyzed True
 2026-11-27 15:43:45,203 ghidriff INFO     Starting analysis for 2 binaries
-2026-11-27 15:43:45,256 ghidriff INFO     Analyzing: DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe - .ProgramDB
-2026-11-27 15:43:45,280 ghidriff INFO     Analysis already complete.. skipping DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe - .ProgramDB!
-2026-11-27 15:43:45,295 ghidriff INFO     Analyzing: DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe - .ProgramDB
-2026-11-27 15:43:45,300 ghidriff INFO     Analysis already complete.. skipping DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe - .ProgramDB!
-2026-11-27 15:43:53,771 ghidriff INFO     Analysis for ghidra:/DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe-a91ebc complete
+2026-11-27 15:43:45,256 ghidriff INFO     Analyzing: DiscSoftBusServiceLite-v12.5.0.2421.exe - .ProgramDB
+2026-11-27 15:43:45,280 ghidriff INFO     Analysis already complete.. skipping DiscSoftBusServiceLite-v12.5.0.2421.exe - .ProgramDB!
+2026-11-27 15:43:45,295 ghidriff INFO     Analyzing: DiscSoftBusServiceLite-v12.6.0.2470.exe - .ProgramDB
+2026-11-27 15:43:45,300 ghidriff INFO     Analysis already complete.. skipping DiscSoftBusServiceLite-v12.6.0.2470.exe - .ProgramDB!
+2026-11-27 15:43:53,771 ghidriff INFO     Analysis for ghidra:/DiscSoftBusServiceLite-v12.6.0.2470.exe-a91ebc complete
 2026-11-27 15:43:53,774 ghidriff INFO     Analyis % complete: 50.0
-2026-11-27 15:43:53,826 ghidriff INFO     Analysis for ghidra:/DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe-524d2d complete
+2026-11-27 15:43:53,826 ghidriff INFO     Analysis for ghidra:/DiscSoftBusServiceLite-v12.5.0.2421.exe-524d2d complete
 2026-11-27 15:43:53,829 ghidriff INFO     Analyis % complete: 100.0
-2026-11-27 15:43:53,832 ghidriff INFO     Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe - @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe
+2026-11-27 15:43:53,832 ghidriff INFO     Diffing bins: @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/old/DiscSoftBusServiceLite-v12.6.0.2470.exe - @@PATCHLENS_ROOT@@/proyectos/demo_10_daemon_tools/binaries/new/DiscSoftBusServiceLite-v12.5.0.2421.exe
 2026-11-27 15:44:17,422 ghidriff INFO     Setup 64 decompliers
-2026-11-27 15:44:17,424 ghidriff INFO     Loaded old program: DiscSoftBusServiceLite-v12.6.0.2470-limpio.exe
-2026-11-27 15:44:17,433 ghidriff INFO     Loaded new program: DiscSoftBusServiceLite-v12.5.0.2421-troyanizado.exe
+2026-11-27 15:44:17,424 ghidriff INFO     Loaded old program: DiscSoftBusServiceLite-v12.6.0.2470.exe
+2026-11-27 15:44:17,433 ghidriff INFO     Loaded new program: DiscSoftBusServiceLite-v12.5.0.2421.exe
 2026-11-27 15:44:21,304 ghidriff INFO     p1 sym count: reported: 99912 analyzed: 2157
 2026-11-27 15:44:27,138 ghidriff INFO     p2 sym count: reported: 100012 analyzed: 2173
 2026-11-27 15:44:27,147 ghidriff INFO     Found unmatched: 62 matched: 2134 symbols

@@ -106,14 +106,7 @@ info "Instalando el frontend (npm ci)"
 (cd frontend && npm ci --no-audit --no-fund --loglevel=error)
 
 # --- 5. Análisis dinámico (opcional) -----------------------------------------------------
-answer=${PATCHLENS_DYNAMIC:-}
-if [ -z "$answer" ]; then
-    if [ -t 0 ]; then
-        read -r -p "¿Instalar el análisis dinámico (QEMU/KVM y una imagen de ~480 MB)? [s/N] " answer
-    else
-        answer=n
-    fi
-fi
+read -r -p "¿Instalar el análisis dinámico (QEMU/KVM y una imagen de ~480 MB)? [s/N] " answer || answer=n
 case "$answer" in
     [sSyY]*)
         info "Instalando QEMU (requiere sudo)"
@@ -148,14 +141,7 @@ case "$answer" in
 esac
 
 # --- 6. Demos (opcional) ------------------------------------------------------------------
-answer=${PATCHLENS_DEMOS:-}
-if [ -z "$answer" ]; then
-    if [ -t 0 ]; then
-        read -r -p "¿Cargar en proyectos/ las demos de la evaluación (demos/)? [s/N] " answer
-    else
-        answer=n
-    fi
-fi
+read -r -p "¿Cargar en proyectos/ las demos de la evaluación (demos/)? [s/N] " answer || answer=n
 case "$answer" in
     [sSyY]*) "$ROOT/load_demos.sh" ;;
     *) info "Demos omitidas. Puedes cargarlas más tarde con ./load_demos.sh" ;;

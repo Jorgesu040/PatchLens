@@ -61,6 +61,7 @@ flowchart LR
 | `backend/` | API FastAPI con estructura rutas → controladores → modelos. |
 | `frontend/` | Interfaz React/Vite. |
 | `install.sh`, `start.sh` | Instalación idempotente y arranque conjunto de backend y frontend. |
+| `demos/`, `load_demos.sh` | Proyectos de los casos de evaluación y script que los copia a `proyectos/`. |
 
 ## Capturas
 
@@ -109,9 +110,13 @@ cd PatchLens
    `qemu-system-x86` y `qemu-utils`, añade el usuario al grupo `kvm` y descarga
    la imagen base de la release [`vm-base-1`](https://github.com/Jorgesu040/PatchLens/releases/tag/vm-base-1)
    en `patchlens-vm/base.qcow2`, comprobando su SHA-256.
+6. Pregunta `[s/N]` por las demos de la evaluación. Si se acepta, ejecuta
+   `./load_demos.sh`, que copia a `proyectos/` las 16 demos de `demos/` para abrirlas
+   desde la interfaz. Salvo la tienda, no incluyen los binarios originales, así que
+   algunas opciones del chat pueden no funcionar; más detalle en [demos/README.md](demos/README.md).
+   Se pueden cargar después con `./load_demos.sh`, que no sobrescribe proyectos existentes.
 
-Variables opcionales: `PYTHON=/usr/bin/python3.12` para elegir el intérprete y
-`PATCHLENS_DYNAMIC=s|n` para responder sin preguntar. Si `GHIDRA_INSTALL_DIR` ya
+Variable opcional: `PYTHON=/usr/bin/python3.12` para elegir el intérprete. Si `GHIDRA_INSTALL_DIR` ya
 está definida en el entorno, tiene prioridad sobre `.env`.
 
 ## Credenciales del modelo
